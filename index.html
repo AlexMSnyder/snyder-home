@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-180.png">
 <title>Snyder Home</title>
-<!-- v7 -->
+<!-- v8 -->
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,900;1,700&family=Frank+Ruhl+Libre:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -608,6 +608,9 @@ $("lrOn").href = sc(SHORTCUT_ON); $("lrOff").href = sc(SHORTCUT_OFF);
 $("lrOn").addEventListener("click", function(){ setLR("on"); });
 $("lrOff").addEventListener("click", function(){ setLR("off"); });
 setLR(store("lr") || "");
+
+/* ---------- tap the clock to pull the newest version (skips the iPad's cache) ---------- */
+$("hClock").addEventListener("click", function(){ toast("Updating…"); location.replace(location.pathname + "?v=" + Date.now()); });
 
 /* ---------- start ---------- */
 function start(){ renderContent(); tick(); loadWeather(); setInterval(tick, 20000); setInterval(loadWeather, 30 * 6e4); }
