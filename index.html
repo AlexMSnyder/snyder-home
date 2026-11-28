@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-180.png">
 <title>Snyder Home</title>
-<!-- v4 -->
+<!-- v5 -->
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,900;1,700&family=Frank+Ruhl+Libre:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -385,7 +385,7 @@ function toast(msg){ var t=$("toast"); t.textContent=msg; t.classList.add("on");
 function fit(){
   // room for the iPad's time/battery bar: use the system value, but never less than 34px when running as the home-screen app
   var standalone = window.navigator.standalone || (window.matchMedia && matchMedia("(display-mode: standalone), (display-mode: fullscreen)").matches);
-  var top = Math.max($("safe").offsetHeight || 0, standalone ? 34 : 0) + (standalone ? 33 : 0); // +33pt ≈ 0.25 inch on the iPad
+  var top = Math.max($("safe").offsetHeight || 0, standalone ? 34 : 0) + (standalone ? 66 : 0); // +66pt ≈ 0.5 inch on the iPad
   var h = window.innerHeight - top;
   var s = Math.min(window.innerWidth/1180, h/820);
   $("stage").style.top = (top + h/2) + "px";
