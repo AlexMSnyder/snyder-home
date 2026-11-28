@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Snyder Home">
+<meta name="theme-color" content="#E4E7E8">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<title>Snyder Home</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,900;1,700&family=Frank+Ruhl+Libre:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#E4E7E8; --card:#F7F8F8; --ink:#1C1F22; --muted:#5A6168; --dark:#2A2F33; --dark-ink:#F4F6F6;
+  --dark-soft:#C9CFD3; --line:#DADEE0; --chip:#E4E7E8; --accent:#C6F02C; --on-accent:#1C1F22; --white:#FFFFFF;
+}
+body.night{
+  --bg:#0D0F11; --card:#181B1E; --ink:#C9CFD3; --muted:#6F787F; --dark:#22272B; --dark-ink:#C9CFD3;
+  --dark-soft:#8B949A; --line:#2A2F33; --chip:#22272B; --accent:#86A61C; --on-accent:#0D0F11; --white:#1E2226;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);overscroll-behavior:none;touch-action:manipulation}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);-webkit-user-select:none;user-select:none;transition:background .6s}
+button{font-family:inherit;color:inherit;cursor:pointer}
+a{color:inherit;text-decoration:none}
+#stage{position:absolute;left:50%;top:50%;width:1180px;height:820px;transform-origin:center center}
+body.night #stage{filter:brightness(.8)}
+.view{position:absolute;inset:0;padding:20px 24px;display:none;flex-direction:column;gap:14px}
+.view.on{display:flex}
+.row{display:flex;align-items:center;gap:12px}
+.between{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;flex-grow:1;min-height:0}
+.col{display:flex;flex-direction:column;gap:14px;min-height:0}
+.card{background:var(--card);border-radius:22px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.card.dark{background:var(--dark);color:var(--dark-ink)}
+.grow{flex-grow:1}
+.label{font-size:13px;font-weight:800;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.dark .label{color:var(--accent)}
+.pill{min-height:48px;padding:0 18px;border-radius:999px;font-size:17px;font-weight:800;display:inline-flex;align-items:center;gap:8px;border:none}
+.pill.accent{background:var(--accent);color:var(--on-accent)}
+.pill.outline{background:transparent;border:2px solid var(--dark);color:var(--ink)}
+body.night .pill.outline{border-color:var(--muted)}
+.pill.darkpill{background:var(--dark);color:var(--accent)}
+.bigbtn{display:flex;align-items:center;justify-content:center;min-height:58px;border:none;border-radius:14px;background:var(--accent);color:var(--on-accent);font-size:19px;font-weight:800}
+.clock{font-size:30px;font-weight:800;font-variant-numeric:tabular-nums}
+.sub{font-size:19px;font-weight:600;color:var(--muted)}
+.title{font-size:30px;font-weight:800;line-height:1.12}
+.serif{font-family:'Playfair Display',Georgia,serif;font-weight:900}
+.txt{font-size:17px;line-height:1.4}
+.soft{color:var(--dark-soft)}
+.tag{font-weight:800;border-radius:999px;padding:3px 10px;font-size:15px;background:var(--line);color:var(--ink)}
+.tag.hot{background:var(--dark);color:var(--accent)}
+.sched{display:grid;grid-template-columns:96px minmax(0,1fr);gap:11px 12px;font-size:18px;line-height:1.35}
+.sep{height:1px;background:var(--line)}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;flex-grow:1}
+.tile{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:16px;border-radius:18px;border:none;text-align:left;background:var(--chip);color:var(--muted);min-height:150px;transition:transform .08s}
+.tile:active,.scene:active,.bigbtn:active,.pill:active{transform:scale(.97)}
+.tile.lit{background:var(--accent);color:var(--on-accent)}
+.tile.dim{background:var(--dark);color:var(--accent)}
+.tile b{font-size:19px;font-weight:800;display:block}
+.tile small{font-size:15px;font-weight:600}
+.soon{border-radius:18px;background:transparent;border:2px dashed var(--line);color:var(--muted);padding:14px 16px;font-size:15px;line-height:1.4}
+.scenes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.scene{min-height:74px;border:none;border-radius:18px;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.scene b{font-size:20px;font-weight:800}
+.scene small{font-size:14px;font-weight:600;opacity:.8}
+.scene.off{opacity:.45}
+.overlay{position:absolute;inset:0;background:rgba(13,15,17,.55);display:none;align-items:center;justify-content:center;z-index:5}
+.overlay.on{display:flex}
+.sheet{background:var(--white);border-radius:26px;padding:28px 30px;display:flex;flex-direction:column;gap:14px}
+.strip{background:var(--dark);color:var(--dark-ink);border-radius:12px;padding:8px 16px;display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600}
+.chipbox{background:var(--card);border-radius:14px;padding:8px 14px;display:flex;flex-direction:column}
+.chipbox span:first-child{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--muted)}
+.chipbox span:last-child{font-size:17px;font-weight:800}
+.star{flex-grow:1;min-height:64px;border:none;border-radius:16px;background:var(--chip);text-align:left;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--ink)}
+.arrow{flex-shrink:0;width:34px;height:34px;border-radius:999px;background:var(--accent);display:flex;align-items:center;justify-content:center}
+.check{display:flex;align-items:flex-start;gap:10px;min-height:42px;border:none;background:transparent;padding:4px 0;text-align:left;color:var(--ink)}
+.box{flex-shrink:0;width:22px;height:22px;border-radius:7px;border:2px solid var(--dark);display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:900;color:var(--on-accent)}
+body.night .box{border-color:var(--muted)}
+.check.done .box{background:var(--accent)}
+.check.done .ct{opacity:.5}
+.seg{display:flex;gap:8px;background:var(--card);border-radius:999px;padding:5px}
+.seg button{min-height:48px;padding:0 18px;border:none;border-radius:999px;background:transparent;font-size:16px;font-weight:800}
+.seg button.sel{background:var(--dark);color:var(--accent)}
+.dot{width:8px;height:8px;border-radius:999px;background:var(--dark);margin-top:8px;flex-shrink:0}
+.num{flex-shrink:0;width:34px;height:34px;border-radius:999px;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:900}
+.prepgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-content:start;flex-grow:1}
+.prep{min-height:88px;border:none;border-radius:18px;background:var(--white);text-align:left;padding:14px 16px;display:flex;align-items:center;gap:14px;color:var(--ink)}
+.prep .box{width:34px;height:34px;border-radius:10px;font-size:20px}
+.prep.done{background:#E9F7C2}
+body.night .prep.done{background:#2B3318}
+.prep.done .box{background:var(--accent)}
+.prep.done .pt{opacity:.6}
+.stepbox{flex-grow:1;min-height:0;background:var(--dark);color:var(--dark-ink);border-radius:26px;padding:28px 36px;display:flex;flex-direction:column;gap:18px}
+.bar{width:34px;height:8px;border-radius:999px;background:#4A5156}
+.bar.done{background:var(--accent)}
+.timer{display:flex;align-items:center;gap:16px;background:#3A4045;border-radius:18px;padding:14px 18px}
+.toast{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);background:var(--dark);color:var(--accent);padding:14px 22px;border-radius:999px;font-size:17px;font-weight:800;opacity:0;transition:opacity .3s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+.sample{font-size:12px;font-weight:800;letter-spacing:.08em;background:var(--dark);color:var(--accent);border-radius:999px;padding:4px 10px}
+</style>
+</head>
+<body>
+<div id="stage">
+
+<!-- ================= HOME ================= -->
+<section class="view" id="home">
+  <div class="between">
+    <div class="row" style="gap:16px;align-items:baseline">
+      <div class="clock" id="hClock">—</div>
+      <div class="sub" id="hWeather">Loading weather…</div>
+    </div>
+    <div class="row">
+      <button class="pill accent" data-go="daily"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2V5zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3"/></svg>The Snyder Daily</button>
+      <button class="pill outline" data-open="help">How this works</button>
+    </div>
+  </div>
+
+  <div class="grid3">
+    <div class="col">
+      <div class="card dark grow" style="padding:22px">
+        <div class="label">Tonight's dinner</div>
+        <div class="title" id="hDinner"></div>
+        <div class="txt soft" id="hDinnerMeta"></div>
+        <div class="grow"></div>
+        <button class="bigbtn" data-go="recipe">Show me the recipe</button>
+      </div>
+      <div class="card">
+        <div class="label">Use first</div>
+        <div id="hUseFirst" style="display:flex;flex-direction:column;gap:10px"></div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card grow">
+        <div class="label">Today</div>
+        <div class="sched" id="hToday"></div>
+        <div class="sep"></div>
+        <div class="label">Tomorrow</div>
+        <div class="txt" style="font-size:18px" id="hTomorrow"></div>
+      </div>
+      <div class="card">
+        <div class="label">Groceries</div>
+        <div class="txt" style="font-size:18px" id="hGroceries"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="label">The house · tap to change</div>
+      <div class="tiles">
+        <a class="tile" id="lrOn" href="#">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>
+          <span><b>Living Room On</b><small>All 7 lights</small></span>
+        </a>
+        <a class="tile" id="lrOff" href="#">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5M3 3l18 18"/></svg>
+          <span><b>Living Room Off</b><small>All 7 lights</small></span>
+        </a>
+      </div>
+      <div class="soon"><b>Coming next:</b> more rooms, porch light, door, garage and heat as we add them to Farmington Estate.</div>
+    </div>
+  </div>
+
+  <div class="scenes" id="hScenes"></div>
+</section>
+
+<!-- ================= DAILY ================= -->
+<section class="view" id="daily">
+  <div class="between">
+    <div class="row" style="gap:16px">
+      <button class="pill darkpill" data-go="home" style="padding:0 16px 0 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>Home</button>
+      <div class="serif" style="font-size:40px;line-height:1">The Snyder Daily</div>
+      <div style="display:flex;flex-direction:column;gap:3px">
+        <div style="font-size:17px;font-weight:700;color:var(--muted)" id="dDate"></div>
+        <div id="dSample"></div>
+      </div>
+    </div>
+    <div class="row" style="gap:10px">
+      <div class="chipbox"><span>WEATHER</span><span id="dWeather">—</span></div>
+      <div class="chipbox"><span>HEBREW WORD</span><span id="dWord"></span></div>
+    </div>
+  </div>
+
+  <div class="strip" id="dStrip"></div>
+
+  <div class="grid3" style="gap:14px">
+    <div class="col">
+      <button class="card dark grow" data-go="recipe" style="border:none;text-align:left;padding:20px">
+        <span class="label">Tonight's dinner</span>
+        <span class="serif" style="font-size:28px;line-height:1.12" id="dDinner"></span>
+        <span class="txt soft" style="font-size:16px" id="dDinnerMeta"></span>
+        <span class="grow"></span>
+        <span class="bigbtn" style="min-height:52px;font-size:18px">Open the recipe</span>
+      </button>
+      <div class="card" style="padding:16px 20px;gap:8px">
+        <div class="label">Lunch desk</div>
+        <div class="txt" style="font-size:16px" id="dLunch"></div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card grow">
+        <div class="label">Today</div>
+        <div class="sched" style="grid-template-columns:84px minmax(0,1fr);font-size:16px;gap:10px" id="dToday"></div>
+      </div>
+      <div class="card" style="padding:16px 20px;gap:6px">
+        <div class="label">Home admin · tap to check</div>
+        <div id="dAdmin"></div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card dark" style="gap:8px">
+        <div class="label">Corporate wisdom</div>
+        <div style="font-family:'Playfair Display',serif;font-style:italic;font-size:22px;font-weight:700;line-height:1.25" id="dWisdom"></div>
+        <div style="font-size:14px" class="soft" id="dDeploy"></div>
+      </div>
+      <div class="card grow">
+        <div class="label">The stars · tap to read</div>
+        <div id="dStars" style="display:flex;flex-direction:column;gap:10px;flex-grow:1"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="between" style="font-size:14px;font-weight:600;color:var(--muted)">
+    <span id="dActivity"></span><span id="dSun"></span><span>Back to the dashboard at 9 AM</span>
+  </div>
+</section>
+
+<!-- ================= RECIPE ================= -->
+<section class="view" id="recipe">
+  <div class="between">
+    <div class="row" style="gap:16px">
+      <button class="pill darkpill" data-back style="padding:0 16px 0 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>Back</button>
+      <div style="display:flex;flex-direction:column">
+        <span class="label">Tonight's recipe</span>
+        <span class="serif" style="font-size:32px;line-height:1.1" id="rTitle"></span>
+      </div>
+    </div>
+    <div class="seg" id="rSeg">
+      <button data-mode="card">Full recipe</button>
+      <button data-mode="prep">Prep list</button>
+      <button data-mode="steps">Step by step</button>
+    </div>
+  </div>
+  <div class="row" id="rTags" style="gap:10px"></div>
+
+  <div id="rCard" style="display:grid;grid-template-columns:340px minmax(0,1fr);gap:16px;flex-grow:1;min-height:0">
+    <div class="card"><span class="label">You need</span><div id="rIng" style="display:flex;flex-direction:column;gap:9px"></div></div>
+    <div class="card" style="gap:12px"><span class="label">Steps</span><div id="rSteps" style="display:flex;flex-direction:column;gap:12px"></div>
+      <div class="grow"></div>
+      <div class="card dark" style="border-radius:14px;padding:12px 16px;font-size:16px;line-height:1.4" id="rLunch"></div>
+    </div>
+  </div>
+
+  <div id="rPrep" class="card" style="flex-grow:1;min-height:0;padding:22px 26px;gap:14px">
+    <div class="between"><span class="label">Prep list · tap as you go</span><span style="font-size:18px;font-weight:800" id="rCount"></span></div>
+    <div class="prepgrid" id="rPrepGrid"></div>
+    <div class="between"><span style="font-size:16px;color:var(--muted)">Got everything? Start cooking.</span><button class="bigbtn" style="padding:0 26px" data-mode="steps">Start cooking</button></div>
+  </div>
+
+  <div id="rStepView" class="stepbox">
+    <div class="between"><span style="font-size:18px;font-weight:800;color:var(--accent)" id="sCount"></span><div class="row" style="gap:6px" id="sBars"></div></div>
+    <div style="font-size:42px;font-weight:800;line-height:1.22;flex-grow:1;display:flex;align-items:center" id="sText"></div>
+    <div class="timer" id="sTimer">
+      <span style="font-size:40px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--accent)" id="tText"></span>
+      <button class="bigbtn" style="min-height:56px;padding:0 24px" id="tGo">Start timer</button>
+      <button style="min-height:56px;padding:0 20px;border:2px solid #8B949A;border-radius:14px;background:transparent;color:var(--dark-ink);font-size:17px;font-weight:800" id="tReset">Reset</button>
+      <span style="font-size:16px" class="soft" id="tNote"></span>
+    </div>
+    <div style="display:grid;grid-template-columns:220px minmax(0,1fr);gap:14px">
+      <button style="min-height:72px;border:2px solid #8B949A;border-radius:18px;background:transparent;color:var(--dark-ink);font-size:22px;font-weight:800" id="sBack">Back</button>
+      <button class="bigbtn" style="min-height:72px;font-size:22px;border-radius:18px" id="sNext">Next step</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OVERLAYS ================= -->
+<div class="overlay" id="help">
+  <div class="sheet" style="width:580px">
+    <div style="font-size:28px;font-weight:800">How this works</div>
+    <div class="txt" style="font-size:19px"><b>Tap a light tile</b> to turn the living room on or off. Bright green shows the last one tapped.</div>
+    <div class="txt" style="font-size:19px"><b>The Snyder Daily</b> opens by itself at 4 AM and goes back to this screen at 9 AM.</div>
+    <div class="txt" style="font-size:19px"><b>At night</b> the screen goes dark and dim on its own. Still works, just quieter.</div>
+    <div class="txt" style="font-size:19px"><b>Or just ask Siri</b>, like "turn off the living room."</div>
+    <button class="bigbtn" data-close>Got it</button>
+  </div>
+</div>
+
+<div class="overlay" id="starSheet">
+  <div class="sheet" style="width:760px;padding:28px 32px">
+    <div class="between" style="align-items:flex-start">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span class="label">The stars · today</span>
+        <span class="serif" style="font-size:34px" id="stTitle"></span>
+        <span style="font-size:16px;font-weight:700;color:var(--muted)" id="stEnergy"></span>
+      </div>
+      <button class="pill" style="background:var(--chip)" data-close>Close</button>
+    </div>
+    <div style="font-size:19px;line-height:1.5" id="stOverview"></div>
+    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px" id="stSections"></div>
+    <div class="between" style="border-top:1px solid var(--line);padding-top:12px">
+      <span style="font-size:15px;color:var(--muted)" id="stLucky"></span>
+      <a class="pill accent" id="stLink" target="_blank" rel="noopener" style="font-size:16px">Full reading at Hindustan Times</a>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+</div>
+
+<script>
+/* ============================================================
+   Snyder Home — live kitchen dashboard (pilot)
+   Content lives in DATA below. A data.json next to this file,
+   if present, replaces it (the morning task will write that).
+   ============================================================ */
+var DATA = {
+  sample: true,
+  dinner: { title: "Chili-Lime Chicken Tacos", meta: "35 min · Start by 5:15 · Plain thigh for the little guy" },
+  useFirst: [ { item: "Cilantro", when: "Today", hot: true }, { item: "Leftovers in the fridge", when: "Tomorrow" } ],
+  today: [ ["Morning", "Coffee, then the day"], ["12:00 PM", "Lunch"], ["Sunset", "{sunset}"], ["5:15 PM", "Start dinner"] ],
+  tomorrow: "Plan the next half week",
+  groceries: "Limes · Tortillas · Cotija",
+  scenes: [
+    { name: "Good morning", sub: "Set up soon", shortcut: "" },
+    { name: "Leaving", sub: "Set up soon", shortcut: "" },
+    { name: "Dinner time", sub: "Set up soon", shortcut: "" },
+    { name: "Bedtime", sub: "Set up soon", shortcut: "" }
+  ],
+  daily: {
+    word: { translit: "geshem", he: "גֶּשֶׁם", en: "rain" },
+    lunch: "<b>Little guy:</b> daycare-safe lunch, cut small.<br><b>Grown-ups:</b> leftovers.",
+    admin: [ "Boots and rain shell by the door.", "Check the meal plan for the next half week.", "Charge the iPad stand cable if it's loose." ],
+    wisdom: "“Let's take this offline. And by offline I mean never.”",
+    deploy: "Deploy it in: any meeting that could have been a text.",
+    activity: "<b>Activity:</b> puddle patrol in boots",
+    stars: [
+      { who: "Abba", sign: "Libra", energy: "charming", fun: "Venus says walk in like you own the place. Because you do.", lucky: "Lucky: chartreuse · six · morning",
+        overview: "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        sections: [["Work","Say the clear thing first."],["Love","Plan something small for two."],["Money","Stick to the list."],["Wellness","A rainy walk still counts."]] },
+      { who: "Daddy", sign: "Virgo", energy: "steady", fun: "Chief logistics officer. The oven does the rest.", lucky: "Lucky: navy · three · evening",
+        overview: "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        sections: [["Work","Give replies time to land."],["Love","Home takes the spotlight."],["Money","Hold big decisions."],["Wellness","Water early, stretch late."]] },
+      { who: "Little guy", sign: "Aquarius", energy: "zoomies", fun: "The stars predict puddles. Boots are a career move.", lucky: "Lucky: rain-boot yellow · two · bath time",
+        overview: "The stars predict puddles, and boots are a career move.",
+        sections: [["Play","Splash first, questions later."],["Friends","Sharing earns big points."],["Snacks","Will negotiate for crackers."],["Nap","Claims not tired. Asleep in four minutes."]] }
+    ]
+  },
+  recipe: {
+    title: "Chili-Lime Chicken Thigh Tacos",
+    tags: ["35 min + 30 to marinate", "Chicken night", "Makes lunches"], kidTag: "Plain thigh for the little guy",
+    ingredients: ["Boneless chicken thighs","Limes","Garlic","Chili powder","Chipotles in adobo (optional)","Small corn or flour tortillas","White onion and cilantro","Avocados","Cotija cheese"],
+    steps: [
+      { text: "Mix the marinade: lime juice, garlic, chili powder and a little chipotle. Set his plain thigh aside first.", secs: 0 },
+      { text: "Coat the chicken thighs and let them marinate.", secs: 1800, note: "30 minutes. Set the table while you wait." },
+      { text: "Heat the pan to medium-high and cook the thighs until well browned, about 5 to 6 minutes per side.", secs: 360, note: "Per side. Flip once." },
+      { text: "Rest the chicken on a board, then slice it into strips.", secs: 300, note: "Rest 5 minutes so it stays juicy." },
+      { text: "Warm the tortillas in a dry pan or wrapped in a towel in the microwave.", secs: 0 },
+      { text: "Build the tacos: chicken, onion, cilantro, avocado, cotija and a squeeze of lime.", secs: 0 }
+    ],
+    lunchbox: "<b style='color:var(--accent)'>Lunchbox:</b> extra chicken and toppings go in tomorrow's lunches. His plain thigh, cut small, is daycare-safe."
+  }
+};
+
+var SHORTCUT_ON = "Living Room Lights On", SHORTCUT_OFF = "Living Room Lights Off";
+var HT_URL = "https://www.hindustantimes.com/astrology/horoscope";
+var LAT = 45.4871, LON = -122.8037; // Beaverton, OR
+
+/* ---------- helpers ---------- */
+function $(id){ return document.getElementById(id); }
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+function store(k, v){ try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch(e){ return null; } }
+function sc(name){ return "shortcuts://run-shortcut?name=" + encodeURIComponent(name); }
+function toast(msg){ var t=$("toast"); t.textContent=msg; t.classList.add("on"); clearTimeout(toast._t); toast._t=setTimeout(function(){ t.classList.remove("on"); }, 2600); }
+
+/* ---------- fit the 1180x820 design to any screen ---------- */
+function fit(){
+  var s = Math.min(window.innerWidth/1180, window.innerHeight/820);
+  $("stage").style.transform = "translate(-50%,-50%) scale(" + s + ")";
+}
+window.addEventListener("resize", fit); fit();
+
+/* ---------- weather (Open-Meteo, no key) ---------- */
+var WX = null;
+var WX_WORDS = {0:"Clear",1:"Mostly clear",2:"Partly cloudy",3:"Cloudy",45:"Fog",48:"Fog",51:"Drizzle",53:"Drizzle",55:"Drizzle",61:"Rain",63:"Rain",65:"Heavy rain",66:"Icy rain",67:"Icy rain",71:"Snow",73:"Snow",75:"Heavy snow",80:"Showers",81:"Showers",82:"Heavy showers",95:"Thunderstorms"};
+function wxTip(code, hi){
+  if (code >= 51 && code <= 82) return "Boots today";
+  if (code >= 71 && code <= 75) return "Snow boots";
+  if (hi < 50) return "Jacket";
+  if (hi < 62) return "Light layer";
+  return "Easy day";
+}
+function loadWeather(){
+  var url = "https://api.open-meteo.com/v1/forecast?latitude="+LAT+"&longitude="+LON+"&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset,weather_code&temperature_unit=fahrenheit&timezone=America%2FLos_Angeles&forecast_days=1";
+  fetch(url).then(function(r){ return r.json(); }).then(function(j){
+    WX = { now: Math.round(j.current.temperature_2m), code: j.current.weather_code,
+           hi: Math.round(j.daily.temperature_2m_max[0]), lo: Math.round(j.daily.temperature_2m_min[0]),
+           dcode: j.daily.weather_code[0], sunrise: j.daily.sunrise[0], sunset: j.daily.sunset[0] };
+    renderWeather();
+  }).catch(function(){});
+}
+function hm(iso){ if(!iso) return ""; var d=new Date(iso); return d.toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit"}); }
+function renderWeather(){
+  if (!WX) return;
+  var word = WX_WORDS[WX.code] || "—";
+  $("hWeather").textContent = WX.now + "° · " + word + " · " + wxTip(WX.dcode, WX.hi);
+  $("dWeather").textContent = WX.hi + "° / " + WX.lo + "° · " + wxTip(WX.dcode, WX.hi);
+  $("dSun").textContent = "Sunrise " + hm(WX.sunrise) + " · Sunset " + hm(WX.sunset);
+  renderToday();
+}
+
+/* ---------- static content ---------- */
+function renderToday(){
+  var sunset = WX ? hm(WX.sunset) : "Loading…";
+  $("hToday").innerHTML = DATA.today.map(function(r){
+    return "<b>"+esc(r[0])+"</b><span>"+esc(r[1]).replace("{sunset}", sunset)+"</span>";
+  }).join("");
+  $("dToday").innerHTML = $("hToday").innerHTML;
+}
+function renderContent(){
+  var d = DATA, dl = d.daily;
+  $("hDinner").textContent = d.dinner.title; $("hDinnerMeta").textContent = d.dinner.meta;
+  $("dDinner").textContent = d.dinner.title; $("dDinnerMeta").textContent = d.dinner.meta;
+  $("hUseFirst").innerHTML = d.useFirst.map(function(u){
+    return '<div class="between" style="font-size:18px"><span>'+esc(u.item)+'</span><span class="tag'+(u.hot?' hot':'')+'">'+esc(u.when)+'</span></div>';
+  }).join("");
+  $("hTomorrow").textContent = d.tomorrow; $("hGroceries").textContent = d.groceries;
+  renderToday();
+  $("hScenes").innerHTML = d.scenes.map(function(s, i){
+    return '<button class="scene'+(s.shortcut?'':' off')+'" data-scene="'+i+'"><b>'+esc(s.name)+'</b><small>'+esc(s.sub)+'</small></button>';
+  }).join("");
+  $("dWord").innerHTML = esc(dl.word.translit) + ' · <span lang="he" dir="rtl" style="font-family:\'Frank Ruhl Libre\',serif">'+esc(dl.word.he)+'</span> · ' + esc(dl.word.en);
+  $("dLunch").innerHTML = dl.lunch;
+  $("dWisdom").textContent = dl.wisdom; $("dDeploy").textContent = dl.deploy;
+  $("dActivity").innerHTML = dl.activity;
+  $("dSample").innerHTML = d.sample ? '<span class="sample">SAMPLE EDITION · REAL ONE COMING</span>' : '';
+  renderAdmin(); renderStars(); renderRecipe();
+}
+function renderAdmin(){
+  var key = "admin-" + new Date().toDateString();
+  var done = []; try { done = JSON.parse(store(key) || "[]"); } catch(e){}
+  $("dAdmin").innerHTML = DATA.daily.admin.map(function(t, i){
+    var on = done.indexOf(i) !== -1;
+    return '<button class="check'+(on?' done':'')+'" data-admin="'+i+'"><span class="box">'+(on?'✓':'')+'</span><span class="ct txt" style="font-size:16px">'+esc(t)+'</span></button>';
+  }).join("");
+}
+function renderStars(){
+  $("dStars").innerHTML = DATA.daily.stars.map(function(s, i){
+    return '<button class="star" data-star="'+i+'"><span style="display:flex;flex-direction:column;gap:3px"><span class="row" style="gap:8px"><span style="font-size:17px;font-weight:800">'+esc(s.sign)+' · '+esc(s.who)+'</span><span style="font-size:12px;font-weight:800;background:var(--dark);color:var(--accent);border-radius:999px;padding:2px 8px">'+esc(s.energy)+'</span></span><span style="font-size:14px;line-height:1.35">'+esc(s.fun)+'</span><span style="font-size:12px;color:var(--muted)">'+esc(s.lucky)+'</span></span><span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C1F22" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></button>';
+  }).join("");
+}
+function openStar(i){
+  var s = DATA.daily.stars[i];
+  $("stTitle").textContent = s.sign + " · " + s.who;
+  $("stEnergy").textContent = "Energy: " + s.energy;
+  $("stOverview").textContent = s.overview;
+  $("stSections").innerHTML = s.sections.map(function(x){
+    return '<div style="background:var(--chip);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:4px"><span class="label">'+esc(x[0])+'</span><span style="font-size:17px;line-height:1.4">'+esc(x[1])+'</span></div>';
+  }).join("");
+  $("stLucky").textContent = s.lucky;
+  $("stLink").href = s.url || HT_URL;
+  openOverlay("starSheet");
+}
+
+/* ---------- Hebrew calendar strip ---------- */
+function renderStrip(now){
+  var heb = "";
+  try { heb = new Intl.DateTimeFormat("en-u-ca-hebrew", {day:"numeric", month:"long", year:"numeric"}).format(now); } catch(e){}
+  var parts = [heb];
+  var dow = now.getDay();
+  var toShabbat = (5 - dow + 7) % 7;
+  parts.push(toShabbat === 0 ? "Shabbat starts tonight" : dow === 6 ? "Shabbat shalom" : "Shabbat in " + toShabbat + (toShabbat===1?" day":" days"));
+  var han = new Date(2026, 11, 4); // Hanukkah 5787 begins the evening of Dec 4, 2026
+  var dd = Math.ceil((han - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+  if (dd > 0 && dd < 40) parts.push("Hanukkah in " + dd + (dd===1?" day":" days"));
+  else if (dd <= 0 && dd > -8) parts.push("Hanukkah · night " + (1 - dd));
+  if (WX) parts.push("Sunset " + hm(WX.sunset));
+  $("dStrip").innerHTML = parts.filter(Boolean).map(function(p){ return "<span>"+esc(p)+"</span>"; }).join("");
+}
+
+/* ---------- recipe ---------- */
+var R = { mode: "card", i: 0, left: 0, running: false, tick: null, got: [] };
+function renderRecipe(){
+  var r = DATA.recipe;
+  $("rTitle").textContent = r.title;
+  $("rTags").innerHTML = r.tags.map(function(t){ return '<span style="font-size:15px;font-weight:700;background:var(--card);border-radius:999px;padding:6px 14px">'+esc(t)+'</span>'; }).join("") +
+    (r.kidTag ? '<span style="font-size:15px;font-weight:800;background:var(--dark);color:var(--accent);border-radius:999px;padding:6px 14px">'+esc(r.kidTag)+'</span>' : '');
+  $("rIng").innerHTML = r.ingredients.map(function(x){ return '<div class="row" style="align-items:flex-start;gap:10px;font-size:17px;line-height:1.35"><span class="dot"></span><span>'+esc(x)+'</span></div>'; }).join("");
+  $("rSteps").innerHTML = r.steps.map(function(x, k){ return '<div class="row" style="align-items:flex-start;gap:14px"><span class="num">'+(k+1)+'</span><span style="font-size:18px;line-height:1.4">'+esc(x.text)+'</span></div>'; }).join("");
+  $("rLunch").innerHTML = r.lunchbox || "";
+  renderRecipeMode();
+}
+function renderRecipeMode(){
+  var r = DATA.recipe;
+  [].forEach.call($("rSeg").children, function(b){ b.classList.toggle("sel", b.dataset.mode === R.mode); });
+  $("rCard").style.display = R.mode === "card" ? "grid" : "none";
+  $("rPrep").style.display = R.mode === "prep" ? "flex" : "none";
+  $("rStepView").style.display = R.mode === "steps" ? "flex" : "none";
+  $("rCount").textContent = R.got.length + " of " + r.ingredients.length + " ready";
+  $("rPrepGrid").innerHTML = r.ingredients.map(function(t, k){
+    var on = R.got.indexOf(k) !== -1;
+    return '<button class="prep'+(on?' done':'')+'" data-prep="'+k+'"><span class="box">'+(on?'✓':'')+'</span><span class="pt" style="font-size:19px;font-weight:700;line-height:1.3">'+esc(t)+'</span></button>';
+  }).join("");
+  var st = r.steps[R.i];
+  $("sCount").textContent = "Step " + (R.i+1) + " of " + r.steps.length;
+  $("sBars").innerHTML = r.steps.map(function(x, k){ return '<span class="bar'+(k<=R.i?' done':'')+'"></span>'; }).join("");
+  $("sText").textContent = st.text;
+  $("sTimer").style.display = st.secs > 0 ? "flex" : "none";
+  $("tText").textContent = Math.floor(R.left/60) + ":" + String(R.left%60).padStart(2,"0");
+  $("tGo").textContent = R.running ? "Pause" : (R.left === 0 ? "Done" : "Start timer");
+  $("tNote").textContent = st.note || "";
+  $("sNext").textContent = R.i < r.steps.length - 1 ? "Next step" : "Done, enjoy!";
+}
+function stopTick(){ if (R.tick){ clearInterval(R.tick); R.tick = null; } R.running = false; }
+function goStep(i){ stopTick(); R.i = i; R.left = DATA.recipe.steps[i].secs; renderRecipeMode(); }
+function beep(){ try { var c = new (window.AudioContext||window.webkitAudioContext)(); [0, .35, .7].forEach(function(t){ var o=c.createOscillator(), g=c.createGain(); o.frequency.value=880; o.connect(g); g.connect(c.destination); g.gain.setValueAtTime(.25,c.currentTime+t); o.start(c.currentTime+t); o.stop(c.currentTime+t+.22); }); } catch(e){} }
+
+/* ---------- views, schedule, night ---------- */
+var view = null, prevView = "home", override = null;
+function scheduled(now){ var h = now.getHours(); return (h >= 4 && h < 9) ? "daily" : "home"; }
+function isNight(now){ var h = now.getHours(); return h >= 22 || h < 4; }
+function nextBoundary(now){
+  var b = [4, 9, 22].map(function(h){ var d = new Date(now); d.setHours(h, 0, 0, 0); if (d <= now) d.setDate(d.getDate()+1); return d; });
+  return Math.min.apply(null, b.map(Number));
+}
+function show(v, manual){
+  if (v === view) return;
+  if (view && view !== "recipe") prevView = view;
+  view = v;
+  ["home","daily","recipe"].forEach(function(id){ $(id).classList.toggle("on", id === v); });
+  if (manual) override = { until: nextBoundary(new Date()) };
+  if (v !== "recipe") stopTick();
+}
+function closeOverlays(){ document.querySelectorAll(".overlay.on").forEach(function(o){ o.classList.remove("on"); }); }
+function openOverlay(id){ closeOverlays(); $(id).classList.add("on"); }
+
+var loadedAt = Date.now(), lastDay = new Date().toDateString();
+function tick(){
+  var now = new Date();
+  var night = isNight(now);
+  document.body.classList.toggle("night", night);
+  document.querySelector('meta[name="theme-color"]').content = night ? "#0D0F11" : "#E4E7E8";
+  // clock + dates
+  var day = now.toLocaleDateString("en-US", { weekday: "long" });
+  $("hClock").textContent = day + ", " + now.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+  $("dDate").textContent = now.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
+  renderStrip(now);
+  // schedule: a tap wins until the next 4 AM / 9 AM / 10 PM switch
+  if (override && now.getTime() >= override.until) override = null;
+  if (!override && view !== scheduled(now)) { closeOverlays(); show(scheduled(now)); }
+  // fresh content every morning: reload between 3:50 and 3:59 AM, or if it's been up over a day
+  var since = Date.now() - loadedAt;
+  if ((now.getHours() === 3 && now.getMinutes() >= 50 && since > 36e5) || since > 26 * 36e5) location.reload();
+  if (now.toDateString() !== lastDay) { lastDay = now.toDateString(); renderAdmin(); loadWeather(); }
+}
+
+/* ---------- taps ---------- */
+document.addEventListener("click", function(e){
+  var t = e.target.closest("[data-go],[data-open],[data-close],[data-back],[data-star],[data-admin],[data-mode],[data-prep],[data-scene]");
+  if (!t) return;
+  if (t.dataset.go) { closeOverlays(); show(t.dataset.go, true); }
+  else if (t.dataset.open) openOverlay(t.dataset.open);
+  else if (t.hasAttribute("data-close")) closeOverlays();
+  else if (t.hasAttribute("data-back")) show(prevView, true);
+  else if (t.dataset.star) openStar(+t.dataset.star);
+  else if (t.dataset.admin) {
+    var key = "admin-" + new Date().toDateString(), done = []; try { done = JSON.parse(store(key) || "[]"); } catch(x){}
+    var i = +t.dataset.admin, k = done.indexOf(i); if (k === -1) done.push(i); else done.splice(k, 1);
+    store(key, JSON.stringify(done)); renderAdmin();
+  }
+  else if (t.dataset.mode) { stopTick(); R.mode = t.dataset.mode; if (R.mode === "steps") R.left = R.left || DATA.recipe.steps[R.i].secs; renderRecipeMode(); }
+  else if (t.dataset.prep) { var p = +t.dataset.prep, j = R.got.indexOf(p); if (j === -1) R.got.push(p); else R.got.splice(j, 1); renderRecipeMode(); }
+  else if (t.dataset.scene) {
+    var s = DATA.scenes[+t.dataset.scene];
+    if (s.shortcut) location.href = sc(s.shortcut); else toast(s.name + " isn't set up yet");
+  }
+});
+$("tGo").onclick = function(){
+  if (R.running) { stopTick(); renderRecipeMode(); return; }
+  if (R.left <= 0) return;
+  R.running = true;
+  R.tick = setInterval(function(){ R.left--; if (R.left <= 0) { R.left = 0; stopTick(); beep(); toast("Timer done!"); } renderRecipeMode(); }, 1000);
+  renderRecipeMode();
+};
+$("tReset").onclick = function(){ stopTick(); R.left = DATA.recipe.steps[R.i].secs; renderRecipeMode(); };
+$("sBack").onclick = function(){ goStep(Math.max(0, R.i - 1)); };
+$("sNext").onclick = function(){ if (R.i < DATA.recipe.steps.length - 1) goStep(R.i + 1); else { stopTick(); R.i = 0; R.mode = "card"; renderRecipeMode(); } };
+
+function setLR(state){
+  store("lr", state);
+  $("lrOn").className = "tile" + (state === "on" ? " lit" : "");
+  $("lrOff").className = "tile" + (state === "off" ? " dim" : "");
+}
+$("lrOn").href = sc(SHORTCUT_ON); $("lrOff").href = sc(SHORTCUT_OFF);
+$("lrOn").addEventListener("click", function(){ setLR("on"); });
+$("lrOff").addEventListener("click", function(){ setLR("off"); });
+setLR(store("lr") || "");
+
+/* ---------- start ---------- */
+function start(){ renderContent(); tick(); loadWeather(); setInterval(tick, 20000); setInterval(loadWeather, 30 * 6e4); }
+fetch("data.json", { cache: "no-store" }).then(function(r){ if (!r.ok) throw 0; return r.json(); })
+  .then(function(j){ DATA = j; start(); }).catch(start);
+</script>
+</body>
+</html>
