@@ -2,48 +2,221 @@
   "date": "2026-11-28",
   "sample": false,
   "dinner": {
-    "title": "Not planned yet",
-    "meta": "Leftovers night or something new? Plan it in Snyder Hub and it shows up here."
+    "title": "Miso-Glazed Chicken Thighs",
+    "meta": "Woodfire · furikake rice + smashed cucumber · marinate by 4 PM, dinner at 6"
   },
   "useFirst": [
-    { "item": "Thanksgiving leftovers", "when": "By Sunday", "hot": true },
-    { "item": "Nigori sake", "when": "This week" }
+    {
+      "item": "Nigori sake",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Thanksgiving leftovers",
+      "when": "By Sunday"
+    }
   ],
   "today": [
-    ["All day", "Saturday · no daycare"],
-    ["Sunset", "{sunset}"],
-    ["Evening", "Dinner still open"]
+    [
+      "All day",
+      "Saturday · no daycare"
+    ],
+    [
+      "4:00 PM",
+      "Marinate the chicken"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "5:00 PM",
+      "Rice on (all 3 cups)"
+    ],
+    [
+      "5:30 PM",
+      "Grill · dinner at 6"
+    ]
   ],
-  "tomorrow": "Sunday shop · plan the Sun–Wed meals first",
-  "groceries": "List gets built with Sunday's meal plan",
+  "tomorrow": "Mapo-style beef with shiitake · Monday: soy-glazed potatoes + chicken",
+  "groceries": "Sat–Mon list: chicken thighs · ground beef · cucumbers · scallions",
   "scenes": [
-    { "name": "Good morning", "sub": "Set up soon", "shortcut": "" },
-    { "name": "Leaving", "sub": "Set up soon", "shortcut": "" },
-    { "name": "Dinner time", "sub": "Set up soon", "shortcut": "" },
-    { "name": "Bedtime", "sub": "Set up soon", "shortcut": "" }
+    {
+      "name": "Good morning",
+      "sub": "Set up soon",
+      "shortcut": ""
+    },
+    {
+      "name": "Leaving",
+      "sub": "Set up soon",
+      "shortcut": ""
+    },
+    {
+      "name": "Dinner time",
+      "sub": "Set up soon",
+      "shortcut": ""
+    },
+    {
+      "name": "Bedtime",
+      "sub": "Set up soon",
+      "shortcut": ""
+    }
   ],
   "daily": {
-    "word": { "translit": "menuchah", "he": "מְנוּחָה", "en": "rest" },
-    "lunch": "<b>No daycare today.</b> Lunch is whatever's in the fridge, leftovers first.",
+    "word": {
+      "translit": "menuchah",
+      "he": "מְנוּחָה",
+      "en": "rest"
+    },
+    "lunch": "<b>No daycare today.</b> Tonight's chicken + rice reheats well for lunches. <b>Daycare: OK.</b>",
     "admin": [
-      "Plan the Sun–Wed meals before Sunday's shop.",
-      "Hanukkah starts Friday night, Dec 4. Candles and gelt on the list.",
-      "Use the specialty pantry buys (doubanjiang, miso, nori) in next week's plan."
+      "Tonight: soak 4–6 dried shiitake in 1 cup water, fridge overnight (keep the liquid).",
+      "Tonight: cool the leftover rice on a tray 15 min, fridge within 1 hour.",
+      "Fridge or freeze the other half of the chicken for Monday."
     ],
     "wisdom": "“Let's circle back after the holiday. Which holiday? All of them.”",
     "deploy": "Deploy it in: the first Monday email you're ignoring.",
-    "activity": "<b>Activity:</b> help Abba press the light buttons on the new kitchen screen",
+    "activity": "<b>Activity:</b> sprinkle the furikake on his rice",
     "stars": [
-      { "who": "Abba", "sign": "Libra", "energy": "building", "fun": "You set up a whole smart house before lunch. The stars are taking notes.", "lucky": "Lucky: chartreuse · seven · late morning",
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "building",
+        "fun": "You set up a whole smart house before lunch. The stars are taking notes.",
+        "lucky": "Lucky: chartreuse · seven · late morning",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
-        "sections": [["Work", "Weekend mode. The inbox can wait."], ["Love", "A long weekend together is the plan."], ["Money", "Shop Sunday from the list, not the mood."], ["Wellness", "Step away from the screens by sunset."]] },
-      { "who": "Daddy", "sign": "Virgo", "energy": "cozy", "fun": "Post-holiday couch energy, fully earned.", "lucky": "Lucky: navy · three · afternoon",
+        "sections": [
+          [
+            "Work",
+            "Weekend mode. The inbox can wait."
+          ],
+          [
+            "Love",
+            "A long weekend together is the plan."
+          ],
+          [
+            "Money",
+            "Shop Sunday from the list, not the mood."
+          ],
+          [
+            "Wellness",
+            "Step away from the screens by sunset."
+          ]
+        ]
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "cozy",
+        "fun": "Post-holiday couch energy, fully earned.",
+        "lucky": "Lucky: navy · three · afternoon",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
-        "sections": [["Work", "Nothing that can't wait until Monday."], ["Love", "Family time takes the spotlight."], ["Money", "Hold off on big buys."], ["Wellness", "A walk between rain bands."]] },
-      { "who": "Little guy", "sign": "Aquarius", "energy": "turbo", "fun": "The stars predict he finds the light buttons. Godspeed.", "lucky": "Lucky: rain-boot yellow · two · bath time",
+        "sections": [
+          [
+            "Work",
+            "Nothing that can't wait until Monday."
+          ],
+          [
+            "Love",
+            "Family time takes the spotlight."
+          ],
+          [
+            "Money",
+            "Hold off on big buys."
+          ],
+          [
+            "Wellness",
+            "A walk between rain bands."
+          ]
+        ]
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "turbo",
+        "fun": "The stars predict he finds the light buttons. Godspeed.",
+        "lucky": "Lucky: rain-boot yellow · two · bath time",
         "overview": "The stars predict he discovers the new kitchen screen and the lights will never be the same.",
-        "sections": [["Play", "Puddles, then blocks, then puddles."], ["Words", "“Menuchah” means rest. He disagrees."], ["Snacks", "Leftovers, cut small."], ["Nap", "Claims not tired. Asleep in four minutes."]] }
+        "sections": [
+          [
+            "Play",
+            "Puddles, then blocks, then puddles."
+          ],
+          [
+            "Words",
+            "“Menuchah” means rest. He disagrees."
+          ],
+          [
+            "Snacks",
+            "Leftovers, cut small."
+          ],
+          [
+            "Nap",
+            "Claims not tired. Asleep in four minutes."
+          ]
+        ]
+      }
     ]
   },
-  "recipe": null
+  "recipe": {
+    "title": "Miso-Glazed Chicken Thighs, Furikake Rice & Smashed Cucumber",
+    "tags": [
+      "~45 min + marinate",
+      "Start marinade by 4 PM",
+      "3 + lunches",
+      "Daycare OK"
+    ],
+    "kidTag": "Same chicken, cut small · no chili crisp",
+    "ingredients": [
+      "1½ lb boneless skinless chicken thighs (half the pack)",
+      "Glaze: 3 tbsp white miso, 2 tbsp nigori sake, 1 tbsp honey, 1 tbsp soy, 1 tbsp mirin (optional)",
+      "1 tsp ginger + 1 garlic clove, grated · 1 tsp sesame oil",
+      "Scallion greens + sesame seeds to finish",
+      "3 cups uncooked rice (cook once for 3 nights) · furikake",
+      "2 cucumbers (or 3 small Persian) · ½ tsp salt",
+      "Cucumber dressing: 1 tbsp rice vinegar, 1 tsp soy, 1 tsp sesame oil, ½ tsp sugar",
+      "1 garlic clove, grated · sesame seeds",
+      "Chili crisp at the table (adults)"
+    ],
+    "steps": [
+      {
+        "text": "Mix the glaze. Spoon 2 tbsp into a small cup and set aside for brushing. Keep it away from the raw chicken.",
+        "secs": 0
+      },
+      {
+        "text": "Marinate: toss the chicken in the rest of the glaze. Fridge 30 minutes to 4 hours, not longer, or the miso gets salty.",
+        "secs": 1800,
+        "note": "At least 30 minutes."
+      },
+      {
+        "text": "Rice on about 45 minutes before dinner. Cook all 3 cups.",
+        "secs": 0
+      },
+      {
+        "text": "Cucumbers: smash with the flat of a knife and break into bite-size chunks. Toss with the salt and let them sit.",
+        "secs": 600,
+        "note": "10 minutes, then drain and toss with the dressing."
+      },
+      {
+        "text": "Woodfire: preheat on Medium (miso and honey burn on High). Woodfire Flavor is optional.",
+        "secs": 0
+      },
+      {
+        "text": "Wipe off the excess marinade. Grill 5 to 6 minutes per side, to 175°F.",
+        "secs": 360,
+        "note": "Per side. Flip once."
+      },
+      {
+        "text": "Last 2 minutes: brush with the saved glaze.",
+        "secs": 120,
+        "note": "Watch it, the glaze can scorch."
+      },
+      {
+        "text": "Rest 5 minutes, then slice. Rice with furikake, chicken, scallions and sesame. Cucumbers on the side.",
+        "secs": 300,
+        "note": "Rest so it stays juicy."
+      }
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Tonight's prep:</b> soak the shiitake for Sunday, cool and fridge the rice, and save the other half of the chicken for Monday. Lunches: chicken + rice, daycare OK."
+  }
 }
