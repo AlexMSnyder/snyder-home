@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Snyder Home">
 <meta name="theme-color" content="#E4E7E8">
 <link rel="manifest" href="manifest.json">
@@ -27,6 +27,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);overscroll-b
 body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);-webkit-user-select:none;user-select:none;transition:background .6s}
 button{font-family:inherit;color:inherit;cursor:pointer}
 a{color:inherit;text-decoration:none}
+#safe{position:absolute;top:0;height:env(safe-area-inset-top);width:1px;visibility:hidden}
 #stage{position:absolute;left:50%;top:50%;width:1180px;height:820px;transform-origin:center center}
 body.night #stage{filter:brightness(.8)}
 .view{position:absolute;inset:0;padding:20px 24px;display:none;flex-direction:column;gap:14px}
@@ -105,6 +106,7 @@ body.night .prep.done{background:#2B3318}
 </style>
 </head>
 <body>
+<div id="safe"></div>
 <div id="stage">
 
 <!-- ================= HOME ================= -->
@@ -380,7 +382,10 @@ function toast(msg){ var t=$("toast"); t.textContent=msg; t.classList.add("on");
 
 /* ---------- fit the 1180x820 design to any screen ---------- */
 function fit(){
-  var s = Math.min(window.innerWidth/1180, window.innerHeight/820);
+  var top = $("safe").offsetHeight || 0;          // room for the iPad's time/battery bar
+  var h = window.innerHeight - top;
+  var s = Math.min(window.innerWidth/1180, h/820);
+  $("stage").style.top = (top + h/2) + "px";
   $("stage").style.transform = "translate(-50%,-50%) scale(" + s + ")";
 }
 window.addEventListener("resize", fit); fit();
