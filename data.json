@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-28",
+  "sample": false,
+  "dinner": {
+    "title": "Not planned yet",
+    "meta": "Leftovers night or something new? Plan it in Snyder Hub and it shows up here."
+  },
+  "useFirst": [
+    { "item": "Thanksgiving leftovers", "when": "By Sunday", "hot": true },
+    { "item": "Nigori sake", "when": "This week" }
+  ],
+  "today": [
+    ["All day", "Saturday · no daycare"],
+    ["Sunset", "{sunset}"],
+    ["Evening", "Dinner still open"]
+  ],
+  "tomorrow": "Sunday shop · plan the Sun–Wed meals first",
+  "groceries": "List gets built with Sunday's meal plan",
+  "scenes": [
+    { "name": "Good morning", "sub": "Set up soon", "shortcut": "" },
+    { "name": "Leaving", "sub": "Set up soon", "shortcut": "" },
+    { "name": "Dinner time", "sub": "Set up soon", "shortcut": "" },
+    { "name": "Bedtime", "sub": "Set up soon", "shortcut": "" }
+  ],
+  "daily": {
+    "word": { "translit": "menuchah", "he": "מְנוּחָה", "en": "rest" },
+    "lunch": "<b>No daycare today.</b> Lunch is whatever's in the fridge, leftovers first.",
+    "admin": [
+      "Plan the Sun–Wed meals before Sunday's shop.",
+      "Hanukkah starts Friday night, Dec 4. Candles and gelt on the list.",
+      "Use the specialty pantry buys (doubanjiang, miso, nori) in next week's plan."
+    ],
+    "wisdom": "“Let's circle back after the holiday. Which holiday? All of them.”",
+    "deploy": "Deploy it in: the first Monday email you're ignoring.",
+    "activity": "<b>Activity:</b> help Abba press the light buttons on the new kitchen screen",
+    "stars": [
+      { "who": "Abba", "sign": "Libra", "energy": "building", "fun": "You set up a whole smart house before lunch. The stars are taking notes.", "lucky": "Lucky: chartreuse · seven · late morning",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [["Work", "Weekend mode. The inbox can wait."], ["Love", "A long weekend together is the plan."], ["Money", "Shop Sunday from the list, not the mood."], ["Wellness", "Step away from the screens by sunset."]] },
+      { "who": "Daddy", "sign": "Virgo", "energy": "cozy", "fun": "Post-holiday couch energy, fully earned.", "lucky": "Lucky: navy · three · afternoon",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [["Work", "Nothing that can't wait until Monday."], ["Love", "Family time takes the spotlight."], ["Money", "Hold off on big buys."], ["Wellness", "A walk between rain bands."]] },
+      { "who": "Little guy", "sign": "Aquarius", "energy": "turbo", "fun": "The stars predict he finds the light buttons. Godspeed.", "lucky": "Lucky: rain-boot yellow · two · bath time",
+        "overview": "The stars predict he discovers the new kitchen screen and the lights will never be the same.",
+        "sections": [["Play", "Puddles, then blocks, then puddles."], ["Words", "“Menuchah” means rest. He disagrees."], ["Snacks", "Leftovers, cut small."], ["Nap", "Claims not tired. Asleep in four minutes."]] }
+    ]
+  },
+  "recipe": null
+}

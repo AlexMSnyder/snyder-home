@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-180.png">
 <title>Snyder Home</title>
-<!-- v9 -->
+<!-- v10 -->
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,900;1,700&family=Frank+Ruhl+Libre:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -383,12 +383,18 @@ function toast(msg){ var t=$("toast"); t.textContent=msg; t.classList.add("on");
 
 /* ---------- fit the 1180x820 design to any screen ---------- */
 function fit(){
-  // room for the iPad's time/battery bar: use the system value, but never less than 34px when running as the home-screen app
+  // Keep the 1180x820 design's shape, scale it to fit, and center it.
+  // In home-screen mode leave equal room top and bottom so the time/battery bar never covers it.
   var standalone = window.navigator.standalone || (window.matchMedia && matchMedia("(display-mode: standalone), (display-mode: fullscreen)").matches);
-  var top = Math.max(0, Math.max($("safe").offsetHeight || 0, standalone ? 22 : 0) - 8);
-  var h = window.innerHeight - top;
-  var s = Math.min(window.innerWidth/1180, h/820);
-  $("stage").style.top = (top + h/2) + "px";
+  var W = window.innerWidth, H = window.innerHeight;
+  if (screen && screen.width && screen.height) {           // iPad sometimes over-reports innerHeight in app mode
+    var landscape = W > H;
+    var sh = landscape ? Math.min(screen.width, screen.height) : Math.max(screen.width, screen.height);
+    H = Math.min(H, sh);
+  }
+  var pad = standalone ? Math.max($("safe").offsetHeight || 0, 24) : 0;
+  var s = Math.min(W / 1180, (H - 2 * pad) / 820);
+  $("stage").style.top = (H / 2) + "px";
   $("stage").style.transform = "translate(-50%,-50%) scale(" + s + ")";
 }
 window.addEventListener("resize", fit); fit();
@@ -434,6 +440,11 @@ function renderContent(){
   var d = DATA, dl = d.daily;
   $("hDinner").textContent = d.dinner.title; $("hDinnerMeta").textContent = d.dinner.meta;
   $("dDinner").textContent = d.dinner.title; $("dDinnerMeta").textContent = d.dinner.meta;
+  var hasRecipe = !!(d.recipe && d.recipe.steps && d.recipe.steps.length);
+  document.querySelectorAll('[data-go="recipe"]').forEach(function(el){
+    if (el.tagName === "BUTTON" && el.classList.contains("bigbtn")) el.style.display = hasRecipe ? "" : "none";
+    if (el.classList.contains("card")) { el.style.pointerEvents = hasRecipe ? "" : "none"; var b = el.querySelector(".bigbtn"); if (b) b.style.display = hasRecipe ? "" : "none"; }
+  });
   $("hUseFirst").innerHTML = d.useFirst.map(function(u){
     return '<div class="between" style="font-size:18px"><span>'+esc(u.item)+'</span><span class="tag'+(u.hot?' hot':'')+'">'+esc(u.when)+'</span></div>';
   }).join("");
@@ -446,8 +457,10 @@ function renderContent(){
   $("dLunch").innerHTML = dl.lunch;
   $("dWisdom").textContent = dl.wisdom; $("dDeploy").textContent = dl.deploy;
   $("dActivity").innerHTML = dl.activity;
-  $("dSample").innerHTML = d.sample ? '<span class="sample">SAMPLE EDITION · REAL ONE COMING</span>' : '';
-  renderAdmin(); renderStars(); renderRecipe();
+  var todayKey = new Date().toLocaleDateString("en-CA");
+  var stale = d.sample || (d.date && d.date !== todayKey);
+  $("dSample").innerHTML = stale ? '<span class="sample">' + (d.sample ? 'SAMPLE EDITION' : 'TODAY\'S EDITION IS NOT READY YET') + '</span>' : '';
+  renderAdmin(); renderStars(); if (hasRecipe) renderRecipe();
 }
 function renderAdmin(){
   var key = "admin-" + new Date().toDateString();
