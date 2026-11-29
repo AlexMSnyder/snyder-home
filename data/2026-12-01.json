@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-01",
+  "sample": false,
+  "dinner": {
+    "title": "Soy-Lime Shredded Beef Tacos",
+    "meta": "Instant Pot · start by 3:45 · red cabbage slaw · feeds Tue, Wed and Thu"
+  },
+  "useFirst": [
+    {
+      "item": "Nigori sake (¼ cup tonight)",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Red cabbage",
+      "when": "Tonight"
+    }
+  ],
+  "today": [
+    [
+      "Morning",
+      "Work + daycare"
+    ],
+    [
+      "3:45 PM",
+      "Sear + build the Instant Pot"
+    ],
+    [
+      "4:15 PM",
+      "Pressure on"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "5:30 PM",
+      "Release · make slaw"
+    ],
+    [
+      "6:00 PM",
+      "Dinner"
+    ]
+  ],
+  "tomorrow": "Dan dan noodles with crispy beef (Daycare NO: peanuts)",
+  "groceries": "Bought? chuck roast · limes · cucumber · tortillas · wheat noodles",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "basar",
+      "he": "בָּשָׂר",
+      "en": "meat"
+    },
+    "lunch": "<b>Little guy:</b> Monday's soy-glazed chicken + rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> Monday leftovers.",
+    "admin": [
+      "Tonight: pack 2 cups beef + a little sauce for Wednesday's dan dan.",
+      "Tonight: pack 1½ cups beef for Thursday's hand rolls; fridge the leftover slaw.",
+      "Hanukkah starts Friday night: candles, menorah, gelt. Yukons are for latkes."
+    ],
+    "wisdom": "“Let's pressure-cook this timeline. Sixty minutes, natural release, no questions.”",
+    "deploy": "Deploy it in: any meeting that runs over.",
+    "activity": "<b>Activity:</b> squeeze the limes (with help)",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "zesty",
+        "fun": "Lime-forward energy. Bright, sharp, done by six.",
+        "lucky": "Lucky: chartreuse · three · 3:45",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [
+          [
+            "Work",
+            "Start the hard thing before lunch."
+          ],
+          [
+            "Love",
+            "Taco night counts as a date."
+          ],
+          [
+            "Money",
+            "The roast covers three dinners."
+          ],
+          [
+            "Wellness",
+            "Stand up between meetings."
+          ]
+        ]
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "hands-off",
+        "fun": "Set it, forget it, take the credit.",
+        "lucky": "Lucky: navy · sixty · minutes",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [
+          [
+            "Work",
+            "Delegate one thing."
+          ],
+          [
+            "Love",
+            "Dinner's done when you walk in."
+          ],
+          [
+            "Money",
+            "Hold steady."
+          ],
+          [
+            "Wellness",
+            "Walk while it pressurizes."
+          ]
+        ]
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "taco-ready",
+        "fun": "Will request 'just the tortilla.'",
+        "lucky": "Lucky: rain-boot yellow · two · snack time",
+        "overview": "The stars predict a soft tortilla and a big grin.",
+        "sections": [
+          [
+            "Play",
+            "Stack the cups."
+          ],
+          [
+            "Words",
+            "“Basar” means meat."
+          ],
+          [
+            "Snacks",
+            "Beef, cut small."
+          ],
+          [
+            "Nap",
+            "Fights it, loses."
+          ]
+        ]
+      }
+    ]
+  },
+  "recipe": {
+    "title": "Soy-Lime Shredded Beef Tacos with Red Cabbage Slaw",
+    "tags": [
+      "~2 hr, mostly hands-off",
+      "Start by 3:45",
+      "Feeds Tue · Wed · Thu",
+      "Daycare OK"
+    ],
+    "kidTag": "Beef in a soft tortilla or over rice · no slaw or chili crisp",
+    "ingredients": [
+      "3–3½ lb chuck roast, cut into 4 big chunks",
+      "1 tsp salt · 1 tbsp neutral oil",
+      "1 yellow onion, sliced",
+      "6 garlic cloves, smashed · 1 tbsp ginger, grated",
+      "1 dried árbol chile, whole (pull it before shredding)",
+      "⅓ cup soy sauce · 1 tbsp dark soy",
+      "¼ cup nigori sake (uses up the bottle)",
+      "2 tbsp brown sugar · ½ cup water",
+      "2 limes: zest of 1 + ¼ cup juice, split",
+      "Slaw: ¼ red cabbage thinly sliced, 1 lime juiced, ½ tsp salt, 1 tsp sugar, 2 scallions",
+      "12 tortillas (corn or flour)",
+      "Lime mayo: 3 tbsp Kewpie + squeeze of lime (+ chili crisp for adults)",
+      "1 lime in wedges · togarashi at the table"
+    ],
+    "steps": [
+      {
+        "text": "Season the beef with salt. Instant Pot on Sauté (high), oil in. Sear chunks in 2 batches.",
+        "secs": 180,
+        "note": "3 minutes per side."
+      },
+      {
+        "text": "Onion in, then garlic and ginger for the last 30 seconds.",
+        "secs": 180,
+        "note": "3 minutes."
+      },
+      {
+        "text": "Deglaze: sake and water, scrape every brown bit off the bottom. This prevents the burn warning.",
+        "secs": 0
+      },
+      {
+        "text": "Add soy, dark soy, brown sugar, lime zest, 2 tbsp of the lime juice and the árbol. Beef back in.",
+        "secs": 0
+      },
+      {
+        "text": "Pressure cook on High, then natural release before venting.",
+        "secs": 3600,
+        "note": "60 minutes, then 15 minutes natural release."
+      },
+      {
+        "text": "Slaw while it cooks: toss the cabbage with lime, salt and sugar. Let it sit, then add the scallions.",
+        "secs": 900,
+        "note": "15 minutes."
+      },
+      {
+        "text": "Shred the beef with 2 forks. Pull the chile. Skim the fat off the liquid.",
+        "secs": 0
+      },
+      {
+        "text": "Reduce on Sauté until saucy. Toss the beef back in with the last 2 tbsp lime juice.",
+        "secs": 420,
+        "note": "5–8 minutes."
+      },
+      {
+        "text": "Tacos: warm tortillas, beef, slaw, lime mayo, togarashi.",
+        "secs": 0
+      }
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Slow cooker instead (Dan's version):</b> skip the water, sear if you have time, everything in on Low 8–9 hr or High 5 hr, then shred and reduce the liquid in a pan 5–8 min. Lunches: beef + rice, daycare OK."
+  }
+}

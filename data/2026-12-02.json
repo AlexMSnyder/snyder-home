@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-02",
+  "sample": false,
+  "dinner": {
+    "title": "Dan Dan Noodles with Crispy Soy-Lime Beef",
+    "meta": "25 min · uses Tuesday's beef · Daycare NO (peanuts)"
+  },
+  "useFirst": [
+    {
+      "item": "Tuesday's beef (2 cups)",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Doubanjiang · black vinegar",
+      "when": "Tonight"
+    }
+  ],
+  "today": [
+    [
+      "Morning",
+      "Work + daycare"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "Dinner",
+      "Dan dan · about 25 minutes"
+    ]
+  ],
+  "tomorrow": "Beef hand rolls + miso soup (no cooking)",
+  "groceries": "Hanukkah check: candles, gelt, applesauce + sour cream for latkes",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "itriyot",
+      "he": "אִטְרִיּוֹת",
+      "en": "noodles"
+    },
+    "lunch": "<b>Little guy:</b> Tuesday's beef + rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> taco leftovers.",
+    "admin": [
+      "Tonight: his Thursday lunch is plain noodles + beef (the dan dan sauce has peanuts).",
+      "Thursday ~4:30: fresh rice in the Zojirushi for hand rolls.",
+      "Hanukkah Friday: menorah out, candles counted (44 for all 8 nights)."
+    ],
+    "wisdom": "“Can we table this? Preferably a noodle table.”",
+    "deploy": "Deploy it in: the meeting about the meeting.",
+    "activity": "<b>Activity:</b> slurp contest (plain noodles only)",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "spicy",
+        "fun": "Chili crisp at the table, confidence at work.",
+        "lucky": "Lucky: chartreuse · eight · noon",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [
+          [
+            "Work",
+            "Say no to one thing."
+          ],
+          [
+            "Love",
+            "Share the last noodle."
+          ],
+          [
+            "Money",
+            "Pantry night = free night."
+          ],
+          [
+            "Wellness",
+            "Hydrate, the chili oil is real."
+          ]
+        ]
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "crisp",
+        "fun": "Crisping beef like a line cook.",
+        "lucky": "Lucky: navy · two · dinner",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [
+          [
+            "Work",
+            "Quick wins first."
+          ],
+          [
+            "Love",
+            "Cook together tonight."
+          ],
+          [
+            "Money",
+            "Hold big buys."
+          ],
+          [
+            "Wellness",
+            "Stretch your back."
+          ]
+        ]
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "slurpy",
+        "fun": "Plain noodles, maximum slurp.",
+        "lucky": "Lucky: rain-boot yellow · five · bath time",
+        "overview": "The stars predict noodles everywhere except his mouth.",
+        "sections": [
+          [
+            "Play",
+            "Puzzles."
+          ],
+          [
+            "Words",
+            "“Itriyot” means noodles."
+          ],
+          [
+            "Snacks",
+            "Plain noodles + beef."
+          ],
+          [
+            "Nap",
+            "Hero."
+          ]
+        ]
+      }
+    ]
+  },
+  "recipe": {
+    "title": "Dan Dan Noodles with Crispy Soy-Lime Beef",
+    "tags": [
+      "25 min",
+      "Uses Tuesday's beef",
+      "3 + leftovers",
+      "Daycare NO (peanuts)"
+    ],
+    "kidTag": "Plain noodles + beef, before the sauce",
+    "ingredients": [
+      "Sauce: 6 garlic cloves (grated), 8 scallions (whites in, greens on top), 2 tbsp toasted sesame seeds",
+      "½ cup runny tahini · ¼ cup crunchy peanut butter",
+      "3 tbsp soy · 1 tbsp Chinkiang black vinegar",
+      "1 tbsp lime juice · 1 tbsp honey · 1 tbsp sesame oil",
+      "½ cup boiling water from the noodle pot",
+      "Crispy beef: 2 cups Tuesday's shredded beef (chopped), 1 tbsp oil",
+      "1 tsp doubanjiang · 1 tbsp Shaoxing · pinch of five-spice",
+      "1 lb wheat noodles",
+      "2 cups shredded green cabbage and carrots",
+      "½ cup roasted peanuts, chopped · 1 tbsp sesame seeds to top",
+      "Chili crisp at the table (adults)"
+    ],
+    "steps": [
+      {
+        "text": "Water on: 4 quarts, covered, to a boil.",
+        "secs": 0
+      },
+      {
+        "text": "Sauce: whisk garlic, scallion whites, sesame seeds, tahini, peanut butter, soy, black vinegar, lime, honey and sesame oil in a big bowl.",
+        "secs": 0
+      },
+      {
+        "text": "Crispy beef: oil in a hot skillet, beef in a flat layer. Leave it to crisp, then stir in doubanjiang, Shaoxing and five-spice.",
+        "secs": 300,
+        "note": "About 5 minutes."
+      },
+      {
+        "text": "Noodles in the boiling water with the cabbage and carrots for the last minute. Save ½ cup of the water first.",
+        "secs": 0
+      },
+      {
+        "text": "His portion: pull out plain noodles and a little beef before the sauce.",
+        "secs": 0
+      },
+      {
+        "text": "Loosen the sauce with the hot noodle water, toss in the noodles, top with crispy beef, peanuts, sesame and scallion greens.",
+        "secs": 0
+      }
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Daycare NO (peanuts):</b> his lunch is plain noodles + beef. This screen's method is a summary; the full card is in Weekly Meals."
+  }
+}

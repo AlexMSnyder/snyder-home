@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-03",
+  "sample": false,
+  "dinner": {
+    "title": "Beef Hand Rolls + Miso Soup",
+    "meta": "No cooking · fresh Zojirushi rice · last of the beef and slaw"
+  },
+  "useFirst": [
+    {
+      "item": "Last of the beef + slaw",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Nori sheets",
+      "when": "Tonight"
+    }
+  ],
+  "today": [
+    [
+      "Morning",
+      "Work + daycare"
+    ],
+    [
+      "4:30 PM",
+      "Start rice in the Zojirushi"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "Dinner",
+      "Hand rolls at the table"
+    ]
+  ],
+  "tomorrow": "Hanukkah begins at sunset · latkes with the Yukons",
+  "groceries": "Latke check: Yukons ✓ · onion · eggs · applesauce · sour cream",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "nerot",
+      "he": "נֵרוֹת",
+      "en": "candles"
+    },
+    "lunch": "<b>Little guy:</b> plain noodles + beef. <b>Daycare: OK.</b><br><b>Grown-ups:</b> dan dan leftovers.",
+    "admin": [
+      "Tomorrow is Hanukkah night 1: menorah, candles, matches by the window.",
+      "Friday: grate the Yukons for latkes (squeeze them dry).",
+      "Plan Friday Shabbat + latkes and the weekend."
+    ],
+    "wisdom": "“Let's roll this out. By hand. With nori.”",
+    "deploy": "Deploy it in: the Thursday 'quick sync'.",
+    "activity": "<b>Activity:</b> build his own hand roll",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "festive",
+        "fun": "Hanukkah eve energy. Light the week up.",
+        "lucky": "Lucky: chartreuse · one · sunset",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [
+          [
+            "Work",
+            "Wrap loose ends before the weekend."
+          ],
+          [
+            "Love",
+            "Make dinner a build-your-own party."
+          ],
+          [
+            "Money",
+            "Latke supplies only."
+          ],
+          [
+            "Wellness",
+            "Rest up, eight nights ahead."
+          ]
+        ]
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "easy",
+        "fun": "No-cook night. Legend status.",
+        "lucky": "Lucky: navy · eight · nights",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [
+          [
+            "Work",
+            "Finish strong."
+          ],
+          [
+            "Love",
+            "Roll one for Abba."
+          ],
+          [
+            "Money",
+            "Steady."
+          ],
+          [
+            "Wellness",
+            "Early bedtime."
+          ]
+        ]
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "roll-ready",
+        "fun": "Will eat the nori and nothing else.",
+        "lucky": "Lucky: rain-boot yellow · eight · candles",
+        "overview": "The stars predict seaweed snacking and big Hanukkah excitement.",
+        "sections": [
+          [
+            "Play",
+            "Count to eight."
+          ],
+          [
+            "Words",
+            "“Nerot” means candles."
+          ],
+          [
+            "Snacks",
+            "Rice + beef roll, cut small."
+          ],
+          [
+            "Nap",
+            "Too excited. Naps anyway."
+          ]
+        ]
+      }
+    ]
+  },
+  "recipe": {
+    "title": "Beef Hand Rolls with Miso Soup",
+    "tags": [
+      "No cooking",
+      "Fresh rice",
+      "Uses Tuesday's beef",
+      "Daycare OK"
+    ],
+    "kidTag": "Small roll with rice + beef · his miso soup",
+    "ingredients": [
+      "Nori sheets, cut in half",
+      "Fresh rice from the Zojirushi",
+      "1½ cups Tuesday's soy-lime beef, warmed",
+      "Leftover red cabbage slaw",
+      "1 cucumber, cut in matchsticks",
+      "Kewpie mayo",
+      "Furikake",
+      "Miso soup: dashi (1 packet per 600 ml), white miso, dried wakame, scallions"
+    ],
+    "steps": [
+      {
+        "text": "Start the rice in the Zojirushi around 4:30.",
+        "secs": 0
+      },
+      {
+        "text": "Miso soup: heat the dashi, add a pinch of wakame, then whisk in the miso off the heat. Don't boil it after the miso goes in.",
+        "secs": 0
+      },
+      {
+        "text": "Warm the beef. Set out nori, rice, beef, slaw, cucumber, Kewpie and furikake.",
+        "secs": 0
+      },
+      {
+        "text": "Roll your own: half sheet of nori, a little rice, filling on a diagonal, roll into a cone. Eat right away so the nori stays crisp.",
+        "secs": 0
+      }
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Heads up:</b> this screen's steps are a summary; the full card is in Weekly Meals. Leftover rice + beef pack fine, daycare OK."
+  }
+}
