@@ -2,8 +2,8 @@
   "date": "2026-12-03",
   "sample": false,
   "dinner": {
-    "title": "Beef Hand Rolls + Miso Soup",
-    "meta": "No cooking · fresh Zojirushi rice · last of the beef and slaw"
+    "title": "Soy-Lime Beef Hand Rolls + Miso Soup",
+    "meta": "No-cook night · 20 min + rice · uses Tuesday's beef + slaw"
   },
   "useFirst": [
     {
@@ -22,8 +22,8 @@
       "Work + daycare"
     ],
     [
-      "4:30 PM",
-      "Start rice in the Zojirushi"
+      "~1 hr before",
+      "Rice on in the Zojirushi"
     ],
     [
       "Sunset",
@@ -31,7 +31,7 @@
     ],
     [
       "Dinner",
-      "Hand rolls at the table"
+      "Roll at the table"
     ]
   ],
   "tomorrow": "Hanukkah begins at sunset · latkes with the Yukons",
@@ -134,42 +134,56 @@
     ]
   },
   "recipe": {
-    "title": "Beef Hand Rolls with Miso Soup",
+    "title": "Soy-Lime Beef Hand Rolls with Miso Soup",
     "tags": [
-      "No cooking",
-      "Fresh rice",
-      "Uses Tuesday's beef",
+      "20 min + rice",
+      "Uses Tuesday's beef + slaw",
+      "3",
       "Daycare OK"
     ],
-    "kidTag": "Small roll with rice + beef · his miso soup",
+    "kidTag": "Furikake rice balls, beef cut small, cucumber, his miso soup",
     "ingredients": [
-      "Nori sheets, cut in half",
-      "Fresh rice from the Zojirushi",
-      "1½ cups Tuesday's soy-lime beef, warmed",
+      "2 cups uncooked short-grain rice (fresh Zojirushi pot)",
+      "Rice seasoning: 2 tbsp rice vinegar · 1 tbsp sugar · ½ tsp salt",
+      "5 nori sheets, cut in half (10 rolls)",
+      "1½ cups Tuesday's beef, warmed",
+      "1 cucumber, cut in thin sticks",
       "Leftover red cabbage slaw",
-      "1 cucumber, cut in matchsticks",
-      "Kewpie mayo",
-      "Furikake",
-      "Miso soup: dashi (1 packet per 600 ml), white miso, dried wakame, scallions"
+      "2 scallions, sliced",
+      "Gochujang mayo: 3 tbsp Kewpie + 1 tsp gochujang",
+      "Furikake + sesame seeds",
+      "Miso soup: 1 dashi packet + 600 ml (2½ cups) water",
+      "2 tbsp white miso · 1 tbsp dried wakame · scallion greens"
     ],
     "steps": [
       {
-        "text": "Start the rice in the Zojirushi around 4:30.",
+        "text": "Rice on about 1 hour before dinner.",
         "secs": 0
       },
       {
-        "text": "Miso soup: heat the dashi, add a pinch of wakame, then whisk in the miso off the heat. Don't boil it after the miso goes in.",
+        "text": "Dashi: packet in the water, simmer, then pull the packet.",
+        "secs": 300,
+        "note": "5 minutes."
+      },
+      {
+        "text": "Prep the board: cucumber sticks, slaw, scallions, gochujang mayo, furikake. Warm the beef.",
         "secs": 0
       },
       {
-        "text": "Warm the beef. Set out nori, rice, beef, slaw, cucumber, Kewpie and furikake.",
-        "secs": 0
+        "text": "Season the rice: stir vinegar, sugar and salt until dissolved. Fold into the hot rice and let it cool.",
+        "secs": 600,
+        "note": "Cool 10 minutes."
       },
       {
-        "text": "Roll your own: half sheet of nori, a little rice, filling on a diagonal, roll into a cone. Eat right away so the nori stays crisp.",
+        "text": "Soup: wakame into the dashi. Heat off. Whisk the miso with a ladle of broth, stir it back in. Don't boil it after.",
+        "secs": 120,
+        "note": "Wakame 2 minutes."
+      },
+      {
+        "text": "Roll at the table: half-sheet nori, small scoop of rice on the left third, beef + fillings, a swipe of mayo. Roll into a cone. Eat right away.",
         "secs": 0
       }
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Heads up:</b> this screen's steps are a summary; the full card is in Weekly Meals. Leftover rice + beef pack fine, daycare OK."
+    "lunchbox": "<b style='color:var(--accent)'>Pro notes:</b> keep the nori dry until the last second. Wet hands for the rice so it doesn't stick. <b>Toddler:</b> small rice balls rolled in furikake, beef cut small, cucumber sticks and his miso soup. Daycare OK."
   }
 }

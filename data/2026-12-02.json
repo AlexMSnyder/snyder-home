@@ -41,8 +41,8 @@
     },
     "lunch": "<b>Little guy:</b> Tuesday's beef + rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> taco leftovers.",
     "admin": [
-      "Tonight: his Thursday lunch is plain noodles + beef (the dan dan sauce has peanuts).",
-      "Thursday ~4:30: fresh rice in the Zojirushi for hand rolls.",
+      "Tonight: check you have 5+ nori sheets for Thursday.",
+      "Thursday: rice on about 1 hour before dinner.",
       "Hanukkah Friday: menorah out, candles counted (44 for all 8 nights)."
     ],
     "wisdom": "“Can we table this? Preferably a noodle table.”",
@@ -139,16 +139,17 @@
     ],
     "kidTag": "Plain noodles + beef, before the sauce",
     "ingredients": [
-      "Sauce: 6 garlic cloves (grated), 8 scallions (whites in, greens on top), 2 tbsp toasted sesame seeds",
+      "Sauce: 6 garlic cloves (finely grated) · 8 scallions (whites in sauce, greens on top)",
+      "3 tbsp toasted sesame seeds (2 sauce, 1 top)",
       "½ cup runny tahini · ¼ cup crunchy peanut butter",
       "3 tbsp soy · 1 tbsp Chinkiang black vinegar",
       "1 tbsp lime juice · 1 tbsp honey · 1 tbsp sesame oil",
       "½ cup boiling water from the noodle pot",
-      "Crispy beef: 2 cups Tuesday's shredded beef (chopped), 1 tbsp oil",
+      "Crispy beef: 2 cups Tuesday's shredded beef (roughly chopped), 1 tbsp neutral oil",
       "1 tsp doubanjiang · 1 tbsp Shaoxing · pinch of five-spice",
       "1 lb wheat noodles",
       "2 cups shredded green cabbage and carrots",
-      "½ cup roasted peanuts, chopped · 1 tbsp sesame seeds to top",
+      "½ cup roasted peanuts, roughly chopped",
       "Chili crisp at the table (adults)"
     ],
     "steps": [
@@ -157,27 +158,38 @@
         "secs": 0
       },
       {
-        "text": "Sauce: whisk garlic, scallion whites, sesame seeds, tahini, peanut butter, soy, black vinegar, lime, honey and sesame oil in a big bowl.",
+        "text": "Crisp the beef: oil in your widest skillet, medium-high. Spread the beef flat and leave it until the edges crisp, then toss.",
+        "secs": 180,
+        "note": "3 minutes flat, then 2 more after tossing."
+      },
+      {
+        "text": "Glaze: push the beef aside, doubanjiang in the oil, then Shaoxing and five-spice. Toss. Off heat.",
+        "secs": 30,
+        "note": "30 seconds."
+      },
+      {
+        "text": "Sauce: garlic, scallion whites and 2 tbsp sesame seeds in the serving bowl. Ladle ½ cup boiling water over, wait, then whisk in the rest of the sauce.",
+        "secs": 60,
+        "note": "Wait 1 minute before whisking."
+      },
+      {
+        "text": "Noodles: cook 1 minute less than the package. Cabbage and carrots in for the last 90 seconds. Save 1 cup pasta water, drain.",
+        "secs": 90,
+        "note": "Veg for the last 90 seconds."
+      },
+      {
+        "text": "His portion first: pull plain noodles and a little beef before tossing.",
         "secs": 0
       },
       {
-        "text": "Crispy beef: oil in a hot skillet, beef in a flat layer. Leave it to crisp, then stir in doubanjiang, Shaoxing and five-spice.",
-        "secs": 300,
-        "note": "About 5 minutes."
-      },
-      {
-        "text": "Noodles in the boiling water with the cabbage and carrots for the last minute. Save ½ cup of the water first.",
+        "text": "Toss the rest in the sauce bowl, loosening with pasta water until creamy.",
         "secs": 0
       },
       {
-        "text": "His portion: pull out plain noodles and a little beef before the sauce.",
-        "secs": 0
-      },
-      {
-        "text": "Loosen the sauce with the hot noodle water, toss in the noodles, top with crispy beef, peanuts, sesame and scallion greens.",
+        "text": "Top: beef, peanuts, scallion greens, sesame seeds. Chili crisp for adults.",
         "secs": 0
       }
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Daycare NO (peanuts):</b> his lunch is plain noodles + beef. This screen's method is a summary; the full card is in Weekly Meals."
+    "lunchbox": "<b style='color:var(--accent)'>Pro notes:</b> the beef is already seasoned, so taste before adding more soy. Sauce too thick? More pasta water, a tablespoon at a time. <b>Toddler:</b> plain noodles + beef, cut short; skip the peanuts. Daycare NO for the sauced noodles."
   }
 }
