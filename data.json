@@ -38,7 +38,7 @@
       "Grill · dinner at 6"
     ]
   ],
-  "tomorrow": "Mapo-style beef with shiitake · Monday: soy-glazed potatoes + chicken",
+  "tomorrow": "Mapo-style beef with shiitake · Sunday night: thaw the miso chicken · Monday: soy-glazed potatoes + chicken (use 2 tbsp soy + 2 tbsp extra water, the miso adds salt)",
   "groceries": "Sat–Mon list: chicken thighs · ground beef · cucumbers · scallions",
   "scenes": [
     {
@@ -72,7 +72,8 @@
     "admin": [
       "Tonight: soak 4–6 dried shiitake in 1 cup water, fridge overnight (keep the liquid).",
       "Tonight: cool the leftover rice on a tray 15 min, fridge within 1 hour.",
-      "Fridge or freeze the other half of the chicken for Monday."
+      "Now: freeze the extra ~1½ lb marinated chicken in its marinade (press out air, label “miso chicken 11/28”).",
+      "Sunday night: move the miso chicken to the fridge to thaw for Monday."
     ],
     "wisdom": "“Let's circle back after the holiday. Which holiday? All of them.”",
     "deploy": "Deploy it in: the first Monday email you're ignoring.",
@@ -168,7 +169,7 @@
     ],
     "kidTag": "Same chicken, cut small · no chili crisp",
     "ingredients": [
-      "1½ lb boneless skinless chicken thighs (half the pack)",
+      "1½ lb boneless skinless chicken thighs (freeze the rest in the marinade for Monday)",
       "Glaze: 3 tbsp white miso, 2 tbsp nigori sake, 1 tbsp honey, 1 tbsp soy, 1 tbsp mirin (optional)",
       "1 tsp ginger + 1 garlic clove, grated · 1 tsp sesame oil",
       "Scallion greens + sesame seeds to finish",
@@ -217,6 +218,6 @@
         "note": "Rest so it stays juicy."
       }
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Tonight's prep:</b> soak the shiitake for Sunday, cool and fridge the rice, and save the other half of the chicken for Monday. Lunches: chicken + rice, daycare OK."
+    "lunchbox": "<b style='color:var(--accent)'>Tonight's prep:</b> soak the shiitake for Sunday, cool and fridge the rice, and freeze the extra marinated chicken (thaw it Sunday night for Monday). Lunches: chicken + rice, daycare OK."
   }
 }
