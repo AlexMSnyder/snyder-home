@@ -104,6 +104,42 @@ body.night .prep.done{background:#2B3318}
 .toast{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);background:var(--dark);color:var(--accent);padding:14px 22px;border-radius:999px;font-size:17px;font-weight:800;opacity:0;transition:opacity .3s;pointer-events:none;z-index:9}
 .toast.on{opacity:1}
 .sample{font-size:12px;font-weight:800;letter-spacing:.08em;background:var(--dark);color:var(--accent);border-radius:999px;padding:4px 10px}
+.tiles{grid-template-columns:repeat(2,minmax(0,1fr));flex-grow:0;gap:10px}
+.tile{min-height:60px;flex-direction:row;align-items:center;justify-content:center;gap:10px;padding:10px 14px;border-radius:14px}
+.tile b{font-size:19px}
+.calgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center}
+.calgrid .dow{font-size:11px;font-weight:800;color:var(--muted);padding-bottom:2px}
+.calgrid .d{font-size:14px;font-weight:600;height:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:8px;position:relative}
+.calgrid .d.mute{opacity:.3}
+.calgrid .d.today{background:var(--dark);color:var(--accent);font-weight:800}
+.calgrid .d i{position:absolute;bottom:2px;width:5px;height:5px;border-radius:9px;background:var(--accent)}
+.calgrid .d.today i{background:var(--accent)}
+.calgrid .d.fri i{background:var(--muted)}
+.evt{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:8px;align-items:center;font-size:15px}
+.evt .when{font-weight:800}
+.evt .in{font-size:12px;font-weight:800;border-radius:999px;padding:2px 8px;background:var(--chip);color:var(--muted)}
+.evt .in.soon{background:var(--accent);color:var(--on-accent)}
+.mnav{border:none;border-radius:22px;background:var(--card);color:var(--ink);display:flex;align-items:center;justify-content:center}
+.mnav:disabled{opacity:.3}
+.mday{flex:1;min-height:62px;border:none;border-radius:16px;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--ink)}
+.mday b{font-size:16px;font-weight:800}.mday small{font-size:12px;color:var(--muted);font-weight:600;max-width:120px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mday.sel{background:var(--accent);color:var(--on-accent)}.mday.sel small{color:var(--on-accent)}
+.mday.open small{font-style:italic}
+.gitem{display:flex;align-items:center;gap:12px;min-height:50px;border:none;border-radius:14px;background:var(--chip);padding:0 14px;text-align:left;color:var(--ink);font-size:18px;font-weight:600}
+.gitem .box{width:26px;height:26px}
+.gitem.done{opacity:.45}.gitem.done .box{background:var(--accent)}.gitem.done .gt{text-decoration:line-through}
+.gitem .x{margin-left:auto;font-size:22px;color:var(--muted);padding:0 4px}
+.qchip{min-height:40px;border:2px dashed var(--line);border-radius:999px;background:transparent;padding:0 14px;font-size:15px;font-weight:700;color:var(--ink)}
+.uitem{border:none;border-radius:16px;background:var(--chip);text-align:left;padding:10px 12px;display:flex;flex-direction:column;gap:3px;color:var(--ink)}
+.uitem b{font-size:16px;font-weight:800}.uitem small{font-size:13px;line-height:1.3;color:var(--muted)}
+.uitem .urg{align-self:flex-start;font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;background:var(--dark);color:var(--accent)}
+.uitem.gone{opacity:.4}.uitem.gone b{text-decoration:line-through}
+.menorah{display:flex;align-items:flex-end;gap:14px;height:64px}
+.candle{width:12px;border-radius:3px 3px 0 0;background:#C9CFD3;position:relative;height:34px}
+.candle.sh{height:46px;margin:0 10px}
+.candle.lit{background:#F4F6F6}
+.candle.lit::after{content:"";position:absolute;left:50%;top:-20px;width:12px;height:18px;margin-left:-6px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#FFF6C8 0,#FFD24A 45%,#FF9A1F 80%);box-shadow:0 0 14px 4px rgba(255,190,60,.55)}
+.hanuk{grid-column:1/-1;background:#1E2A4A;color:#F4F6F6;border-radius:18px;min-height:74px;display:flex;align-items:center;justify-content:space-between;padding:6px 24px}
 </style>
 </head>
 <body>
@@ -119,6 +155,7 @@ body.night .prep.done{background:#2B3318}
     </div>
     <div class="row">
       <button class="pill accent" data-go="daily"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2V5zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3"/></svg>The Snyder Daily</button>
+      <button class="pill outline" data-go="menu">This week's menu</button>
       <button class="pill outline" data-open="help">How this works</button>
     </div>
   </div>
@@ -146,29 +183,37 @@ body.night .prep.done{background:#2B3318}
         <div class="label">Tomorrow</div>
         <div class="txt" style="font-size:18px" id="hTomorrow"></div>
       </div>
-      <div class="card">
-        <div class="label">Groceries</div>
-        <div class="txt" style="font-size:18px" id="hGroceries"></div>
-      </div>
+      <button class="card" data-go="lists" style="border:none;text-align:left;gap:8px">
+        <span class="between" style="width:100%"><span class="label">Groceries · Use it up</span><span class="tag hot" style="font-size:13px">Open ›</span></span>
+        <span class="txt" style="font-size:17px" id="hGroceries"></span>
+      </button>
     </div>
 
-    <div class="card">
-      <div class="label">The house · tap to change</div>
-      <div class="tiles">
-        <a class="tile" id="lrOn" href="#">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>
-          <span><b>Living Room On</b><small>All 7 lights</small></span>
-        </a>
-        <a class="tile" id="lrOff" href="#">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5M3 3l18 18"/></svg>
-          <span><b>Living Room Off</b><small>All 7 lights</small></span>
-        </a>
+    <div class="col">
+      <div class="card grow" style="gap:8px">
+        <div class="between"><div class="label">Coming up</div><div style="font-size:15px;font-weight:800" id="calMonth"></div></div>
+        <div class="calgrid" id="calGrid"></div>
+        <div class="sep"></div>
+        <div id="calList" style="display:flex;flex-direction:column;gap:7px"></div>
       </div>
-      <div class="soon" style="border-style:solid;border-color:var(--accent);color:var(--ink)"><b>After you tap:</b> the lights change, then tap <b>◀</b> in the top-left corner to come back here.</div>
+      <div class="card" style="gap:8px;padding:14px 18px">
+        <div class="label">Living room lights</div>
+        <div class="tiles">
+          <a class="tile" id="lrOn" href="#">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>
+            <b>On</b>
+          </a>
+          <a class="tile" id="lrOff" href="#">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5M3 3l18 18"/></svg>
+            <b>Off</b>
+          </a>
+        </div>
+        <div style="font-size:13px;color:var(--muted)">After it runs, tap <b>◀</b> top-left to come back.</div>
+      </div>
     </div>
   </div>
 
-  <div class="scenes" id="hScenes"></div>
+  <div class="scenes" id="hScenes" style="display:none"></div>
 </section>
 
 <!-- ================= DAILY ================= -->
@@ -231,6 +276,49 @@ body.night .prep.done{background:#2B3318}
 
   <div class="between" style="font-size:14px;font-weight:600;color:var(--muted)">
     <span id="dActivity"></span><span id="dSun"></span><span>Back to the dashboard at 9 AM</span>
+  </div>
+</section>
+
+<!-- ================= WEEK MENU ================= -->
+<section class="view" id="menu">
+  <div class="between">
+    <div class="row" style="gap:16px">
+      <button class="pill darkpill" data-go="home" style="padding:0 16px 0 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>Home</button>
+      <div class="serif" style="font-size:36px;line-height:1">This week's menu</div>
+    </div>
+    <div class="row" style="gap:8px" id="mDots"></div>
+  </div>
+  <div style="display:grid;grid-template-columns:84px minmax(0,1fr) 84px;gap:16px;flex-grow:1;min-height:0;align-items:stretch">
+    <button class="mnav" id="mPrev" aria-label="Previous day"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <div class="card dark" id="mCard" style="padding:30px 36px;gap:14px;border-radius:28px"></div>
+    <button class="mnav" id="mNext" aria-label="Next day"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+  </div>
+  <div class="row" style="gap:10px" id="mStrip"></div>
+</section>
+
+<!-- ================= LISTS ================= -->
+<section class="view" id="lists">
+  <div class="between">
+    <div class="row" style="gap:16px">
+      <button class="pill darkpill" data-go="home" style="padding:0 16px 0 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>Home</button>
+      <div class="serif" style="font-size:36px;line-height:1">Kitchen lists</div>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:16px;flex-grow:1;min-height:0">
+    <div class="card" style="gap:12px;min-height:0">
+      <div class="between"><span class="label">Groceries</span><span style="font-size:14px;font-weight:700;color:var(--muted)" id="gCount"></span></div>
+      <div class="row" style="gap:10px">
+        <input id="gInput" placeholder="Add an item…" autocomplete="off" style="flex:1;min-height:54px;border-radius:14px;border:2px solid var(--line);background:var(--white);padding:0 16px;font:600 18px Inter,sans-serif;color:var(--ink);-webkit-user-select:text;user-select:text">
+        <button class="bigbtn" id="gAdd" style="min-height:54px;padding:0 22px">Add</button>
+      </div>
+      <div class="row" style="gap:8px;flex-wrap:wrap" id="gQuick"></div>
+      <div id="gList" style="display:flex;flex-direction:column;gap:6px;overflow:auto;flex-grow:1;min-height:0"></div>
+      <div style="font-size:13px;color:var(--muted)">Preview: this list lives on the iPad for now. It does not reach your Reminders yet.</div>
+    </div>
+    <div class="card" style="gap:10px;min-height:0">
+      <div class="between"><span class="label">Use it up · tap when it's gone</span><span style="font-size:14px;font-weight:700;color:var(--muted)" id="uCount"></span></div>
+      <div id="uList" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;overflow:auto;align-content:start;flex-grow:1;min-height:0"></div>
+    </div>
   </div>
 </section>
 
@@ -553,10 +641,13 @@ function nextBoundary(now){
 function show(v, manual){
   if (v === view) return;
   if (view && view !== "recipe") prevView = view;
+  if (v === "menu") openMenu();
+  if (v === "lists") renderLists();
   view = v;
-  ["home","daily","recipe"].forEach(function(id){ $(id).classList.toggle("on", id === v); });
+  ["home","daily","recipe","menu","lists"].forEach(function(id){ $(id).classList.toggle("on", id === v); });
   if (manual) override = { until: nextBoundary(new Date()) };
   if (v !== "recipe") stopTick();
+  if (v === "home" && TODAY_DATA) { DATA = TODAY_DATA; if (DATA.recipe) renderRecipe(); }
 }
 function closeOverlays(){ document.querySelectorAll(".overlay.on").forEach(function(o){ o.classList.remove("on"); }); }
 function openOverlay(id){ closeOverlays(); $(id).classList.add("on"); }
@@ -572,6 +663,8 @@ function tick(){
   $("hClock").textContent = day + ", " + now.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
   $("dDate").textContent = now.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
   renderStrip(now);
+  if ($("calGrid")) renderCalendar(now);
+  renderHanukkah(now);
   // schedule: a tap wins until the next 4 AM / 9 AM / 10 PM switch
   if (override && now.getTime() >= override.until) override = null;
   if (!override && view !== scheduled(now)) { closeOverlays(); show(scheduled(now)); }
@@ -623,16 +716,182 @@ $("lrOn").addEventListener("click", function(){ setLR("on"); });
 $("lrOff").addEventListener("click", function(){ setLR("off"); });
 setLR(store("lr") || "");
 
+
+/* ---------- key dates calendar (preview) ---------- */
+var KEY_DATES = [
+  { date: "2026-12-04", label: "Hanukkah · first candle tonight" },
+  { date: "2026-12-11", label: "Hanukkah · eighth candle" },
+  { date: "2026-12-31", label: "New Year's Eve" },
+  { date: "2027-01-30", label: "Little guy turns 3" },
+  { date: "2027-08-23", label: "Daddy's birthday" },
+  { date: "2027-10-03", label: "Abba's birthday" }
+];
+function ymd(d){ return d.toLocaleDateString("en-CA"); }
+function renderCalendar(now){
+  var keys = (DATA.keyDates || KEY_DATES);
+  var y = now.getFullYear(), m = now.getMonth();
+  $("calMonth").textContent = now.toLocaleDateString("en-US", { month: "long", year: "numeric" });
+  var first = new Date(y, m, 1), startDow = first.getDay(), days = new Date(y, m + 1, 0).getDate();
+  var marked = {}; keys.forEach(function(k){ marked[k.date] = true; });
+  var html = ["S","M","T","W","T","F","S"].map(function(x){ return '<div class="dow">'+x+'</div>'; }).join("");
+  var cells = Math.ceil((startDow + days) / 7) * 7;
+  for (var i = 0; i < cells; i++) {
+    var d = new Date(y, m, i - startDow + 1), key = ymd(d), cls = "d";
+    if (d.getMonth() !== m) cls += " mute";
+    if (key === ymd(now)) cls += " today";
+    var dot = marked[key] ? "<i></i>" : (d.getDay() === 5 && d.getMonth() === m ? '<i style="background:var(--line)"></i>' : "");
+    html += '<div class="'+cls+'">'+d.getDate()+dot+'</div>';
+  }
+  $("calGrid").innerHTML = html;
+  var today = new Date(y, m, now.getDate());
+  var next = keys.map(function(k){ var p = k.date.split("-"); return { d: new Date(+p[0], +p[1]-1, +p[2]), label: k.label }; })
+    .filter(function(k){ return k.d >= today; }).sort(function(a,b){ return a.d - b.d; }).slice(0, 4);
+  $("calList").innerHTML = next.map(function(k){
+    var n = Math.round((k.d - today) / 864e5);
+    var tag = n === 0 ? "Today" : n === 1 ? "Tomorrow" : n < 60 ? n + " days" : Math.round(n / 30) + " mo";
+    return '<div class="evt"><span class="when">'+k.d.toLocaleDateString("en-US",{month:"short",day:"numeric"})+'</span><span>'+esc(k.label)+'</span><span class="in'+(n<=7?' soon':'')+'">'+tag+'</span></div>';
+  }).join("");
+}
+
+
+/* ---------- flip through the week's menu (preview) ---------- */
+var WEEK = [], wi = 0, TODAY_DATA = null;
+function loadWeek(){
+  var base = new Date(); base.setHours(12,0,0,0);
+  var jobs = [];
+  for (var k = 0; k < 7; k++) {
+    (function(k){
+      var d = new Date(base); d.setDate(d.getDate() + k);
+      jobs.push(getJSON("data/" + ymd(d) + ".json").then(function(j){ return { d: d, data: j }; }, function(){ return { d: d, data: null }; }));
+    })(k);
+  }
+  return Promise.all(jobs).then(function(r){ WEEK = r; });
+}
+function openMenu(){ if (!TODAY_DATA) TODAY_DATA = DATA; loadWeek().then(function(){ wi = 0; renderMenu(); }); }
+function renderMenu(){
+  var w = WEEK[wi]; if (!w) return;
+  var dayName = wi === 0 ? "Tonight" : wi === 1 ? "Tomorrow" : w.d.toLocaleDateString("en-US", { weekday: "long" });
+  var dateTxt = w.d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
+  var planned = w.data && w.data.recipe && w.data.dinner;
+  var h = '<span class="label">' + esc(dayName) + ' · ' + esc(dateTxt) + '</span>';
+  if (planned) {
+    var r = w.data.recipe;
+    h += '<span class="serif" style="font-size:44px;line-height:1.08">' + esc(w.data.dinner.title) + '</span>';
+    h += '<span class="txt soft" style="font-size:19px">' + esc(w.data.dinner.meta || "") + '</span>';
+    h += '<div class="row" style="gap:8px;flex-wrap:wrap">' + (r.tags || []).map(function(t){ return '<span style="font-size:15px;font-weight:700;background:#3A4045;border-radius:999px;padding:6px 14px">' + esc(t) + '</span>'; }).join("") + '</div>';
+    h += '<div style="font-size:17px;line-height:1.5" class="soft"><b style="color:var(--accent)">You need:</b> ' + esc((r.ingredients || []).slice(0, 6).join(" · ")) + (r.ingredients && r.ingredients.length > 6 ? " …" : "") + '</div>';
+    h += '<span class="grow"></span><button class="bigbtn" id="mOpen" style="min-height:64px;font-size:21px">Open this recipe</button>';
+  } else {
+    h += '<span class="serif" style="font-size:44px;line-height:1.08">Not planned yet</span>';
+    h += '<span class="txt soft" style="font-size:19px">Plan it in Snyder Hub and it shows up here automatically.</span><span class="grow"></span>';
+  }
+  $("mCard").innerHTML = h;
+  $("mPrev").disabled = wi === 0; $("mNext").disabled = wi === WEEK.length - 1;
+  $("mStrip").innerHTML = WEEK.map(function(x, k){
+    var p = x.data && x.data.dinner && x.data.recipe;
+    return '<button class="mday' + (k === wi ? ' sel' : '') + (p ? '' : ' open') + '" data-mday="' + k + '"><b>' + (k === 0 ? "Today" : x.d.toLocaleDateString("en-US", { weekday: "short" })) + '</b><small>' + esc(p ? x.data.dinner.title : "Open") + '</small></button>';
+  }).join("");
+  var o = $("mOpen"); if (o) o.onclick = function(){ DATA.recipe = w.data.recipe; R = { mode: "card", i: 0, left: 0, running: false, tick: null, got: [] }; renderRecipe(); show("recipe", true); };
+}
+$("mPrev").onclick = function(){ if (wi > 0) { wi--; renderMenu(); } };
+$("mNext").onclick = function(){ if (wi < WEEK.length - 1) { wi++; renderMenu(); } };
+document.addEventListener("click", function(e){ var t = e.target.closest("[data-mday]"); if (t) { wi = +t.dataset.mday; renderMenu(); } });
+// swipe left/right on the menu card
+(function(){ var x0 = null; var el = $("mCard");
+  el.addEventListener("touchstart", function(e){ x0 = e.touches[0].clientX; }, { passive: true });
+  el.addEventListener("touchend", function(e){ if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (dx < -50 && wi < WEEK.length - 1) { wi++; renderMenu(); } else if (dx > 50 && wi > 0) { wi--; renderMenu(); } });
+})();
+
+
+/* ---------- kitchen lists (preview) ---------- */
+var PANTRY = [
+  { item: "Nigori sake", use: "Teriyaki, sakamushi, or just drink it", urgent: "Use this week" },
+  { item: "Kewpie mayo (opened)", use: "Kewpie-lime crema on gochujang chicken tacos", urgent: "1 month once open" },
+  { item: "Yukon Gold potatoes", use: "Monday's gamja jorim · Japanese curry", urgent: "Use soon" },
+  { item: "Gochujang", use: "Gochujang chicken thighs on the Woodfire" },
+  { item: "Doubanjiang", use: "Mapo beef (Sunday) · beef noodle soup" },
+  { item: "Nori sheets", use: "Gimbap night · onigiri for his lunchbox" },
+  { item: "Dashi packets", use: "Miso soup night · kamatama udon" },
+  { item: "White / awase miso", use: "Miso soup · miso-glazed chicken" },
+  { item: "Dried shiitake", use: "Mapo (used Sunday) · beef noodle soup" },
+  { item: "Dark soy · Shaoxing", use: "Red-braised beef noodle soup" },
+  { item: "Chinkiang black vinegar", use: "Smashed cucumbers · dumpling dip" },
+  { item: "Furikake", use: "On his plain rice · onigiri" },
+  { item: "Dried wakame", use: "Miso soup night" },
+  { item: "Togarashi · five-spice · árbol", use: "Adults' heat at the table" },
+  { item: "Canned straw mushrooms", use: "Beef noodle soup" }
+];
+function lsGet(k, d){ try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch(e){ return d; } }
+function lsSet(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+function groceries(){
+  var g = lsGet("groceries", null);
+  if (!g) { g = [{t:"Limes",done:false},{t:"Cilantro",done:false},{t:"Eggs",done:false},{t:"Rice",done:false}]; lsSet("groceries", g); }
+  return g;
+}
+function renderLists(){
+  var g = groceries(), left = g.filter(function(x){ return !x.done; }).length;
+  $("gCount").textContent = left + " to get";
+  $("gList").innerHTML = g.map(function(x, i){
+    return '<div class="gitem' + (x.done ? ' done' : '') + '" data-g="' + i + '"><span class="box">' + (x.done ? '✓' : '') + '</span><span class="gt">' + esc(x.t) + '</span><span class="x" data-gdel="' + i + '">×</span></div>';
+  }).join("") || '<div style="color:var(--muted);font-size:16px">All stocked up.</div>';
+  $("gQuick").innerHTML = ["Milk","Eggs","Bananas","Rice","Scallions","Chicken thighs"].map(function(q){ return '<button class="qchip" data-q="' + esc(q) + '">+ ' + esc(q) + '</button>'; }).join("");
+  var gone = lsGet("pantryGone", []);
+  $("uCount").textContent = (PANTRY.length - gone.length) + " left";
+  $("uList").innerHTML = PANTRY.map(function(p, i){
+    var isGone = gone.indexOf(p.item) !== -1;
+    return '<button class="uitem' + (isGone ? ' gone' : '') + '" data-u="' + i + '">' + (p.urgent && !isGone ? '<span class="urg">' + esc(p.urgent) + '</span>' : '') + '<b>' + esc(p.item) + '</b><small>' + esc(p.use) + '</small></button>';
+  }).join("");
+  var hg = $("hGroceries"); if (hg) hg.textContent = left + " on the list · " + (PANTRY.length - gone.length) + " pantry items to use up";
+}
+function addGrocery(t){ t = (t || "").trim(); if (!t) return; var g = groceries(); g.unshift({ t: t, done: false }); lsSet("groceries", g); renderLists(); }
+$("gAdd").onclick = function(){ addGrocery($("gInput").value); $("gInput").value = ""; };
+$("gInput").addEventListener("keydown", function(e){ if (e.key === "Enter") { addGrocery(this.value); this.value = ""; this.blur(); } });
+document.addEventListener("click", function(e){
+  var del = e.target.closest("[data-gdel]");
+  if (del) { var g = groceries(); g.splice(+del.dataset.gdel, 1); lsSet("groceries", g); renderLists(); return; }
+  var it = e.target.closest("[data-g]");
+  if (it) { var g2 = groceries(); var x = g2[+it.dataset.g]; x.done = !x.done; lsSet("groceries", g2); renderLists(); return; }
+  var q = e.target.closest("[data-q]"); if (q) { addGrocery(q.dataset.q); return; }
+  var u = e.target.closest("[data-u]");
+  if (u) { var gone = lsGet("pantryGone", []), name = PANTRY[+u.dataset.u].item, k = gone.indexOf(name); if (k === -1) gone.push(name); else gone.splice(k, 1); lsSet("pantryGone", gone); renderLists(); }
+});
+
+/* ---------- Hanukkah mode (preview) ----------
+   Hanukkah 5787: first candle the evening of Fri Dec 4, 2026; eighth candle Fri Dec 11.
+   Night N begins at sunset, so the candle count goes up at sunset each evening.
+   Preview trick: add ?hanukkah=3 to the address to see night 3. */
+function hanukkahNight(now){
+  // Shown all day: on Dec 4 the bar says "tonight: night 1", through Dec 11 = night 8.
+  var forced = (location.search.match(/hanukkah=(\d)/) || [])[1];
+  if (forced) return +forced;
+  var start = new Date(2026, 11, 4);
+  var day = Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - start) / 864e5);
+  var night = day + 1;
+  return (night >= 1 && night <= 8) ? night : 0;
+}
+function renderHanukkah(now){
+  var n = hanukkahNight(now), row = $("hScenes");
+  var box = $("hanukBox");
+  if (!n) { if (box) box.remove(); return; }
+  if (!box) { box = document.createElement("div"); box.id = "hanukBox"; box.className = "hanuk"; row.parentNode.insertBefore(box, row); }
+  var c = ""; for (var i = 8; i >= 1; i--) { if (i === 4) c += '<span class="candle sh lit"></span>'; c += '<span class="candle' + (i <= n ? ' lit' : '') + '"></span>'; }
+  var sunset = WX ? hm(WX.sunset) : "sunset";
+  box.innerHTML = '<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:13px;font-weight:800;letter-spacing:.12em;color:#9FB4E8">HANUKKAH · NIGHT ' + n + ' OF 8</span><span style="font-size:22px;font-weight:800">Tonight: light ' + n + (n === 1 ? ' candle' : ' candles') + ' + the shamash at ' + sunset + '</span><span style="font-size:14px;color:#C9D3EA">Add from the right, light from the left · Chag sameach!</span></div><div class="menorah">' + c + '</div>';
+}
+
 /* ---------- tap the clock to pull the newest version (skips the iPad's cache) ---------- */
 $("hClock").addEventListener("click", function(){ toast("Updating…"); location.replace(location.pathname + "?v=" + Date.now()); });
 
 /* ---------- start ---------- */
-function start(){ renderContent(); tick(); loadWeather(); setInterval(tick, 20000); setInterval(loadWeather, 30 * 6e4); }
+function start(){ renderContent(); renderLists(); tick(); loadWeather(); setInterval(tick, 20000); setInterval(loadWeather, 30 * 6e4); }
 // Each day's edition lives in data/YYYY-MM-DD.json; data.json is the fallback.
 function getJSON(u){ return fetch(u, { cache: "no-store" }).then(function(r){ if (!r.ok) throw 0; return r.json(); }); }
-getJSON("data/" + new Date().toLocaleDateString("en-CA") + ".json")
-  .catch(function(){ return getJSON("data.json"); })
-  .then(function(j){ DATA = j; start(); }).catch(start);
+var TODAY_KEY = new Date().toLocaleDateString("en-CA");
+getJSON("data.json").catch(function(){ return null; }).then(function(main){
+  if (main && main.date === TODAY_KEY) return main;              // today's data.json wins
+  return getJSON("data/" + TODAY_KEY + ".json").catch(function(){ return main; });
+}).then(function(j){ if (j) DATA = j; start(); }).catch(start);
 </script>
 </body>
 </html>

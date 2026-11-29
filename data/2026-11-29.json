@@ -1,227 +1,252 @@
 {
-  "date": "2026-11-29",
-  "sample": false,
-  "dinner": {
-    "title": "Mapo-Style Ground Beef with Shiitake",
-    "meta": "25 min · over Saturday's rice · scoop his plain beef out first"
+ "date": "2026-11-29",
+ "sample": false,
+ "dinner": {
+  "title": "Mapo-Style Ground Beef with Shiitake",
+  "meta": "35 min · mapo over shallot-egg fried rice · scoop his plain beef out first"
+ },
+ "useFirst": [
+  {
+   "item": "Soaked shiitake + liquid",
+   "when": "Tonight",
+   "hot": true
   },
-  "useFirst": [
-    {
-      "item": "Soaked shiitake + liquid",
-      "when": "Tonight",
-      "hot": true
-    },
-    {
-      "item": "Thanksgiving leftovers",
-      "when": "Today"
-    },
-    {
-      "item": "Leftover smashed cucumbers",
-      "when": "Tonight"
-    }
-  ],
-  "today": [
-    [
-      "All day",
-      "Sunday"
-    ],
-    [
-      "Sunset",
-      "{sunset}"
-    ],
-    [
-      "Dinner",
-      "Mapo beef · about 25 minutes"
-    ]
-  ],
-  "tomorrow": "Soy-glazed potatoes + chicken (one pan, 35 min)",
-  "groceries": "Tue–Wed not planned yet · plan before the next shop",
-  "scenes": [
-    {
-      "name": "Good morning",
-      "sub": "Set up soon",
-      "shortcut": ""
-    },
-    {
-      "name": "Leaving",
-      "sub": "Set up soon",
-      "shortcut": ""
-    },
-    {
-      "name": "Dinner time",
-      "sub": "Set up soon",
-      "shortcut": ""
-    },
-    {
-      "name": "Bedtime",
-      "sub": "Set up soon",
-      "shortcut": ""
-    }
-  ],
-  "daily": {
-    "word": {
-      "translit": "orez",
-      "he": "אוֹרֶז",
-      "en": "rice"
-    },
-    "lunch": "<b>No daycare today.</b> Tonight's mapo + rice packs for Monday. <b>Daycare: OK.</b>",
-    "admin": [
-      "Tonight: move Monday's chicken from freezer to fridge if it's frozen.",
-      "Optional tonight: cube 1 lb Yukon potatoes, cover with water, fridge.",
-      "Plan Tue–Wed dinners. Hanukkah starts Friday night, Dec 4."
-    ],
-    "wisdom": "“I'm not ignoring your email. I'm letting it marinate, like a good mapo.”",
-    "deploy": "Deploy it in: Monday's first follow-up.",
-    "activity": "<b>Activity:</b> count the rice grains on his spoon",
-    "stars": [
-      {
-        "who": "Abba",
-        "sign": "Libra",
-        "energy": "balanced",
-        "fun": "Sunday reset energy. One pan, zero chaos.",
-        "lucky": "Lucky: chartreuse · four · evening",
-        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
-        "sections": [
-          [
-            "Work",
-            "Leave Monday for Monday."
-          ],
-          [
-            "Love",
-            "A slow dinner together counts."
-          ],
-          [
-            "Money",
-            "The pantry is already paid for. Cook from it."
-          ],
-          [
-            "Wellness",
-            "Early night, big win."
-          ]
-        ]
-      },
-      {
-        "who": "Daddy",
-        "sign": "Virgo",
-        "energy": "organized",
-        "fun": "Lunchboxes lined up like a spreadsheet.",
-        "lucky": "Lucky: navy · eight · morning",
-        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
-        "sections": [
-          [
-            "Work",
-            "Prep the week in ten minutes."
-          ],
-          [
-            "Love",
-            "Family first today."
-          ],
-          [
-            "Money",
-            "Hold off on impulse buys."
-          ],
-          [
-            "Wellness",
-            "Stretch between chores."
-          ]
-        ]
-      },
-      {
-        "who": "Little guy",
-        "sign": "Aquarius",
-        "energy": "curious",
-        "fun": "Will ask why the beef is red. Repeatedly.",
-        "lucky": "Lucky: rain-boot yellow · one · bath time",
-        "overview": "The stars predict a lot of questions and one very full belly.",
-        "sections": [
-          [
-            "Play",
-            "Blocks, then more blocks."
-          ],
-          [
-            "Words",
-            "“Orez” means rice. He'll say it all night."
-          ],
-          [
-            "Snacks",
-            "Plain beef, cut small."
-          ],
-          [
-            "Nap",
-            "Fights it. Loses."
-          ]
-        ]
-      }
-    ]
+  {
+   "item": "Thanksgiving leftovers",
+   "when": "Today"
   },
-  "recipe": {
-    "title": "Mapo-Style Ground Beef with Shiitake over Rice",
-    "tags": [
-      "25 min",
-      "Shiitake soaked overnight",
-      "3 + lunches",
-      "Daycare OK"
-    ],
-    "kidTag": "His plain beef + rice",
-    "ingredients": [
-      "1 lb ground beef",
-      "4–6 dried shiitake, soaked overnight, stems trimmed, finely chopped",
-      "¾ cup shiitake soaking liquid (leave the gritty bottom behind)",
-      "1 tbsp neutral oil",
-      "1 tbsp doubanjiang (Juan Cheng)",
-      "3 garlic cloves + 1 tbsp ginger, minced",
-      "3 scallions (whites in, greens on top)",
-      "1 tbsp Shaoxing · 1 tbsp soy · 1 tsp dark soy · 1 tsp sugar",
-      "Slurry: 1 tbsp cornstarch + 2 tbsp cold water",
-      "1 tsp sesame oil",
-      "Leftover rice (from Saturday)",
-      "Chili crisp or cooked Sichuan pepper oil at the table (adults)"
-    ],
-    "steps": [
-      {
-        "text": "Brown the beef: oil in a wide skillet, medium-high. Press flat and leave it, then break up and crisp.",
-        "secs": 240,
-        "note": "3–4 min flat, then 3–4 min more."
-      },
-      {
-        "text": "His portion: scoop out about ½ cup plain beef. Toss with a splash of soy and sesame oil.",
-        "secs": 0
-      },
-      {
-        "text": "Doubanjiang: push the beef aside and fry it in the fat until the oil turns red.",
-        "secs": 30,
-        "note": "30 seconds."
-      },
-      {
-        "text": "Aromatics: garlic, ginger and scallion whites.",
-        "secs": 30,
-        "note": "30 seconds."
-      },
-      {
-        "text": "Mushrooms in. Stir.",
-        "secs": 120,
-        "note": "2 minutes."
-      },
-      {
-        "text": "Sauce: Shaoxing, soy, dark soy, sugar and the shiitake liquid. Simmer.",
-        "secs": 300,
-        "note": "5 minutes."
-      },
-      {
-        "text": "Thicken: stir the slurry, pour it in and bubble until glossy. Finish with sesame oil.",
-        "secs": 60,
-        "note": "1 minute."
-      },
-      {
-        "text": "Rice: sprinkle the leftover rice with a little water, cover and microwave.",
-        "secs": 150,
-        "note": "2–3 minutes."
-      },
-      {
-        "text": "Serve the beef over rice with scallion greens on top.",
-        "secs": 0
-      }
-    ],
-    "lunchbox": "<b style='color:var(--accent)'>Pro notes:</b> doubanjiang is salty, so taste before adding more soy. Too thick? Splash of water. Leftover smashed cucumbers are a great side. Lunches reheat great, daycare OK."
+  {
+   "item": "Leftover smashed cucumbers",
+   "when": "Tonight"
   }
+ ],
+ "today": [
+  [
+   "All day",
+   "Sunday"
+  ],
+  [
+   "Sunset",
+   "{sunset}"
+  ],
+  [
+   "Dinner",
+   "Mapo beef + fried rice · about 35 minutes"
+  ]
+ ],
+ "tomorrow": "Soy-glazed potatoes + chicken over fresh Zojirushi rice (start the rice ~4:30) · use 2 tbsp soy + 2 tbsp water, the miso adds salt",
+ "groceries": "Tue: IP soy-lime shredded beef · Wed: dan dan with crispy beef · Thu: beef hand rolls · Buy: 3–3½ lb chuck roast, 4 limes, 1 cucumber · Yukons saved for Friday latkes",
+ "scenes": [
+  {
+   "name": "Good morning",
+   "sub": "Set up soon",
+   "shortcut": ""
+  },
+  {
+   "name": "Leaving",
+   "sub": "Set up soon",
+   "shortcut": ""
+  },
+  {
+   "name": "Dinner time",
+   "sub": "Set up soon",
+   "shortcut": ""
+  },
+  {
+   "name": "Bedtime",
+   "sub": "Set up soon",
+   "shortcut": ""
+  }
+ ],
+ "daily": {
+  "word": {
+   "translit": "orez",
+   "he": "אוֹרֶז",
+   "en": "rice"
+  },
+  "lunch": "<b>No daycare today.</b> Tonight's fried rice + his plain beef packs for Monday. <b>Daycare: OK.</b>",
+  "admin": [
+   "Tonight: move the frozen miso chicken from freezer to fridge for Monday.",
+   "Monday ~4:30: start a fresh pot in the Zojirushi (all of Saturday's rice gets fried tonight).",
+   "Optional tonight: cube 1 lb Yukon potatoes, cover with water, fridge.",
+   "Tue–Thu planned (see groceries). Hanukkah starts Friday night, Dec 4: Yukons are for latkes."
+  ],
+  "wisdom": "“I'm not ignoring your email. I'm letting it marinate, like a good mapo.”",
+  "deploy": "Deploy it in: Monday's first follow-up.",
+  "activity": "<b>Activity:</b> count the rice grains on his spoon",
+  "stars": [
+   {
+    "who": "Abba",
+    "sign": "Libra",
+    "energy": "balanced",
+    "fun": "Sunday reset energy. One pan, zero chaos.",
+    "lucky": "Lucky: chartreuse · four · evening",
+    "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+    "sections": [
+     [
+      "Work",
+      "Leave Monday for Monday."
+     ],
+     [
+      "Love",
+      "A slow dinner together counts."
+     ],
+     [
+      "Money",
+      "The pantry is already paid for. Cook from it."
+     ],
+     [
+      "Wellness",
+      "Early night, big win."
+     ]
+    ]
+   },
+   {
+    "who": "Daddy",
+    "sign": "Virgo",
+    "energy": "organized",
+    "fun": "Lunchboxes lined up like a spreadsheet.",
+    "lucky": "Lucky: navy · eight · morning",
+    "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+    "sections": [
+     [
+      "Work",
+      "Prep the week in ten minutes."
+     ],
+     [
+      "Love",
+      "Family first today."
+     ],
+     [
+      "Money",
+      "Hold off on impulse buys."
+     ],
+     [
+      "Wellness",
+      "Stretch between chores."
+     ]
+    ]
+   },
+   {
+    "who": "Little guy",
+    "sign": "Aquarius",
+    "energy": "curious",
+    "fun": "Will ask why the beef is red. Repeatedly.",
+    "lucky": "Lucky: rain-boot yellow · one · bath time",
+    "overview": "The stars predict a lot of questions and one very full belly.",
+    "sections": [
+     [
+      "Play",
+      "Blocks, then more blocks."
+     ],
+     [
+      "Words",
+      "“Orez” means rice. He'll say it all night."
+     ],
+     [
+      "Snacks",
+      "Plain beef, cut small."
+     ],
+     [
+      "Nap",
+      "Fights it. Loses."
+     ]
+    ]
+   }
+  ]
+ },
+ "recipe": {
+  "title": "Mapo-Style Ground Beef with Shiitake over Shallot-Egg Fried Rice",
+  "tags": [
+   "35 min",
+   "Shiitake soaked overnight",
+   "3 + lunches",
+   "Daycare OK"
+  ],
+  "kidTag": "His plain beef + plain fried rice",
+  "ingredients": [
+   "1 lb ground beef",
+   "4–6 dried shiitake, soaked overnight, stems trimmed, finely chopped",
+   "¾ cup shiitake soaking liquid (½ cup if you want it less saucy)",
+   "1 tbsp neutral oil",
+   "1 tbsp doubanjiang (Juan Cheng)",
+   "3 garlic cloves + 1 tbsp ginger, minced",
+   "3 scallions (whites in mapo, greens on top)",
+   "1 tbsp Shaoxing · 1 tbsp soy · 1 tsp dark soy · 1 tsp sugar",
+   "Slurry: 1 tbsp cornstarch + 2 tbsp cold water",
+   "1 tsp sesame oil",
+   "<b>Fried rice:</b> 3–4 cups cold Saturday rice, broken up by hand",
+   "2 shallots, thinly sliced + ¼ cup neutral oil (for shallot oil)",
+   "½ yellow onion, diced small · 1 garlic clove, minced",
+   "2 eggs",
+   "2 tsp soy + 1 tsp dark soy · ½ tsp sesame oil · 1 tbsp nigori sake · white pepper",
+   "Furikake + crispy shallots + scallion greens on top",
+   "Chili crisp or Sichuan pepper oil at the table (adults)"
+  ],
+  "steps": [
+   {
+    "text": "Shallot oil: fry sliced shallots in ¼ cup oil over medium until golden. Scoop onto a paper towel; keep the oil.",
+    "secs": 360,
+    "note": "5–7 min. Pull them just before they look done."
+   },
+   {
+    "text": "Brown the beef in 1 tbsp of the shallot oil, medium-high. Press flat and leave it, then break up and crisp.",
+    "secs": 420,
+    "note": "3–4 min flat, then 3–4 min more."
+   },
+   {
+    "text": "His portion: scoop out about ½ cup plain beef. Toss with a splash of soy and sesame oil.",
+    "secs": 0
+   },
+   {
+    "text": "Doubanjiang: push the beef aside and fry it in the fat until the oil turns red.",
+    "secs": 30,
+    "note": "30 seconds."
+   },
+   {
+    "text": "Aromatics: garlic, ginger and scallion whites.",
+    "secs": 30,
+    "note": "30 seconds."
+   },
+   {
+    "text": "Mushrooms in. Stir.",
+    "secs": 120,
+    "note": "2 minutes."
+   },
+   {
+    "text": "Sauce: Shaoxing, soy, dark soy, sugar and the shiitake liquid. Simmer.",
+    "secs": 300,
+    "note": "5 min (2–3 more if you want it thicker)."
+   },
+   {
+    "text": "Thicken: stir the slurry, pour it in and bubble until glossy. Sesame oil, then hold on low.",
+    "secs": 60,
+    "note": "1 minute."
+   },
+   {
+    "text": "Fried rice: wok or big skillet very hot with 1 tbsp shallot oil. Onion until soft and browned.",
+    "secs": 180,
+    "note": "3 minutes."
+   },
+   {
+    "text": "Garlic in, then scramble the eggs soft and push aside.",
+    "secs": 60,
+    "note": "1 minute."
+   },
+   {
+    "text": "Rice + 1 more tbsp shallot oil. Press flat, leave it to crisp, then toss. Splash nigori around the pan edge.",
+    "secs": 360,
+    "note": "Repeat press-and-toss 2–3 times."
+   },
+   {
+    "text": "Season: soy, dark soy, sesame oil, white pepper. Scoop his plain portion now.",
+    "secs": 0
+   },
+   {
+    "text": "Serve: fried rice, mapo spooned over, then crispy shallots, furikake and scallion greens.",
+    "secs": 0
+   }
+  ],
+  "lunchbox": "<b style='color:var(--accent)'>Pro notes:</b> make the mapo first and hold it on low; fry the rice last so it stays crispy. Doubanjiang is salty, so taste before adding more soy. Fried rice + plain beef pack for lunch, daycare OK. All of Saturday's rice is used tonight; Monday gets a fresh Zojirushi pot."
+ }
 }

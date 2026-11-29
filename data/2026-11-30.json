@@ -3,11 +3,11 @@
   "sample": false,
   "dinner": {
     "title": "Soy-Glazed Potatoes & Chicken",
-    "meta": "One pan · 35 min · naturally mild for the little guy"
+    "meta": "One pan · 35 min · miso-marinated thighs from Saturday · fresh rice"
   },
   "useFirst": [
     {
-      "item": "Saturday's rice (day 3)",
+      "item": "Miso chicken (thawed)",
       "when": "Tonight",
       "hot": true
     },
@@ -22,6 +22,10 @@
       "Work + daycare"
     ],
     [
+      "4:30 PM",
+      "Start fresh rice in the Zojirushi"
+    ],
+    [
       "Sunset",
       "{sunset}"
     ],
@@ -30,8 +34,8 @@
       "Gamja jorim with chicken · 35 minutes"
     ]
   ],
-  "tomorrow": "Tuesday dinner not planned yet",
-  "groceries": "Plan Tue–Wed, then build the list",
+  "tomorrow": "Tue: Instant Pot soy-lime shredded beef",
+  "groceries": "Buy for Tue–Thu: 3–3½ lb chuck roast · 4 limes · 1 cucumber · Yukons saved for Friday latkes",
   "scenes": [
     {
       "name": "Good morning",
@@ -60,11 +64,11 @@
       "he": "תַּפּוּחַ אֲדָמָה",
       "en": "potato"
     },
-    "lunch": "<b>Little guy:</b> Sunday's mapo, his plain beef + rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> mapo leftovers.",
+    "lunch": "<b>Little guy:</b> Sunday's mapo, his plain beef + fried rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> mapo + fried rice leftovers.",
     "admin": [
-      "Plan Tue–Wed dinners and the grocery list.",
-      "Hanukkah starts Friday night, Dec 4: candles, menorah, gelt.",
-      "Rice is on its last day. Use it up tonight."
+      "~4:30: start a fresh pot of rice in the Zojirushi.",
+      "Tue–Thu is planned: shredded beef, dan dan with crispy beef, beef hand rolls.",
+      "Hanukkah starts Friday night, Dec 4. The Yukons are saved for latkes."
     ],
     "wisdom": "“Per my last email, which you also did not read.”",
     "deploy": "Deploy it in: the Monday recap thread.",
@@ -160,14 +164,14 @@
     ],
     "kidTag": "Naturally mild · cut it small",
     "ingredients": [
-      "1½ lb boneless skinless chicken thighs, bite-size",
+      "1½ lb chicken thighs frozen in Saturday's miso marinade (thawed overnight), bite-size",
       "1 lb Yukon Gold potatoes, ¾-inch cubes",
       "1 carrot, chunks · ½ onion, chunks",
       "3 garlic cloves, minced",
       "1 tbsp neutral oil",
-      "Sauce: ¼ cup soy, 2 tbsp honey (or brown sugar), 1 tbsp nigori sake, 1 cup water (or dashi)",
+      "Sauce: 2 tbsp soy + 2 tbsp extra water (the miso adds salt), 2 tbsp honey (or brown sugar), 1 tbsp nigori sake, 1 cup water (or dashi)",
       "1 tsp sesame oil · sesame seeds · scallions",
-      "Leftover rice (day 3)"
+      "Fresh rice from the Zojirushi (start ~4:30)"
     ],
     "steps": [
       {
@@ -195,10 +199,10 @@
         "note": "5 minutes. Don't stir too hard."
       },
       {
-        "text": "Finish with sesame oil, seeds and scallions. Serve over reheated rice.",
+        "text": "Finish with sesame oil, seeds and scallions. Serve over the fresh rice.",
         "secs": 0
       }
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Pro notes:</b> don't stir too hard after simmering or the potatoes break. Sauce too thin? Keep boiling uncovered. Lunches reheat beautifully, daycare OK."
+    "lunchbox": "<b style='color:var(--accent)'>Pro notes:</b> the miso marinade is salty, so the soy is cut to 2 tbsp plus 2 tbsp extra water. Taste before adding more. Don't stir too hard after simmering or the potatoes break. Lunches reheat beautifully, daycare OK."
   }
 }

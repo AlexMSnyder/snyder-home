@@ -213,7 +213,7 @@ body.night .prep.done{background:#2B3318}
     </div>
   </div>
 
-  <div class="scenes" id="hScenes"></div>
+  <div class="scenes" id="hScenes" style="display:none"></div>
 </section>
 
 <!-- ================= DAILY ================= -->
@@ -873,8 +873,7 @@ function hanukkahNight(now){
 function renderHanukkah(now){
   var n = hanukkahNight(now), row = $("hScenes");
   var box = $("hanukBox");
-  if (!n) { if (box) box.remove(); row.style.display = ""; return; }
-  row.style.display = "none";
+  if (!n) { if (box) box.remove(); return; }
   if (!box) { box = document.createElement("div"); box.id = "hanukBox"; box.className = "hanuk"; row.parentNode.insertBefore(box, row); }
   var c = ""; for (var i = 8; i >= 1; i--) { if (i === 4) c += '<span class="candle sh lit"></span>'; c += '<span class="candle' + (i <= n ? ' lit' : '') + '"></span>'; }
   var sunset = WX ? hm(WX.sunset) : "sunset";
@@ -888,9 +887,11 @@ $("hClock").addEventListener("click", function(){ toast("Updating…"); location
 function start(){ renderContent(); renderLists(); tick(); loadWeather(); setInterval(tick, 20000); setInterval(loadWeather, 30 * 6e4); }
 // Each day's edition lives in data/YYYY-MM-DD.json; data.json is the fallback.
 function getJSON(u){ return fetch(u, { cache: "no-store" }).then(function(r){ if (!r.ok) throw 0; return r.json(); }); }
-getJSON("data/" + new Date().toLocaleDateString("en-CA") + ".json")
-  .catch(function(){ return getJSON("data.json"); })
-  .then(function(j){ DATA = j; start(); }).catch(start);
+var TODAY_KEY = new Date().toLocaleDateString("en-CA");
+getJSON("data.json").catch(function(){ return null; }).then(function(main){
+  if (main && main.date === TODAY_KEY) return main;              // today's data.json wins
+  return getJSON("data/" + TODAY_KEY + ".json").catch(function(){ return main; });
+}).then(function(j){ if (j) DATA = j; start(); }).catch(start);
 </script>
 </body>
 </html>
