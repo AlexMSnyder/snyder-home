@@ -1,0 +1,204 @@
+{
+  "date": "2026-11-30",
+  "sample": false,
+  "dinner": {
+    "title": "Soy-Glazed Potatoes & Chicken",
+    "meta": "One pan · 35 min · naturally mild for the little guy"
+  },
+  "useFirst": [
+    {
+      "item": "Saturday's rice (day 3)",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Nigori sake",
+      "when": "This week"
+    }
+  ],
+  "today": [
+    [
+      "Morning",
+      "Work + daycare"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "Dinner",
+      "Gamja jorim with chicken · 35 minutes"
+    ]
+  ],
+  "tomorrow": "Tuesday dinner not planned yet",
+  "groceries": "Plan Tue–Wed, then build the list",
+  "scenes": [
+    {
+      "name": "Good morning",
+      "sub": "Set up soon",
+      "shortcut": ""
+    },
+    {
+      "name": "Leaving",
+      "sub": "Set up soon",
+      "shortcut": ""
+    },
+    {
+      "name": "Dinner time",
+      "sub": "Set up soon",
+      "shortcut": ""
+    },
+    {
+      "name": "Bedtime",
+      "sub": "Set up soon",
+      "shortcut": ""
+    }
+  ],
+  "daily": {
+    "word": {
+      "translit": "tapuach adamah",
+      "he": "תַּפּוּחַ אֲדָמָה",
+      "en": "potato"
+    },
+    "lunch": "<b>Little guy:</b> Sunday's mapo, his plain beef + rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> mapo leftovers.",
+    "admin": [
+      "Plan Tue–Wed dinners and the grocery list.",
+      "Hanukkah starts Friday night, Dec 4: candles, menorah, gelt.",
+      "Rice is on its last day. Use it up tonight."
+    ],
+    "wisdom": "“Per my last email, which you also did not read.”",
+    "deploy": "Deploy it in: the Monday recap thread.",
+    "activity": "<b>Activity:</b> potato counting at dinner",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "sharp",
+        "fun": "Monday walks in. You were already there with a plan.",
+        "lucky": "Lucky: chartreuse · two · late morning",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [
+          [
+            "Work",
+            "Lead with the decision, then the details."
+          ],
+          [
+            "Love",
+            "A quick check-in midday lands well."
+          ],
+          [
+            "Money",
+            "Plan meals before you shop."
+          ],
+          [
+            "Wellness",
+            "Water before coffee number two."
+          ]
+        ]
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "steady",
+        "fun": "One-pan night. The dishes thank you.",
+        "lucky": "Lucky: navy · five · evening",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [
+          [
+            "Work",
+            "Knock out the small tasks first."
+          ],
+          [
+            "Love",
+            "Dinner together, phones down."
+          ],
+          [
+            "Money",
+            "Hold steady."
+          ],
+          [
+            "Wellness",
+            "A walk after dinner."
+          ]
+        ]
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "bouncy",
+        "fun": "Daycare report: probably a nap hero.",
+        "lucky": "Lucky: rain-boot yellow · three · snack time",
+        "overview": "The stars predict sticky potatoes and a happy kid.",
+        "sections": [
+          [
+            "Play",
+            "Friends first, toys second."
+          ],
+          [
+            "Words",
+            "“Tapuach adamah” means potato. Good luck."
+          ],
+          [
+            "Snacks",
+            "Potatoes, cut small."
+          ],
+          [
+            "Nap",
+            "Hero status."
+          ]
+        ]
+      }
+    ]
+  },
+  "recipe": {
+    "title": "Soy-Glazed Potatoes & Chicken (Gamja Jorim with Chicken)",
+    "tags": [
+      "35 min",
+      "One pan",
+      "3 + lunches",
+      "Daycare OK"
+    ],
+    "kidTag": "Naturally mild · cut it small",
+    "ingredients": [
+      "1½ lb boneless skinless chicken thighs, bite-size",
+      "1 lb Yukon Gold potatoes, ¾-inch cubes",
+      "1 carrot, chunks · ½ onion, chunks",
+      "3 garlic cloves, minced",
+      "1 tbsp neutral oil",
+      "Sauce: ¼ cup soy, 2 tbsp honey (or brown sugar), 1 tbsp nigori sake, 1 cup water (or dashi)",
+      "1 tsp sesame oil · sesame seeds · scallions",
+      "Leftover rice (day 3)"
+    ],
+    "steps": [
+      {
+        "text": "Sear the chicken: oil in a large deep skillet, medium-high. Chicken in one layer until browned, then move to a plate.",
+        "secs": 270,
+        "note": "4–5 minutes."
+      },
+      {
+        "text": "Veg: potatoes, carrot and onion into the pan, then the garlic for the last 30 seconds.",
+        "secs": 210,
+        "note": "3–4 minutes."
+      },
+      {
+        "text": "Sauce in (soy, honey, sake, water). Chicken back in. Bring to a boil.",
+        "secs": 0
+      },
+      {
+        "text": "Cover and simmer until a fork slides into the potatoes.",
+        "secs": 780,
+        "note": "12–15 minutes."
+      },
+      {
+        "text": "Uncover and boil, stirring gently, until the sauce is sticky and coats everything.",
+        "secs": 300,
+        "note": "5 minutes. Don't stir too hard."
+      },
+      {
+        "text": "Finish with sesame oil, seeds and scallions. Serve over reheated rice.",
+        "secs": 0
+      }
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Pro notes:</b> don't stir too hard after simmering or the potatoes break. Sauce too thin? Keep boiling uncovered. Lunches reheat beautifully, daycare OK."
+  }
+}

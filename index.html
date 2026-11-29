@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-180.png">
 <title>Snyder Home</title>
-<!-- v13 -->
+<!-- v14 -->
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,900;1,700&family=Frank+Ruhl+Libre:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -578,7 +578,7 @@ function tick(){
   // fresh content every morning: reload between 3:50 and 3:59 AM, or if it's been up over a day
   var since = Date.now() - loadedAt;
   if ((now.getHours() === 3 && now.getMinutes() >= 50 && since > 36e5) || since > 26 * 36e5) location.reload();
-  if (now.toDateString() !== lastDay) { lastDay = now.toDateString(); renderAdmin(); loadWeather(); }
+  if (now.toDateString() !== lastDay) { location.reload(); return; }
 }
 
 /* ---------- taps ---------- */
@@ -628,7 +628,10 @@ $("hClock").addEventListener("click", function(){ toast("Updating…"); location
 
 /* ---------- start ---------- */
 function start(){ renderContent(); tick(); loadWeather(); setInterval(tick, 20000); setInterval(loadWeather, 30 * 6e4); }
-fetch("data.json", { cache: "no-store" }).then(function(r){ if (!r.ok) throw 0; return r.json(); })
+// Each day's edition lives in data/YYYY-MM-DD.json; data.json is the fallback.
+function getJSON(u){ return fetch(u, { cache: "no-store" }).then(function(r){ if (!r.ok) throw 0; return r.json(); }); }
+getJSON("data/" + new Date().toLocaleDateString("en-CA") + ".json")
+  .catch(function(){ return getJSON("data.json"); })
   .then(function(j){ DATA = j; start(); }).catch(start);
 </script>
 </body>
