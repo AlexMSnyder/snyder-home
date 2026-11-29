@@ -878,7 +878,7 @@ function renderHanukkah(now){
   if (!box) { box = document.createElement("div"); box.id = "hanukBox"; box.className = "hanuk"; row.parentNode.insertBefore(box, row); }
   var c = ""; for (var i = 8; i >= 1; i--) { if (i === 4) c += '<span class="candle sh lit"></span>'; c += '<span class="candle' + (i <= n ? ' lit' : '') + '"></span>'; }
   var sunset = WX ? hm(WX.sunset) : "sunset";
-  box.innerHTML = '<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:13px;font-weight:800;letter-spacing:.12em;color:#9FB4E8">HANUKKAH · NIGHT ' + n + ' OF 8</span><span style="font-size:22px;font-weight:800">Light ' + n + (n === 1 ? ' candle' : ' candles') + ' + the shamash at ' + sunset + '</span><span style="font-size:14px;color:#C9D3EA">Add from the right, light from the left · Chag sameach!</span></div><div class="menorah">' + c + '</div>';
+  box.innerHTML = '<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:13px;font-weight:800;letter-spacing:.12em;color:#9FB4E8">HANUKKAH · NIGHT ' + n + ' OF 8</span><span style="font-size:22px;font-weight:800">Tonight: light ' + n + (n === 1 ? ' candle' : ' candles') + ' + the shamash at ' + sunset + '</span><span style="font-size:14px;color:#C9D3EA">Add from the right, light from the left · Chag sameach!</span></div><div class="menorah">' + c + '</div>';
 }
 
 /* ---------- tap the clock to pull the newest version (skips the iPad's cache) ---------- */
