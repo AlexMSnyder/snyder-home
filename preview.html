@@ -313,7 +313,7 @@ body.night .prep.done{background:#2B3318}
       </div>
       <div class="row" style="gap:8px;flex-wrap:wrap" id="gQuick"></div>
       <div id="gList" style="display:flex;flex-direction:column;gap:6px;overflow:auto;flex-grow:1;min-height:0"></div>
-      <div style="font-size:13px;color:var(--muted)">Preview: list lives on this iPad. Syncing with your Reminders Groceries list comes with the relay.</div>
+      <div style="font-size:13px;color:var(--muted)">Preview: this list lives on the iPad for now. It does not reach your Reminders yet.</div>
     </div>
     <div class="card" style="gap:10px;min-height:0">
       <div class="between"><span class="label">Use it up · tap when it's gone</span><span style="font-size:14px;font-weight:700;color:var(--muted)" id="uCount"></span></div>
@@ -862,15 +862,12 @@ document.addEventListener("click", function(e){
    Night N begins at sunset, so the candle count goes up at sunset each evening.
    Preview trick: add ?hanukkah=3 to the address to see night 3. */
 function hanukkahNight(now){
+  // Shown all day: on Dec 4 the bar says "tonight: night 1", through Dec 11 = night 8.
   var forced = (location.search.match(/hanukkah=(\d)/) || [])[1];
   if (forced) return +forced;
-  var sunsetHour = 16.5; // ~4:30 PM in Beaverton in December
-  if (WX && WX.sunset) { var sd = new Date(WX.sunset); sunsetHour = sd.getHours() + sd.getMinutes() / 60; }
-  var t = now.getHours() + now.getMinutes() / 60;
-  var start = new Date(2026, 11, 4); // evening of night 1
-  var day = Math.floor((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - start) / 864e5);
-  var night = day + (t >= sunsetHour ? 1 : 0);
-  if (day === -1 && t >= sunsetHour) night = 0; // Dec 3 evening: not yet
+  var start = new Date(2026, 11, 4);
+  var day = Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - start) / 864e5);
+  var night = day + 1;
   return (night >= 1 && night <= 8) ? night : 0;
 }
 function renderHanukkah(now){
