@@ -208,6 +208,28 @@
         "secs": 0
       }
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Slow cooker instead (Dan's version):</b> skip the water, sear if you have time, everything in on Low 8–9 hr or High 5 hr, then shred and reduce the liquid in a pan 5–8 min. Lunches: beef + rice, daycare OK."
+    "lunchbox": "<b style='color:var(--accent)'>Slow cooker instead (Dan's version):</b> skip the water, sear if you have time, everything in on Low 8–9 hr or High 5 hr, then shred and reduce the liquid in a pan 5–8 min. Lunches: beef + rice, daycare OK.",
+    "facts": [
+      [
+        "Yields",
+        "3 + lunches"
+      ],
+      [
+        "Prep",
+        "20 min"
+      ],
+      [
+        "Total",
+        "~2 hr"
+      ],
+      [
+        "Start by",
+        "3:45"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ]
   }
 }

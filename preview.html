@@ -147,6 +147,24 @@ body.night .prep.done{background:#2B3318}
 #rCard{grid-template-rows:minmax(0,1fr)}
 #rCard>.card{overflow:hidden}
 .fade-bottom{-webkit-mask-image:linear-gradient(#000 calc(100% - 22px),transparent);mask-image:linear-gradient(#000 calc(100% - 22px),transparent)}
+.dl{background:var(--white);padding:20px 24px}
+.dlh{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:26px;line-height:1.1;border-bottom:3px solid var(--accent);padding-bottom:6px;margin-bottom:4px}
+.dlg{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+.dlg:first-child{margin-top:6px}
+.dli{display:flex;gap:10px;align-items:flex-start;font-size:17px;line-height:1.4;padding:7px 0;border-bottom:1px solid var(--line)}
+.dli:last-child{border-bottom:none}
+.dli b{font-weight:800}
+.dlstep{padding:10px 0 12px;border-bottom:1px solid var(--line)}
+.dlstep .sn{font-size:13px;font-weight:900;letter-spacing:.14em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.dlstep .sn::before{content:"";width:18px;height:4px;border-radius:2px;background:var(--accent)}
+.dlstep p{margin:0;font-size:18px;line-height:1.5}
+.dlstep .tm{font-size:14px;font-weight:700;color:var(--muted);margin-top:4px}
+.facts{display:flex;gap:0;background:var(--card);border-radius:14px;overflow:hidden}
+.facts div{padding:7px 14px;border-right:1px solid var(--line);display:flex;flex-direction:column;white-space:nowrap}
+.facts div:last-child{border-right:none}
+.facts span{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.facts b{font-size:15px;font-weight:800}
+.dlnote{margin-top:14px;background:var(--dark);color:var(--dark-ink);border-radius:14px;padding:12px 16px;font-size:16px;line-height:1.45}
 </style>
 </head>
 <body>
@@ -355,11 +373,9 @@ body.night .prep.done{background:#2B3318}
   </div>
   <div class="row" id="rTags" style="gap:10px"></div>
 
-  <div id="rCard" style="display:grid;grid-template-columns:340px minmax(0,1fr);gap:16px;flex-grow:1;min-height:0">
-    <div class="card"><span class="label">You need</span><div id="rIng" class="scroll fade-bottom" style="display:flex;flex-direction:column;gap:9px;padding-bottom:18px"></div></div>
-    <div class="card" style="gap:12px"><span class="label">Steps</span><div id="rSteps" class="scroll fade-bottom" style="display:flex;flex-direction:column;gap:12px;padding-bottom:18px"></div>
-      <div class="card dark" style="border-radius:14px;padding:12px 16px;font-size:16px;line-height:1.4" id="rLunch"></div>
-    </div>
+  <div id="rCard" style="display:grid;grid-template-columns:400px minmax(0,1fr);gap:16px;flex-grow:1;min-height:0">
+    <div class="card dl" style="gap:6px"><span class="dlh">Ingredients</span><div id="rIng" class="scroll fade-bottom" style="padding-bottom:18px"></div></div>
+    <div class="card dl" style="gap:6px"><span class="dlh">Directions</span><div id="rSteps" class="scroll fade-bottom" style="padding-bottom:18px"></div></div>
   </div>
 
   <div id="rPrep" class="card" style="flex-grow:1;min-height:0;padding:22px 26px;gap:14px">
@@ -609,14 +625,45 @@ function renderStrip(now){
 
 /* ---------- recipe ---------- */
 var R = { mode: "card", i: 0, left: 0, running: false, tick: null, got: [] };
+var QTY = /^((?:about |~)?[\d½¼¾⅓⅔⅛⅜⅝⅞][\d½¼¾⅓⅔⅛⅜⅝⅞\/\.\s–-]*(?:\s?(?:lb|lbs|oz|cups?|tbsp|tsp|qt|quarts?|ml|g|cloves?|large|small|medium|sheets?|bunch(?:es)?|cans?|packets?|pinch))?\.?)(\s)/i;
+function boldQty(t){ return esc(t).replace(QTY, "<b>$1</b>$2"); }
+function ingredientGroups(r){
+  if (r.ingredientGroups) return r.ingredientGroups;
+  var groups = [], cur = null, sawLabel = false;
+  r.ingredients.forEach(function(line){
+    var m = line.match(/^([A-Z][A-Za-z ']{2,24}):\s*(.*)$/);
+    if (m) sawLabel = true;
+    var name = m ? m[1] : (sawLabel ? "To serve" : "Main");
+    var body = m ? m[2] : line;
+    cur = groups.filter(function(g){ return g.name === name; })[0];
+    if (!cur) { cur = { name: name, items: [] }; groups.push(cur); }
+    body.split(/\s·\s|,\s(?=[\d½¼¾⅓⅔⅛])/).forEach(function(p){ if (p.trim()) cur.items.push(p.trim()); });
+  });
+  return groups;
+}
+function factsFor(r){
+  if (r.facts) return r.facts;
+  var f = []; (r.tags || []).forEach(function(t){
+    if (/min|hr/i.test(t)) f.push(["Total time", t]);
+    else if (/daycare/i.test(t)) f.push(["Daycare", t.replace(/daycare\s*/i, "")]);
+    else if (/feeds|\+ lunch|^\d/i.test(t)) f.push(["Yields", t]);
+    else f.push(["Note", t]);
+  });
+  return f;
+}
 function renderRecipe(){
   var r = DATA.recipe;
   $("rTitle").textContent = r.title;
-  $("rTags").innerHTML = r.tags.map(function(t){ return '<span style="font-size:15px;font-weight:700;background:var(--card);border-radius:999px;padding:6px 14px">'+esc(t)+'</span>'; }).join("") +
-    (r.kidTag ? '<span style="font-size:15px;font-weight:800;background:var(--dark);color:var(--accent);border-radius:999px;padding:6px 14px">'+esc(r.kidTag)+'</span>' : '');
-  $("rIng").innerHTML = r.ingredients.map(function(x){ return '<div class="row" style="align-items:flex-start;gap:10px;font-size:17px;line-height:1.35"><span class="dot"></span><span>'+esc(x)+'</span></div>'; }).join("");
-  $("rSteps").innerHTML = r.steps.map(function(x, k){ return '<div class="row" style="align-items:flex-start;gap:14px"><span class="num">'+(k+1)+'</span><span style="font-size:18px;line-height:1.4">'+esc(x.text)+'</span></div>'; }).join("");
-  $("rLunch").innerHTML = r.lunchbox || "";
+  $("rTags").innerHTML = '<div class="facts">' + factsFor(r).map(function(f){ return '<div><span>' + esc(f[0]) + '</span><b>' + esc(f[1]) + '</b></div>'; }).join("") + '</div>' +
+    (r.kidTag ? '<span style="flex:1;min-width:0;font-size:14px;font-weight:800;background:var(--dark);color:var(--accent);border-radius:14px;padding:8px 14px;line-height:1.3">Little guy: ' + esc(r.kidTag) + '</span>' : '');
+  var groups = ingredientGroups(r);
+  $("rIng").innerHTML = groups.map(function(g){
+    var head = (groups.length > 1 || g.name !== "Main") ? '<div class="dlg">' + (g.name === "Main" ? "For the main" : (/^(For|To) /.test(g.name) ? esc(g.name) : "For the " + esc(g.name.toLowerCase()))) + '</div>' : '';
+    return head + g.items.map(function(x){ return '<div class="dli"><span class="dot" style="margin-top:9px"></span><span>' + boldQty(x) + '</span></div>'; }).join("");
+  }).join("");
+  $("rSteps").innerHTML = r.steps.map(function(x, k){
+    return '<div class="dlstep"><div class="sn">Step ' + (k + 1) + '</div><p>' + esc(x.text) + '</p>' + (x.note ? '<div class="tm">⏱ ' + esc(x.note) + '</div>' : '') + '</div>';
+  }).join("") + (r.lunchbox ? '<div class="dlnote">' + r.lunchbox + '</div>' : '');
   renderRecipeMode();
 }
 function renderRecipeMode(){
