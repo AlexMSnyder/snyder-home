@@ -176,13 +176,18 @@ body.night .prep.done{background:#2B3318}
     </div>
 
     <div class="col">
-      <div class="card grow">
+      <div class="card" style="gap:8px;padding:16px 20px">
         <div class="label">Today</div>
-        <div class="sched" id="hToday"></div>
+        <div class="sched" id="hToday" style="font-size:16px;gap:6px 12px;grid-template-columns:84px minmax(0,1fr)"></div>
         <div class="sep"></div>
-        <div class="label">Tomorrow</div>
-        <div class="txt" style="font-size:18px" id="hTomorrow"></div>
+        <div class="row" style="gap:10px;align-items:baseline"><span class="label" style="flex-shrink:0">Tomorrow</span><span class="txt" style="font-size:16px" id="hTomorrow"></span></div>
       </div>
+      <button class="card dark grow" id="histCard" style="border:none;text-align:left;gap:8px">
+        <span class="between" style="width:100%"><span class="label">This day in history</span><span style="font-size:15px;font-weight:800;color:var(--accent)" id="histYear"></span></span>
+        <span style="font-family:'Playfair Display',Georgia,serif;font-size:21px;font-weight:700;line-height:1.3" id="histText">Loading…</span>
+        <span class="grow"></span>
+        <span style="font-size:13px" class="soft" id="histMore">Tap for another</span>
+      </button>
       <button class="card" data-go="lists" style="border:none;text-align:left;gap:8px">
         <span class="between" style="width:100%"><span class="label">Groceries · Use it up</span><span class="tag hot" style="font-size:13px">Open ›</span></span>
         <span class="txt" style="font-size:17px" id="hGroceries"></span>
@@ -880,11 +885,36 @@ function renderHanukkah(now){
   box.innerHTML = '<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:13px;font-weight:800;letter-spacing:.12em;color:#9FB4E8">HANUKKAH · NIGHT ' + n + ' OF 8</span><span style="font-size:22px;font-weight:800">Tonight: light ' + n + (n === 1 ? ' candle' : ' candles') + ' + the shamash at ' + sunset + '</span><span style="font-size:14px;color:#C9D3EA">Add from the right, light from the left · Chag sameach!</span></div><div class="menorah">' + c + '</div>';
 }
 
+
+/* ---------- this day in history (Wikipedia "On this day", family-friendly filter) ---------- */
+var HIST = [], hi = 0;
+var HIST_SKIP = /\b(war|wars|killed|kill|kills|massacre|attack|attacks|bomb|bombing|bombed|death|deaths|died|dies|murder|murdered|shot|shooting|assassinat\w*|terror\w*|genocide|crash|crashes|disaster|executed|execution|battle|invad\w*|invasion|riot|riots|hostage|earthquake|hurricane|tsunami|famine|plague|slave\w*|nazi\w*|holocaust|suicide|abuse|explosion|sinks|sank|wreck|coup|troops|army|military|soldiers|missile|nuclear|weapon\w*|arrested|prison|trial|sentenced|fire kills)\b/i;
+function loadHistory(now){
+  var mm = String(now.getMonth() + 1).padStart(2, "0"), dd = String(now.getDate()).padStart(2, "0");
+  fetch("https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/" + mm + "/" + dd)
+    .then(function(r){ return r.json(); })
+    .then(function(j){
+      HIST = (j.selected || []).filter(function(e){ return e.text && !HIST_SKIP.test(e.text); })
+        .map(function(e){ return { year: e.year, text: e.text }; });
+      if (!HIST.length) throw 0;
+      hi = now.getDate() % HIST.length; renderHistory();
+    }).catch(function(){
+      HIST = [{ year: "", text: "Every day is somebody's history. Today it's yours." }]; hi = 0; renderHistory();
+    });
+}
+function renderHistory(){
+  var h = HIST[hi]; if (!h) return;
+  $("histYear").textContent = h.year ? h.year : "";
+  $("histText").textContent = h.text;
+  $("histMore").textContent = HIST.length > 1 ? "Tap for another (" + (hi + 1) + " of " + HIST.length + ")" : "";
+}
+$("histCard").addEventListener("click", function(){ if (HIST.length > 1) { hi = (hi + 1) % HIST.length; renderHistory(); } });
+
 /* ---------- tap the clock to pull the newest version (skips the iPad's cache) ---------- */
 $("hClock").addEventListener("click", function(){ toast("Updating…"); location.replace(location.pathname + "?v=" + Date.now()); });
 
 /* ---------- start ---------- */
-function start(){ renderContent(); renderLists(); tick(); loadWeather(); setInterval(tick, 20000); setInterval(loadWeather, 30 * 6e4); }
+function start(){ renderContent(); renderLists(); loadHistory(new Date()); tick(); loadWeather(); setInterval(tick, 20000); setInterval(loadWeather, 30 * 6e4); }
 // Each day's edition lives in data/YYYY-MM-DD.json; data.json is the fallback.
 function getJSON(u){ return fetch(u, { cache: "no-store" }).then(function(r){ if (!r.ok) throw 0; return r.json(); }); }
 var TODAY_KEY = new Date().toLocaleDateString("en-CA");
