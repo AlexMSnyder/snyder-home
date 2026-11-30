@@ -162,13 +162,16 @@ body.night .prep.done{background:#2B3318}
 
   <div class="grid3">
     <div class="col">
-      <div class="card dark grow" style="padding:22px">
+      <div class="card dark" style="padding:18px 20px;gap:8px">
         <div class="label">Tonight's dinner</div>
-        <div class="title" id="hDinner"></div>
-        <div class="txt soft" id="hDinnerMeta"></div>
-        <div class="grow"></div>
-        <button class="bigbtn" data-go="recipe">Show me the recipe</button>
+        <div class="title" style="font-size:25px" id="hDinner"></div>
+        <div class="txt soft" style="font-size:15px" id="hDinnerMeta"></div>
+        <button class="bigbtn" data-go="recipe" style="min-height:50px;font-size:17px;margin-top:4px">Show me the recipe</button>
       </div>
+      <button class="card grow" data-go="menu" style="border:none;text-align:left;gap:8px">
+        <span class="between" style="width:100%"><span class="label">Next up</span><span class="tag hot" style="font-size:13px">Full week ›</span></span>
+        <span id="hNext" style="display:flex;flex-direction:column;gap:10px;width:100%"></span>
+      </button>
       <div class="card">
         <div class="label">Use first</div>
         <div id="hUseFirst" style="display:flex;flex-direction:column;gap:10px"></div>
@@ -910,11 +913,23 @@ function renderHistory(){
 }
 $("histCard").addEventListener("click", function(){ if (HIST.length > 1) { hi = (hi + 1) % HIST.length; renderHistory(); } });
 
+
+/* ---------- next 3 dinners on the dashboard ---------- */
+function renderNextUp(){
+  loadWeek().then(function(){
+    var rows = WEEK.slice(1, 6).map(function(x){
+      var p = x.data && x.data.dinner && x.data.recipe;
+      return '<span class="evt" style="grid-template-columns:44px minmax(0,1fr)"><span class="when">' + x.d.toLocaleDateString("en-US", { weekday: "short" }) + '</span><span style="' + (p ? '' : 'color:var(--muted);font-style:italic') + '">' + esc(p ? x.data.dinner.title : "Not planned yet") + '</span></span>';
+    });
+    $("hNext").innerHTML = rows.join("");
+  });
+}
+
 /* ---------- tap the clock to pull the newest version (skips the iPad's cache) ---------- */
 $("hClock").addEventListener("click", function(){ toast("Updating…"); location.replace(location.pathname + "?v=" + Date.now()); });
 
 /* ---------- start ---------- */
-function start(){ renderContent(); renderLists(); loadHistory(new Date()); tick(); loadWeather(); setInterval(tick, 20000); setInterval(loadWeather, 30 * 6e4); }
+function start(){ renderContent(); renderLists(); loadHistory(new Date()); renderNextUp(); tick(); loadWeather(); setInterval(tick, 20000); setInterval(loadWeather, 30 * 6e4); }
 // Each day's edition lives in data/YYYY-MM-DD.json; data.json is the fallback.
 function getJSON(u){ return fetch(u, { cache: "no-store" }).then(function(r){ if (!r.ok) throw 0; return r.json(); }); }
 var TODAY_KEY = new Date().toLocaleDateString("en-CA");
