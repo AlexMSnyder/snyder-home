@@ -1,252 +1,208 @@
 {
- "date": "2026-11-29",
- "sample": false,
- "dinner": {
-  "title": "Mapo-Style Ground Beef with Shiitake",
-  "meta": "35 min · mapo over shallot-egg fried rice · scoop his plain beef out first"
- },
- "useFirst": [
-  {
-   "item": "Soaked shiitake + liquid",
-   "when": "Tonight",
-   "hot": true
+  "date": "2026-11-30",
+  "sample": false,
+  "dinner": {
+    "title": "Soy-Glazed Potatoes & Chicken",
+    "meta": "One pan · 35 min · miso-marinated thighs from Saturday · fresh rice"
   },
-  {
-   "item": "Thanksgiving leftovers",
-   "when": "Today"
+  "useFirst": [
+    {
+      "item": "Miso chicken (thawed)",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Nigori sake",
+      "when": "This week"
+    }
+  ],
+  "today": [
+    [
+      "Morning",
+      "Work + daycare"
+    ],
+    [
+      "4:30 PM",
+      "Start fresh rice in the Zojirushi"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "Dinner",
+      "Gamja jorim with chicken · 35 minutes"
+    ]
+  ],
+  "tomorrow": "Soy-lime shredded beef tacos (Instant Pot, start by 3:45)",
+  "groceries": "Buy for Tue–Thu: 3–3½ lb chuck roast · 4 limes · 1 cucumber · Yukons saved for Friday latkes",
+  "scenes": [
+    {
+      "name": "Good morning",
+      "sub": "Set up soon",
+      "shortcut": ""
+    },
+    {
+      "name": "Leaving",
+      "sub": "Set up soon",
+      "shortcut": ""
+    },
+    {
+      "name": "Dinner time",
+      "sub": "Set up soon",
+      "shortcut": ""
+    },
+    {
+      "name": "Bedtime",
+      "sub": "Set up soon",
+      "shortcut": ""
+    }
+  ],
+  "daily": {
+    "word": {
+      "translit": "of",
+      "he": "עוֹף",
+      "en": "chicken"
+    },
+    "lunch": "<b>Little guy:</b> Sunday's mapo, his plain beef + fried rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> mapo + fried rice leftovers.",
+    "admin": [
+      "~4:30: start a fresh pot of rice in the Zojirushi.",
+      "Tue–Thu is planned: shredded beef, dan dan with crispy beef, beef hand rolls.",
+      "Hanukkah starts Friday night, Dec 4. The Yukons are saved for latkes."
+    ],
+    "wisdom": "“I don't have bandwidth. I have a glaze, and I'm reducing it.”",
+    "deploy": "Deploy it in: the first Monday meeting that could have been an email.",
+    "activity": "<b>Activity:</b> sort the carrot coins from the potato cubes",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "glossy",
+        "fun": "Monday tried to boil over. You simmered it down to sticky perfection.",
+        "lucky": "Lucky: honey gold · seven · just before lunch",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [
+          [
+            "Work",
+            "Say no to one meeting. Watch the calendar breathe."
+          ],
+          [
+            "Love",
+            "Trade one story from the day before dinner."
+          ],
+          [
+            "Money",
+            "The pantry plan is the budget. Trust it."
+          ],
+          [
+            "Wellness",
+            "Shoulders down, two slow breaths, then reply."
+          ]
+        ]
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "precise",
+        "fun": "Potatoes cubed to exactly ¾ inch. Of course they were.",
+        "lucky": "Lucky: forest green · four · late afternoon",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [
+          [
+            "Work",
+            "Finish one thing fully before opening the next."
+          ],
+          [
+            "Love",
+            "A small favor, done quietly, gets noticed."
+          ],
+          [
+            "Money",
+            "Check the list before checking out."
+          ],
+          [
+            "Wellness",
+            "Stand up and stretch at the top of each hour."
+          ]
+        ]
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "sticky",
+        "fun": "Will wear at least one glazed potato as a hat.",
+        "lucky": "Lucky: carrot orange · two · bath time",
+        "overview": "The stars predict shiny fingers and a very proud chef's helper.",
+        "sections": [
+          [
+            "Play",
+            "Stack the blocks, knock them down, repeat forever."
+          ],
+          [
+            "Words",
+            "“Of” means chicken. Short word, big appetite."
+          ],
+          [
+            "Snacks",
+            "Carrot coins, soft and cut small."
+          ],
+          [
+            "Nap",
+            "Dreams of rice cookers that sing."
+          ]
+        ]
+      }
+    ]
   },
-  {
-   "item": "Leftover smashed cucumbers",
-   "when": "Tonight"
+  "recipe": {
+    "title": "Soy-Glazed Potatoes & Chicken (Gamja Jorim with Chicken)",
+    "tags": [
+      "35 min",
+      "One pan",
+      "3 + lunches",
+      "Daycare OK"
+    ],
+    "kidTag": "Naturally mild · cut it small",
+    "ingredients": [
+      "1½ lb chicken thighs frozen in Saturday's miso marinade (thawed overnight), bite-size",
+      "1 lb Yukon Gold potatoes, ¾-inch cubes",
+      "1 carrot, chunks · ½ onion, chunks",
+      "3 garlic cloves, minced",
+      "1 tbsp neutral oil",
+      "Sauce: 2 tbsp soy + 2 tbsp extra water (the miso adds salt), 2 tbsp honey (or brown sugar), 1 tbsp nigori sake, 1 cup water (or dashi)",
+      "1 tsp sesame oil · sesame seeds · scallions",
+      "Fresh rice from the Zojirushi (start ~4:30)"
+    ],
+    "steps": [
+      {
+        "text": "Sear the chicken: oil in a large deep skillet, medium-high. Chicken in one layer until browned, then move to a plate.",
+        "secs": 270,
+        "note": "4–5 minutes."
+      },
+      {
+        "text": "Veg: potatoes, carrot and onion into the pan, then the garlic for the last 30 seconds.",
+        "secs": 210,
+        "note": "3–4 minutes."
+      },
+      {
+        "text": "Sauce in (soy, honey, sake, water). Chicken back in. Bring to a boil.",
+        "secs": 0
+      },
+      {
+        "text": "Cover and simmer until a fork slides into the potatoes.",
+        "secs": 780,
+        "note": "12–15 minutes."
+      },
+      {
+        "text": "Uncover and boil, stirring gently, until the sauce is sticky and coats everything.",
+        "secs": 300,
+        "note": "5 minutes. Don't stir too hard."
+      },
+      {
+        "text": "Finish with sesame oil, seeds and scallions. Serve over the fresh rice.",
+        "secs": 0
+      }
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Pro notes:</b> the miso marinade is salty, so the soy is cut to 2 tbsp plus 2 tbsp extra water. Taste before adding more. Don't stir too hard after simmering or the potatoes break. Lunches reheat beautifully, daycare OK."
   }
- ],
- "today": [
-  [
-   "All day",
-   "Sunday"
-  ],
-  [
-   "Sunset",
-   "{sunset}"
-  ],
-  [
-   "Dinner",
-   "Mapo beef + fried rice · about 35 minutes"
-  ]
- ],
- "tomorrow": "Soy-glazed potatoes + chicken over fresh Zojirushi rice (start the rice ~4:30) · use 2 tbsp soy + 2 tbsp water, the miso adds salt",
- "groceries": "Tue: IP soy-lime shredded beef · Wed: dan dan with crispy beef · Thu: beef hand rolls · Buy: 3–3½ lb chuck roast, 4 limes, 1 cucumber · Yukons saved for Friday latkes",
- "scenes": [
-  {
-   "name": "Good morning",
-   "sub": "Set up soon",
-   "shortcut": ""
-  },
-  {
-   "name": "Leaving",
-   "sub": "Set up soon",
-   "shortcut": ""
-  },
-  {
-   "name": "Dinner time",
-   "sub": "Set up soon",
-   "shortcut": ""
-  },
-  {
-   "name": "Bedtime",
-   "sub": "Set up soon",
-   "shortcut": ""
-  }
- ],
- "daily": {
-  "word": {
-   "translit": "orez",
-   "he": "אוֹרֶז",
-   "en": "rice"
-  },
-  "lunch": "<b>No daycare today.</b> Tonight's fried rice + his plain beef packs for Monday. <b>Daycare: OK.</b>",
-  "admin": [
-   "Tonight: move the frozen miso chicken from freezer to fridge for Monday.",
-   "Monday ~4:30: start a fresh pot in the Zojirushi (all of Saturday's rice gets fried tonight).",
-   "Optional tonight: cube 1 lb Yukon potatoes, cover with water, fridge.",
-   "Tue–Thu planned (see groceries). Hanukkah starts Friday night, Dec 4: Yukons are for latkes."
-  ],
-  "wisdom": "“I'm not ignoring your email. I'm letting it marinate, like a good mapo.”",
-  "deploy": "Deploy it in: Monday's first follow-up.",
-  "activity": "<b>Activity:</b> count the rice grains on his spoon",
-  "stars": [
-   {
-    "who": "Abba",
-    "sign": "Libra",
-    "energy": "balanced",
-    "fun": "Sunday reset energy. One pan, zero chaos.",
-    "lucky": "Lucky: chartreuse · four · evening",
-    "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
-    "sections": [
-     [
-      "Work",
-      "Leave Monday for Monday."
-     ],
-     [
-      "Love",
-      "A slow dinner together counts."
-     ],
-     [
-      "Money",
-      "The pantry is already paid for. Cook from it."
-     ],
-     [
-      "Wellness",
-      "Early night, big win."
-     ]
-    ]
-   },
-   {
-    "who": "Daddy",
-    "sign": "Virgo",
-    "energy": "organized",
-    "fun": "Lunchboxes lined up like a spreadsheet.",
-    "lucky": "Lucky: navy · eight · morning",
-    "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
-    "sections": [
-     [
-      "Work",
-      "Prep the week in ten minutes."
-     ],
-     [
-      "Love",
-      "Family first today."
-     ],
-     [
-      "Money",
-      "Hold off on impulse buys."
-     ],
-     [
-      "Wellness",
-      "Stretch between chores."
-     ]
-    ]
-   },
-   {
-    "who": "Little guy",
-    "sign": "Aquarius",
-    "energy": "curious",
-    "fun": "Will ask why the beef is red. Repeatedly.",
-    "lucky": "Lucky: rain-boot yellow · one · bath time",
-    "overview": "The stars predict a lot of questions and one very full belly.",
-    "sections": [
-     [
-      "Play",
-      "Blocks, then more blocks."
-     ],
-     [
-      "Words",
-      "“Orez” means rice. He'll say it all night."
-     ],
-     [
-      "Snacks",
-      "Plain beef, cut small."
-     ],
-     [
-      "Nap",
-      "Fights it. Loses."
-     ]
-    ]
-   }
-  ]
- },
- "recipe": {
-  "title": "Mapo-Style Ground Beef with Shiitake over Shallot-Egg Fried Rice",
-  "tags": [
-   "35 min",
-   "Shiitake soaked overnight",
-   "3 + lunches",
-   "Daycare OK"
-  ],
-  "kidTag": "His plain beef + plain fried rice",
-  "ingredients": [
-   "1 lb ground beef",
-   "4–6 dried shiitake, soaked overnight, stems trimmed, finely chopped",
-   "¾ cup shiitake soaking liquid (½ cup if you want it less saucy)",
-   "1 tbsp neutral oil",
-   "1 tbsp doubanjiang (Juan Cheng)",
-   "3 garlic cloves + 1 tbsp ginger, minced",
-   "3 scallions (whites in mapo, greens on top)",
-   "1 tbsp Shaoxing · 1 tbsp soy · 1 tsp dark soy · 1 tsp sugar",
-   "Slurry: 1 tbsp cornstarch + 2 tbsp cold water",
-   "1 tsp sesame oil",
-   "<b>Fried rice:</b> 3–4 cups cold Saturday rice, broken up by hand",
-   "2 shallots, thinly sliced + ¼ cup neutral oil (for shallot oil)",
-   "½ yellow onion, diced small · 1 garlic clove, minced",
-   "2 eggs",
-   "2 tsp soy + 1 tsp dark soy · ½ tsp sesame oil · 1 tbsp nigori sake · white pepper",
-   "Furikake + crispy shallots + scallion greens on top",
-   "Chili crisp or Sichuan pepper oil at the table (adults)"
-  ],
-  "steps": [
-   {
-    "text": "Shallot oil: fry sliced shallots in ¼ cup oil over medium until golden. Scoop onto a paper towel; keep the oil.",
-    "secs": 360,
-    "note": "5–7 min. Pull them just before they look done."
-   },
-   {
-    "text": "Brown the beef in 1 tbsp of the shallot oil, medium-high. Press flat and leave it, then break up and crisp.",
-    "secs": 420,
-    "note": "3–4 min flat, then 3–4 min more."
-   },
-   {
-    "text": "His portion: scoop out about ½ cup plain beef. Toss with a splash of soy and sesame oil.",
-    "secs": 0
-   },
-   {
-    "text": "Doubanjiang: push the beef aside and fry it in the fat until the oil turns red.",
-    "secs": 30,
-    "note": "30 seconds."
-   },
-   {
-    "text": "Aromatics: garlic, ginger and scallion whites.",
-    "secs": 30,
-    "note": "30 seconds."
-   },
-   {
-    "text": "Mushrooms in. Stir.",
-    "secs": 120,
-    "note": "2 minutes."
-   },
-   {
-    "text": "Sauce: Shaoxing, soy, dark soy, sugar and the shiitake liquid. Simmer.",
-    "secs": 300,
-    "note": "5 min (2–3 more if you want it thicker)."
-   },
-   {
-    "text": "Thicken: stir the slurry, pour it in and bubble until glossy. Sesame oil, then hold on low.",
-    "secs": 60,
-    "note": "1 minute."
-   },
-   {
-    "text": "Fried rice: wok or big skillet very hot with 1 tbsp shallot oil. Onion until soft and browned.",
-    "secs": 180,
-    "note": "3 minutes."
-   },
-   {
-    "text": "Garlic in, then scramble the eggs soft and push aside.",
-    "secs": 60,
-    "note": "1 minute."
-   },
-   {
-    "text": "Rice + 1 more tbsp shallot oil. Press flat, leave it to crisp, then toss. Splash nigori around the pan edge.",
-    "secs": 360,
-    "note": "Repeat press-and-toss 2–3 times."
-   },
-   {
-    "text": "Season: soy, dark soy, sesame oil, white pepper. Scoop his plain portion now.",
-    "secs": 0
-   },
-   {
-    "text": "Serve: fried rice, mapo spooned over, then crispy shallots, furikake and scallion greens.",
-    "secs": 0
-   }
-  ],
-  "lunchbox": "<b style='color:var(--accent)'>Pro notes:</b> make the mapo first and hold it on low; fry the rice last so it stays crispy. Doubanjiang is salty, so taste before adding more soy. Fried rice + plain beef pack for lunch, daycare OK. All of Saturday's rice is used tonight; Monday gets a fresh Zojirushi pot."
- }
 }
