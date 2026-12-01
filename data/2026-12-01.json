@@ -47,9 +47,9 @@
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "basar",
-      "he": "בָּשָׂר",
-      "en": "meat"
+      "translit": "kruv",
+      "he": "כְּרוּב",
+      "en": "cabbage"
     },
     "lunch": "<b>Little guy:</b> Monday's soy-glazed chicken + rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> Monday leftovers.",
     "admin": [
@@ -57,85 +57,85 @@
       "Tonight: pack 1½ cups beef for Thursday's hand rolls; fridge the leftover slaw.",
       "Hanukkah starts Friday night: candles, menorah, gelt. Yukons are for latkes."
     ],
-    "wisdom": "“Let's pressure-cook this timeline. Sixty minutes, natural release, no questions.”",
-    "deploy": "Deploy it in: any meeting that runs over.",
-    "activity": "<b>Activity:</b> squeeze the limes (with help)",
+    "wisdom": "“I'm not stressed. I'm under sixty minutes of high pressure, and I'll come out tender.”",
+    "deploy": "Deploy it in: the status update where someone asks “how are you holding up?”",
+    "activity": "<b>Activity:</b> tear purple cabbage leaves and peek at the colors",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "zesty",
-        "fun": "Lime-forward energy. Bright, sharp, done by six.",
-        "lucky": "Lucky: chartreuse · three · 3:45",
+        "energy": "tangy",
+        "fun": "A little sour, a little sweet, entirely in charge.",
+        "lucky": "Lucky: magenta · six · 3:45",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
         "sections": [
           [
             "Work",
-            "Start the hard thing before lunch."
+            "Shred one big task into small pieces."
           ],
           [
             "Love",
-            "Taco night counts as a date."
+            "Share the last taco. Probably."
           ],
           [
             "Money",
-            "The roast covers three dinners."
+            "One roast, three dinners: a portfolio."
           ],
           [
             "Wellness",
-            "Stand up between meetings."
+            "Drink a glass of water before the coffee."
           ]
         ]
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "hands-off",
-        "fun": "Set it, forget it, take the credit.",
-        "lucky": "Lucky: navy · sixty · minutes",
+        "energy": "steady",
+        "fun": "Natural release, natural calm.",
+        "lucky": "Lucky: slate blue · fifteen · minutes",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
         "sections": [
           [
             "Work",
-            "Delegate one thing."
+            "Finish the thing you started Monday."
           ],
           [
             "Love",
-            "Dinner's done when you walk in."
+            "Warm the tortillas without being asked."
           ],
           [
             "Money",
-            "Hold steady."
+            "Leftovers are a raise."
           ],
           [
             "Wellness",
-            "Walk while it pressurizes."
+            "Ten-minute walk after dinner."
           ]
         ]
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "taco-ready",
-        "fun": "Will request 'just the tortilla.'",
-        "lucky": "Lucky: rain-boot yellow · two · snack time",
-        "overview": "The stars predict a soft tortilla and a big grin.",
+        "energy": "crunchy",
+        "fun": "Will announce every cabbage shred as “purple!”",
+        "lucky": "Lucky: grape purple · three · after nap",
+        "overview": "The stars predict tortilla crumbs everywhere.",
         "sections": [
           [
             "Play",
-            "Stack the cups."
+            "Drum on the pot lid."
           ],
           [
             "Words",
-            "“Basar” means meat."
+            "“Kruv” means cabbage."
           ],
           [
             "Snacks",
-            "Beef, cut small."
+            "Soft tortilla triangles."
           ],
           [
             "Nap",
-            "Fights it, loses."
+            "Long one. Dreams of tacos."
           ]
         ]
       }

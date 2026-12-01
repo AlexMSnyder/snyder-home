@@ -1,19 +1,19 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "sample": false,
   "dinner": {
-    "title": "Soy-Glazed Potatoes & Chicken",
-    "meta": "One pan · 35 min · miso-marinated thighs from Saturday · fresh rice"
+    "title": "Soy-Lime Shredded Beef Tacos",
+    "meta": "Instant Pot · start by 3:45 · red cabbage slaw · feeds Tue, Wed and Thu"
   },
   "useFirst": [
     {
-      "item": "Miso chicken (thawed)",
+      "item": "Nigori sake (¼ cup tonight)",
       "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Nigori sake",
-      "when": "This week"
+      "item": "Red cabbage",
+      "when": "Tonight"
     }
   ],
   "today": [
@@ -22,187 +22,214 @@
       "Work + daycare"
     ],
     [
-      "4:30 PM",
-      "Start fresh rice in the Zojirushi"
+      "3:45 PM",
+      "Sear + build the Instant Pot"
+    ],
+    [
+      "4:15 PM",
+      "Pressure on"
     ],
     [
       "Sunset",
       "{sunset}"
     ],
     [
-      "Dinner",
-      "Gamja jorim with chicken · 35 minutes"
+      "5:30 PM",
+      "Release · make slaw"
+    ],
+    [
+      "6:00 PM",
+      "Dinner"
     ]
   ],
-  "tomorrow": "Soy-lime shredded beef tacos (Instant Pot, start by 3:45)",
-  "groceries": "Buy for Tue–Thu: 3–3½ lb chuck roast · 4 limes · 1 cucumber · Yukons saved for Friday latkes",
-  "scenes": [
-    {
-      "name": "Good morning",
-      "sub": "Set up soon",
-      "shortcut": ""
-    },
-    {
-      "name": "Leaving",
-      "sub": "Set up soon",
-      "shortcut": ""
-    },
-    {
-      "name": "Dinner time",
-      "sub": "Set up soon",
-      "shortcut": ""
-    },
-    {
-      "name": "Bedtime",
-      "sub": "Set up soon",
-      "shortcut": ""
-    }
-  ],
+  "tomorrow": "Dan dan noodles with crispy beef (Daycare NO: peanuts)",
+  "groceries": "Bought? chuck roast · limes · cucumber · tortillas · wheat noodles",
+  "scenes": [],
   "daily": {
     "word": {
-      "translit": "of",
-      "he": "עוֹף",
-      "en": "chicken"
+      "translit": "kruv",
+      "he": "כְּרוּב",
+      "en": "cabbage"
     },
-    "lunch": "<b>Little guy:</b> Sunday's mapo, his plain beef + fried rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> mapo + fried rice leftovers.",
+    "lunch": "<b>Little guy:</b> Monday's soy-glazed chicken + rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> Monday leftovers.",
     "admin": [
-      "~4:30: start a fresh pot of rice in the Zojirushi.",
-      "Tue–Thu is planned: shredded beef, dan dan with crispy beef, beef hand rolls.",
-      "Hanukkah starts Friday night, Dec 4. The Yukons are saved for latkes."
+      "Tonight: pack 2 cups beef + a little sauce for Wednesday's dan dan.",
+      "Tonight: pack 1½ cups beef for Thursday's hand rolls; fridge the leftover slaw.",
+      "Hanukkah starts Friday night: candles, menorah, gelt. Yukons are for latkes."
     ],
-    "wisdom": "“I don't have bandwidth. I have a glaze, and I'm reducing it.”",
-    "deploy": "Deploy it in: the first Monday meeting that could have been an email.",
-    "activity": "<b>Activity:</b> sort the carrot coins from the potato cubes",
+    "wisdom": "“I'm not stressed. I'm under sixty minutes of high pressure, and I'll come out tender.”",
+    "deploy": "Deploy it in: the status update where someone asks “how are you holding up?”",
+    "activity": "<b>Activity:</b> tear purple cabbage leaves and peek at the colors",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "glossy",
-        "fun": "Monday tried to boil over. You simmered it down to sticky perfection.",
-        "lucky": "Lucky: honey gold · seven · just before lunch",
+        "energy": "tangy",
+        "fun": "A little sour, a little sweet, entirely in charge.",
+        "lucky": "Lucky: magenta · six · 3:45",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
         "sections": [
           [
             "Work",
-            "Say no to one meeting. Watch the calendar breathe."
+            "Shred one big task into small pieces."
           ],
           [
             "Love",
-            "Trade one story from the day before dinner."
+            "Share the last taco. Probably."
           ],
           [
             "Money",
-            "The pantry plan is the budget. Trust it."
+            "One roast, three dinners: a portfolio."
           ],
           [
             "Wellness",
-            "Shoulders down, two slow breaths, then reply."
+            "Drink a glass of water before the coffee."
           ]
         ]
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "precise",
-        "fun": "Potatoes cubed to exactly ¾ inch. Of course they were.",
-        "lucky": "Lucky: forest green · four · late afternoon",
+        "energy": "steady",
+        "fun": "Natural release, natural calm.",
+        "lucky": "Lucky: slate blue · fifteen · minutes",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
         "sections": [
           [
             "Work",
-            "Finish one thing fully before opening the next."
+            "Finish the thing you started Monday."
           ],
           [
             "Love",
-            "A small favor, done quietly, gets noticed."
+            "Warm the tortillas without being asked."
           ],
           [
             "Money",
-            "Check the list before checking out."
+            "Leftovers are a raise."
           ],
           [
             "Wellness",
-            "Stand up and stretch at the top of each hour."
+            "Ten-minute walk after dinner."
           ]
         ]
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "sticky",
-        "fun": "Will wear at least one glazed potato as a hat.",
-        "lucky": "Lucky: carrot orange · two · bath time",
-        "overview": "The stars predict shiny fingers and a very proud chef's helper.",
+        "energy": "crunchy",
+        "fun": "Will announce every cabbage shred as “purple!”",
+        "lucky": "Lucky: grape purple · three · after nap",
+        "overview": "The stars predict tortilla crumbs everywhere.",
         "sections": [
           [
             "Play",
-            "Stack the blocks, knock them down, repeat forever."
+            "Drum on the pot lid."
           ],
           [
             "Words",
-            "“Of” means chicken. Short word, big appetite."
+            "“Kruv” means cabbage."
           ],
           [
             "Snacks",
-            "Carrot coins, soft and cut small."
+            "Soft tortilla triangles."
           ],
           [
             "Nap",
-            "Dreams of rice cookers that sing."
+            "Long one. Dreams of tacos."
           ]
         ]
       }
     ]
   },
   "recipe": {
-    "title": "Soy-Glazed Potatoes & Chicken (Gamja Jorim with Chicken)",
+    "title": "Soy-Lime Shredded Beef Tacos with Red Cabbage Slaw",
     "tags": [
-      "35 min",
-      "One pan",
-      "3 + lunches",
+      "~2 hr, mostly hands-off",
+      "Start by 3:45",
+      "Feeds Tue · Wed · Thu",
       "Daycare OK"
     ],
-    "kidTag": "Naturally mild · cut it small",
+    "kidTag": "Beef in a soft tortilla or over rice · no slaw or chili crisp",
     "ingredients": [
-      "1½ lb chicken thighs frozen in Saturday's miso marinade (thawed overnight), bite-size",
-      "1 lb Yukon Gold potatoes, ¾-inch cubes",
-      "1 carrot, chunks · ½ onion, chunks",
-      "3 garlic cloves, minced",
-      "1 tbsp neutral oil",
-      "Sauce: 2 tbsp soy + 2 tbsp extra water (the miso adds salt), 2 tbsp honey (or brown sugar), 1 tbsp nigori sake, 1 cup water (or dashi)",
-      "1 tsp sesame oil · sesame seeds · scallions",
-      "Fresh rice from the Zojirushi (start ~4:30)"
+      "3–3½ lb chuck roast, cut into 4 big chunks",
+      "1 tsp salt · 1 tbsp neutral oil",
+      "1 yellow onion, sliced",
+      "6 garlic cloves, smashed · 1 tbsp ginger, grated",
+      "1 dried árbol chile, whole (pull it before shredding)",
+      "⅓ cup soy sauce · 1 tbsp dark soy",
+      "¼ cup nigori sake (uses up the bottle)",
+      "2 tbsp brown sugar · ½ cup water",
+      "2 limes: zest of 1 + ¼ cup juice, split",
+      "Slaw: ¼ red cabbage thinly sliced, 1 lime juiced, ½ tsp salt, 1 tsp sugar, 2 scallions",
+      "12 tortillas (corn or flour)",
+      "Lime mayo: 3 tbsp Kewpie + squeeze of lime (+ chili crisp for adults)",
+      "1 lime in wedges · togarashi at the table"
     ],
     "steps": [
       {
-        "text": "Sear the chicken: oil in a large deep skillet, medium-high. Chicken in one layer until browned, then move to a plate.",
-        "secs": 270,
-        "note": "4–5 minutes."
+        "text": "Season the beef with salt. Instant Pot on Sauté (high), oil in. Sear chunks in 2 batches.",
+        "secs": 180,
+        "note": "3 minutes per side."
       },
       {
-        "text": "Veg: potatoes, carrot and onion into the pan, then the garlic for the last 30 seconds.",
-        "secs": 210,
-        "note": "3–4 minutes."
+        "text": "Onion in, then garlic and ginger for the last 30 seconds.",
+        "secs": 180,
+        "note": "3 minutes."
       },
       {
-        "text": "Sauce in (soy, honey, sake, water). Chicken back in. Bring to a boil.",
+        "text": "Deglaze: sake and water, scrape every brown bit off the bottom. This prevents the burn warning.",
         "secs": 0
       },
       {
-        "text": "Cover and simmer until a fork slides into the potatoes.",
-        "secs": 780,
-        "note": "12–15 minutes."
+        "text": "Add soy, dark soy, brown sugar, lime zest, 2 tbsp of the lime juice and the árbol. Beef back in.",
+        "secs": 0
       },
       {
-        "text": "Uncover and boil, stirring gently, until the sauce is sticky and coats everything.",
-        "secs": 300,
-        "note": "5 minutes. Don't stir too hard."
+        "text": "Pressure cook on High, then natural release before venting.",
+        "secs": 3600,
+        "note": "60 minutes, then 15 minutes natural release."
       },
       {
-        "text": "Finish with sesame oil, seeds and scallions. Serve over the fresh rice.",
+        "text": "Slaw while it cooks: toss the cabbage with lime, salt and sugar. Let it sit, then add the scallions.",
+        "secs": 900,
+        "note": "15 minutes."
+      },
+      {
+        "text": "Shred the beef with 2 forks. Pull the chile. Skim the fat off the liquid.",
+        "secs": 0
+      },
+      {
+        "text": "Reduce on Sauté until saucy. Toss the beef back in with the last 2 tbsp lime juice.",
+        "secs": 420,
+        "note": "5–8 minutes."
+      },
+      {
+        "text": "Tacos: warm tortillas, beef, slaw, lime mayo, togarashi.",
         "secs": 0
       }
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Pro notes:</b> the miso marinade is salty, so the soy is cut to 2 tbsp plus 2 tbsp extra water. Taste before adding more. Don't stir too hard after simmering or the potatoes break. Lunches reheat beautifully, daycare OK."
+    "lunchbox": "<b style='color:var(--accent)'>Slow cooker instead (Dan's version):</b> skip the water, sear if you have time, everything in on Low 8–9 hr or High 5 hr, then shred and reduce the liquid in a pan 5–8 min. Lunches: beef + rice, daycare OK.",
+    "facts": [
+      [
+        "Yields",
+        "3 + lunches"
+      ],
+      [
+        "Prep",
+        "20 min"
+      ],
+      [
+        "Total",
+        "~2 hr"
+      ],
+      [
+        "Start by",
+        "3:45"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ]
   }
 }
