@@ -35,9 +35,9 @@
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "itriyot",
-      "he": "אִטְרִיּוֹת",
-      "en": "noodles"
+      "translit": "ke'arah",
+      "he": "קְעָרָה",
+      "en": "bowl"
     },
     "lunch": "<b>Little guy:</b> Tuesday's beef + rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> taco leftovers.",
     "admin": [
@@ -45,85 +45,85 @@
       "Thursday: rice on about 1 hour before dinner.",
       "Hanukkah Friday: menorah out, candles counted (44 for all 8 nights)."
     ],
-    "wisdom": "“Can we table this? Preferably a noodle table.”",
-    "deploy": "Deploy it in: the meeting about the meeting.",
-    "activity": "<b>Activity:</b> slurp contest (plain noodles only)",
+    "wisdom": "“Let's not boil the ocean. Let's boil four quarts of water and see who shows up.”",
+    "deploy": "Deploy it in: any kickoff where the scope slide has a scroll bar.",
+    "activity": "<b>Activity:</b> stack plastic bowls into a tower, then knock it down",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "spicy",
-        "fun": "Chili crisp at the table, confidence at work.",
-        "lucky": "Lucky: chartreuse · eight · noon",
+        "energy": "saucy",
+        "fun": "Whisks the sauce and the quarterly plan with equal authority.",
+        "lucky": "Lucky: sesame gold · four · 2:30",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
         "sections": [
           [
             "Work",
-            "Say no to one thing."
+            "Delegate one thing you'd normally just do."
           ],
           [
             "Love",
-            "Share the last noodle."
+            "Let someone else pick the music tonight."
           ],
           [
             "Money",
-            "Pantry night = free night."
+            "Pantry first, cart second."
           ],
           [
             "Wellness",
-            "Hydrate, the chili oil is real."
+            "Lunch away from the laptop."
           ]
         ]
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "crisp",
-        "fun": "Crisping beef like a line cook.",
-        "lucky": "Lucky: navy · two · dinner",
+        "energy": "sizzling",
+        "fun": "Leaves the beef alone long enough to crisp. Growth.",
+        "lucky": "Lucky: forest green · nine · 5:15",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
         "sections": [
           [
             "Work",
-            "Quick wins first."
+            "Clear your inbox to one screen."
           ],
           [
             "Love",
-            "Cook together tonight."
+            "Handle the noodle pot so she can sit."
           ],
           [
             "Money",
-            "Hold big buys."
+            "Check one subscription you forgot about."
           ],
           [
             "Wellness",
-            "Stretch your back."
+            "Shoulders down, jaw unclenched."
           ]
         ]
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "slurpy",
-        "fun": "Plain noodles, maximum slurp.",
-        "lucky": "Lucky: rain-boot yellow · five · bath time",
-        "overview": "The stars predict noodles everywhere except his mouth.",
+        "energy": "bouncy",
+        "fun": "Will wear the bowl as a hat at least once.",
+        "lucky": "Lucky: tangerine · two · after bath",
+        "overview": "The stars predict one bowl on his head and one on the floor.",
         "sections": [
           [
             "Play",
-            "Puzzles."
+            "Bowl tower, then demolition."
           ],
           [
             "Words",
-            "“Itriyot” means noodles."
+            "“Ke'arah” means bowl."
           ],
           [
             "Snacks",
-            "Plain noodles + beef."
+            "Plain noodles, one at a time."
           ],
           [
             "Nap",
-            "Hero."
+            "Snuggly and long."
           ]
         ]
       }

@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "sample": false,
   "dinner": {
-    "title": "Soy-Lime Shredded Beef Tacos",
-    "meta": "Instant Pot · start by 3:45 · red cabbage slaw · feeds Tue, Wed and Thu"
+    "title": "Dan Dan Noodles with Crispy Soy-Lime Beef",
+    "meta": "25 min · uses Tuesday's beef · Daycare NO (peanuts)"
   },
   "useFirst": [
     {
-      "item": "Nigori sake (¼ cup tonight)",
+      "item": "Tuesday's beef (2 cups)",
       "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Red cabbage",
+      "item": "Doubanjiang · black vinegar",
       "when": "Tonight"
     }
   ],
@@ -22,214 +22,174 @@
       "Work + daycare"
     ],
     [
-      "3:45 PM",
-      "Sear + build the Instant Pot"
-    ],
-    [
-      "4:15 PM",
-      "Pressure on"
-    ],
-    [
       "Sunset",
       "{sunset}"
     ],
     [
-      "5:30 PM",
-      "Release · make slaw"
-    ],
-    [
-      "6:00 PM",
-      "Dinner"
+      "Dinner",
+      "Dan dan · about 25 minutes"
     ]
   ],
-  "tomorrow": "Dan dan noodles with crispy beef (Daycare NO: peanuts)",
-  "groceries": "Bought? chuck roast · limes · cucumber · tortillas · wheat noodles",
+  "tomorrow": "Beef hand rolls + miso soup (no cooking)",
+  "groceries": "Hanukkah check: candles, gelt, applesauce + sour cream for latkes",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "kruv",
-      "he": "כְּרוּב",
-      "en": "cabbage"
+      "translit": "ke'arah",
+      "he": "קְעָרָה",
+      "en": "bowl"
     },
-    "lunch": "<b>Little guy:</b> Monday's soy-glazed chicken + rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> Monday leftovers.",
+    "lunch": "<b>Little guy:</b> Tuesday's beef + rice. <b>Daycare: OK.</b><br><b>Grown-ups:</b> taco leftovers.",
     "admin": [
-      "Tonight: pack 2 cups beef + a little sauce for Wednesday's dan dan.",
-      "Tonight: pack 1½ cups beef for Thursday's hand rolls; fridge the leftover slaw.",
-      "Hanukkah starts Friday night: candles, menorah, gelt. Yukons are for latkes."
+      "Tonight: check you have 5+ nori sheets for Thursday.",
+      "Thursday: rice on about 1 hour before dinner.",
+      "Hanukkah Friday: menorah out, candles counted (44 for all 8 nights)."
     ],
-    "wisdom": "“I'm not stressed. I'm under sixty minutes of high pressure, and I'll come out tender.”",
-    "deploy": "Deploy it in: the status update where someone asks “how are you holding up?”",
-    "activity": "<b>Activity:</b> tear purple cabbage leaves and peek at the colors",
+    "wisdom": "“Let's not boil the ocean. Let's boil four quarts of water and see who shows up.”",
+    "deploy": "Deploy it in: any kickoff where the scope slide has a scroll bar.",
+    "activity": "<b>Activity:</b> stack plastic bowls into a tower, then knock it down",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "tangy",
-        "fun": "A little sour, a little sweet, entirely in charge.",
-        "lucky": "Lucky: magenta · six · 3:45",
+        "energy": "saucy",
+        "fun": "Whisks the sauce and the quarterly plan with equal authority.",
+        "lucky": "Lucky: sesame gold · four · 2:30",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
         "sections": [
           [
             "Work",
-            "Shred one big task into small pieces."
+            "Delegate one thing you'd normally just do."
           ],
           [
             "Love",
-            "Share the last taco. Probably."
+            "Let someone else pick the music tonight."
           ],
           [
             "Money",
-            "One roast, three dinners: a portfolio."
+            "Pantry first, cart second."
           ],
           [
             "Wellness",
-            "Drink a glass of water before the coffee."
+            "Lunch away from the laptop."
           ]
         ]
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "steady",
-        "fun": "Natural release, natural calm.",
-        "lucky": "Lucky: slate blue · fifteen · minutes",
+        "energy": "sizzling",
+        "fun": "Leaves the beef alone long enough to crisp. Growth.",
+        "lucky": "Lucky: forest green · nine · 5:15",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
         "sections": [
           [
             "Work",
-            "Finish the thing you started Monday."
+            "Clear your inbox to one screen."
           ],
           [
             "Love",
-            "Warm the tortillas without being asked."
+            "Handle the noodle pot so she can sit."
           ],
           [
             "Money",
-            "Leftovers are a raise."
+            "Check one subscription you forgot about."
           ],
           [
             "Wellness",
-            "Ten-minute walk after dinner."
+            "Shoulders down, jaw unclenched."
           ]
         ]
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "crunchy",
-        "fun": "Will announce every cabbage shred as “purple!”",
-        "lucky": "Lucky: grape purple · three · after nap",
-        "overview": "The stars predict tortilla crumbs everywhere.",
+        "energy": "bouncy",
+        "fun": "Will wear the bowl as a hat at least once.",
+        "lucky": "Lucky: tangerine · two · after bath",
+        "overview": "The stars predict one bowl on his head and one on the floor.",
         "sections": [
           [
             "Play",
-            "Drum on the pot lid."
+            "Bowl tower, then demolition."
           ],
           [
             "Words",
-            "“Kruv” means cabbage."
+            "“Ke'arah” means bowl."
           ],
           [
             "Snacks",
-            "Soft tortilla triangles."
+            "Plain noodles, one at a time."
           ],
           [
             "Nap",
-            "Long one. Dreams of tacos."
+            "Snuggly and long."
           ]
         ]
       }
     ]
   },
   "recipe": {
-    "title": "Soy-Lime Shredded Beef Tacos with Red Cabbage Slaw",
+    "title": "Dan Dan Noodles with Crispy Soy-Lime Beef",
     "tags": [
-      "~2 hr, mostly hands-off",
-      "Start by 3:45",
-      "Feeds Tue · Wed · Thu",
-      "Daycare OK"
+      "25 min",
+      "Uses Tuesday's beef",
+      "3 + leftovers",
+      "Daycare NO (peanuts)"
     ],
-    "kidTag": "Beef in a soft tortilla or over rice · no slaw or chili crisp",
+    "kidTag": "Plain noodles + beef, before the sauce",
     "ingredients": [
-      "3–3½ lb chuck roast, cut into 4 big chunks",
-      "1 tsp salt · 1 tbsp neutral oil",
-      "1 yellow onion, sliced",
-      "6 garlic cloves, smashed · 1 tbsp ginger, grated",
-      "1 dried árbol chile, whole (pull it before shredding)",
-      "⅓ cup soy sauce · 1 tbsp dark soy",
-      "¼ cup nigori sake (uses up the bottle)",
-      "2 tbsp brown sugar · ½ cup water",
-      "2 limes: zest of 1 + ¼ cup juice, split",
-      "Slaw: ¼ red cabbage thinly sliced, 1 lime juiced, ½ tsp salt, 1 tsp sugar, 2 scallions",
-      "12 tortillas (corn or flour)",
-      "Lime mayo: 3 tbsp Kewpie + squeeze of lime (+ chili crisp for adults)",
-      "1 lime in wedges · togarashi at the table"
+      "Sauce: 6 garlic cloves (finely grated) · 8 scallions (whites in sauce, greens on top)",
+      "3 tbsp toasted sesame seeds (2 sauce, 1 top)",
+      "½ cup runny tahini · ¼ cup crunchy peanut butter",
+      "3 tbsp soy · 1 tbsp Chinkiang black vinegar",
+      "1 tbsp lime juice · 1 tbsp honey · 1 tbsp sesame oil",
+      "½ cup boiling water from the noodle pot",
+      "Crispy beef: 2 cups Tuesday's shredded beef (roughly chopped), 1 tbsp neutral oil",
+      "1 tsp doubanjiang · 1 tbsp Shaoxing · pinch of five-spice",
+      "1 lb wheat noodles",
+      "2 cups shredded green cabbage and carrots",
+      "½ cup roasted peanuts, roughly chopped",
+      "Chili crisp at the table (adults)"
     ],
     "steps": [
       {
-        "text": "Season the beef with salt. Instant Pot on Sauté (high), oil in. Sear chunks in 2 batches.",
+        "text": "Water on: 4 quarts, covered, to a boil.",
+        "secs": 0
+      },
+      {
+        "text": "Crisp the beef: oil in your widest skillet, medium-high. Spread the beef flat and leave it until the edges crisp, then toss.",
         "secs": 180,
-        "note": "3 minutes per side."
+        "note": "3 minutes flat, then 2 more after tossing."
       },
       {
-        "text": "Onion in, then garlic and ginger for the last 30 seconds.",
-        "secs": 180,
-        "note": "3 minutes."
+        "text": "Glaze: push the beef aside, doubanjiang in the oil, then Shaoxing and five-spice. Toss. Off heat.",
+        "secs": 30,
+        "note": "30 seconds."
       },
       {
-        "text": "Deglaze: sake and water, scrape every brown bit off the bottom. This prevents the burn warning.",
+        "text": "Sauce: garlic, scallion whites and 2 tbsp sesame seeds in the serving bowl. Ladle ½ cup boiling water over, wait, then whisk in the rest of the sauce.",
+        "secs": 60,
+        "note": "Wait 1 minute before whisking."
+      },
+      {
+        "text": "Noodles: cook 1 minute less than the package. Cabbage and carrots in for the last 90 seconds. Save 1 cup pasta water, drain.",
+        "secs": 90,
+        "note": "Veg for the last 90 seconds."
+      },
+      {
+        "text": "His portion first: pull plain noodles and a little beef before tossing.",
         "secs": 0
       },
       {
-        "text": "Add soy, dark soy, brown sugar, lime zest, 2 tbsp of the lime juice and the árbol. Beef back in.",
+        "text": "Toss the rest in the sauce bowl, loosening with pasta water until creamy.",
         "secs": 0
       },
       {
-        "text": "Pressure cook on High, then natural release before venting.",
-        "secs": 3600,
-        "note": "60 minutes, then 15 minutes natural release."
-      },
-      {
-        "text": "Slaw while it cooks: toss the cabbage with lime, salt and sugar. Let it sit, then add the scallions.",
-        "secs": 900,
-        "note": "15 minutes."
-      },
-      {
-        "text": "Shred the beef with 2 forks. Pull the chile. Skim the fat off the liquid.",
-        "secs": 0
-      },
-      {
-        "text": "Reduce on Sauté until saucy. Toss the beef back in with the last 2 tbsp lime juice.",
-        "secs": 420,
-        "note": "5–8 minutes."
-      },
-      {
-        "text": "Tacos: warm tortillas, beef, slaw, lime mayo, togarashi.",
+        "text": "Top: beef, peanuts, scallion greens, sesame seeds. Chili crisp for adults.",
         "secs": 0
       }
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Slow cooker instead (Dan's version):</b> skip the water, sear if you have time, everything in on Low 8–9 hr or High 5 hr, then shred and reduce the liquid in a pan 5–8 min. Lunches: beef + rice, daycare OK.",
-    "facts": [
-      [
-        "Yields",
-        "3 + lunches"
-      ],
-      [
-        "Prep",
-        "20 min"
-      ],
-      [
-        "Total",
-        "~2 hr"
-      ],
-      [
-        "Start by",
-        "3:45"
-      ],
-      [
-        "Daycare",
-        "OK"
-      ]
-    ]
+    "lunchbox": "<b style='color:var(--accent)'>Pro notes:</b> the beef is already seasoned, so taste before adding more soy. Sauce too thick? More pasta water, a tablespoon at a time. <b>Toddler:</b> plain noodles + beef, cut short; skip the peanuts. Daycare NO for the sauced noodles."
   }
 }
