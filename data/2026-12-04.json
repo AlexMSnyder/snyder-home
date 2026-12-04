@@ -189,7 +189,7 @@
         "name": "For the stir-fry",
         "items": [
           "¾–1 lb pastrami (one thick slab), ½-inch cubes",
-          "1 lb Korean rice cakes (small cylinders)",
+          "1 lb Korean rice cakes, sliced ovals (tteokguk)",
           "1 russet, ¼-inch sticks, in cold water",
           "4–5 dried árbol chiles, snipped, seeds shaken out",
           "4 scallion whites, 1-inch pieces",
@@ -234,7 +234,7 @@
       "Neutral oil (¼ inch for frying) + 1 tsp sesame oil",
       "3 garlic cloves, thinly sliced (garlic chips)",
       "¾–1 lb pastrami (one thick slab), ½-inch cubes",
-      "1 lb Korean rice cakes (small cylinders)",
+      "1 lb Korean rice cakes, sliced ovals (tteokguk)",
       "1 russet, ¼-inch sticks, in cold water",
       "4–5 dried árbol chiles, snipped, seeds shaken out",
       "4 scallion whites, 1-inch pieces",
@@ -280,14 +280,14 @@
         "secs": 0
       },
       {
-        "text": "5:15 · Rice cakes into warm water. Oven to 400°F.",
-        "secs": 1200,
-        "note": "Soak 20 minutes."
+        "text": "5:15 · Oven to 400°F. At 5:25, separate the sliced rice cakes into warm water.",
+        "secs": 600,
+        "note": "Soak 10 minutes (sliced ovals)."
       },
       {
-        "text": "5:35 · Rice cakes: 1 tbsp oil, drained and patted dry, one layer, turning until golden spots. Out to a plate.",
-        "secs": 330,
-        "note": "5–6 minutes."
+        "text": "5:35 · Rice cakes: 1 tbsp oil, drained and patted dry, ovals in one layer, not touching, flip once until golden spots. Out to a plate.",
+        "secs": 210,
+        "note": "3–4 minutes, flip once."
       },
       {
         "text": "5:40 · Latkes on a rack over a sheet pan into the oven.",
@@ -332,7 +332,7 @@
     "lunchbox": "<b style='color:var(--accent)'>Chag sameach + Shabbat shalom!</b> Peanuts make the adult stir-fry daycare NO; his plain plate is fine.",
     "shop": [
       "**¾–1 lb pastrami**, deli counter, one thick slab (not sliced), fatty is good",
-      "**1 lb Korean rice cakes** (tteok), the small cylinders",
+      "**1 lb Korean rice cakes** ✓ (you got the sliced ovals)",
       "**1 red bell pepper**",
       "**2 bunches scallions**",
       "**Applesauce**, unsweetened",
@@ -429,10 +429,10 @@
       },
       {
         "tag": "R",
-        "name": "Rice cakes · at 5:15",
+        "name": "Rice cakes · at 5:25",
         "when": "soak, don't prep ahead",
         "items": [
-          "**1 lb** rice cakes in a bowl of warm water, 20 min"
+          "**1 lb** sliced ovals: separate them, warm water **10 min** only (thin slices soften fast)"
         ]
       }
     ],
@@ -459,13 +459,13 @@
       {
         "time": "5:15",
         "lane": "",
-        "text": "Rice cakes into warm water (R). **Oven to 400°F.**",
+        "text": "**Oven to 400°F.** 5:25: rice cakes into warm water (R), 10 min.",
         "big": false
       },
       {
         "time": "5:35",
         "lane": "stove",
-        "text": "Rice cakes, **5–6 min**. Out to a plate.",
+        "text": "Rice cakes, **3–4 min**, one layer, flip once. Out to a plate.",
         "big": false
       },
       {
@@ -530,7 +530,7 @@
         "title": "The stir-fry · 5:35",
         "note": "Big skillet or wok, high heat, every bowl within reach.",
         "steps": [
-          "**Rice cakes:** 1 tbsp oil, drained + patted-dry rice cakes in one layer. **5–6 min**, turning, until golden spots. Out to a plate.",
+          "**Rice cakes:** 1 tbsp oil, drained + patted-dry ovals in **one layer, not touching** (2 batches if needed). **3–4 min**, flip once, until golden spots. Out to a plate.",
           "**Potatoes (K):** drain. 1 tbsp oil + potato sticks + **¼ cup water**, cover **1 min** to steam. Uncover, fry **2–3 min** until tender but firm. Out with the rice cakes.",
           [
             "**Pastrami (P):** heat to high, near smoking. Spread it out and leave it **1 min**, toss, **1 min** more. Out to a bowl.",
