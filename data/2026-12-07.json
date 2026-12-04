@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-07",
+  "sample": false,
+  "dinner": {
+    "title": "Gochujang Meatball Rice Bowls",
+    "meta": "Ginger-scallion pork + beef meatballs, baked on a sheet pan · his: plain meatballs over rice · make extra for lunches"
+  },
+  "useFirst": [
+    {
+      "item": "Persian cucumbers",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Gochujang · furikake",
+      "when": "Tonight"
+    }
+  ],
+  "today": [
+    [
+      "Morning",
+      "Work + daycare"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "Dinner",
+      "Meatball rice bowls"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Big shop done Saturday · list lives in Reminders",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "kadur",
+      "he": "כַּדּוּר",
+      "en": "ball"
+    },
+    "lunch": "<b>Little guy:</b> leftover pigs in a blanket, cut small. <b>Daycare: OK.</b>",
+    "admin": [
+      "Pack extra meatballs + rice for Tuesday lunches (nut-free, daycare OK).",
+      "Quick cucumbers + soft-boiled eggs for the adult bowls.",
+      "Hanukkah night 4 tonight: 4 candles + the shamash."
+    ],
+    "wisdom": "“I don't burn out. I add one more candle every night and call it a growth roadmap.”",
+    "deploy": "Deploy it in: any planning meeting that says ‘we'll scale this gradually.’",
+    "activity": "<b>Activity:</b> count the candles on the menorah together, “echad!” for the first one",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "luminous",
+        "fun": "Lighting the first candle and the whole quarter's priorities in one graceful move.",
+        "lucky": "Lucky: menorah blue · one · 4:45",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [
+          [
+            "Work",
+            "Wrap the week early; the inbox will still be there on Monday."
+          ],
+          [
+            "Love",
+            "Let someone else strike the match tonight and cheer loudly."
+          ],
+          [
+            "Money",
+            "Gelt counts as a budget line. Chocolate gelt, anyway."
+          ],
+          [
+            "Wellness",
+            "Phones down when the candles are lit."
+          ]
+        ]
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "steady",
+        "fun": "Will line the candles up perfectly straight, left to right, and quietly love it.",
+        "lucky": "Lucky: wax white · eight · 5:15",
+        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "sections": [
+          [
+            "Work",
+            "Finish the one task that's been nagging you all week."
+          ],
+          [
+            "Love",
+            "Take the first-night photo; nobody else will remember to."
+          ],
+          [
+            "Money",
+            "Count the candle box before night eight surprises you."
+          ],
+          [
+            "Wellness",
+            "Slow Shabbat evening. Early bedtime is allowed."
+          ]
+        ]
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "glowy",
+        "fun": "Will blow at the candles like it's a birthday and be very confused when they stay lit.",
+        "lucky": "Lucky: dreidel red · two · bath time",
+        "overview": "The stars predict wide eyes at the menorah, sticky gelt fingers and a dreidel that rolls under the couch.",
+        "sections": [
+          [
+            "Play",
+            "Spinning anything that might be a dreidel."
+          ],
+          [
+            "Words",
+            "“Ner” means candle."
+          ],
+          [
+            "Snacks",
+            "One chocolate coin, mostly unwrapped by Daddy."
+          ],
+          [
+            "Nap",
+            "Dreams of glowing lights in the window."
+          ]
+        ]
+      }
+    ]
+  },
+  "recipe": null
+}

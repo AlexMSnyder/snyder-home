@@ -834,15 +834,16 @@ function renderMenu(){
   var w = WEEK[wi]; if (!w) return;
   var dayName = wi === 0 ? "Tonight" : wi === 1 ? "Tomorrow" : w.d.toLocaleDateString("en-US", { weekday: "long" });
   var dateTxt = w.d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
-  var planned = w.data && w.data.recipe && w.data.dinner;
+  var planned = w.data && w.data.dinner && w.data.dinner.title && w.data.dinner.title !== "Not planned yet";
+  var hasRec = planned && w.data.recipe && w.data.recipe.steps;
   var h = '<span class="label">' + esc(dayName) + ' · ' + esc(dateTxt) + '</span>';
   if (planned) {
-    var r = w.data.recipe;
+    var r = w.data.recipe || { tags: [], ingredients: [] };
     h += '<span class="serif" style="font-size:44px;line-height:1.08">' + esc(w.data.dinner.title) + '</span>';
     h += '<span class="txt soft" style="font-size:19px">' + esc(w.data.dinner.meta || "") + '</span>';
     h += '<div class="row" style="gap:8px;flex-wrap:wrap">' + (r.tags || []).map(function(t){ return '<span style="font-size:15px;font-weight:700;background:#3A4045;border-radius:999px;padding:6px 14px">' + esc(t) + '</span>'; }).join("") + '</div>';
-    h += '<div style="font-size:17px;line-height:1.5" class="soft"><b style="color:var(--accent)">You need:</b> ' + esc((r.ingredients || []).slice(0, 6).join(" · ")) + (r.ingredients && r.ingredients.length > 6 ? " …" : "") + '</div>';
-    h += '<span class="grow"></span><button class="bigbtn" id="mOpen" style="min-height:64px;font-size:21px">Open this recipe</button>';
+    if (r.ingredients && r.ingredients.length) h += '<div style="font-size:17px;line-height:1.5" class="soft"><b style="color:var(--accent)">You need:</b> ' + esc((r.ingredients || []).slice(0, 6).join(" · ")) + (r.ingredients && r.ingredients.length > 6 ? " …" : "") + '</div>';
+    h += '<span class="grow"></span>' + (hasRec ? '<button class="bigbtn" id="mOpen" style="min-height:64px;font-size:21px">Open this recipe</button>' : '<span class="soft" style="font-size:16px">Recipe card coming soon.</span>');
   } else {
     h += '<span class="serif" style="font-size:44px;line-height:1.08">Not planned yet</span>';
     h += '<span class="txt soft" style="font-size:19px">Plan it in Snyder Hub and it shows up here automatically.</span><span class="grow"></span>';
@@ -850,7 +851,7 @@ function renderMenu(){
   $("mCard").innerHTML = h;
   $("mPrev").disabled = wi === 0; $("mNext").disabled = wi === WEEK.length - 1;
   $("mStrip").innerHTML = WEEK.map(function(x, k){
-    var p = x.data && x.data.dinner && x.data.recipe;
+    var p = x.data && x.data.dinner && x.data.dinner.title && x.data.dinner.title !== "Not planned yet";
     return '<button class="mday' + (k === wi ? ' sel' : '') + (p ? '' : ' open') + '" data-mday="' + k + '"><b>' + (k === 0 ? "Today" : x.d.toLocaleDateString("en-US", { weekday: "short" })) + '</b><small>' + esc(p ? x.data.dinner.title : "Open") + '</small></button>';
   }).join("");
   var o = $("mOpen"); if (o) o.onclick = function(){ DATA.recipe = w.data.recipe; R = { mode: "card", i: 0, left: 0, running: false, tick: null, got: [] }; renderRecipe(); show("recipe", true); };
@@ -972,7 +973,7 @@ $("histCard").addEventListener("click", function(){ if (HIST.length > 1) { hi = 
 function renderNextUp(){
   loadWeek().then(function(){
     var rows = WEEK.slice(1, 6).map(function(x){
-      var p = x.data && x.data.dinner && x.data.recipe;
+      var p = x.data && x.data.dinner && x.data.dinner.title && x.data.dinner.title !== "Not planned yet";
       return '<span class="evt" style="grid-template-columns:44px minmax(0,1fr)"><span class="when">' + x.d.toLocaleDateString("en-US", { weekday: "short" }) + '</span><span style="' + (p ? '' : 'color:var(--muted);font-style:italic') + '">' + esc(p ? x.data.dinner.title : "Not planned yet") + '</span></span>';
     });
     $("hNext").innerHTML = rows.join("");
