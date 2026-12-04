@@ -7,13 +7,9 @@
   },
   "useFirst": [
     {
-      "item": "Yukon potatoes",
+      "item": "Russet potatoes",
       "when": "Latkes today",
       "hot": true
-    },
-    {
-      "item": "Green cabbage",
-      "when": "Tonight"
     },
     {
       "item": "Chili crisp · black vinegar",
@@ -178,7 +174,7 @@
       {
         "name": "For the latkes (makes ~14)",
         "items": [
-          "2 lb Yukon potatoes",
+          "2 lb russet potatoes (Yukons sold out)",
           "½ yellow onion",
           "4 scallions, sliced",
           "1 tsp grated ginger",
@@ -194,10 +190,10 @@
         "items": [
           "¾–1 lb pastrami (one thick slab), ½-inch cubes",
           "1 lb Korean rice cakes (small cylinders)",
-          "1 Yukon potato, ¼-inch sticks, in cold water",
+          "1 russet, ¼-inch sticks, in cold water",
           "4–5 dried árbol chiles, snipped, seeds shaken out",
           "4 scallion whites, 1-inch pieces",
-          "2 cups green cabbage, 1-inch pieces",
+          "½ yellow onion (the other half), 1-inch pieces",
           "3 garlic cloves, minced",
           "3 tbsp neutral oil (1 at a time)"
         ]
@@ -228,7 +224,7 @@
       }
     ],
     "ingredients": [
-      "2 lb Yukon potatoes",
+      "2 lb russet potatoes (Yukons sold out)",
       "½ yellow onion",
       "4 scallions, sliced",
       "1 tsp grated ginger",
@@ -239,10 +235,10 @@
       "3 garlic cloves, thinly sliced (garlic chips)",
       "¾–1 lb pastrami (one thick slab), ½-inch cubes",
       "1 lb Korean rice cakes (small cylinders)",
-      "1 Yukon potato, ¼-inch sticks, in cold water",
+      "1 russet, ¼-inch sticks, in cold water",
       "4–5 dried árbol chiles, snipped, seeds shaken out",
       "4 scallion whites, 1-inch pieces",
-      "2 cups green cabbage, 1-inch pieces",
+      "½ yellow onion (the other half), 1-inch pieces",
       "3 garlic cloves, minced",
       "3 tbsp neutral oil (1 at a time)",
       "2 tbsp soy",
@@ -257,7 +253,7 @@
     ],
     "steps": [
       {
-        "text": "2:30 · Latkes: grate the Yukons and onion. Squeeze hard in a towel over a bowl and let the liquid sit.",
+        "text": "2:30 · Latkes: grate the russets and onion. Squeeze extra hard in a towel over a bowl and let the liquid sit.",
         "secs": 180,
         "note": "3 minutes, then pour off the water but keep the white starch."
       },
@@ -276,7 +272,7 @@
         "note": "About 2 minutes."
       },
       {
-        "text": "3:20 · Mise en place: potato sticks in cold water, pastrami cubed, chiles + whites, cabbage + garlic, sauce mixed, finish bowl, toppings, dipping sauce and ginger applesauce in the fridge.",
+        "text": "3:20 · Mise en place: potato sticks in cold water, pastrami cubed, chiles + whites, onion + garlic, sauce mixed, finish bowl, toppings, dipping sauce and ginger applesauce in the fridge.",
         "secs": 0
       },
       {
@@ -314,7 +310,7 @@
         "note": "45 seconds."
       },
       {
-        "text": "Cabbage: high heat. Garlic in for the last 20 seconds.",
+        "text": "Onion: high heat, 2 minutes. Garlic in for the last 20 seconds.",
         "secs": 120,
         "note": "2 minutes."
       },
