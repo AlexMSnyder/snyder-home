@@ -1,189 +1,119 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "sample": false,
   "dinner": {
-    "title": "Soy-Lime Beef Hand Rolls + Miso Soup",
-    "meta": "No-cook night · 20 min + rice · uses Tuesday's beef + slaw"
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
   },
-  "useFirst": [
-    {
-      "item": "Last of the beef + slaw",
-      "when": "Tonight",
-      "hot": true
-    },
-    {
-      "item": "Nori sheets",
-      "when": "Tonight"
-    }
-  ],
+  "useFirst": [],
   "today": [
     [
-      "Morning",
-      "Work + daycare"
-    ],
-    [
-      "~1 hr before",
-      "Rice on in the Zojirushi"
+      "All day",
+      "Friday"
     ],
     [
       "Sunset",
       "{sunset}"
-    ],
-    [
-      "Dinner",
-      "Roll at the table"
     ]
   ],
-  "tomorrow": "Hanukkah begins at sunset · latkes with the Yukons",
-  "groceries": "Latke check: Yukons ✓ · onion · eggs · applesauce · sour cream",
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "marak",
-      "he": "מָרָק",
-      "en": "soup"
+      "translit": "ner",
+      "he": "נֵר",
+      "en": "candle"
     },
-    "lunch": "<b>Little guy:</b> plain noodles + beef. <b>Daycare: OK.</b><br><b>Grown-ups:</b> dan dan leftovers.",
+    "lunch": "Leftovers first.",
     "admin": [
-      "Tomorrow is Hanukkah night 1: menorah, candles, matches by the window.",
-      "Friday: grate the Yukons for latkes (squeeze them dry).",
-      "Plan Friday Shabbat + latkes and the weekend."
+      "Hanukkah night 1 + Shabbat tonight: menorah and Shabbat candles out, matches up high.",
+      "Light the menorah before the Shabbat candles.",
+      "Check the fridge for leftovers to use up before the weekend."
     ],
-    "wisdom": "“I'm not avoiding the decision. I'm letting the miso dissolve before anyone boils it.”",
-    "deploy": "Deploy it in: the meeting where someone wants an answer ‘by end of call.’",
-    "activity": "<b>Activity:</b> stir pretend soup with a wooden spoon and name each “ingredient” he drops in",
+    "wisdom": "“I don't burn out. I add one more candle every night and call it a growth roadmap.”",
+    "deploy": "Deploy it in: any planning meeting that says ‘we'll scale this gradually.’",
+    "activity": "<b>Activity:</b> count the candles on the menorah together, “echad!” for the first one",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "radiant",
-        "fun": "Rolling into Hanukkah weekend like a goddess with a perfectly seasoned agenda.",
-        "lucky": "Lucky: candle gold · three · 4:40",
+        "energy": "luminous",
+        "fun": "Lighting the first candle and the whole quarter's priorities in one graceful move.",
+        "lucky": "Lucky: menorah blue · one · 4:45",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
         "sections": [
           [
             "Work",
-            "Close one open loop before lunch and let the rest wait for Monday."
+            "Wrap the week early; the inbox will still be there on Monday."
           ],
           [
             "Love",
-            "Hand someone the best roll on the board."
+            "Let someone else strike the match tonight and cheer loudly."
           ],
           [
             "Money",
-            "A small festive splurge is fine; keep it to the latke list."
+            "Gelt counts as a budget line. Chocolate gelt, anyway."
           ],
           [
             "Wellness",
-            "Warm soup, early lights out."
+            "Phones down when the candles are lit."
           ]
         ]
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "tidy",
-        "fun": "Cucumber sticks cut to uniform length. Nobody asked. Everybody benefits.",
-        "lucky": "Lucky: wakame green · five · 6:10",
+        "energy": "steady",
+        "fun": "Will line the candles up perfectly straight, left to right, and quietly love it.",
+        "lucky": "Lucky: wax white · eight · 5:15",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
         "sections": [
           [
             "Work",
-            "A quiet checklist day. Enjoy crossing things off."
+            "Finish the one task that's been nagging you all week."
           ],
           [
             "Love",
-            "Set out the menorah together tonight so tomorrow is easy."
+            "Take the first-night photo; nobody else will remember to."
           ],
           [
             "Money",
-            "Check the pantry before buying more oil."
+            "Count the candle box before night eight surprises you."
           ],
           [
             "Wellness",
-            "Stretch after dinner."
+            "Slow Shabbat evening. Early bedtime is allowed."
           ]
         ]
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "slurpy",
-        "fun": "Will drink the soup straight from the bowl and call it a win.",
-        "lucky": "Lucky: miso beige · ten · after dinner",
-        "overview": "The stars predict soup slurping, rice on every surface and very big feelings about candles tomorrow.",
+        "energy": "glowy",
+        "fun": "Will blow at the candles like it's a birthday and be very confused when they stay lit.",
+        "lucky": "Lucky: dreidel red · two · bath time",
+        "overview": "The stars predict wide eyes at the menorah, sticky gelt fingers and a dreidel that rolls under the couch.",
         "sections": [
           [
             "Play",
-            "Spoon drumming on the high chair."
+            "Spinning anything that might be a dreidel."
           ],
           [
             "Words",
-            "“Marak” means soup."
+            "“Ner” means candle."
           ],
           [
             "Snacks",
-            "Furikake rice balls, one per fist."
+            "One chocolate coin, mostly unwrapped by Daddy."
           ],
           [
             "Nap",
-            "Dreams of a giant dreidel."
+            "Dreams of glowing lights in the window."
           ]
         ]
       }
     ]
   },
-  "recipe": {
-    "title": "Soy-Lime Beef Hand Rolls with Miso Soup",
-    "tags": [
-      "20 min + rice",
-      "Uses Tuesday's beef + slaw",
-      "3",
-      "Daycare OK"
-    ],
-    "kidTag": "Furikake rice balls, beef cut small, cucumber, his miso soup",
-    "ingredients": [
-      "2 cups uncooked short-grain rice (fresh Zojirushi pot)",
-      "Rice seasoning: 2 tbsp rice vinegar · 1 tbsp sugar · ½ tsp salt",
-      "5 nori sheets, cut in half (10 rolls)",
-      "1½ cups Tuesday's beef, warmed",
-      "1 cucumber, cut in thin sticks",
-      "Leftover red cabbage slaw",
-      "2 scallions, sliced",
-      "Gochujang mayo: 3 tbsp Kewpie + 1 tsp gochujang",
-      "Furikake + sesame seeds",
-      "Miso soup: 1 dashi packet + 600 ml (2½ cups) water",
-      "2 tbsp white miso · 1 tbsp dried wakame · scallion greens"
-    ],
-    "steps": [
-      {
-        "text": "Rice on about 1 hour before dinner.",
-        "secs": 0
-      },
-      {
-        "text": "Dashi: packet in the water, simmer, then pull the packet.",
-        "secs": 300,
-        "note": "5 minutes."
-      },
-      {
-        "text": "Prep the board: cucumber sticks, slaw, scallions, gochujang mayo, furikake. Warm the beef.",
-        "secs": 0
-      },
-      {
-        "text": "Season the rice: stir vinegar, sugar and salt until dissolved. Fold into the hot rice and let it cool.",
-        "secs": 600,
-        "note": "Cool 10 minutes."
-      },
-      {
-        "text": "Soup: wakame into the dashi. Heat off. Whisk the miso with a ladle of broth, stir it back in. Don't boil it after.",
-        "secs": 120,
-        "note": "Wakame 2 minutes."
-      },
-      {
-        "text": "Roll at the table: half-sheet nori, small scoop of rice on the left third, beef + fillings, a swipe of mayo. Roll into a cone. Eat right away.",
-        "secs": 0
-      }
-    ],
-    "lunchbox": "<b style='color:var(--accent)'>Pro notes:</b> keep the nori dry until the last second. Wet hands for the rice so it doesn't stick. <b>Toddler:</b> small rice balls rolled in furikake, beef cut small, cucumber sticks and his miso soup. Daycare OK."
-  }
+  "recipe": null
 }
