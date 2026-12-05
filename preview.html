@@ -180,10 +180,35 @@ body.night .prep.done{background:#2B3318}
 .tl .t{font-weight:900;font-variant-numeric:tabular-nums}
 .tl .e.big{font-weight:800}
 .lane{font-size:10px;font-weight:900;letter-spacing:.1em;border-radius:6px;padding:1px 6px;margin-right:6px;vertical-align:2px}
-.lane.stove{background:#FFE2C8;color:#8A3B00}.lane.oven{background:#D9E6FF;color:#1F3F8A}
+.lane.stove{background:#FFE2C8;color:#8A3B00}.lane.oven{background:#D9E6FF;color:#1F3F8A}.lane.pot{background:#E2DAF5;color:#4B2F8A}
 body.night .lane.stove{background:#4A2A14;color:#FFC690}body.night .lane.oven{background:#1C2A48;color:#A9C2FF}
 .chk{display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.4;padding:5px 0}
 .chk::before{content:"";flex-shrink:0;width:18px;height:18px;border:2px solid var(--muted);border-radius:5px;margin-top:2px}
+/* mise en place page + action tags */
+.mzgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.mzbowl{border:none;text-align:left;border-radius:18px;background:var(--white);padding:14px 16px;display:flex;flex-direction:column;gap:4px;color:var(--ink);font:inherit}
+.mzbowl .bt{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:800}
+.mzbowl .bt i{font-style:normal;width:32px;height:32px;border-radius:9px;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;justify-content:center;font-weight:900;flex-shrink:0}
+.mzbowl .bw{font-size:14px;color:var(--muted)}
+.mzbowl ul{margin:2px 0 0;padding:0 0 0 18px;font-size:16px;line-height:1.45}
+.mzbowl.done{background:#E9F7C2}body.night .mzbowl.done{background:#2B3318}
+.mzbowl.done ul,.mzbowl.done .bw{opacity:.55}
+.mzbowl.done .bt i::after{content:" ✓"}
+.mzrow{border:none;text-align:left;border-radius:14px;background:var(--white);padding:12px 16px;display:flex;gap:12px;align-items:center;font-size:17px;line-height:1.35;color:var(--ink);font:inherit;font-size:17px}
+.mzrow .box{width:28px;height:28px;border-radius:8px;border:2.5px solid var(--muted);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-weight:900}
+.mzrow.done{background:#E9F7C2}body.night .mzrow.done{background:#2B3318}
+.mzrow.done .box{background:var(--accent);border-color:var(--accent)}
+.mzrow.done span:last-child{opacity:.55;text-decoration:line-through}
+.act{display:inline-block;font-size:12.5px;font-weight:900;letter-spacing:.06em;border-radius:7px;padding:2px 8px;margin-right:7px;vertical-align:2px;white-space:nowrap}
+.act.in{background:var(--accent);color:var(--on-accent)}
+.act.out{background:#FFE2C8;color:#8A3B00}
+.act.back{background:#D9E6FF;color:#1F3F8A}
+.act.stays,.act.hold{background:var(--line);color:var(--ink)}
+body.night .act.out{background:#4A2A14;color:#FFC690}body.night .act.back{background:#1C2A48;color:#A9C2FF}
+.pan{display:block;font-size:14px;margin-top:5px;padding:6px 10px;border-radius:10px;background:var(--line);line-height:1.4}
+.pan b{font-weight:800}
+#sText .act{font-size:22px;padding:3px 12px;border-radius:10px;vertical-align:4px}
+#sText .pan{font-size:20px;margin-top:14px;padding:10px 14px;font-weight:600;background:rgba(255,255,255,.1);color:var(--dark-ink)}
 .while{display:block;font-size:14px;color:var(--muted);font-style:italic;margin-top:3px}
 </style>
 </head>
@@ -386,6 +411,7 @@ body.night .lane.stove{background:#4A2A14;color:#FFC690}body.night .lane.oven{ba
       </div>
     </div>
     <div class="seg" id="rSeg">
+      <button data-mode="mise">Mise en place</button>
       <button data-mode="card">Full recipe</button>
       <button data-mode="prep">Prep list</button>
       <button data-mode="steps">Step by step</button>
@@ -396,6 +422,11 @@ body.night .lane.stove{background:#4A2A14;color:#FFC690}body.night .lane.oven{ba
   <div id="rCard" style="display:grid;grid-template-columns:400px minmax(0,1fr);gap:16px;flex-grow:1;min-height:0">
     <div class="card dl" style="gap:6px"><span class="dlh">Ingredients</span><div id="rIng" class="scroll fade-bottom" style="padding-bottom:18px"></div></div>
     <div class="card dl" style="gap:6px"><span class="dlh">Directions</span><div id="rSteps" class="scroll fade-bottom" style="padding-bottom:18px"></div></div>
+  </div>
+
+  <div id="rMise" class="card" style="flex-grow:1;min-height:0;padding:22px 26px;gap:12px;display:none">
+    <div class="between"><span class="label">Mise en place · everything that can be prepped · tap when ready</span><span style="font-size:18px;font-weight:800" id="mzCount"></span></div>
+    <div class="scroll" id="mzBody" style="display:flex;flex-direction:column;gap:14px"></div>
   </div>
 
   <div id="rPrep" class="card" style="flex-grow:1;min-height:0;padding:22px 26px;gap:14px">
@@ -672,6 +703,14 @@ function factsFor(r){
   return f;
 }
 function mdb(t){ return esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>"); }
+/* Action tags: a step that starts "IN:", "OUT → side plate:", "BACK IN:", "STAYS:" or "HOLD:" gets a coloured tag */
+function act(t){
+  var m = String(t).match(/^(BACK IN|IN|OUT(?:\s*(?:→|->)\s*[^:]+)?|STAYS|HOLD)\s*:\s*/);
+  if (!m) return mdb(t);
+  var k = m[1].indexOf("BACK") === 0 ? "back" : m[1].indexOf("OUT") === 0 ? "out" : m[1].toLowerCase();
+  return '<span class="act ' + k + '">' + esc(m[1].replace("->", "→")) + '</span>' + mdb(t.slice(m[0].length));
+}
+function panLine(p){ if (!p) return ""; var parts = String(p).split(" | "); return '<span class="pan"><b>In pan:</b> ' + mdb(parts[0]) + (parts[1] ? ' &nbsp;·&nbsp; <b>Waiting:</b> ' + mdb(parts[1]) : '') + '</span>'; }
 function renderRecipe(){
   var r = DATA.recipe;
   $("rTitle").textContent = r.title;
@@ -707,8 +746,8 @@ function renderStandard(r){
   (r.cook || []).forEach(function(c){
     Rt += sec(c.title, c.note);
     c.steps.forEach(function(st){
-      var text = typeof st === "string" ? st : st[0], wh = typeof st === "string" ? "" : st[1];
-      n++; Rt += '<div class="dlstep"><div class="sn">Step ' + n + '</div><p>' + mdb(text) + '</p>' + (wh ? '<span class="while">' + mdb(wh) + '</span>' : '') + '</div>';
+      var text = typeof st === "string" ? st : st[0], wh = typeof st === "string" ? "" : st[1], pan = typeof st === "string" ? "" : st[2];
+      n++; Rt += '<div class="dlstep"><div class="sn">Step ' + n + '</div><p>' + act(text) + '</p>' + (wh ? '<span class="while">' + mdb(wh) + '</span>' : '') + panLine(pan) + '</div>';
     });
   });
   if (r.together && r.together.length) Rt += sec("Bring it together", r.togetherNote) + r.together.map(function(x){ return '<div class="chk"><span>' + mdb(x) + '</span></div>'; }).join("");
@@ -722,6 +761,8 @@ function renderRecipeMode(){
   [].forEach.call($("rSeg").children, function(b){ b.classList.toggle("sel", b.dataset.mode === R.mode); });
   $("rCard").style.display = R.mode === "card" ? "grid" : "none";
   $("rPrep").style.display = R.mode === "prep" ? "flex" : "none";
+  $("rMise").style.display = R.mode === "mise" ? "flex" : "none";
+  renderMise(r);
   $("rStepView").style.display = R.mode === "steps" ? "flex" : "none";
   $("rCount").textContent = R.got.length + " of " + prepItems(r).length + " ready";
   $("rPrepGrid").innerHTML = prepItems(r).map(function(t, k){
@@ -731,13 +772,33 @@ function renderRecipeMode(){
   var st = r.steps[R.i];
   $("sCount").textContent = "Step " + (R.i+1) + " of " + r.steps.length;
   $("sBars").innerHTML = r.steps.map(function(x, k){ return '<span class="bar'+(k<=R.i?' done':'')+'"></span>'; }).join("");
-  $("sText").textContent = st.text;
+  $("sText").innerHTML = '<div>' + act(st.text) + (st.pan ? panLine(st.pan) : '') + '</div>';
   $("sTimer").style.display = st.secs > 0 ? "flex" : "none";
   $("tText").textContent = Math.floor(R.left/60) + ":" + String(R.left%60).padStart(2,"0");
   $("tGo").textContent = R.running ? "Pause" : (R.left === 0 ? "Done" : "Start timer");
   $("tNote").textContent = st.note || "";
   $("sNext").textContent = R.i < r.steps.length - 1 ? "Next step" : "Done, enjoy!";
 }
+function renderMise(r){
+  R.mz = R.mz || [];
+  var items = [], h = "";
+  function on(k){ return R.mz.indexOf(k) !== -1; }
+  var pre = r.prepAhead || [];
+  if (pre.length) { h += '<div class="std-sec" style="margin:0"><b>Prep ahead</b><span>' + esc(r.prepNote ? r.prepNote.replace(/\*\*/g, "") : "do these first") + '</span></div><div style="display:flex;flex-direction:column;gap:8px">' +
+    pre.map(function(x, k){ var key = "p" + k; items.push(key); return '<button class="mzrow' + (on(key) ? ' done' : '') + '" data-mz="' + key + '"><span class="box">' + (on(key) ? '✓' : '') + '</span><span>' + mdb(x) + '</span></button>'; }).join("") + '</div>'; }
+  var bowls = r.bowls || [];
+  if (bowls.length) { h += '<div class="std-sec" style="margin:4px 0 0"><b>Bowls</b><span>' + esc(r.bowlsNote ? r.bowlsNote.replace(/\*\*/g, "") : "fill before any heat goes on") + '</span></div><div class="mzgrid">' +
+    bowls.map(function(b, k){ var key = "b" + k; items.push(key); return '<button class="mzbowl' + (on(key) ? ' done' : '') + '" data-mz="' + key + '"><div class="bt"><i>' + esc(b.tag) + '</i>' + esc(b.name) + '</div>' + (b.when ? '<div class="bw">' + mdb(b.when) + '</div>' : '') + '<ul>' + b.items.map(function(i){ return '<li>' + mdb(i) + '</li>'; }).join("") + '</ul></button>'; }).join("") + '</div>'; }
+  if (!items.length) { var pi = prepItems(r) || []; h += '<div class="mzgrid">' + pi.map(function(x, k){ var key = "i" + k; items.push(key); return '<button class="mzrow' + (on(key) ? ' done' : '') + '" data-mz="' + key + '"><span class="box">' + (on(key) ? '✓' : '') + '</span><span>' + esc(x) + '</span></button>'; }).join("") + '</div>'; }
+  $("mzBody").innerHTML = h;
+  $("mzCount").textContent = R.mz.filter(function(k){ return items.indexOf(k) !== -1; }).length + " of " + items.length + " ready";
+}
+document.addEventListener("click", function(e){
+  var t = e.target.closest("[data-mz]"); if (!t) return;
+  R.mz = R.mz || []; var k = t.dataset.mz, j = R.mz.indexOf(k);
+  if (j === -1) R.mz.push(k); else R.mz.splice(j, 1);
+  renderMise(DATA.recipe);
+});
 function stopTick(){ if (R.tick){ clearInterval(R.tick); R.tick = null; } R.running = false; }
 function goStep(i){ stopTick(); R.i = i; R.left = DATA.recipe.steps[i].secs; renderRecipeMode(); }
 function beep(){ try { var c = new (window.AudioContext||window.webkitAudioContext)(); [0, .35, .7].forEach(function(t){ var o=c.createOscillator(), g=c.createGain(); o.frequency.value=880; o.connect(g); g.connect(c.destination); g.gain.setValueAtTime(.25,c.currentTime+t); o.start(c.currentTime+t); o.stop(c.currentTime+t+.22); }); } catch(e){} }

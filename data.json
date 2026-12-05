@@ -3,7 +3,7 @@
   "sample": false,
   "dinner": {
     "title": "Sonoran Dogs",
-    "meta": "Bacon-wrapped on the Woodfire · pinto beans, pico, jalapeño salsa · his is a plain dog in a bun"
+    "meta": "Start 5:15 · dinner 5:50 · his is a plain dog, cut lengthwise"
   },
   "useFirst": [
     {
@@ -125,5 +125,252 @@
       }
     ]
   },
-  "recipe": null
+  "recipe": {
+    "title": "Sonoran Dogs",
+    "facts": [
+      [
+        "Start",
+        "5:15"
+      ],
+      [
+        "Hands-on",
+        "30 min"
+      ],
+      [
+        "Dinner",
+        "5:50"
+      ],
+      [
+        "Yields",
+        "3 + lunch"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ],
+    "tags": [
+      "Rotation winner"
+    ],
+    "kidTag": "plain dog, cut lengthwise in quarters then small pieces · beans on the side",
+    "shop": [
+      "Already bought: hot dogs, bolillo rolls, pinto beans, pico, salsa verde, limes",
+      "Check: **1 onion** + **1 jalapeño** for charring (skip if you're out)"
+    ],
+    "prepAhead": [
+      "Nothing ahead tonight. All prep fits in 15 minutes at 5:15.",
+      "Set aside **4 of the 8 dogs** for tomorrow's pigs in a blanket."
+    ],
+    "prepNote": "tonight is a short one",
+    "bowlsNote": "Fill these at 5:15, before any heat goes on.",
+    "bowls": [
+      {
+        "tag": "D",
+        "name": "Dogs",
+        "when": "go in the skillet 2nd",
+        "items": [
+          "**4** all-beef hot dogs, each scored with shallow diagonal cuts"
+        ]
+      },
+      {
+        "tag": "V",
+        "name": "Char veg",
+        "when": "go in the skillet 1st",
+        "items": [
+          "**1** onion, sliced",
+          "**1** jalapeño, sliced",
+          "**1 tbsp** neutral oil, salt"
+        ]
+      },
+      {
+        "tag": "B",
+        "name": "Beans",
+        "when": "small pot, low heat",
+        "items": [
+          "**1** can pinto beans, drained",
+          "**½ tsp** cumin, pinch salt"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Toppings · on the table",
+        "when": "no cooking",
+        "items": [
+          "Pico de gallo",
+          "Salsa verde",
+          "**Lime-mayo:** 3 tbsp mayo + squeeze of lime",
+          "Yellow mustard"
+        ]
+      },
+      {
+        "tag": "R",
+        "name": "Rolls",
+        "when": "toasted last",
+        "items": [
+          "**4** bolillo rolls, split, not all the way through"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "time": "5:15",
+        "text": "**Mise en place.** Fill bowls D, V, B, T, R.",
+        "big": true
+      },
+      {
+        "time": "5:30",
+        "lane": "stove",
+        "text": "Skillet, high: char veg (V), **7 min**."
+      },
+      {
+        "time": "5:32",
+        "lane": "pot",
+        "text": "Beans (B) on low, mash a little."
+      },
+      {
+        "time": "5:37",
+        "lane": "stove",
+        "text": "Same skillet: dogs (D), **5 min**."
+      },
+      {
+        "time": "5:43",
+        "lane": "stove",
+        "text": "Rolls (R) cut-side down, **30 sec**."
+      },
+      {
+        "time": "5:45",
+        "text": "**Build** (bring it together). Dinner at 5:50.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "Skillet · 5:30",
+        "note": "Cast iron or the Woodfire griddle. One pan does everything.",
+        "steps": [
+          [
+            "IN: **char veg (V)**. High heat, **6–8 min**, until blistered and soft. Salt.",
+            "",
+            "veg | nothing yet"
+          ],
+          [
+            "OUT → veg plate: the charred veg.",
+            "",
+            "empty | charred veg (veg plate)"
+          ],
+          [
+            "IN: **dogs (D)**. Medium-high, **4–5 min**, turning, until crackly and split along the cuts.",
+            "While the dogs cook, stir the beans (B) and mash them lightly so they hold together.",
+            "dogs | charred veg (veg plate) · beans (pot)"
+          ],
+          [
+            "OUT → his plate: **1 plain dog**. Cut it lengthwise in quarters, then into small pieces.",
+            "",
+            "3 dogs | his dog (his plate)"
+          ],
+          [
+            "OUT → dog plate: the other 3 dogs.",
+            "",
+            "empty | dogs (dog plate) · veg (veg plate)"
+          ],
+          [
+            "IN: **rolls (R)**, cut-side down, **30 sec**, until toasty.",
+            "",
+            "rolls | everything else is waiting"
+          ],
+          [
+            "OUT → board: the rolls. Heat off.",
+            "",
+            "empty | all of it, ready to build"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Smear **beans** inside each roll.",
+      "Add a **dog**, then **charred veg** and **pico**.",
+      "Zigzag **mustard** and **lime-mayo**, then salsa verde to taste.",
+      "His plate: dog pieces, beans on the side, a little roll."
+    ],
+    "forTomorrow": [
+      "Fridge the leftover pico, salsa verde and lime. They go on tomorrow's dip board.",
+      "Keep **4 dogs** and the **second can of beans** for tomorrow."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> dog pieces and beans packed warm, pico cold on the side. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "Dogs",
+        "items": [
+          "4 all-beef hot dogs",
+          "4 bolillo rolls",
+          "1 tbsp neutral oil"
+        ]
+      },
+      {
+        "name": "Char veg + beans",
+        "items": [
+          "1 onion, sliced",
+          "1 jalapeño, sliced",
+          "1 can pinto beans",
+          "½ tsp cumin"
+        ]
+      },
+      {
+        "name": "Toppings",
+        "items": [
+          "Pico de gallo",
+          "Salsa verde",
+          "3 tbsp mayo + lime",
+          "Yellow mustard"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Mise en place: fill bowls D, V, B, T, R.",
+        "secs": 0
+      },
+      {
+        "text": "IN: char veg (V). High heat until blistered and soft. Salt.",
+        "secs": 420,
+        "note": "6–8 min",
+        "pan": "veg"
+      },
+      {
+        "text": "OUT → veg plate: the charred veg.",
+        "secs": 0,
+        "pan": "empty | charred veg (veg plate)"
+      },
+      {
+        "text": "IN: dogs (D), medium-high, turning, until crackly. Beans (B) on low in a small pot, mash a little.",
+        "secs": 300,
+        "note": "4–5 min",
+        "pan": "dogs | veg (veg plate) · beans (pot)"
+      },
+      {
+        "text": "OUT → his plate: 1 plain dog. Cut lengthwise in quarters, then small pieces.",
+        "secs": 0,
+        "pan": "3 dogs | his dog (his plate)"
+      },
+      {
+        "text": "OUT → dog plate: the other 3 dogs.",
+        "secs": 0,
+        "pan": "empty | dogs, veg, beans"
+      },
+      {
+        "text": "IN: rolls (R), cut-side down, until toasty.",
+        "secs": 30,
+        "pan": "rolls | everything else"
+      },
+      {
+        "text": "OUT → board: the rolls. Heat off.",
+        "secs": 0,
+        "pan": "empty | ready to build"
+      },
+      {
+        "text": "Build: beans in the roll, dog, charred veg, pico, mustard + lime-mayo zigzag, salsa verde.",
+        "secs": 0
+      }
+    ]
+  }
 }
