@@ -232,7 +232,7 @@ body.night .act.out{background:#4A2A14;color:#FFC690}body.night .act.back{backgr
 
   <div class="grid3">
     <div class="col">
-      <div class="card dark" style="padding:18px 20px;gap:8px">
+      <div class="card dark" id="hDinnerCard" style="padding:18px 20px;gap:8px;cursor:pointer">
         <div class="label">Tonight's dinner</div>
         <div class="title" style="font-size:25px" id="hDinner"></div>
         <div class="txt soft" style="font-size:15px" id="hDinnerMeta"></div>
@@ -1090,6 +1090,13 @@ function renderNextUp(){
     $("hNext").innerHTML = rows.join("");
   });
 }
+
+
+/* tap anywhere on Tonight's dinner to open the recipe */
+$("hDinnerCard").addEventListener("click", function(e){
+  if (e.target.closest(".bigbtn")) return;
+  if (DATA.recipe && DATA.recipe.steps && DATA.recipe.steps.length) { closeOverlays(); show("recipe", true); }
+});
 
 /* ---------- tap the clock to pull the newest version (skips the iPad's cache) ---------- */
 $("hClock").addEventListener("click", function(){ toast("Updating…"); location.replace(location.pathname + "?v=" + Date.now()); });

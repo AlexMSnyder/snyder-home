@@ -3,7 +3,7 @@
   "sample": false,
   "dinner": {
     "title": "Pigs in a Blanket, Upgraded",
-    "meta": "Oven, about 30 min · his: classic mini dogs + ketchup · adults: Sonoran pigs with cheese + jalapeño, everything seasoning"
+    "meta": "Oven 375°F · about 30 min · his: plain minis + ketchup · adults: Sonoran pigs + dip board + sides for Dad"
   },
   "useFirst": [
     {
@@ -22,12 +22,20 @@
       "Sunday"
     ],
     [
+      "5:15 PM",
+      "Oven 375°F · mise en place"
+    ],
+    [
+      "5:30 PM",
+      "Pigs in the oven"
+    ],
+    [
       "Sunset",
       "{sunset}"
     ],
     [
-      "Dinner",
-      "Pigs in a blanket · about 30 minutes"
+      "5:50 PM",
+      "Dinner"
     ]
   ],
   "tomorrow": "Gochujang meatball rice bowls (sheet-pan meatballs)",
@@ -129,5 +137,289 @@
       }
     ]
   },
-  "recipe": null
+  "recipe": {
+    "title": "Pigs in a Blanket, Upgraded (Sonoran Pigs + Dip Board)",
+    "facts": [
+      [
+        "Start",
+        "5:15"
+      ],
+      [
+        "Hands-on",
+        "25 min"
+      ],
+      [
+        "Dinner",
+        "5:50"
+      ],
+      [
+        "Yields",
+        "3 + lunch"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ],
+    "tags": [
+      "Hot dog era"
+    ],
+    "kidTag": "plain minis cut lengthwise then small, ketchup, beans on the side",
+    "shop": [
+      "Already bought: crescent dough, sharp cheddar, pickled jalapeños, sour cream, chipotles in adobo, everything seasoning",
+      "From Saturday: **4 hot dogs**, **1 can pinto beans**, leftover pico + salsa verde"
+    ],
+    "prepNote": "nothing ahead, it all fits in 15 minutes",
+    "prepAhead": [
+      "Take the crescent dough out of the fridge at 5:00 so it unrolls without tearing.",
+      "Oven to **375°F** at 5:15. Line a sheet pan with parchment."
+    ],
+    "bowlsNote": "Fill these at 5:15 while the oven heats.",
+    "bowls": [
+      {
+        "tag": "D",
+        "name": "Dogs",
+        "when": "rolled 1st",
+        "items": [
+          "**4** hot dogs, each cut into **4** short pieces (16 minis)"
+        ]
+      },
+      {
+        "tag": "C",
+        "name": "Cheese + jalapeño",
+        "when": "rolled in with the adult pigs",
+        "items": [
+          "**12** thin cheddar strips (about 2 oz)",
+          "**12** pickled jalapeño slices, patted dry"
+        ]
+      },
+      {
+        "tag": "W",
+        "name": "Egg wash + topping",
+        "when": "brushed on last",
+        "items": [
+          "**1** egg + **1 tbsp** water, beaten",
+          "**1 tbsp** everything bagel seasoning"
+        ]
+      },
+      {
+        "tag": "B",
+        "name": "Cheesy beans",
+        "when": "same oven, small dish",
+        "items": [
+          "**1** can pinto beans, drained",
+          "**3 tbsp** salsa verde · pinch cumin",
+          "**½ cup** shredded cheddar for the top"
+        ]
+      },
+      {
+        "tag": "S",
+        "name": "Lime slaw",
+        "when": "no cooking",
+        "items": [
+          "**2 cups** shredded cabbage (or cucumber spears if you're out)",
+          "Juice of **1** lime · **½ tsp** salt · **1 tsp** sugar"
+        ]
+      },
+      {
+        "tag": "P",
+        "name": "Dip board · serving bowls",
+        "when": "fridge until dinner",
+        "items": [
+          "**Kewpie-gochujang:** 3 tbsp Kewpie + 1 tsp gochujang",
+          "**Chipotle crema:** ¼ cup sour cream + 1 minced chipotle + squeeze of lime",
+          "Grainy mustard · ketchup (his)"
+        ]
+      }
+    ],
+    "gameNote": "One oven does everything.",
+    "gamePlan": [
+      {
+        "time": "5:15",
+        "lane": "",
+        "text": "**Oven to 375°F. Mise en place.** Fill bowls D, C, W, B, S, P.",
+        "big": true
+      },
+      {
+        "time": "5:25",
+        "lane": "",
+        "text": "Roll the pigs: 4 plain for him, 12 Sonoran for the adults.",
+        "big": false
+      },
+      {
+        "time": "5:30",
+        "lane": "oven",
+        "text": "Pigs in, **13–15 min**. Beans (B) in beside them, **12 min**.",
+        "big": false
+      },
+      {
+        "time": "5:32",
+        "lane": "",
+        "text": "While they bake: toss the slaw (S), set out the dip board (P).",
+        "big": false
+      },
+      {
+        "time": "5:45",
+        "lane": "oven",
+        "text": "Everything out when golden and bubbly.",
+        "big": false
+      },
+      {
+        "time": "5:50",
+        "lane": "",
+        "text": "**Bring it together.** Dinner.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "Roll the pigs · 5:25",
+        "note": "Unroll the dough and cut each triangle in half lengthwise into 2 skinny triangles (16 total from one can).",
+        "steps": [
+          [
+            "**His 4:** a plain mini at the wide end of a dough strip, roll up. Seam side down on the left side of the pan.",
+            "Keep his plain ones apart so they don't get cheese or jalapeño.",
+            "his 4 rolled | 12 minis waiting"
+          ],
+          [
+            "**Adult 12:** mini + 1 cheese strip + 1 jalapeño slice at the wide end, roll up. Seam side down.",
+            "",
+            "all 16 rolled | ready to brush"
+          ],
+          [
+            "Brush the adult pigs with egg wash (W), sprinkle everything seasoning. Brush his with egg only.",
+            "",
+            "16 on the pan | beans (B) in their dish"
+          ]
+        ]
+      },
+      {
+        "title": "Oven · 5:30",
+        "note": "375°F, middle rack.",
+        "steps": [
+          [
+            "IN: **pigs** + **cheesy beans (B)** (beans mixed, cheddar on top).",
+            "While they bake: slaw (S) and dip board (P).",
+            "pigs + beans | slaw, dips (counter)"
+          ],
+          [
+            "OUT → board: **beans** at about **12 min**, bubbly.",
+            "",
+            "pigs | beans (board)"
+          ],
+          [
+            "OUT → board: **pigs** at **13–15 min**, deep golden. Rest 2 min (the cheese is hot).",
+            "",
+            "empty | everything ready"
+          ]
+        ]
+      }
+    ],
+    "togetherNote": "5:50",
+    "together": [
+      "Pigs on a platter, dip board in the middle, cheesy beans and slaw on the side.",
+      "His plate: 4 plain minis cut lengthwise then into small pieces, beans on the side, ketchup.",
+      "Dan's plate: Sonoran pigs dragged through chipotle crema, a scoop of beans, slaw for crunch."
+    ],
+    "forTomorrow": [
+      "Monday: start the Zojirushi rice around 4:30 (2 cups).",
+      "Pack leftover pigs (cut small) for Monday's daycare lunch. Daycare OK."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> leftover plain pigs, cut small, with beans. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "Pigs",
+        "items": [
+          "1 can crescent dough",
+          "4 hot dogs (16 minis)",
+          "2 oz sharp cheddar",
+          "12 pickled jalapeño slices",
+          "1 egg",
+          "1 tbsp everything seasoning"
+        ]
+      },
+      {
+        "name": "Sides",
+        "items": [
+          "1 can pinto beans",
+          "3 tbsp salsa verde",
+          "½ cup cheddar",
+          "2 cups cabbage",
+          "1 lime"
+        ]
+      },
+      {
+        "name": "Dip board",
+        "items": [
+          "3 tbsp Kewpie + 1 tsp gochujang",
+          "¼ cup sour cream + 1 chipotle",
+          "Grainy mustard",
+          "Ketchup"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Oven to 375°F. Mise en place: fill bowls D, C, W, B, S, P.",
+        "secs": 0
+      },
+      {
+        "text": "Cut each crescent triangle in half lengthwise (16 strips).",
+        "secs": 0
+      },
+      {
+        "text": "His 4: plain mini rolled in dough, seam down, left side of the pan.",
+        "secs": 0,
+        "pan": "his 4 rolled | 12 minis waiting"
+      },
+      {
+        "text": "Adult 12: mini + cheese strip + jalapeño slice, rolled, seam down.",
+        "secs": 0,
+        "pan": "all 16 rolled | ready to brush"
+      },
+      {
+        "text": "Egg wash everything; everything seasoning on the adult pigs only.",
+        "secs": 0
+      },
+      {
+        "text": "IN: pigs + cheesy beans (B) into the oven. Toss the slaw and set out the dip board while they bake.",
+        "secs": 720,
+        "note": "Beans 12 min, pigs 13–15 min",
+        "pan": "pigs + beans | slaw, dips"
+      },
+      {
+        "text": "OUT → board: beans when bubbly.",
+        "secs": 120,
+        "note": "Pigs 1–3 more minutes",
+        "pan": "pigs | beans (board)"
+      },
+      {
+        "text": "OUT → board: pigs when deep golden. Rest 2 minutes.",
+        "secs": 120,
+        "note": "Cheese is hot",
+        "pan": "empty | everything ready"
+      },
+      {
+        "text": "Bring it together: platter, dip board, beans and slaw. His minis cut lengthwise, then small.",
+        "secs": 0
+      }
+    ],
+    "ingredients": [
+      "1 can crescent dough",
+      "4 hot dogs (16 minis)",
+      "2 oz sharp cheddar",
+      "12 pickled jalapeño slices",
+      "1 egg",
+      "1 tbsp everything seasoning",
+      "1 can pinto beans",
+      "3 tbsp salsa verde",
+      "½ cup cheddar",
+      "2 cups cabbage",
+      "1 lime",
+      "3 tbsp Kewpie + 1 tsp gochujang",
+      "¼ cup sour cream + 1 chipotle",
+      "Grainy mustard",
+      "Ketchup"
+    ]
+  }
 }

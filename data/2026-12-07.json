@@ -3,7 +3,7 @@
   "sample": false,
   "dinner": {
     "title": "Gochujang Meatball Rice Bowls",
-    "meta": "Ginger-scallion pork + beef meatballs, baked on a sheet pan · his: plain meatballs over rice · make extra for lunches"
+    "meta": "Sheet-pan meatballs · 425°F · rice at 4:30 · his: plain meatballs over rice · extras for Tuesday lunches"
   },
   "useFirst": [
     {
@@ -22,12 +22,20 @@
       "Work + daycare"
     ],
     [
+      "4:30 PM",
+      "Rice on (Zojirushi, 2 cups)"
+    ],
+    [
+      "5:15 PM",
+      "Oven 425°F · mix meatballs"
+    ],
+    [
       "Sunset",
       "{sunset}"
     ],
     [
-      "Dinner",
-      "Meatball rice bowls"
+      "6:00 PM",
+      "Dinner"
     ]
   ],
   "tomorrow": "Not planned yet",
@@ -41,8 +49,8 @@
     },
     "lunch": "<b>Little guy:</b> leftover pigs in a blanket, cut small. <b>Daycare: OK.</b>",
     "admin": [
-      "Pack extra meatballs + rice for Tuesday lunches (nut-free, daycare OK).",
-      "Quick cucumbers + soft-boiled eggs for the adult bowls.",
+      "4:30: rice on in the Zojirushi.",
+      "Pack plain meatballs + rice for Tuesday lunches.",
       "Hanukkah night 4 tonight: 4 candles + the shamash."
     ],
     "wisdom": "“I don't burn out. I add one more candle every night and call it a growth roadmap.”",
@@ -129,5 +137,322 @@
       }
     ]
   },
-  "recipe": null
+  "recipe": {
+    "title": "Gochujang Meatball Rice Bowls",
+    "facts": [
+      [
+        "Start",
+        "4:30 rice"
+      ],
+      [
+        "Hands-on",
+        "30 min"
+      ],
+      [
+        "Dinner",
+        "6:00"
+      ],
+      [
+        "Yields",
+        "3 + lunches"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ],
+    "tags": [
+      "Sheet pan",
+      "Weeknight"
+    ],
+    "kidTag": "plain meatballs (glaze-free), quartered, over rice · cucumbers on the side",
+    "shop": [
+      "Already bought: ground pork, ground beef, Persian cucumbers, scallions, panko, eggs",
+      "Pantry: gochujang, honey, soy, rice vinegar, sesame oil, furikake, sesame seeds"
+    ],
+    "prepNote": "two small things earlier in the day",
+    "prepAhead": [
+      "**4:30:** rice on in the Zojirushi (2 cups).",
+      "Optional at lunch: slice the cucumbers and salt them (bowl Q) so they're crisp-pickled by dinner."
+    ],
+    "bowlsNote": "Fill these at 5:15 while the oven heats to 425°F.",
+    "bowls": [
+      {
+        "tag": "M",
+        "name": "Meatball mix",
+        "when": "rolled 1st",
+        "items": [
+          "**1 lb** ground pork + **1 lb** ground beef",
+          "**½ cup** panko + **1** egg",
+          "**3** scallions (whites + light greens), minced",
+          "**1 tbsp** grated ginger · **2** garlic cloves, grated",
+          "**2 tbsp** soy · **1 tsp** sesame oil"
+        ]
+      },
+      {
+        "tag": "G",
+        "name": "Gochujang glaze",
+        "when": "warmed last, adults only",
+        "items": [
+          "**3 tbsp** gochujang · **2 tbsp** honey",
+          "**1 tbsp** soy · **1 tbsp** rice vinegar",
+          "**1 tsp** sesame oil · **1** garlic clove, grated"
+        ]
+      },
+      {
+        "tag": "Q",
+        "name": "Quick cucumbers",
+        "when": "no cooking",
+        "items": [
+          "**4** Persian cucumbers, sliced thin",
+          "**1 tbsp** rice vinegar · **1 tsp** sugar · **½ tsp** salt · sesame seeds"
+        ]
+      },
+      {
+        "tag": "E",
+        "name": "Soft eggs",
+        "when": "small pot, boiling",
+        "items": [
+          "**2** eggs (adults) + a bowl of ice water"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Toppings",
+        "when": "at the table",
+        "items": [
+          "Furikake · scallion greens · sesame seeds"
+        ]
+      }
+    ],
+    "gameNote": "Oven does the meatballs; the stove does eggs and glaze.",
+    "gamePlan": [
+      {
+        "time": "4:30",
+        "lane": "",
+        "text": "**Rice on** (Zojirushi).",
+        "big": true
+      },
+      {
+        "time": "5:15",
+        "lane": "",
+        "text": "**Oven to 425°F. Mise en place.** Fill bowls M, G, Q, E, T.",
+        "big": false
+      },
+      {
+        "time": "5:25",
+        "lane": "",
+        "text": "Roll about 32 meatballs (1½-inch) onto a parchment-lined sheet pan.",
+        "big": false
+      },
+      {
+        "time": "5:35",
+        "lane": "oven",
+        "text": "Meatballs in, **15–18 min**, to 160°F.",
+        "big": false
+      },
+      {
+        "time": "5:40",
+        "lane": "stove",
+        "text": "Eggs into boiling water, **6½ min**, then ice bath.",
+        "big": false
+      },
+      {
+        "time": "5:50",
+        "lane": "stove",
+        "text": "Glaze (G) in a wide skillet, bubble **1 min**.",
+        "big": false
+      },
+      {
+        "time": "5:53",
+        "lane": "stove",
+        "text": "Meatballs out. His plain ones first, then the adults' into the glaze.",
+        "big": false
+      },
+      {
+        "time": "5:55",
+        "lane": "",
+        "text": "**Bring it together.** Dinner at 6.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "Meatballs · 5:25",
+        "note": "Wet hands so the mix doesn't stick. Don't overwork it.",
+        "steps": [
+          [
+            "Mix bowl M gently with your hands until just combined.",
+            "",
+            "mix | glaze, cucumbers, eggs waiting"
+          ],
+          [
+            "Roll **1½-inch** balls (about 32) onto the lined pan, almost touching is fine.",
+            "",
+            "32 on the pan | everything else waiting"
+          ],
+          [
+            "IN: **meatballs**, 425°F, **15–18 min**, until browned and 160°F inside.",
+            "While they bake: soft eggs and the glaze.",
+            "meatballs (oven) | eggs, glaze"
+          ]
+        ]
+      },
+      {
+        "title": "Stove · 5:40",
+        "note": "Small pot for eggs, wide skillet for the glaze.",
+        "steps": [
+          [
+            "IN: **eggs (E)** into gently boiling water, **6½ min**.",
+            "",
+            "eggs | meatballs (oven)"
+          ],
+          [
+            "OUT → ice bath: the eggs. Peel when cool enough to touch.",
+            "",
+            "empty pot | meatballs (oven)"
+          ],
+          [
+            "IN: **glaze (G)** in the skillet, medium, bubble **1 min** until glossy.",
+            "",
+            "glaze | meatballs (oven)"
+          ],
+          [
+            "OUT → his plate: **8 plain meatballs** straight from the oven. Quarter them.",
+            "Pack 8 more plain for Tuesday lunches.",
+            "glaze | adult meatballs"
+          ],
+          [
+            "IN: the adult meatballs into the glaze, toss **1 min** until coated. Heat off.",
+            "",
+            "glazed meatballs | rice, eggs, cucumbers"
+          ]
+        ]
+      }
+    ],
+    "togetherNote": "5:55",
+    "together": [
+      "Rice in bowls, glazed meatballs on top, quick cucumbers on the side.",
+      "Halve a soft egg over each adult bowl. Furikake, scallion greens, sesame.",
+      "His bowl: plain quartered meatballs over rice, cucumbers on the side."
+    ],
+    "forTomorrow": [
+      "Pack plain meatballs + rice for Tuesday lunches (nut-free, daycare OK).",
+      "Fridge leftover glaze for the adult lunches."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain meatballs + rice, packed cold in his self-heating box. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "Meatballs",
+        "items": [
+          "1 lb ground pork",
+          "1 lb ground beef",
+          "½ cup panko",
+          "1 egg",
+          "3 scallions",
+          "1 tbsp ginger",
+          "2 garlic cloves",
+          "2 tbsp soy",
+          "1 tsp sesame oil"
+        ]
+      },
+      {
+        "name": "Glaze",
+        "items": [
+          "3 tbsp gochujang",
+          "2 tbsp honey",
+          "1 tbsp soy",
+          "1 tbsp rice vinegar",
+          "1 tsp sesame oil",
+          "1 garlic clove"
+        ]
+      },
+      {
+        "name": "Bowls",
+        "items": [
+          "2 cups rice",
+          "4 Persian cucumbers",
+          "2 eggs",
+          "Furikake",
+          "Scallion greens",
+          "Sesame seeds"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "4:30: rice on in the Zojirushi (2 cups).",
+        "secs": 0
+      },
+      {
+        "text": "5:15: oven to 425°F. Mise en place: fill bowls M, G, Q, E, T.",
+        "secs": 0
+      },
+      {
+        "text": "Mix the meatball mix gently; roll about 32 balls (1½-inch) onto a lined sheet pan.",
+        "secs": 0
+      },
+      {
+        "text": "IN: meatballs into the oven until browned and 160°F.",
+        "secs": 960,
+        "note": "15–18 min",
+        "pan": "meatballs (oven) | eggs, glaze"
+      },
+      {
+        "text": "IN: eggs into gently boiling water.",
+        "secs": 390,
+        "note": "6½ min",
+        "pan": "eggs | meatballs (oven)"
+      },
+      {
+        "text": "OUT → ice bath: the eggs.",
+        "secs": 0,
+        "pan": "empty pot | meatballs (oven)"
+      },
+      {
+        "text": "IN: glaze in a wide skillet, bubble until glossy.",
+        "secs": 60,
+        "note": "1 min",
+        "pan": "glaze | meatballs (oven)"
+      },
+      {
+        "text": "OUT → his plate: 8 plain meatballs, quartered. Pack 8 more plain for lunches.",
+        "secs": 0,
+        "pan": "glaze | adult meatballs"
+      },
+      {
+        "text": "IN: adult meatballs into the glaze, toss until coated. Heat off.",
+        "secs": 60,
+        "note": "1 min",
+        "pan": "glazed meatballs | rice, eggs, cucumbers"
+      },
+      {
+        "text": "Bring it together: rice, meatballs, cucumbers, halved soft egg, furikake, scallions, sesame.",
+        "secs": 0
+      }
+    ],
+    "ingredients": [
+      "1 lb ground pork",
+      "1 lb ground beef",
+      "½ cup panko",
+      "1 egg",
+      "3 scallions",
+      "1 tbsp ginger",
+      "2 garlic cloves",
+      "2 tbsp soy",
+      "1 tsp sesame oil",
+      "3 tbsp gochujang",
+      "2 tbsp honey",
+      "1 tbsp soy",
+      "1 tbsp rice vinegar",
+      "1 tsp sesame oil",
+      "1 garlic clove",
+      "2 cups rice",
+      "4 Persian cucumbers",
+      "2 eggs",
+      "Furikake",
+      "Scallion greens",
+      "Sesame seeds"
+    ]
+  }
 }
