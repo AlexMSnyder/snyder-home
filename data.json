@@ -1,561 +1,129 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "sample": false,
   "dinner": {
-    "title": "Kung Pao Pastrami, Mission Chinese Style + Scallion Pancake Latkes",
-    "meta": "Hanukkah night 1 + Shabbat · latkes at 2:30, stir-fry at 5:35 · dinner at 6"
+    "title": "Sonoran Dogs",
+    "meta": "Bacon-wrapped on the Woodfire · pinto beans, pico, jalapeño salsa · his is a plain dog in a bun"
   },
   "useFirst": [
     {
-      "item": "Russet potatoes",
-      "when": "Latkes today",
+      "item": "Leftover latkes + pastrami",
+      "when": "Lunch",
       "hot": true
-    },
-    {
-      "item": "Chili crisp · black vinegar",
-      "when": "Tonight"
     }
   ],
   "today": [
     [
-      "2:30 PM",
-      "Fry latkes, then garlic chips"
+      "Morning",
+      "Big grocery shop"
     ],
     [
-      "3:20 PM",
-      "Mise en place bowls"
+      "Sunset",
+      "{sunset}"
     ],
     [
-      "Sundown",
-      "Candles: Hanukkah first, then Shabbat"
-    ],
-    [
-      "5:15 PM",
-      "Soak rice cakes · oven 400°F"
-    ],
-    [
-      "5:35 PM",
-      "Stir-fry starts"
-    ],
-    [
-      "6:00 PM",
-      "Dinner"
+      "Dinner",
+      "Sonoran dogs on the Woodfire"
     ]
   ],
-  "tomorrow": "Big grocery shop · plan the next half week",
-  "groceries": "Big shop list is in Reminders (36 items, Asian market + regular store). Tonight's items first.",
+  "tomorrow": "Pigs in a blanket, upgraded (Sonoran pigs + sides for Dad)",
+  "groceries": "Big shop done Saturday · list lives in Reminders",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "ner",
-      "he": "נֵר",
-      "en": "candle"
+      "translit": "lachmaniyah",
+      "he": "לַחְמָנִיָּה",
+      "en": "bun"
     },
-    "lunch": "<b>No daycare tomorrow.</b> Leftover latkes reheat in the oven at 400°F. His plate tonight: plain rice cakes, potatoes, pastrami + a latke, no peanuts or chiles.",
+    "lunch": "<b>No daycare today.</b> Leftover latkes + pastrami for lunch.",
     "admin": [
-      "Shop for tonight: ¾–1 lb pastrami slab, 1 lb rice cakes, red bell pepper, 2 bunches scallions, applesauce.",
-      "Check at home: eggs (2), ginger, flour, chicken stock (water works).",
-      "Menorah, candles and matches ready before sundown. Big shop is tomorrow."
+      "Save leftover bacon, beans and pico for Sunday's pigs in a blanket.",
+      "Keep the extra hot dogs for Sunday (one pack covers both nights).",
+      "Hanukkah night 2 tonight: 2 candles + the shamash."
     ],
-    "wisdom": "“I don't burn out. I add one more candle every night and call it a growth roadmap.”",
-    "deploy": "Deploy it in: any planning meeting that says ‘we'll scale this gradually.’",
-    "activity": "<b>Activity:</b> count the candles on the menorah together, “echad!” for the first one",
+    "wisdom": "“I'm not overcommitted. I'm wrapped in bacon, fully loaded, and still holding my shape on the grill.”",
+    "deploy": "Deploy it in: the Monday standup when someone asks if you have capacity.",
+    "activity": "<b>Activity:</b> put grocery bags on the floor and let him find the round things and the long things",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "luminous",
-        "fun": "Lighting the first candle and the whole quarter's priorities in one graceful move.",
-        "lucky": "Lucky: menorah blue · one · 4:45",
+        "energy": "magnetic",
+        "fun": "Will run the big grocery shop like a quarterly offsite: agenda, snacks, zero wasted aisles.",
+        "lucky": "Lucky: Havdalah gold · two · 5:10",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
         "sections": [
           [
             "Work",
-            "Wrap the week early; the inbox will still be there on Monday."
+            "No email on a Saturday. The deck will still be beautiful on Monday."
           ],
           [
             "Love",
-            "Let someone else strike the match tonight and cheer loudly."
+            "Share the last bite of something good without announcing it."
           ],
           [
             "Money",
-            "Gelt counts as a budget line. Chocolate gelt, anyway."
+            "Stick to the list; the end-cap display is not a strategy."
           ],
           [
             "Wellness",
-            "Phones down when the candles are lit."
+            "A slow walk between the shop and the candles."
           ]
         ]
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "steady",
-        "fun": "Will line the candles up perfectly straight, left to right, and quietly love it.",
-        "lucky": "Lucky: wax white · eight · 5:15",
+        "energy": "smoky",
+        "fun": "Will wrap every dog in exactly one strip of bacon, seam side down, and feel deeply at peace.",
+        "lucky": "Lucky: ember orange · four · 4:30",
         "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
         "sections": [
           [
             "Work",
-            "Finish the one task that's been nagging you all week."
+            "Unpack the groceries by zone. You know you want to."
           ],
           [
             "Love",
-            "Take the first-night photo; nobody else will remember to."
+            "Hand over the lighter for candle two and let someone else shine."
           ],
           [
             "Money",
-            "Count the candle box before night eight surprises you."
+            "One pack of dogs covers two dinners. Quiet victory."
           ],
           [
             "Wellness",
-            "Slow Shabbat evening. Early bedtime is allowed."
+            "Sit down while you eat. Grill master's orders."
           ]
         ]
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "glowy",
-        "fun": "Will blow at the candles like it's a birthday and be very confused when they stay lit.",
-        "lucky": "Lucky: dreidel red · two · bath time",
-        "overview": "The stars predict wide eyes at the menorah, sticky gelt fingers and a dreidel that rolls under the couch.",
+        "energy": "wiggly",
+        "fun": "Will point at the menorah and announce “two!” whether or not that's the number.",
+        "lucky": "Lucky: bun beige · two · after-dinner zoomies",
+        "overview": "The stars predict a plain hot dog, very serious ketchup decisions and two candles that are absolutely not for blowing out.",
         "sections": [
           [
             "Play",
-            "Spinning anything that might be a dreidel."
+            "Riding in the cart like a tiny king."
           ],
           [
             "Words",
-            "“Ner” means candle."
+            "“Lachmaniyah” means bun. Say it with your mouth full."
           ],
           [
             "Snacks",
-            "One chocolate coin, mostly unwrapped by Daddy."
+            "The end of the bun, saved specially."
           ],
           [
             "Nap",
-            "Dreams of glowing lights in the window."
+            "Dreams of a cart full of bananas."
           ]
         ]
       }
     ]
   },
-  "recipe": {
-    "title": "Kung Pao Pastrami, Mission Chinese Style, + Scallion Pancake Latkes",
-    "facts": [
-      [
-        "Start",
-        "2:30"
-      ],
-      [
-        "Hands-on",
-        "~1¾ hr"
-      ],
-      [
-        "Dinner",
-        "6:00"
-      ],
-      [
-        "Yields",
-        "3 + leftovers"
-      ],
-      [
-        "Daycare",
-        "NO (peanuts)"
-      ]
-    ],
-    "kidTag": "Plain rice cakes, potatoes + pastrami (cut small), a latke, applesauce · no peanuts or chiles",
-    "tags": [
-      "Hanukkah night 1",
-      "Shabbat"
-    ],
-    "ingredientGroups": [
-      {
-        "name": "For the latkes (makes ~14)",
-        "items": [
-          "2 lb russet potatoes (Yukons sold out)",
-          "½ yellow onion",
-          "4 scallions, sliced",
-          "1 tsp grated ginger",
-          "2 eggs",
-          "⅓ cup flour",
-          "1¼ tsp salt · ½ tsp pepper",
-          "Neutral oil (¼ inch for frying) + 1 tsp sesame oil",
-          "3 garlic cloves, thinly sliced (garlic chips)"
-        ]
-      },
-      {
-        "name": "For the stir-fry",
-        "items": [
-          "¾–1 lb pastrami (one thick slab), ½-inch cubes",
-          "1 lb Korean rice cakes, sliced ovals (tteokguk)",
-          "1 russet, ¼-inch sticks, in cold water",
-          "4–5 dried árbol chiles, snipped, seeds shaken out",
-          "4 scallion whites, 1-inch pieces",
-          "½ yellow onion (the other half), 1-inch pieces",
-          "3 garlic cloves, minced",
-          "3 tbsp neutral oil (1 at a time)"
-        ]
-      },
-      {
-        "name": "For the sauce (no sugar, no vinegar)",
-        "items": [
-          "2 tbsp soy",
-          "2–3 tbsp chili crisp",
-          "¼ cup chicken stock or water"
-        ]
-      },
-      {
-        "name": "For the finish",
-        "items": [
-          "1 red bell pepper, ½ × 1-inch pieces",
-          "½ cup roasted peanuts (adults)",
-          "4 scallion greens, sliced",
-          "½ tsp ground Sichuan pepper · toasted sesame seeds"
-        ]
-      },
-      {
-        "name": "On the side",
-        "items": [
-          "Dipping sauce: 3 tbsp soy, 2 tbsp black vinegar, 1 tbsp water, 1 tsp sugar, 1 tsp chili crisp",
-          "Ginger applesauce: 1 cup applesauce + ½ tsp grated ginger"
-        ]
-      }
-    ],
-    "ingredients": [
-      "2 lb russet potatoes (Yukons sold out)",
-      "½ yellow onion",
-      "4 scallions, sliced",
-      "1 tsp grated ginger",
-      "2 eggs",
-      "⅓ cup flour",
-      "1¼ tsp salt · ½ tsp pepper",
-      "Neutral oil (¼ inch for frying) + 1 tsp sesame oil",
-      "3 garlic cloves, thinly sliced (garlic chips)",
-      "¾–1 lb pastrami (one thick slab), ½-inch cubes",
-      "1 lb Korean rice cakes, sliced ovals (tteokguk)",
-      "1 russet, ¼-inch sticks, in cold water",
-      "4–5 dried árbol chiles, snipped, seeds shaken out",
-      "4 scallion whites, 1-inch pieces",
-      "½ yellow onion (the other half), 1-inch pieces",
-      "3 garlic cloves, minced",
-      "3 tbsp neutral oil (1 at a time)",
-      "2 tbsp soy",
-      "2–3 tbsp chili crisp",
-      "¼ cup chicken stock or water",
-      "1 red bell pepper, ½ × 1-inch pieces",
-      "½ cup roasted peanuts (adults)",
-      "4 scallion greens, sliced",
-      "½ tsp ground Sichuan pepper · toasted sesame seeds",
-      "Dipping sauce: 3 tbsp soy, 2 tbsp black vinegar, 1 tbsp water, 1 tsp sugar, 1 tsp chili crisp",
-      "Ginger applesauce: 1 cup applesauce + ½ tsp grated ginger"
-    ],
-    "steps": [
-      {
-        "text": "2:30 · Latkes: grate the russets and onion. Squeeze extra hard in a towel over a bowl and let the liquid sit.",
-        "secs": 180,
-        "note": "3 minutes, then pour off the water but keep the white starch."
-      },
-      {
-        "text": "Mix the starch back in with the scallions, ginger, eggs, flour, salt and pepper.",
-        "secs": 0
-      },
-      {
-        "text": "Heat ¼ inch oil + sesame oil, medium-high. Fry ¼-cup mounds, flattened, until deep golden. Drain on a rack.",
-        "secs": 210,
-        "note": "3–4 minutes per side, 4–5 per batch."
-      },
-      {
-        "text": "Garlic chips: heat down to medium-low, fry the sliced garlic in the same oil until golden. Drain, salt.",
-        "secs": 120,
-        "note": "About 2 minutes."
-      },
-      {
-        "text": "3:20 · Mise en place: potato sticks in cold water, pastrami cubed, chiles + whites, onion + garlic, sauce mixed, finish bowl, toppings, dipping sauce and ginger applesauce in the fridge.",
-        "secs": 0
-      },
-      {
-        "text": "Before sundown: candles. Hanukkah first, then Shabbat.",
-        "secs": 0
-      },
-      {
-        "text": "5:15 · Oven to 400°F. At 5:25, separate the sliced rice cakes into warm water.",
-        "secs": 600,
-        "note": "Soak 10 minutes (sliced ovals)."
-      },
-      {
-        "text": "5:35 · Rice cakes: 1 tbsp oil, drained and patted dry, ovals in one layer, not touching, flip once until golden spots. Out to a plate.",
-        "secs": 210,
-        "note": "3–4 minutes, flip once."
-      },
-      {
-        "text": "5:40 · Latkes on a rack over a sheet pan into the oven.",
-        "secs": 600,
-        "note": "10 minutes."
-      },
-      {
-        "text": "Potato sticks: drain. 1 tbsp oil + sticks + ¼ cup water, cover to steam, then uncover and fry until tender but firm. Out.",
-        "secs": 60,
-        "note": "Steam 1 minute, then fry 2–3."
-      },
-      {
-        "text": "Pastrami: high heat, near smoking. Spread out, leave 1 minute, toss, 1 minute more. Out. Scoop his plain portion now.",
-        "secs": 120,
-        "note": "2 minutes total."
-      },
-      {
-        "text": "Chiles + scallion whites: 1 tbsp oil, medium, until the chiles darken (not black).",
-        "secs": 45,
-        "note": "45 seconds."
-      },
-      {
-        "text": "Onion: high heat, 2 minutes. Garlic in for the last 20 seconds.",
-        "secs": 120,
-        "note": "2 minutes."
-      },
-      {
-        "text": "Rice cakes + potatoes back in, pour in the sauce, bubble.",
-        "secs": 60,
-        "note": "1 minute."
-      },
-      {
-        "text": "Pastrami back in with the bell pepper, peanuts and scallion greens. Toss, heat off. Latkes out of the oven.",
-        "secs": 30,
-        "note": "30 seconds."
-      },
-      {
-        "text": "5:55 · Platter: top with garlic chips, Sichuan pepper and sesame. Latkes with dipping sauce + ginger applesauce. Fish out the árbol chiles as you serve.",
-        "secs": 0
-      }
-    ],
-    "lunchbox": "<b style='color:var(--accent)'>Chag sameach + Shabbat shalom!</b> Peanuts make the adult stir-fry daycare NO; his plain plate is fine.",
-    "shop": [
-      "**¾–1 lb pastrami**, deli counter, one thick slab (not sliced), fatty is good",
-      "**1 lb Korean rice cakes** ✓ (you got the sliced ovals)",
-      "**1 red bell pepper**",
-      "**2 bunches scallions**",
-      "**Applesauce**, unsweetened",
-      "Check: **eggs** (2), **ginger**, **flour**, **chicken stock** (water works)"
-    ],
-    "shopNote": "Everything else is already home. Check the last one.",
-    "prepAhead": [
-      "Fry the latkes (Latkes section), then the garlic chips in the same oil.",
-      "Fill the mise en place bowls, including the two sauces.",
-      "Wipe down, run the dishwasher, light candles."
-    ],
-    "prepNote": "Everything here is done before candles. After that, the kitchen is calm.",
-    "bowls": [
-      {
-        "tag": "K",
-        "name": "Potato sticks",
-        "when": "cold water until 5:40",
-        "items": [
-          "**1** russet, peeled, sliced ⅛-inch, then cut into ¼-inch sticks"
-        ]
-      },
-      {
-        "tag": "P",
-        "name": "Pastrami",
-        "when": "sears 3rd, fast and hot",
-        "items": [
-          "Cut into **½-inch cubes**"
-        ]
-      },
-      {
-        "tag": "C",
-        "name": "Chiles + whites",
-        "when": "hits the oil 4th, 45 seconds",
-        "items": [
-          "**4–5** dried árbol, snipped, seeds shaken out",
-          "**4** scallion whites, 1-inch pieces"
-        ]
-      },
-      {
-        "tag": "V",
-        "name": "Onion + garlic",
-        "when": "goes in 5th",
-        "items": [
-          "**½** yellow onion (the other half), 1-inch pieces",
-          "**3** garlic cloves, minced (separate pile, last 20 sec)"
-        ]
-      },
-      {
-        "tag": "S",
-        "name": "Sauce · mix now",
-        "when": "no sugar, no vinegar, the MCF way",
-        "items": [
-          "**2 tbsp** soy",
-          "**2–3 tbsp** chili crisp",
-          "**¼ cup** chicken stock or water"
-        ]
-      },
-      {
-        "tag": "F",
-        "name": "Finish bowl",
-        "when": "tossed in at the very end so it stays crunchy",
-        "items": [
-          "**1** red bell pepper, ½ × 1-inch pieces",
-          "**½ cup** roasted peanuts (adults)",
-          "**4** scallion greens, sliced"
-        ]
-      },
-      {
-        "tag": "T",
-        "name": "Toppings",
-        "when": "at the table",
-        "items": [
-          "Fried garlic chips (from this afternoon)",
-          "**½ tsp** ground Sichuan pepper",
-          "Toasted sesame seeds"
-        ]
-      },
-      {
-        "tag": "D",
-        "name": "Dipping sauce · serving bowl",
-        "when": "fridge until dinner",
-        "items": [
-          "**3 tbsp** soy · **2 tbsp** black vinegar",
-          "**1 tbsp** water · **1 tsp** sugar · **1 tsp** chili crisp"
-        ]
-      },
-      {
-        "tag": "G",
-        "name": "Ginger applesauce · serving bowl",
-        "when": "fridge until dinner",
-        "items": [
-          "**1 cup** applesauce + **½ tsp** grated ginger"
-        ]
-      },
-      {
-        "tag": "R",
-        "name": "Rice cakes · at 5:25",
-        "when": "soak, don't prep ahead",
-        "items": [
-          "**1 lb** sliced ovals: separate them, warm water **10 min** only (thin slices soften fast)"
-        ]
-      }
-    ],
-    "bowlsNote": "Mission Chinese style meets ours: their potato and chili-oil finish, our rice cakes. Nothing gets chopped once the pan is hot.",
-    "gamePlan": [
-      {
-        "time": "2:30",
-        "lane": "",
-        "text": "**Latkes**, then garlic chips in the same oil. About 50 min.",
-        "big": true
-      },
-      {
-        "time": "3:20",
-        "lane": "",
-        "text": "**Mise en place.** Fill bowls K, P, C, V, S, F, T, D, G.",
-        "big": false
-      },
-      {
-        "time": "4:00",
-        "lane": "",
-        "text": "**Kitchen done.** Candles before sundown: Hanukkah first, then Shabbat.",
-        "big": true
-      },
-      {
-        "time": "5:15",
-        "lane": "",
-        "text": "**Oven to 400°F.** 5:25: rice cakes into warm water (R), 10 min.",
-        "big": false
-      },
-      {
-        "time": "5:35",
-        "lane": "stove",
-        "text": "Rice cakes, **3–4 min**, one layer, flip once. Out to a plate.",
-        "big": false
-      },
-      {
-        "time": "5:40",
-        "lane": "oven",
-        "text": "Latkes on a rack over a sheet pan, **10 min**.",
-        "big": false
-      },
-      {
-        "time": "5:41",
-        "lane": "stove",
-        "text": "Potato sticks (K): steam 1 min, fry 2–3 min. Out.",
-        "big": false
-      },
-      {
-        "time": "5:45",
-        "lane": "stove",
-        "text": "Pastrami (P), high, **2 min**. Out. Scoop his portion.",
-        "big": false
-      },
-      {
-        "time": "5:48",
-        "lane": "stove",
-        "text": "Chiles (C) 45 sec → onion (V) 2 min → garlic 20 sec.",
-        "big": false
-      },
-      {
-        "time": "5:52",
-        "lane": "stove",
-        "text": "Rice cakes + potatoes back, sauce (S), **1 min**. Pastrami + finish bowl (F), **30 sec**.",
-        "big": false
-      },
-      {
-        "time": "5:55",
-        "lane": "",
-        "text": "**Bring it together.** Dinner at 6.",
-        "big": true
-      }
-    ],
-    "gameNote": "Two tracks tonight. The oven reheats; the stove cooks.",
-    "cook": [
-      {
-        "title": "Scallion pancake latkes · 2:30",
-        "note": "Makes about 14. Frying early means no oil splatter at dinnertime.",
-        "steps": [
-          "**Grate** 2 lb russets + ½ yellow onion on the large holes of a box grater.",
-          [
-            "**Squeeze extra hard** in a clean towel over a bowl. Let the liquid sit 3 min.",
-            "Pour off the water but keep the white starch at the bottom. Mix it back in: it holds the latkes together."
-          ],
-          "**Mix in:** 4 sliced scallions, 1 tsp grated ginger, 2 eggs, ⅓ cup flour, 1¼ tsp salt, ½ tsp pepper.",
-          "**Heat ¼ inch neutral oil** + 1 tsp sesame oil in a big skillet, medium-high, until a shred sizzles.",
-          [
-            "**Fry** ¼-cup mounds, flattened, **3–4 min per side** until deep golden. 4–5 per batch.",
-            "While each batch fries, start filling the mise en place bowls."
-          ],
-          "**Drain on a rack** (not paper towels, they steam soft). Leave out until 5:40.",
-          "**Garlic chips:** heat to medium-low. Fry 3 thinly sliced garlic cloves in the same oil, **about 2 min**, until golden. Drain, salt."
-        ]
-      },
-      {
-        "title": "The stir-fry · 5:35",
-        "note": "Big skillet or wok, high heat, every bowl within reach.",
-        "steps": [
-          "**Rice cakes:** 1 tbsp oil, drained + patted-dry ovals in **one layer, not touching** (2 batches if needed). **3–4 min**, flip once, until golden spots. Out to a plate.",
-          "**Potatoes (K):** drain. 1 tbsp oil + potato sticks + **¼ cup water**, cover **1 min** to steam. Uncover, fry **2–3 min** until tender but firm. Out with the rice cakes.",
-          [
-            "**Pastrami (P):** heat to high, near smoking. Spread it out and leave it **1 min**, toss, **1 min** more. Out to a bowl.",
-            "Scoop his plain rice cakes, potatoes + pastrami into his bowl now."
-          ],
-          "**Chiles (C):** 1 tbsp oil, medium heat. **45 sec**, until the chiles darken, not black.",
-          "**Onion (V):** high heat, **2 min**. Garlic in for the last **20 sec**.",
-          "**Sauce (S):** rice cakes + potatoes back in, pour in the sauce, bubble **1 min**.",
-          [
-            "**Finish (F):** pastrami back in with the bell pepper, peanuts + scallion greens. Toss **30 sec**. Heat off.",
-            "Latkes come out of the oven now."
-          ]
-        ]
-      }
-    ],
-    "together": [
-      "Stir-fry onto a platter. **Toppings (T):** garlic chips, Sichuan pepper, sesame seeds.",
-      "Latkes on a plate. **Dipping sauce** + **ginger applesauce** beside them.",
-      "His plate: plain rice cakes, potatoes + pastrami (cut small), a latke, applesauce. No peanuts or chiles.",
-      "Fish out the árbol chiles as you serve. They flavor the oil; they're not for eating."
-    ],
-    "togetherNote": "5:55",
-    "forTomorrow": [
-      "Leftover latkes in the fridge; re-crisp at 400°F for lunch.",
-      "Big grocery shop tomorrow: the list is in Reminders."
-    ]
-  }
+  "recipe": null
 }
