@@ -2,17 +2,17 @@
   "date": "2026-12-07",
   "sample": false,
   "dinner": {
-    "title": "Gochujang Meatball Rice Bowls",
-    "meta": "Sheet-pan meatballs · 425°F · rice at 4:30 · his: plain meatballs over rice · extras for Tuesday lunches"
+    "title": "Sonoran Dogs",
+    "meta": "Moved from Saturday · skillet, about 30 min · his: plain dog in a bun, beans on the side"
   },
   "useFirst": [
     {
-      "item": "Persian cucumbers",
+      "item": "Last 4 hot dogs",
       "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Gochujang · furikake",
+      "item": "Pico + salsa verde",
       "when": "Tonight"
     }
   ],
@@ -22,23 +22,23 @@
       "Work + daycare"
     ],
     [
-      "4:30 PM",
-      "Rice on (Zojirushi, 2 cups)"
+      "5:15 PM",
+      "Mise en place"
     ],
     [
-      "5:15 PM",
-      "Oven 425°F · mix meatballs"
+      "5:30 PM",
+      "Skillet on"
     ],
     [
       "Sunset",
       "{sunset}"
     ],
     [
-      "6:00 PM",
+      "5:50 PM",
       "Dinner"
     ]
   ],
-  "tomorrow": "Not planned yet",
+  "tomorrow": "Tuesday dinner not planned yet",
   "groceries": "Big shop done Saturday · list lives in Reminders",
   "scenes": [],
   "daily": {
@@ -47,10 +47,10 @@
       "he": "כַּדּוּר",
       "en": "ball"
     },
-    "lunch": "<b>Little guy:</b> leftover pigs in a blanket, cut small. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> Saturday's plain meatballs + rice. <b>Daycare: OK.</b>",
     "admin": [
-      "4:30: rice on in the Zojirushi.",
-      "Pack plain meatballs + rice for Tuesday lunches.",
+      "Plan Tue–Wed dinners.",
+      "Pack leftover dog pieces + beans for Tuesday.",
       "Hanukkah night 4 tonight: 4 candles + the shamash."
     ],
     "wisdom": "“I don't burn out. I add one more candle every night and call it a growth roadmap.”",
@@ -138,11 +138,11 @@
     ]
   },
   "recipe": {
-    "title": "Gochujang Meatball Rice Bowls",
+    "title": "Sonoran Dogs",
     "facts": [
       [
         "Start",
-        "4:30 rice"
+        "5:15"
       ],
       [
         "Hands-on",
@@ -150,11 +150,11 @@
       ],
       [
         "Dinner",
-        "6:00"
+        "5:50"
       ],
       [
         "Yields",
-        "3 + lunches"
+        "3 + lunch"
       ],
       [
         "Daycare",
@@ -162,297 +162,227 @@
       ]
     ],
     "tags": [
-      "Sheet pan",
-      "Weeknight"
+      "Rotation winner"
     ],
-    "kidTag": "plain meatballs (glaze-free), quartered, over rice · cucumbers on the side",
+    "kidTag": "plain dog, cut lengthwise in quarters then small pieces · beans on the side",
     "shop": [
-      "Already bought: ground pork, ground beef, Persian cucumbers, scallions, panko, eggs",
-      "Pantry: gochujang, honey, soy, rice vinegar, sesame oil, furikake, sesame seeds"
+      "Already home: the last 4 hot dogs, bolillo rolls, 1 can pinto beans, pico, salsa verde, limes",
+      "Check: **1 onion** + **1 jalapeño** for charring (skip if you're out)"
     ],
-    "prepNote": "two small things earlier in the day",
     "prepAhead": [
-      "**4:30:** rice on in the Zojirushi (2 cups).",
-      "Optional at lunch: slice the cucumbers and salt them (bowl Q) so they're crisp-pickled by dinner."
+      "Nothing ahead tonight. All prep fits in 15 minutes at 5:15.",
+      "Use the **last 4 dogs** and the **second can of pinto beans** (Sunday used the other half)."
     ],
-    "bowlsNote": "Fill these at 5:15 while the oven heats to 425°F.",
+    "prepNote": "tonight is a short one",
+    "bowlsNote": "Fill these at 5:15, before any heat goes on.",
     "bowls": [
       {
-        "tag": "M",
-        "name": "Meatball mix",
-        "when": "rolled 1st",
+        "tag": "D",
+        "name": "Dogs",
+        "when": "go in the skillet 2nd",
         "items": [
-          "**1 lb** ground pork + **1 lb** ground beef",
-          "**½ cup** panko + **1** egg",
-          "**3** scallions (whites + light greens), minced",
-          "**1 tbsp** grated ginger · **2** garlic cloves, grated",
-          "**2 tbsp** soy · **1 tsp** sesame oil"
+          "**4** all-beef hot dogs, each scored with shallow diagonal cuts"
         ]
       },
       {
-        "tag": "G",
-        "name": "Gochujang glaze",
-        "when": "warmed last, adults only",
+        "tag": "V",
+        "name": "Char veg",
+        "when": "go in the skillet 1st",
         "items": [
-          "**3 tbsp** gochujang · **2 tbsp** honey",
-          "**1 tbsp** soy · **1 tbsp** rice vinegar",
-          "**1 tsp** sesame oil · **1** garlic clove, grated"
+          "**1** onion, sliced",
+          "**1** jalapeño, sliced",
+          "**1 tbsp** neutral oil, salt"
         ]
       },
       {
-        "tag": "Q",
-        "name": "Quick cucumbers",
-        "when": "no cooking",
+        "tag": "B",
+        "name": "Beans",
+        "when": "small pot, low heat",
         "items": [
-          "**4** Persian cucumbers, sliced thin",
-          "**1 tbsp** rice vinegar · **1 tsp** sugar · **½ tsp** salt · sesame seeds"
-        ]
-      },
-      {
-        "tag": "E",
-        "name": "Soft eggs",
-        "when": "small pot, boiling",
-        "items": [
-          "**2** eggs (adults) + a bowl of ice water"
+          "**1** can pinto beans, drained",
+          "**½ tsp** cumin, pinch salt"
         ]
       },
       {
         "tag": "T",
-        "name": "Toppings",
-        "when": "at the table",
+        "name": "Toppings · on the table",
+        "when": "no cooking",
         "items": [
-          "Furikake · scallion greens · sesame seeds"
+          "Pico de gallo",
+          "Salsa verde",
+          "**Lime-mayo:** 3 tbsp mayo + squeeze of lime",
+          "Yellow mustard"
+        ]
+      },
+      {
+        "tag": "R",
+        "name": "Rolls",
+        "when": "toasted last",
+        "items": [
+          "**4** bolillo rolls, split, not all the way through"
         ]
       }
     ],
-    "gameNote": "Oven does the meatballs; the stove does eggs and glaze.",
     "gamePlan": [
       {
-        "time": "4:30",
-        "lane": "",
-        "text": "**Rice on** (Zojirushi).",
+        "time": "5:15",
+        "text": "**Mise en place.** Fill bowls D, V, B, T, R.",
         "big": true
       },
       {
-        "time": "5:15",
-        "lane": "",
-        "text": "**Oven to 425°F. Mise en place.** Fill bowls M, G, Q, E, T.",
-        "big": false
-      },
-      {
-        "time": "5:25",
-        "lane": "",
-        "text": "Roll about 32 meatballs (1½-inch) onto a parchment-lined sheet pan.",
-        "big": false
-      },
-      {
-        "time": "5:35",
-        "lane": "oven",
-        "text": "Meatballs in, **15–18 min**, to 160°F.",
-        "big": false
-      },
-      {
-        "time": "5:40",
+        "time": "5:30",
         "lane": "stove",
-        "text": "Eggs into boiling water, **6½ min**, then ice bath.",
-        "big": false
+        "text": "Skillet, high: char veg (V), **7 min**."
       },
       {
-        "time": "5:50",
+        "time": "5:32",
+        "lane": "pot",
+        "text": "Beans (B) on low, mash a little."
+      },
+      {
+        "time": "5:37",
         "lane": "stove",
-        "text": "Glaze (G) in a wide skillet, bubble **1 min**.",
-        "big": false
+        "text": "Same skillet: dogs (D), **5 min**."
       },
       {
-        "time": "5:53",
+        "time": "5:43",
         "lane": "stove",
-        "text": "Meatballs out. His plain ones first, then the adults' into the glaze.",
-        "big": false
+        "text": "Rolls (R) cut-side down, **30 sec**."
       },
       {
-        "time": "5:55",
-        "lane": "",
-        "text": "**Bring it together.** Dinner at 6.",
+        "time": "5:45",
+        "text": "**Build** (bring it together). Dinner at 5:50.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Meatballs · 5:25",
-        "note": "Wet hands so the mix doesn't stick. Don't overwork it.",
+        "title": "Skillet · 5:30",
+        "note": "Cast iron or the Woodfire griddle. One pan does everything.",
         "steps": [
           [
-            "Mix bowl M gently with your hands until just combined.",
+            "IN: **char veg (V)**. High heat, **6–8 min**, until blistered and soft. Salt.",
             "",
-            "mix | glaze, cucumbers, eggs waiting"
+            "veg | nothing yet"
           ],
           [
-            "Roll **1½-inch** balls (about 32) onto the lined pan, almost touching is fine.",
+            "OUT → veg plate: the charred veg.",
             "",
-            "32 on the pan | everything else waiting"
+            "empty | charred veg (veg plate)"
           ],
           [
-            "IN: **meatballs**, 425°F, **15–18 min**, until browned and 160°F inside.",
-            "While they bake: soft eggs and the glaze.",
-            "meatballs (oven) | eggs, glaze"
-          ]
-        ]
-      },
-      {
-        "title": "Stove · 5:40",
-        "note": "Small pot for eggs, wide skillet for the glaze.",
-        "steps": [
-          [
-            "IN: **eggs (E)** into gently boiling water, **6½ min**.",
-            "",
-            "eggs | meatballs (oven)"
+            "IN: **dogs (D)**. Medium-high, **4–5 min**, turning, until crackly and split along the cuts.",
+            "While the dogs cook, stir the beans (B) and mash them lightly so they hold together.",
+            "dogs | charred veg (veg plate) · beans (pot)"
           ],
           [
-            "OUT → ice bath: the eggs. Peel when cool enough to touch.",
+            "OUT → his plate: **1 plain dog**. Cut it lengthwise in quarters, then into small pieces.",
             "",
-            "empty pot | meatballs (oven)"
+            "3 dogs | his dog (his plate)"
           ],
           [
-            "IN: **glaze (G)** in the skillet, medium, bubble **1 min** until glossy.",
+            "OUT → dog plate: the other 3 dogs.",
             "",
-            "glaze | meatballs (oven)"
+            "empty | dogs (dog plate) · veg (veg plate)"
           ],
           [
-            "OUT → his plate: **8 plain meatballs** straight from the oven. Quarter them.",
-            "Pack 8 more plain for Tuesday lunches.",
-            "glaze | adult meatballs"
+            "IN: **rolls (R)**, cut-side down, **30 sec**, until toasty.",
+            "",
+            "rolls | everything else is waiting"
           ],
           [
-            "IN: the adult meatballs into the glaze, toss **1 min** until coated. Heat off.",
+            "OUT → board: the rolls. Heat off.",
             "",
-            "glazed meatballs | rice, eggs, cucumbers"
+            "empty | all of it, ready to build"
           ]
         ]
       }
     ],
-    "togetherNote": "5:55",
     "together": [
-      "Rice in bowls, glazed meatballs on top, quick cucumbers on the side.",
-      "Halve a soft egg over each adult bowl. Furikake, scallion greens, sesame.",
-      "His bowl: plain quartered meatballs over rice, cucumbers on the side."
+      "Smear **beans** inside each roll.",
+      "Add a **dog**, then **charred veg** and **pico**.",
+      "Zigzag **mustard** and **lime-mayo**, then salsa verde to taste.",
+      "His plate: dog pieces, beans on the side, a little roll."
     ],
     "forTomorrow": [
-      "Pack plain meatballs + rice for Tuesday lunches (nut-free, daycare OK).",
-      "Fridge leftover glaze for the adult lunches."
+      "Pack leftover dog pieces + beans for Tuesday's lunch. Daycare OK.",
+      "Tuesday dinner isn't planned yet."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain meatballs + rice, packed cold in his self-heating box. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> dog pieces and beans packed warm, pico cold on the side. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Meatballs",
+        "name": "Dogs",
         "items": [
-          "1 lb ground pork",
-          "1 lb ground beef",
-          "½ cup panko",
-          "1 egg",
-          "3 scallions",
-          "1 tbsp ginger",
-          "2 garlic cloves",
-          "2 tbsp soy",
-          "1 tsp sesame oil"
+          "4 all-beef hot dogs",
+          "4 bolillo rolls",
+          "1 tbsp neutral oil"
         ]
       },
       {
-        "name": "Glaze",
+        "name": "Char veg + beans",
         "items": [
-          "3 tbsp gochujang",
-          "2 tbsp honey",
-          "1 tbsp soy",
-          "1 tbsp rice vinegar",
-          "1 tsp sesame oil",
-          "1 garlic clove"
+          "1 onion, sliced",
+          "1 jalapeño, sliced",
+          "1 can pinto beans",
+          "½ tsp cumin"
         ]
       },
       {
-        "name": "Bowls",
+        "name": "Toppings",
         "items": [
-          "2 cups rice",
-          "4 Persian cucumbers",
-          "2 eggs",
-          "Furikake",
-          "Scallion greens",
-          "Sesame seeds"
+          "Pico de gallo",
+          "Salsa verde",
+          "3 tbsp mayo + lime",
+          "Yellow mustard"
         ]
       }
     ],
     "steps": [
       {
-        "text": "4:30: rice on in the Zojirushi (2 cups).",
+        "text": "Mise en place: fill bowls D, V, B, T, R.",
         "secs": 0
       },
       {
-        "text": "5:15: oven to 425°F. Mise en place: fill bowls M, G, Q, E, T.",
-        "secs": 0
+        "text": "IN: char veg (V). High heat until blistered and soft. Salt.",
+        "secs": 420,
+        "note": "6–8 min",
+        "pan": "veg"
       },
       {
-        "text": "Mix the meatball mix gently; roll about 32 balls (1½-inch) onto a lined sheet pan.",
-        "secs": 0
-      },
-      {
-        "text": "IN: meatballs into the oven until browned and 160°F.",
-        "secs": 960,
-        "note": "15–18 min",
-        "pan": "meatballs (oven) | eggs, glaze"
-      },
-      {
-        "text": "IN: eggs into gently boiling water.",
-        "secs": 390,
-        "note": "6½ min",
-        "pan": "eggs | meatballs (oven)"
-      },
-      {
-        "text": "OUT → ice bath: the eggs.",
+        "text": "OUT → veg plate: the charred veg.",
         "secs": 0,
-        "pan": "empty pot | meatballs (oven)"
+        "pan": "empty | charred veg (veg plate)"
       },
       {
-        "text": "IN: glaze in a wide skillet, bubble until glossy.",
-        "secs": 60,
-        "note": "1 min",
-        "pan": "glaze | meatballs (oven)"
+        "text": "IN: dogs (D), medium-high, turning, until crackly. Beans (B) on low in a small pot, mash a little.",
+        "secs": 300,
+        "note": "4–5 min",
+        "pan": "dogs | veg (veg plate) · beans (pot)"
       },
       {
-        "text": "OUT → his plate: 8 plain meatballs, quartered. Pack 8 more plain for lunches.",
+        "text": "OUT → his plate: 1 plain dog. Cut lengthwise in quarters, then small pieces.",
         "secs": 0,
-        "pan": "glaze | adult meatballs"
+        "pan": "3 dogs | his dog (his plate)"
       },
       {
-        "text": "IN: adult meatballs into the glaze, toss until coated. Heat off.",
-        "secs": 60,
-        "note": "1 min",
-        "pan": "glazed meatballs | rice, eggs, cucumbers"
+        "text": "OUT → dog plate: the other 3 dogs.",
+        "secs": 0,
+        "pan": "empty | dogs, veg, beans"
       },
       {
-        "text": "Bring it together: rice, meatballs, cucumbers, halved soft egg, furikake, scallions, sesame.",
+        "text": "IN: rolls (R), cut-side down, until toasty.",
+        "secs": 30,
+        "pan": "rolls | everything else"
+      },
+      {
+        "text": "OUT → board: the rolls. Heat off.",
+        "secs": 0,
+        "pan": "empty | ready to build"
+      },
+      {
+        "text": "Build: beans in the roll, dog, charred veg, pico, mustard + lime-mayo zigzag, salsa verde.",
         "secs": 0
       }
-    ],
-    "ingredients": [
-      "1 lb ground pork",
-      "1 lb ground beef",
-      "½ cup panko",
-      "1 egg",
-      "3 scallions",
-      "1 tbsp ginger",
-      "2 garlic cloves",
-      "2 tbsp soy",
-      "1 tsp sesame oil",
-      "3 tbsp gochujang",
-      "2 tbsp honey",
-      "1 tbsp soy",
-      "1 tbsp rice vinegar",
-      "1 tsp sesame oil",
-      "1 garlic clove",
-      "2 cups rice",
-      "4 Persian cucumbers",
-      "2 eggs",
-      "Furikake",
-      "Scallion greens",
-      "Sesame seeds"
     ]
   }
 }
