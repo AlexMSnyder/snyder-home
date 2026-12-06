@@ -43,9 +43,9 @@
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "naknik",
-      "he": "נַקְנִיק",
-      "en": "hot dog"
+      "translit": "smicha",
+      "he": "שְׂמִיכָה",
+      "en": "blanket"
     },
     "lunch": "<b>No daycare today.</b> Monday lunch: leftover pigs in a blanket, cut small. <b>Daycare: OK.</b>",
     "admin": [
@@ -53,87 +53,96 @@
       "Save the last 4 hot dogs + second can of beans for Monday's Sonoran dogs.",
       "Hanukkah night 3 tonight: 3 candles + the shamash."
     ],
-    "wisdom": "“I don't burn out. I add one more candle every night and call it a growth roadmap.”",
-    "deploy": "Deploy it in: any planning meeting that says ‘we'll scale this gradually.’",
-    "activity": "<b>Activity:</b> count the candles on the menorah together, “echad!” for the first one",
+    "wisdom": "“I'm not hiding from the problem. I'm wrapped in a flaky layer of strategy and coming out golden in fifteen minutes.”",
+    "deploy": "Deploy it in: any Monday stand-up where someone asks “where are we on that?”",
+    "activity": "<b>Activity:</b> tuck a stuffed animal under a blanket, say “smicha!”, then whip it off for a big reveal",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "luminous",
-        "fun": "Lighting the first candle and the whole quarter's priorities in one graceful move.",
-        "lucky": "Lucky: menorah blue · one · 4:45",
-        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "energy": "radiant",
+        "fun": "Curating the dip board like a keynote: three sauces, perfect spacing, zero notes.",
+        "lucky": "Lucky: candle gold · three · 5:50",
+        "reading": "Venus loves a balanced spread, and tonight's dip board is exactly that: something creamy, something spicy, something classic. Let the Sunday stay slow and unscheduled until the oven goes on. Three candles after dinner, and you get to pick who lights the shamash.",
+        "overview": "Venus loves a balanced spread, and tonight's dip board is exactly that: something creamy, something spicy, something classic. Let the Sunday stay slow and unscheduled until the oven goes on. Three candles after dinner, and you get to pick who lights the shamash.",
         "sections": [
           [
             "Work",
-            "Wrap the week early; the inbox will still be there on Monday."
+            "Leave the week's planning for tomorrow; Sunday is not a sprint."
           ],
           [
             "Love",
-            "Let someone else strike the match tonight and cheer loudly."
+            "Hand someone the best-looking pig on the platter without comment."
           ],
           [
             "Money",
-            "Gelt counts as a budget line. Chocolate gelt, anyway."
+            "The fridge is stocked. Today's budget is zero and that's a win."
           ],
           [
             "Wellness",
-            "Phones down when the candles are lit."
+            "A cozy-blanket hour on the couch counts as self-care."
           ]
-        ]
+        ],
+        "do": "Taste the chipotle crema first and declare it approved.",
+        "dont": "Opening the laptop before the candles are lit."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "steady",
-        "fun": "Will line the candles up perfectly straight, left to right, and quietly love it.",
-        "lucky": "Lucky: wax white · eight · 5:15",
-        "overview": "Written for fun. Tap the button below for today's full reading at Hindustan Times.",
+        "energy": "precise",
+        "fun": "Will cut 16 minis to identical lengths and feel a deep, private peace.",
+        "lucky": "Lucky: cheddar orange · four · 5:15",
+        "reading": "Mercury rewards the planner, and today's plan is tidy: oven at 5:15, pigs in at 5:30, dinner by 5:50. Keep his four plain ones on their own side of the pan and the rest takes care of itself. Remember to set aside the last four hot dogs and the second can of beans for Monday.",
+        "overview": "Mercury rewards the planner, and today's plan is tidy: oven at 5:15, pigs in at 5:30, dinner by 5:50. Keep his four plain ones on their own side of the pan and the rest takes care of itself. Remember to set aside the last four hot dogs and the second can of beans for Monday.",
         "sections": [
           [
             "Work",
-            "Finish the one task that's been nagging you all week."
+            "One small task done before dinner clears your head for the week."
           ],
           [
             "Love",
-            "Take the first-night photo; nobody else will remember to."
+            "Load the Sonoran pigs with extra crema for the person who deserves it."
           ],
           [
             "Money",
-            "Count the candle box before night eight surprises you."
+            "Saving tomorrow's ingredients tonight is basically investing."
           ],
           [
             "Wellness",
-            "Slow Shabbat evening. Early bedtime is allowed."
+            "Early night after the menorah. You've earned it."
           ]
-        ]
+        ],
+        "do": "Pull the crescent dough out at 5:00 so it unrolls clean.",
+        "dont": "Eating the slaw straight from the bowl before it's served."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "glowy",
-        "fun": "Will blow at the candles like it's a birthday and be very confused when they stay lit.",
-        "lucky": "Lucky: dreidel red · two · bath time",
-        "overview": "The stars predict wide eyes at the menorah, sticky gelt fingers and a dreidel that rolls under the couch.",
+        "energy": "snuggly",
+        "fun": "Convinced the tiny hot dogs are wearing pajamas and are about to take a nap.",
+        "lucky": "Lucky: ketchup red · three · after bath",
+        "reading": "The stars see a small boy dragging a blanket around the house all afternoon, then shouting at the oven to hurry up. Tiny pigs in tiny blankets will be inspected, unwrapped, and eaten in the wrong order. Three candles will be counted at least five times.",
+        "overview": "The stars see a small boy dragging a blanket around the house all afternoon, then shouting at the oven to hurry up. Tiny pigs in tiny blankets will be inspected, unwrapped, and eaten in the wrong order. Three candles will be counted at least five times.",
         "sections": [
           [
             "Play",
-            "Spinning anything that might be a dreidel."
+            "Blanket forts, blanket capes, blanket on the dog."
           ],
           [
             "Words",
-            "“Ner” means candle."
+            "“Smicha” means blanket. Say it while tucking everyone in."
           ],
           [
             "Snacks",
-            "One chocolate coin, mostly unwrapped by Daddy."
+            "Plain minis with a big puddle of ketchup."
           ],
           [
             "Nap",
-            "Dreams of glowing lights in the window."
+            "Under the softest blanket, obviously."
           ]
-        ]
+        ],
+        "do": "Help count “echad, shtayim, shalosh” candles.",
+        "dont": "Trying to tuck the menorah in for a nap."
       }
     ]
   },
