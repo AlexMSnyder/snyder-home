@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "sample": false,
   "dinner": {
-    "title": "Pigs in a Blanket, Upgraded",
-    "meta": "Oven 375°F · about 30 min · his: plain minis + ketchup · adults: Sonoran pigs + dip board + sides for Dad"
+    "title": "Sonoran Dogs",
+    "meta": "Moved from Saturday · skillet, about 30 min · his: plain dog in a bun, beans on the side"
   },
   "useFirst": [
     {
-      "item": "Saturday's bacon, beans + pico",
+      "item": "Last 4 hot dogs",
       "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Green cabbage",
-      "when": "Slaw tonight"
+      "item": "Pico + salsa verde",
+      "when": "Tonight"
     }
   ],
   "today": [
     [
-      "All day",
-      "Sunday"
+      "Morning",
+      "Work + daycare"
     ],
     [
       "5:15 PM",
-      "Oven 375°F · mise en place"
+      "Mise en place"
     ],
     [
       "5:30 PM",
-      "Pigs in the oven"
+      "Skillet on"
     ],
     [
       "Sunset",
@@ -38,116 +38,116 @@
       "Dinner"
     ]
   ],
-  "tomorrow": "Sonoran dogs (moved to Monday)",
+  "tomorrow": "Tuesday dinner not planned yet",
   "groceries": "Big shop done Saturday · list lives in Reminders",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "smicha",
-      "he": "שְׂמִיכָה",
-      "en": "blanket"
+      "translit": "naknikiyah",
+      "he": "נַקְנִיקִיָּה",
+      "en": "hot dog"
     },
-    "lunch": "<b>No daycare today.</b> Monday lunch: leftover pigs in a blanket, cut small. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> Saturday's plain meatballs + rice. <b>Daycare: OK.</b>",
     "admin": [
-      "Sides for Dad: refried Saturday beans with cheese, lime-cabbage slaw, dipping board (Kewpie-gochujang, chipotle crema, grainy mustard).",
-      "Save the last 4 hot dogs + second can of beans for Monday's Sonoran dogs.",
-      "Hanukkah night 3 tonight: 3 candles + the shamash."
+      "Plan Tue–Wed dinners.",
+      "Pack leftover dog pieces + beans for Tuesday.",
+      "Hanukkah night 4 tonight: 4 candles + the shamash."
     ],
-    "wisdom": "“I'm not hiding from the problem. I'm wrapped in a flaky layer of strategy and coming out golden in fifteen minutes.”",
-    "deploy": "Deploy it in: any Monday stand-up where someone asks “where are we on that?”",
-    "activity": "<b>Activity:</b> tuck a stuffed animal under a blanket, say “smicha!”, then whip it off for a big reveal",
+    "wisdom": "“I'm not overextended. I'm scored on the diagonal, so I can expand under pressure without bursting.”",
+    "deploy": "Deploy it in: Monday standup, the moment someone adds a fourth priority.",
+    "activity": "<b>Activity:</b> roll playdough “hot dogs” and tuck each one into a little playdough bun",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "radiant",
-        "fun": "Curating the dip board like a keynote: three sauces, perfect spacing, zero notes.",
-        "lucky": "Lucky: candle gold · three · 5:50",
-        "reading": "Venus loves a balanced spread, and tonight's dip board is exactly that: something creamy, something spicy, something classic. Let the Sunday stay slow and unscheduled until the oven goes on. Three candles after dinner, and you get to pick who lights the shamash.",
-        "overview": "Venus loves a balanced spread, and tonight's dip board is exactly that: something creamy, something spicy, something classic. Let the Sunday stay slow and unscheduled until the oven goes on. Three candles after dinner, and you get to pick who lights the shamash.",
+        "energy": "decisive",
+        "fun": "Assigning the toppings bar like a reorg: pico leads, salsa verde reports to lime-mayo.",
+        "lucky": "Lucky: salsa green · four · 5:45",
+        "reading": "Venus favors anything built in balanced layers, and tonight's Sonoran dogs are a masterclass: beans, dog, charred veg, then the zigzag. Keep Monday's meetings tight so you're out the door on time. Four candles after dinner, and the glow is yours to enjoy.",
+        "overview": "Venus favors anything built in balanced layers, and tonight's Sonoran dogs are a masterclass: beans, dog, charred veg, then the zigzag. Keep Monday's meetings tight so you're out the door on time. Four candles after dinner, and the glow is yours to enjoy.",
         "sections": [
           [
             "Work",
-            "Leave the week's planning for tomorrow; Sunday is not a sprint."
+            "Close one open loop before lunch and the rest of Monday follows."
           ],
           [
             "Love",
-            "Hand someone the best-looking pig on the platter without comment."
+            "Let Daddy run the skillet; you run the build line."
           ],
           [
             "Money",
-            "The fridge is stocked. Today's budget is zero and that's a win."
+            "Using the last 4 dogs means zero waste and zero extra spend. Efficient."
           ],
           [
             "Wellness",
-            "A cozy-blanket hour on the couch counts as self-care."
+            "Ten quiet minutes by the menorah, no screens."
           ]
         ],
-        "do": "Taste the chipotle crema first and declare it approved.",
-        "dont": "Opening the laptop before the candles are lit."
+        "do": "Do the lime-mayo zigzag with full confidence.",
+        "dont": "Scheduling a 5 PM call."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
         "energy": "precise",
-        "fun": "Will cut 16 minis to identical lengths and feel a deep, private peace.",
-        "lucky": "Lucky: cheddar orange · four · 5:15",
-        "reading": "Mercury rewards the planner, and today's plan is tidy: oven at 5:15, pigs in at 5:30, dinner by 5:50. Keep his four plain ones on their own side of the pan and the rest takes care of itself. Remember to set aside the last four hot dogs and the second can of beans for Monday.",
-        "overview": "Mercury rewards the planner, and today's plan is tidy: oven at 5:15, pigs in at 5:30, dinner by 5:50. Keep his four plain ones on their own side of the pan and the rest takes care of itself. Remember to set aside the last four hot dogs and the second can of beans for Monday.",
+        "fun": "Scoring each hot dog at perfect diagonal intervals, then admiring the work for a moment.",
+        "lucky": "Lucky: cast-iron black · seven · 5:30",
+        "reading": "Mercury wants a plan, and tonight has one down to the minute: bowls at 5:15, skillet at 5:30, dinner at 5:50. Trust the timeline and let the veg char a little longer than feels comfortable. Pack Tuesday's lunch before the candles so the evening stays easy.",
+        "overview": "Mercury wants a plan, and tonight has one down to the minute: bowls at 5:15, skillet at 5:30, dinner at 5:50. Trust the timeline and let the veg char a little longer than feels comfortable. Pack Tuesday's lunch before the candles so the evening stays easy.",
         "sections": [
           [
             "Work",
-            "One small task done before dinner clears your head for the week."
+            "A short list on Monday morning saves the whole week."
           ],
           [
             "Love",
-            "Load the Sonoran pigs with extra crema for the person who deserves it."
+            "Cut his dog into tiny pieces exactly the way he likes it."
           ],
           [
             "Money",
-            "Saving tomorrow's ingredients tonight is basically investing."
+            "The second can of beans finally earns its keep."
           ],
           [
             "Wellness",
-            "Early night after the menorah. You've earned it."
+            "Stretch after dinner; the skillet arm deserves it."
           ]
         ],
-        "do": "Pull the crescent dough out at 5:00 so it unrolls clean.",
-        "dont": "Eating the slaw straight from the bowl before it's served."
+        "do": "Toast the rolls for exactly 30 seconds.",
+        "dont": "Rushing the char on the onions."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "snuggly",
-        "fun": "Convinced the tiny hot dogs are wearing pajamas and are about to take a nap.",
-        "lucky": "Lucky: ketchup red · three · after bath",
-        "reading": "The stars see a small boy dragging a blanket around the house all afternoon, then shouting at the oven to hurry up. Tiny pigs in tiny blankets will be inspected, unwrapped, and eaten in the wrong order. Three candles will be counted at least five times.",
-        "overview": "The stars see a small boy dragging a blanket around the house all afternoon, then shouting at the oven to hurry up. Tiny pigs in tiny blankets will be inspected, unwrapped, and eaten in the wrong order. Three candles will be counted at least five times.",
+        "energy": "bouncy",
+        "fun": "Will eat every bean one at a time and announce each one like a new discovery.",
+        "lucky": "Lucky: mustard yellow · four · after bath",
+        "reading": "The stars predict a plate of tiny dog pieces, a very serious bean investigation and at least one attempt to share with the menorah. Four candles tonight means four big pointing moments.",
+        "overview": "The stars predict a plate of tiny dog pieces, a very serious bean investigation and at least one attempt to share with the menorah. Four candles tonight means four big pointing moments.",
         "sections": [
           [
             "Play",
-            "Blanket forts, blanket capes, blanket on the dog."
+            "Rolling anything round across the kitchen floor."
           ],
           [
             "Words",
-            "“Smicha” means blanket. Say it while tucking everyone in."
+            "“Naknikiyah!” said loudly, maybe at a carrot."
           ],
           [
             "Snacks",
-            "Plain minis with a big puddle of ketchup."
+            "Beans, one at a time, inspected first."
           ],
           [
             "Nap",
-            "Under the softest blanket, obviously."
+            "Dreams of a bun as big as a bed."
           ]
         ],
-        "do": "Help count “echad, shtayim, shalosh” candles.",
-        "dont": "Trying to tuck the menorah in for a nap."
+        "do": "Point at all four candles.",
+        "dont": "Feeding beans to the floor."
       }
     ]
   },
   "recipe": {
-    "title": "Pigs in a Blanket, Upgraded (Sonoran Pigs + Dip Board)",
+    "title": "Sonoran Dogs",
     "facts": [
       [
         "Start",
@@ -155,7 +155,7 @@
       ],
       [
         "Hands-on",
-        "25 min"
+        "30 min"
       ],
       [
         "Dinner",
@@ -171,264 +171,227 @@
       ]
     ],
     "tags": [
-      "Hot dog era"
+      "Rotation winner"
     ],
-    "kidTag": "plain minis cut lengthwise then small, ketchup, beans on the side",
+    "kidTag": "plain dog, cut lengthwise in quarters then small pieces · beans on the side",
     "shop": [
-      "Already bought: crescent dough, sharp cheddar, pickled jalapeños, sour cream, chipotles in adobo, everything seasoning",
-      "From the fridge: **4 of the 8 hot dogs** (save 4 for Monday's Sonoran dogs), **1 of the 2 cans** pinto beans, pico + salsa verde"
+      "Already home: the last 4 hot dogs, bolillo rolls, 1 can pinto beans, pico, salsa verde, limes",
+      "Check: **1 onion** + **1 jalapeño** for charring (skip if you're out)"
     ],
-    "prepNote": "nothing ahead, it all fits in 15 minutes",
     "prepAhead": [
-      "Take the crescent dough out of the fridge at 5:00 so it unrolls without tearing.",
-      "Oven to **375°F** at 5:15. Line a sheet pan with parchment."
+      "Nothing ahead tonight. All prep fits in 15 minutes at 5:15.",
+      "Use the **last 4 dogs** and the **second can of pinto beans** (Sunday used the other half)."
     ],
-    "bowlsNote": "Fill these at 5:15 while the oven heats.",
+    "prepNote": "tonight is a short one",
+    "bowlsNote": "Fill these at 5:15, before any heat goes on.",
     "bowls": [
       {
         "tag": "D",
         "name": "Dogs",
-        "when": "rolled 1st",
+        "when": "go in the skillet 2nd",
         "items": [
-          "**4** hot dogs, each cut into **4** short pieces (16 minis)"
+          "**4** all-beef hot dogs, each scored with shallow diagonal cuts"
         ]
       },
       {
-        "tag": "C",
-        "name": "Cheese + jalapeño",
-        "when": "rolled in with the adult pigs",
+        "tag": "V",
+        "name": "Char veg",
+        "when": "go in the skillet 1st",
         "items": [
-          "**12** thin cheddar strips (about 2 oz)",
-          "**12** pickled jalapeño slices, patted dry"
-        ]
-      },
-      {
-        "tag": "W",
-        "name": "Egg wash + topping",
-        "when": "brushed on last",
-        "items": [
-          "**1** egg + **1 tbsp** water, beaten",
-          "**1 tbsp** everything bagel seasoning"
+          "**1** onion, sliced",
+          "**1** jalapeño, sliced",
+          "**1 tbsp** neutral oil, salt"
         ]
       },
       {
         "tag": "B",
-        "name": "Cheesy beans",
-        "when": "same oven, small dish",
+        "name": "Beans",
+        "when": "small pot, low heat",
         "items": [
           "**1** can pinto beans, drained",
-          "**3 tbsp** salsa verde · pinch cumin",
-          "**½ cup** shredded cheddar for the top"
+          "**½ tsp** cumin, pinch salt"
         ]
       },
       {
-        "tag": "S",
-        "name": "Lime slaw",
+        "tag": "T",
+        "name": "Toppings · on the table",
         "when": "no cooking",
         "items": [
-          "**2 cups** shredded cabbage (or cucumber spears if you're out)",
-          "Juice of **1** lime · **½ tsp** salt · **1 tsp** sugar"
+          "Pico de gallo",
+          "Salsa verde",
+          "**Lime-mayo:** 3 tbsp mayo + squeeze of lime",
+          "Yellow mustard"
         ]
       },
       {
-        "tag": "P",
-        "name": "Dip board · serving bowls",
-        "when": "fridge until dinner",
+        "tag": "R",
+        "name": "Rolls",
+        "when": "toasted last",
         "items": [
-          "**Kewpie-gochujang:** 3 tbsp Kewpie + 1 tsp gochujang",
-          "**Chipotle crema:** ¼ cup sour cream + 1 minced chipotle + squeeze of lime",
-          "Grainy mustard · ketchup (his)"
+          "**4** bolillo rolls, split, not all the way through"
         ]
       }
     ],
-    "gameNote": "One oven does everything.",
     "gamePlan": [
       {
         "time": "5:15",
-        "lane": "",
-        "text": "**Oven to 375°F. Mise en place.** Fill bowls D, C, W, B, S, P.",
+        "text": "**Mise en place.** Fill bowls D, V, B, T, R.",
         "big": true
       },
       {
-        "time": "5:25",
-        "lane": "",
-        "text": "Roll the pigs: 4 plain for him, 12 Sonoran for the adults.",
-        "big": false
-      },
-      {
         "time": "5:30",
-        "lane": "oven",
-        "text": "Pigs in, **13–15 min**. Beans (B) in beside them, **12 min**.",
-        "big": false
+        "lane": "stove",
+        "text": "Skillet, high: char veg (V), **7 min**."
       },
       {
         "time": "5:32",
-        "lane": "",
-        "text": "While they bake: toss the slaw (S), set out the dip board (P).",
-        "big": false
+        "lane": "pot",
+        "text": "Beans (B) on low, mash a little."
+      },
+      {
+        "time": "5:37",
+        "lane": "stove",
+        "text": "Same skillet: dogs (D), **5 min**."
+      },
+      {
+        "time": "5:43",
+        "lane": "stove",
+        "text": "Rolls (R) cut-side down, **30 sec**."
       },
       {
         "time": "5:45",
-        "lane": "oven",
-        "text": "Everything out when golden and bubbly.",
-        "big": false
-      },
-      {
-        "time": "5:50",
-        "lane": "",
-        "text": "**Bring it together.** Dinner.",
+        "text": "**Build** (bring it together). Dinner at 5:50.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Roll the pigs · 5:25",
-        "note": "Unroll the dough and cut each triangle in half lengthwise into 2 skinny triangles (16 total from one can).",
+        "title": "Skillet · 5:30",
+        "note": "Cast iron or the Woodfire griddle. One pan does everything.",
         "steps": [
           [
-            "**His 4:** a plain mini at the wide end of a dough strip, roll up. Seam side down on the left side of the pan.",
-            "Keep his plain ones apart so they don't get cheese or jalapeño.",
-            "his 4 rolled | 12 minis waiting"
+            "IN: **char veg (V)**. High heat, **6–8 min**, until blistered and soft. Salt.",
+            "",
+            "veg | nothing yet"
           ],
           [
-            "**Adult 12:** mini + 1 cheese strip + 1 jalapeño slice at the wide end, roll up. Seam side down.",
+            "OUT → veg plate: the charred veg.",
             "",
-            "all 16 rolled | ready to brush"
+            "empty | charred veg (veg plate)"
           ],
           [
-            "Brush the adult pigs with egg wash (W), sprinkle everything seasoning. Brush his with egg only.",
-            "",
-            "16 on the pan | beans (B) in their dish"
-          ]
-        ]
-      },
-      {
-        "title": "Oven · 5:30",
-        "note": "375°F, middle rack.",
-        "steps": [
-          [
-            "IN: **pigs** + **cheesy beans (B)** (beans mixed, cheddar on top).",
-            "While they bake: slaw (S) and dip board (P).",
-            "pigs + beans | slaw, dips (counter)"
+            "IN: **dogs (D)**. Medium-high, **4–5 min**, turning, until crackly and split along the cuts.",
+            "While the dogs cook, stir the beans (B) and mash them lightly so they hold together.",
+            "dogs | charred veg (veg plate) · beans (pot)"
           ],
           [
-            "OUT → board: **beans** at about **12 min**, bubbly.",
+            "OUT → his plate: **1 plain dog**. Cut it lengthwise in quarters, then into small pieces.",
             "",
-            "pigs | beans (board)"
+            "3 dogs | his dog (his plate)"
           ],
           [
-            "OUT → board: **pigs** at **13–15 min**, deep golden. Rest 2 min (the cheese is hot).",
+            "OUT → dog plate: the other 3 dogs.",
             "",
-            "empty | everything ready"
+            "empty | dogs (dog plate) · veg (veg plate)"
+          ],
+          [
+            "IN: **rolls (R)**, cut-side down, **30 sec**, until toasty.",
+            "",
+            "rolls | everything else is waiting"
+          ],
+          [
+            "OUT → board: the rolls. Heat off.",
+            "",
+            "empty | all of it, ready to build"
           ]
         ]
       }
     ],
-    "togetherNote": "5:50",
     "together": [
-      "Pigs on a platter, dip board in the middle, cheesy beans and slaw on the side.",
-      "His plate: 4 plain minis cut lengthwise then into small pieces, beans on the side, ketchup.",
-      "Dan's plate: Sonoran pigs dragged through chipotle crema, a scoop of beans, slaw for crunch."
+      "Smear **beans** inside each roll.",
+      "Add a **dog**, then **charred veg** and **pico**.",
+      "Zigzag **mustard** and **lime-mayo**, then salsa verde to taste.",
+      "His plate: dog pieces, beans on the side, a little roll."
     ],
     "forTomorrow": [
-      "Save the **last 4 hot dogs** and the **second can of beans** for Monday's Sonoran dogs.",
-      "Pack leftover pigs (cut small) for Monday's daycare lunch. Daycare OK."
+      "Pack leftover dog pieces + beans for Tuesday's lunch. Daycare OK.",
+      "Tuesday dinner isn't planned yet."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> leftover plain pigs, cut small, with beans. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> dog pieces and beans packed warm, pico cold on the side. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Pigs",
+        "name": "Dogs",
         "items": [
-          "1 can crescent dough",
-          "4 hot dogs (16 minis)",
-          "2 oz sharp cheddar",
-          "12 pickled jalapeño slices",
-          "1 egg",
-          "1 tbsp everything seasoning"
+          "4 all-beef hot dogs",
+          "4 bolillo rolls",
+          "1 tbsp neutral oil"
         ]
       },
       {
-        "name": "Sides",
+        "name": "Char veg + beans",
         "items": [
+          "1 onion, sliced",
+          "1 jalapeño, sliced",
           "1 can pinto beans",
-          "3 tbsp salsa verde",
-          "½ cup cheddar",
-          "2 cups cabbage",
-          "1 lime"
+          "½ tsp cumin"
         ]
       },
       {
-        "name": "Dip board",
+        "name": "Toppings",
         "items": [
-          "3 tbsp Kewpie + 1 tsp gochujang",
-          "¼ cup sour cream + 1 chipotle",
-          "Grainy mustard",
-          "Ketchup"
+          "Pico de gallo",
+          "Salsa verde",
+          "3 tbsp mayo + lime",
+          "Yellow mustard"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Oven to 375°F. Mise en place: fill bowls D, C, W, B, S, P.",
+        "text": "Mise en place: fill bowls D, V, B, T, R.",
         "secs": 0
       },
       {
-        "text": "Cut each crescent triangle in half lengthwise (16 strips).",
-        "secs": 0
+        "text": "IN: char veg (V). High heat until blistered and soft. Salt.",
+        "secs": 420,
+        "note": "6–8 min",
+        "pan": "veg"
       },
       {
-        "text": "His 4: plain mini rolled in dough, seam down, left side of the pan.",
+        "text": "OUT → veg plate: the charred veg.",
         "secs": 0,
-        "pan": "his 4 rolled | 12 minis waiting"
+        "pan": "empty | charred veg (veg plate)"
       },
       {
-        "text": "Adult 12: mini + cheese strip + jalapeño slice, rolled, seam down.",
+        "text": "IN: dogs (D), medium-high, turning, until crackly. Beans (B) on low in a small pot, mash a little.",
+        "secs": 300,
+        "note": "4–5 min",
+        "pan": "dogs | veg (veg plate) · beans (pot)"
+      },
+      {
+        "text": "OUT → his plate: 1 plain dog. Cut lengthwise in quarters, then small pieces.",
         "secs": 0,
-        "pan": "all 16 rolled | ready to brush"
+        "pan": "3 dogs | his dog (his plate)"
       },
       {
-        "text": "Egg wash everything; everything seasoning on the adult pigs only.",
-        "secs": 0
+        "text": "OUT → dog plate: the other 3 dogs.",
+        "secs": 0,
+        "pan": "empty | dogs, veg, beans"
       },
       {
-        "text": "IN: pigs + cheesy beans (B) into the oven. Toss the slaw and set out the dip board while they bake.",
-        "secs": 720,
-        "note": "Beans 12 min, pigs 13–15 min",
-        "pan": "pigs + beans | slaw, dips"
+        "text": "IN: rolls (R), cut-side down, until toasty.",
+        "secs": 30,
+        "pan": "rolls | everything else"
       },
       {
-        "text": "OUT → board: beans when bubbly.",
-        "secs": 120,
-        "note": "Pigs 1–3 more minutes",
-        "pan": "pigs | beans (board)"
+        "text": "OUT → board: the rolls. Heat off.",
+        "secs": 0,
+        "pan": "empty | ready to build"
       },
       {
-        "text": "OUT → board: pigs when deep golden. Rest 2 minutes.",
-        "secs": 120,
-        "note": "Cheese is hot",
-        "pan": "empty | everything ready"
-      },
-      {
-        "text": "Bring it together: platter, dip board, beans and slaw. His minis cut lengthwise, then small.",
+        "text": "Build: beans in the roll, dog, charred veg, pico, mustard + lime-mayo zigzag, salsa verde.",
         "secs": 0
       }
-    ],
-    "ingredients": [
-      "1 can crescent dough",
-      "4 hot dogs (16 minis)",
-      "2 oz sharp cheddar",
-      "12 pickled jalapeño slices",
-      "1 egg",
-      "1 tbsp everything seasoning",
-      "1 can pinto beans",
-      "3 tbsp salsa verde",
-      "½ cup cheddar",
-      "2 cups cabbage",
-      "1 lime",
-      "3 tbsp Kewpie + 1 tsp gochujang",
-      "¼ cup sour cream + 1 chipotle",
-      "Grainy mustard",
-      "Ketchup"
     ]
   }
 }
