@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-09",
+  "sample": false,
+  "dinner": {
+    "title": "Crispy Ramen Salad with Chipotle Chicken",
+    "meta": "20 min · uses Tuesday's chicken · his: plain chicken + a few noodles"
+  },
+  "useFirst": [
+    {
+      "item": "Tuesday's chicken",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Coleslaw mix",
+      "when": "Tonight"
+    }
+  ],
+  "today": [
+    [
+      "Morning",
+      "Work + daycare"
+    ],
+    [
+      "5:20 PM",
+      "Mise en place"
+    ],
+    [
+      "5:25 PM",
+      "Toast noodles"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "5:45 PM",
+      "Dinner"
+    ]
+  ],
+  "tomorrow": "Bacon fried rice",
+  "groceries": "Tue–Thu list is in Reminders · chicken, slaw mix, tortillas, ramen, peas, limes, scallions, sour cream",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "naknikiyah",
+      "he": "נַקְנִיקִיָּה",
+      "en": "hot dog"
+    },
+    "lunch": "<b>Little guy:</b> Tuesday's plain chicken + rice. <b>Daycare: OK.</b>",
+    "admin": [
+      "Toast the noodles right before dinner so they stay crunchy.",
+      "Pack any extra chicken for Thursday's fried rice.",
+      "Hanukkah night 6 tonight: 6 candles + the shamash."
+    ],
+    "wisdom": "“I'm not overextended. I'm scored on the diagonal, so I can expand under pressure without bursting.”",
+    "deploy": "Deploy it in: Monday standup, the moment someone adds a fourth priority.",
+    "activity": "<b>Activity:</b> roll playdough “hot dogs” and tuck each one into a little playdough bun",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "decisive",
+        "fun": "Assigning the toppings bar like a reorg: pico leads, salsa verde reports to lime-mayo.",
+        "lucky": "Lucky: salsa green · four · 5:45",
+        "reading": "Venus favors anything built in balanced layers, and tonight's Sonoran dogs are a masterclass: beans, dog, charred veg, then the zigzag. Keep Monday's meetings tight so you're out the door on time. Four candles after dinner, and the glow is yours to enjoy.",
+        "overview": "Venus favors anything built in balanced layers, and tonight's Sonoran dogs are a masterclass: beans, dog, charred veg, then the zigzag. Keep Monday's meetings tight so you're out the door on time. Four candles after dinner, and the glow is yours to enjoy.",
+        "sections": [
+          [
+            "Work",
+            "Close one open loop before lunch and the rest of Monday follows."
+          ],
+          [
+            "Love",
+            "Let Daddy run the skillet; you run the build line."
+          ],
+          [
+            "Money",
+            "Using the last 4 dogs means zero waste and zero extra spend. Efficient."
+          ],
+          [
+            "Wellness",
+            "Ten quiet minutes by the menorah, no screens."
+          ]
+        ],
+        "do": "Do the lime-mayo zigzag with full confidence.",
+        "dont": "Scheduling a 5 PM call."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "precise",
+        "fun": "Scoring each hot dog at perfect diagonal intervals, then admiring the work for a moment.",
+        "lucky": "Lucky: cast-iron black · seven · 5:30",
+        "reading": "Mercury wants a plan, and tonight has one down to the minute: bowls at 5:15, skillet at 5:30, dinner at 5:50. Trust the timeline and let the veg char a little longer than feels comfortable. Pack Tuesday's lunch before the candles so the evening stays easy.",
+        "overview": "Mercury wants a plan, and tonight has one down to the minute: bowls at 5:15, skillet at 5:30, dinner at 5:50. Trust the timeline and let the veg char a little longer than feels comfortable. Pack Tuesday's lunch before the candles so the evening stays easy.",
+        "sections": [
+          [
+            "Work",
+            "A short list on Monday morning saves the whole week."
+          ],
+          [
+            "Love",
+            "Cut his dog into tiny pieces exactly the way he likes it."
+          ],
+          [
+            "Money",
+            "The second can of beans finally earns its keep."
+          ],
+          [
+            "Wellness",
+            "Stretch after dinner; the skillet arm deserves it."
+          ]
+        ],
+        "do": "Toast the rolls for exactly 30 seconds.",
+        "dont": "Rushing the char on the onions."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "bouncy",
+        "fun": "Will eat every bean one at a time and announce each one like a new discovery.",
+        "lucky": "Lucky: mustard yellow · four · after bath",
+        "reading": "The stars predict a plate of tiny dog pieces, a very serious bean investigation and at least one attempt to share with the menorah. Four candles tonight means four big pointing moments.",
+        "overview": "The stars predict a plate of tiny dog pieces, a very serious bean investigation and at least one attempt to share with the menorah. Four candles tonight means four big pointing moments.",
+        "sections": [
+          [
+            "Play",
+            "Rolling anything round across the kitchen floor."
+          ],
+          [
+            "Words",
+            "“Naknikiyah!” said loudly, maybe at a carrot."
+          ],
+          [
+            "Snacks",
+            "Beans, one at a time, inspected first."
+          ],
+          [
+            "Nap",
+            "Dreams of a bun as big as a bed."
+          ]
+        ],
+        "do": "Point at all four candles.",
+        "dont": "Feeding beans to the floor."
+      }
+    ]
+  },
+  "recipe": {
+    "title": "Crispy Ramen Salad with Chipotle Chicken",
+    "facts": [
+      [
+        "Start",
+        "5:20"
+      ],
+      [
+        "Hands-on",
+        "20 min"
+      ],
+      [
+        "Dinner",
+        "5:45"
+      ],
+      [
+        "Yields",
+        "3 + lunch"
+      ],
+      [
+        "Daycare",
+        "OK (no almonds)"
+      ]
+    ],
+    "tags": [
+      "Rotation winner",
+      "Uses Tuesday's chicken"
+    ],
+    "kidTag": "plain chicken, a few toasted noodles, cucumber if you have it",
+    "shop": [
+      "Bought: coleslaw mix **with red cabbage**, instant ramen, scallions, limes",
+      "Home: Tuesday's **2 cups chicken**, soy, sesame oil, rice vinegar, honey, sesame seeds"
+    ],
+    "prepAhead": [
+      "Chicken was packed last night. Nothing else ahead."
+    ],
+    "prepNote": "Tuesday did the work",
+    "bowlsNote": "Fill these at 5:20.",
+    "bowls": [
+      {
+        "tag": "N",
+        "name": "Noodles",
+        "when": "toasted 1st",
+        "items": [
+          "**2** packs instant ramen, crushed (toss the seasoning packets)",
+          "**2 tbsp** sesame seeds",
+          "**1 tbsp** neutral oil"
+        ]
+      },
+      {
+        "tag": "D",
+        "name": "Dressing",
+        "when": "shake in a jar",
+        "items": [
+          "**¼ cup** neutral oil",
+          "**3 tbsp** rice vinegar",
+          "**2 tbsp** soy sauce",
+          "**1 tbsp** toasted sesame oil",
+          "**1 tbsp** honey",
+          "juice of **½** lime"
+        ]
+      },
+      {
+        "tag": "C",
+        "name": "Chicken",
+        "when": "warmed 2nd",
+        "items": [
+          "**2 cups** Tuesday's chipotle chicken",
+          "splash of water"
+        ]
+      },
+      {
+        "tag": "V",
+        "name": "Slaw",
+        "when": "big bowl · no cooking",
+        "items": [
+          "**1** bag (12–14 oz) coleslaw mix with red cabbage",
+          "**4** scallions, sliced"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "time": "5:20",
+        "text": "**Mise en place:** bowls N, D, C, V.",
+        "big": true
+      },
+      {
+        "time": "5:25",
+        "lane": "stove",
+        "text": "Skillet, medium: toast noodles (N), **4–5 min**."
+      },
+      {
+        "time": "5:31",
+        "lane": "stove",
+        "text": "Same skillet: warm chicken (C), **3 min**."
+      },
+      {
+        "time": "5:40",
+        "text": "**Toss** (bring it together). Dinner at 5:45.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "Skillet · 5:25",
+        "note": "Toast the noodles right before eating so they stay crunchy.",
+        "steps": [
+          [
+            "IN: **noodles (N)**: oil, crushed ramen and sesame seeds. Medium, stir often, **4–5 min**, until golden.",
+            "Watch them. They go from golden to burnt fast.",
+            "noodles | chicken (bowl C)"
+          ],
+          [
+            "OUT → side plate: the noodles. Let them cool so they crisp up.",
+            "",
+            "empty | noodles (side plate)"
+          ],
+          [
+            "IN: **chicken (C)** + a splash of water. **3 min**, until hot.",
+            "",
+            "chicken | noodles (side plate)"
+          ],
+          [
+            "OUT → his plate: a small scoop of chicken. OUT → board: the rest. Heat off.",
+            "",
+            "empty | chicken, noodles, slaw"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Big bowl: slaw (V) + dressing (D), toss.",
+      "Add the chicken, toss again.",
+      "Top with the noodles right at the table.",
+      "His plate: plain chicken, a few noodles, cucumber."
+    ],
+    "forTomorrow": [
+      "Leftover salad goes soggy. Pack any extra chicken separately for **Thursday's fried rice**.",
+      "Rice from Tuesday is in the fridge, ready for tomorrow."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> his plain chicken + rice. Noodles get soggy, so skip them. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "Salad",
+        "items": [
+          "1 bag coleslaw mix with red cabbage (12–14 oz)",
+          "4 scallions",
+          "2 cups chipotle chicken",
+          "2 packs instant ramen",
+          "2 tbsp sesame seeds",
+          "1 tbsp neutral oil"
+        ]
+      },
+      {
+        "name": "Dressing",
+        "items": [
+          "¼ cup neutral oil",
+          "3 tbsp rice vinegar",
+          "2 tbsp soy sauce",
+          "1 tbsp toasted sesame oil",
+          "1 tbsp honey",
+          "½ lime"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Mise en place: fill bowls N, D, C, V. Shake the dressing in a jar.",
+        "secs": 0
+      },
+      {
+        "text": "IN: noodles, oil and sesame seeds. Medium, stir often, until golden.",
+        "secs": 270,
+        "note": "4–5 min",
+        "pan": "noodles | chicken (bowl C)"
+      },
+      {
+        "text": "OUT → side plate: the noodles. Let them cool.",
+        "secs": 0,
+        "pan": "empty | noodles (side plate)"
+      },
+      {
+        "text": "IN: chicken + a splash of water until hot.",
+        "secs": 180,
+        "note": "3 min",
+        "pan": "chicken | noodles (side plate)"
+      },
+      {
+        "text": "OUT → his plate: a scoop of chicken. OUT → board: the rest. Heat off.",
+        "secs": 0
+      },
+      {
+        "text": "Toss slaw + dressing, then chicken. Noodles on top at the table.",
+        "secs": 0
+      }
+    ]
+  }
+}

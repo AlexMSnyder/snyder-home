@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-08",
+  "sample": false,
+  "dinner": {
+    "title": "Slow Cooker Chipotle-Honey Chicken Tacos",
+    "meta": "Slow cooker on 7:30 AM (Dan, 5 min) · rice at 4:45 · his: plain chicken pouch + cheese quesadilla"
+  },
+  "useFirst": [
+    {
+      "item": "Chicken thighs",
+      "when": "This morning",
+      "hot": true
+    },
+    {
+      "item": "Sour cream",
+      "when": "Tonight"
+    }
+  ],
+  "today": [
+    [
+      "7:30 AM",
+      "Slow cooker on (LOW)"
+    ],
+    [
+      "4:45 PM",
+      "Rice on (3 cups, double)"
+    ],
+    [
+      "5:15 PM",
+      "Crema + toppings"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "5:45 PM",
+      "Dinner"
+    ]
+  ],
+  "tomorrow": "Crispy ramen salad with chipotle chicken",
+  "groceries": "Tue–Thu list is in Reminders · chicken, slaw mix, tortillas, ramen, peas, limes, scallions, sour cream",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "naknikiyah",
+      "he": "נַקְנִיקִיָּה",
+      "en": "hot dog"
+    },
+    "lunch": "<b>Little guy:</b> Monday's dog pieces + beans. <b>Daycare: OK.</b>",
+    "admin": [
+      "Slow cooker on before work: onion, chicken, sauce, his foil pouch on top.",
+      "Pack 2 cups chicken for Wednesday; chill the extra rice for Thursday.",
+      "Hanukkah night 5 tonight: 5 candles + the shamash."
+    ],
+    "wisdom": "“I'm not overextended. I'm scored on the diagonal, so I can expand under pressure without bursting.”",
+    "deploy": "Deploy it in: Monday standup, the moment someone adds a fourth priority.",
+    "activity": "<b>Activity:</b> roll playdough “hot dogs” and tuck each one into a little playdough bun",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "decisive",
+        "fun": "Assigning the toppings bar like a reorg: pico leads, salsa verde reports to lime-mayo.",
+        "lucky": "Lucky: salsa green · four · 5:45",
+        "reading": "Venus favors anything built in balanced layers, and tonight's Sonoran dogs are a masterclass: beans, dog, charred veg, then the zigzag. Keep Monday's meetings tight so you're out the door on time. Four candles after dinner, and the glow is yours to enjoy.",
+        "overview": "Venus favors anything built in balanced layers, and tonight's Sonoran dogs are a masterclass: beans, dog, charred veg, then the zigzag. Keep Monday's meetings tight so you're out the door on time. Four candles after dinner, and the glow is yours to enjoy.",
+        "sections": [
+          [
+            "Work",
+            "Close one open loop before lunch and the rest of Monday follows."
+          ],
+          [
+            "Love",
+            "Let Daddy run the skillet; you run the build line."
+          ],
+          [
+            "Money",
+            "Using the last 4 dogs means zero waste and zero extra spend. Efficient."
+          ],
+          [
+            "Wellness",
+            "Ten quiet minutes by the menorah, no screens."
+          ]
+        ],
+        "do": "Do the lime-mayo zigzag with full confidence.",
+        "dont": "Scheduling a 5 PM call."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "precise",
+        "fun": "Scoring each hot dog at perfect diagonal intervals, then admiring the work for a moment.",
+        "lucky": "Lucky: cast-iron black · seven · 5:30",
+        "reading": "Mercury wants a plan, and tonight has one down to the minute: bowls at 5:15, skillet at 5:30, dinner at 5:50. Trust the timeline and let the veg char a little longer than feels comfortable. Pack Tuesday's lunch before the candles so the evening stays easy.",
+        "overview": "Mercury wants a plan, and tonight has one down to the minute: bowls at 5:15, skillet at 5:30, dinner at 5:50. Trust the timeline and let the veg char a little longer than feels comfortable. Pack Tuesday's lunch before the candles so the evening stays easy.",
+        "sections": [
+          [
+            "Work",
+            "A short list on Monday morning saves the whole week."
+          ],
+          [
+            "Love",
+            "Cut his dog into tiny pieces exactly the way he likes it."
+          ],
+          [
+            "Money",
+            "The second can of beans finally earns its keep."
+          ],
+          [
+            "Wellness",
+            "Stretch after dinner; the skillet arm deserves it."
+          ]
+        ],
+        "do": "Toast the rolls for exactly 30 seconds.",
+        "dont": "Rushing the char on the onions."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "bouncy",
+        "fun": "Will eat every bean one at a time and announce each one like a new discovery.",
+        "lucky": "Lucky: mustard yellow · four · after bath",
+        "reading": "The stars predict a plate of tiny dog pieces, a very serious bean investigation and at least one attempt to share with the menorah. Four candles tonight means four big pointing moments.",
+        "overview": "The stars predict a plate of tiny dog pieces, a very serious bean investigation and at least one attempt to share with the menorah. Four candles tonight means four big pointing moments.",
+        "sections": [
+          [
+            "Play",
+            "Rolling anything round across the kitchen floor."
+          ],
+          [
+            "Words",
+            "“Naknikiyah!” said loudly, maybe at a carrot."
+          ],
+          [
+            "Snacks",
+            "Beans, one at a time, inspected first."
+          ],
+          [
+            "Nap",
+            "Dreams of a bun as big as a bed."
+          ]
+        ],
+        "do": "Point at all four candles.",
+        "dont": "Feeding beans to the floor."
+      }
+    ]
+  },
+  "recipe": {
+    "title": "Slow Cooker Chipotle-Honey Chicken Tacos",
+    "facts": [
+      [
+        "Slow cooker on",
+        "7:30 AM"
+      ],
+      [
+        "Hands-on",
+        "5 min AM + 20 min PM"
+      ],
+      [
+        "Dinner",
+        "5:45"
+      ],
+      [
+        "Yields",
+        "3 + Wed salad + lunches"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ],
+    "tags": [
+      "Slow cooker",
+      "Feeds Tue + Wed"
+    ],
+    "kidTag": "his 2 thighs cook plain in a foil pouch on top · plain chicken + a cheese quesadilla",
+    "shop": [
+      "Bought: **3 lb** boneless skinless chicken thighs, tortillas, limes, sour cream",
+      "Home: chipotles in adobo, salsa verde, honey, garlic, onion, cumin, cheddar, pickled jalapeños"
+    ],
+    "prepAhead": [
+      "**Morning (Dan, 5 min):** fill bowls C, S, O and P, then slow cooker on **LOW 6–7 hr**.",
+      "**4:45 PM:** rice on in the Zojirushi, **3 cups** (a double pot: half is Thursday's fried rice)."
+    ],
+    "prepNote": "5 minutes before work, then rice at 4:45",
+    "bowlsNote": "Bowls C, S, O and P are the morning. Bowls T and K are 5:15 PM.",
+    "bowls": [
+      {
+        "tag": "C",
+        "name": "Chicken",
+        "when": "morning · into the slow cooker",
+        "items": [
+          "**2½ lb** chicken thighs (all but 2)",
+          "**1 tsp** salt"
+        ]
+      },
+      {
+        "tag": "P",
+        "name": "His pouch",
+        "when": "morning · on top of the chicken",
+        "items": [
+          "**2** chicken thighs",
+          "pinch of salt",
+          "wrapped tight in foil"
+        ]
+      },
+      {
+        "tag": "S",
+        "name": "Sauce",
+        "when": "morning · poured over the chicken",
+        "items": [
+          "**2** chipotles, minced + **1 tbsp** adobo sauce",
+          "**3 tbsp** honey",
+          "**½ cup** salsa verde",
+          "**4** garlic cloves, grated",
+          "juice of **1** lime",
+          "**1 tsp** cumin"
+        ]
+      },
+      {
+        "tag": "O",
+        "name": "Onion",
+        "when": "morning · bottom of the pot",
+        "items": [
+          "**1** yellow onion, sliced"
+        ]
+      },
+      {
+        "tag": "K",
+        "name": "Lime crema",
+        "when": "5:15 PM · stir and fridge",
+        "items": [
+          "**½ cup** sour cream",
+          "juice of **½** lime",
+          "pinch of salt"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Toppings · on the table",
+        "when": "5:15 PM · no cooking",
+        "items": [
+          "**1 cup** cheddar, shredded",
+          "pickled jalapeños",
+          "lime wedges",
+          "**12** tortillas"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "time": "7:30 AM",
+        "text": "**Slow cooker:** onion (O), chicken (C), sauce (S), his pouch (P) on top. **LOW 6–7 hr.**",
+        "big": true
+      },
+      {
+        "time": "4:45",
+        "lane": "pot",
+        "text": "Rice on, **3 cups** (Zojirushi)."
+      },
+      {
+        "time": "5:15",
+        "text": "**Mise en place:** crema (K) and toppings (T)."
+      },
+      {
+        "time": "5:20",
+        "lane": "stove",
+        "text": "OUT his pouch. Shred the chicken in the pot, **15 min** on warm."
+      },
+      {
+        "time": "5:35",
+        "lane": "stove",
+        "text": "Tortillas warm in a dry skillet. His quesadilla, **2 min** a side."
+      },
+      {
+        "time": "5:45",
+        "text": "**Build** (bring it together). Dinner.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "Morning · 7:30 AM (Dan, 5 min)",
+        "note": "Dump and go. No browning needed.",
+        "steps": [
+          [
+            "IN: **onion (O)**, spread over the bottom.",
+            "",
+            "onion | nothing yet"
+          ],
+          [
+            "IN: **chicken (C)** on the onion, then pour **sauce (S)** over.",
+            "",
+            "onion, chicken, sauce | his pouch (counter)"
+          ],
+          [
+            "IN: **his pouch (P)**, sitting on top. Lid on, **LOW 6–7 hr** (or HIGH 3–4 hr).",
+            "",
+            "everything | nothing waiting"
+          ]
+        ]
+      },
+      {
+        "title": "Dinner · 5:20",
+        "note": "The chicken is done when it falls apart with a fork.",
+        "steps": [
+          [
+            "OUT → his plate: **his pouch (P)**. Open it carefully, it's steamy. Shred his thighs small.",
+            "",
+            "chicken in sauce | his chicken (his plate)"
+          ],
+          [
+            "STAYS: the chicken. Shred it right in the pot with two forks and stir it into the sauce. Warm setting, lid off, **15 min** to thicken.",
+            "While it thickens, mix the crema (K) and set out the toppings (T).",
+            "shredded chicken | toppings (table)"
+          ],
+          [
+            "OUT → container: **2 cups** chicken for Wednesday's salad. Fridge it.",
+            "",
+            "chicken | Wed chicken (fridge)"
+          ],
+          [
+            "Skillet, medium: warm tortillas **30 sec** a side. Stack them in a towel.",
+            "",
+            "tortillas | chicken (slow cooker)"
+          ],
+          [
+            "His quesadilla: tortilla, cheddar, fold. **2 min** a side. Cut in triangles.",
+            "",
+            "quesadilla | ready to build"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Tortilla, then chicken.",
+      "Cheddar, pickled jalapeños, crema, squeeze of lime.",
+      "His plate: plain shredded chicken + quesadilla triangles + rice."
+    ],
+    "forTomorrow": [
+      "**2 cups chicken** in the fridge for Wednesday's ramen salad.",
+      "Leftover rice: spread on a plate, cool, then fridge uncovered for an hour, then cover. **That's Thursday's fried rice.**"
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain shredded chicken + rice, crema on the side. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "Slow cooker",
+        "items": [
+          "3 lb boneless skinless chicken thighs",
+          "1 yellow onion, sliced",
+          "2 chipotles in adobo + 1 tbsp adobo",
+          "3 tbsp honey",
+          "½ cup salsa verde",
+          "4 garlic cloves",
+          "1 lime",
+          "1 tsp cumin",
+          "1 tsp salt"
+        ]
+      },
+      {
+        "name": "Tacos",
+        "items": [
+          "12 tortillas",
+          "1 cup shredded cheddar",
+          "pickled jalapeños",
+          "lime wedges"
+        ]
+      },
+      {
+        "name": "Lime crema",
+        "items": [
+          "½ cup sour cream",
+          "½ lime",
+          "pinch salt"
+        ]
+      },
+      {
+        "name": "Rice",
+        "items": [
+          "3 cups rice (double pot)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Morning: IN onion, then chicken, then sauce. His foil pouch on top. LOW 6–7 hr.",
+        "secs": 0
+      },
+      {
+        "text": "4:45: rice on, 3 cups.",
+        "secs": 0
+      },
+      {
+        "text": "5:15: mix the lime crema, set out the toppings.",
+        "secs": 0
+      },
+      {
+        "text": "OUT → his plate: his pouch. Shred his thighs small.",
+        "secs": 0,
+        "pan": "chicken in sauce | his chicken (his plate)"
+      },
+      {
+        "text": "STAYS: shred the chicken in the pot, stir into the sauce. Lid off on warm to thicken.",
+        "secs": 900,
+        "note": "15 min",
+        "pan": "shredded chicken | toppings (table)"
+      },
+      {
+        "text": "OUT → container: 2 cups chicken for Wednesday. Fridge it.",
+        "secs": 0
+      },
+      {
+        "text": "Warm the tortillas in a dry skillet.",
+        "secs": 30,
+        "note": "30 sec a side"
+      },
+      {
+        "text": "His quesadilla: tortilla, cheddar, fold. Cook until melty.",
+        "secs": 120,
+        "note": "2 min a side"
+      },
+      {
+        "text": "Build: tortilla, chicken, cheddar, jalapeños, crema, lime.",
+        "secs": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-10",
+  "sample": false,
+  "dinner": {
+    "title": "Bacon Fried Rice",
+    "meta": "15 min, one pan · Tuesday's cold rice · his: plain egg + rice with bacon bits"
+  },
+  "useFirst": [
+    {
+      "item": "Tuesday's rice",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Leftover bacon",
+      "when": "Tonight"
+    }
+  ],
+  "today": [
+    [
+      "Morning",
+      "Work + daycare"
+    ],
+    [
+      "5:25 PM",
+      "Mise en place"
+    ],
+    [
+      "5:30 PM",
+      "Skillet on"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "5:45 PM",
+      "Dinner"
+    ]
+  ],
+  "tomorrow": "Friday: Shabbat + the 8th night (not planned yet)",
+  "groceries": "Tue–Thu list is in Reminders · chicken, slaw mix, tortillas, ramen, peas, limes, scallions, sour cream",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "naknikiyah",
+      "he": "נַקְנִיקִיָּה",
+      "en": "hot dog"
+    },
+    "lunch": "<b>Little guy:</b> Wednesday's chicken + rice. <b>Daycare: OK.</b>",
+    "admin": [
+      "Cold rice fries best: break it up with your hands first.",
+      "Plan Friday's Shabbat dinner (8th night of Hanukkah).",
+      "Hanukkah night 7 tonight: 7 candles + the shamash."
+    ],
+    "wisdom": "“I'm not overextended. I'm scored on the diagonal, so I can expand under pressure without bursting.”",
+    "deploy": "Deploy it in: Monday standup, the moment someone adds a fourth priority.",
+    "activity": "<b>Activity:</b> roll playdough “hot dogs” and tuck each one into a little playdough bun",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "decisive",
+        "fun": "Assigning the toppings bar like a reorg: pico leads, salsa verde reports to lime-mayo.",
+        "lucky": "Lucky: salsa green · four · 5:45",
+        "reading": "Venus favors anything built in balanced layers, and tonight's Sonoran dogs are a masterclass: beans, dog, charred veg, then the zigzag. Keep Monday's meetings tight so you're out the door on time. Four candles after dinner, and the glow is yours to enjoy.",
+        "overview": "Venus favors anything built in balanced layers, and tonight's Sonoran dogs are a masterclass: beans, dog, charred veg, then the zigzag. Keep Monday's meetings tight so you're out the door on time. Four candles after dinner, and the glow is yours to enjoy.",
+        "sections": [
+          [
+            "Work",
+            "Close one open loop before lunch and the rest of Monday follows."
+          ],
+          [
+            "Love",
+            "Let Daddy run the skillet; you run the build line."
+          ],
+          [
+            "Money",
+            "Using the last 4 dogs means zero waste and zero extra spend. Efficient."
+          ],
+          [
+            "Wellness",
+            "Ten quiet minutes by the menorah, no screens."
+          ]
+        ],
+        "do": "Do the lime-mayo zigzag with full confidence.",
+        "dont": "Scheduling a 5 PM call."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "precise",
+        "fun": "Scoring each hot dog at perfect diagonal intervals, then admiring the work for a moment.",
+        "lucky": "Lucky: cast-iron black · seven · 5:30",
+        "reading": "Mercury wants a plan, and tonight has one down to the minute: bowls at 5:15, skillet at 5:30, dinner at 5:50. Trust the timeline and let the veg char a little longer than feels comfortable. Pack Tuesday's lunch before the candles so the evening stays easy.",
+        "overview": "Mercury wants a plan, and tonight has one down to the minute: bowls at 5:15, skillet at 5:30, dinner at 5:50. Trust the timeline and let the veg char a little longer than feels comfortable. Pack Tuesday's lunch before the candles so the evening stays easy.",
+        "sections": [
+          [
+            "Work",
+            "A short list on Monday morning saves the whole week."
+          ],
+          [
+            "Love",
+            "Cut his dog into tiny pieces exactly the way he likes it."
+          ],
+          [
+            "Money",
+            "The second can of beans finally earns its keep."
+          ],
+          [
+            "Wellness",
+            "Stretch after dinner; the skillet arm deserves it."
+          ]
+        ],
+        "do": "Toast the rolls for exactly 30 seconds.",
+        "dont": "Rushing the char on the onions."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "bouncy",
+        "fun": "Will eat every bean one at a time and announce each one like a new discovery.",
+        "lucky": "Lucky: mustard yellow · four · after bath",
+        "reading": "The stars predict a plate of tiny dog pieces, a very serious bean investigation and at least one attempt to share with the menorah. Four candles tonight means four big pointing moments.",
+        "overview": "The stars predict a plate of tiny dog pieces, a very serious bean investigation and at least one attempt to share with the menorah. Four candles tonight means four big pointing moments.",
+        "sections": [
+          [
+            "Play",
+            "Rolling anything round across the kitchen floor."
+          ],
+          [
+            "Words",
+            "“Naknikiyah!” said loudly, maybe at a carrot."
+          ],
+          [
+            "Snacks",
+            "Beans, one at a time, inspected first."
+          ],
+          [
+            "Nap",
+            "Dreams of a bun as big as a bed."
+          ]
+        ],
+        "do": "Point at all four candles.",
+        "dont": "Feeding beans to the floor."
+      }
+    ]
+  },
+  "recipe": {
+    "title": "Bacon Fried Rice",
+    "facts": [
+      [
+        "Start",
+        "5:25"
+      ],
+      [
+        "Hands-on",
+        "15 min"
+      ],
+      [
+        "Dinner",
+        "5:45"
+      ],
+      [
+        "Yields",
+        "3 + lunch"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ],
+    "tags": [
+      "Fridge clean-out",
+      "One pan"
+    ],
+    "kidTag": "plain egg and rice with bacon bits, scooped out before any chili crisp",
+    "shop": [
+      "Bought: frozen peas, scallions",
+      "Home: Tuesday's cold rice, leftover bacon, eggs, soy, sesame oil, any leftover chicken"
+    ],
+    "prepAhead": [
+      "Rice is already cold from Tuesday. Cold rice is the secret: it fries instead of steaming."
+    ],
+    "prepNote": "Tuesday made the rice",
+    "bowlsNote": "Fill these at 5:25.",
+    "bowls": [
+      {
+        "tag": "B",
+        "name": "Bacon",
+        "when": "in 1st, cold pan",
+        "items": [
+          "leftover bacon, chopped (**4–6** slices)"
+        ]
+      },
+      {
+        "tag": "E",
+        "name": "Eggs",
+        "when": "in 2nd",
+        "items": [
+          "**3** eggs, beaten with a pinch of salt"
+        ]
+      },
+      {
+        "tag": "R",
+        "name": "Rice",
+        "when": "in 3rd",
+        "items": [
+          "**4 cups** cold rice, broken up with your hands"
+        ]
+      },
+      {
+        "tag": "V",
+        "name": "Veg + extras",
+        "when": "in 4th",
+        "items": [
+          "**1 cup** frozen peas (no need to thaw)",
+          "any leftover chicken, chopped",
+          "**4** scallions: whites and greens separate"
+        ]
+      },
+      {
+        "tag": "S",
+        "name": "Sauce",
+        "when": "in last",
+        "items": [
+          "**2 tbsp** soy sauce",
+          "**1 tsp** toasted sesame oil",
+          "pinch white pepper (optional)"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "time": "5:25",
+        "text": "**Mise en place:** bowls B, E, R, V, S.",
+        "big": true
+      },
+      {
+        "time": "5:30",
+        "lane": "stove",
+        "text": "Bacon (B) in a cold skillet, then medium, **4 min**."
+      },
+      {
+        "time": "5:34",
+        "lane": "stove",
+        "text": "Eggs (E), **1 min**. Rice (R), **5 min**."
+      },
+      {
+        "time": "5:40",
+        "lane": "stove",
+        "text": "Peas + chicken (V), sauce (S), **2 min**."
+      },
+      {
+        "time": "5:43",
+        "text": "**Everything back in** (bring it together). Dinner at 5:45.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "Skillet · 5:30",
+        "note": "Biggest pan you have, or the wok.",
+        "steps": [
+          [
+            "IN: **bacon (B)** into a cold pan, then medium. **4 min**, until crisp.",
+            "",
+            "bacon | nothing yet"
+          ],
+          [
+            "OUT → side plate: the bacon. Leave **1–2 tbsp** fat in the pan.",
+            "",
+            "bacon fat | bacon (side plate)"
+          ],
+          [
+            "IN: **eggs (E)**. Scramble soft, **1 min**.",
+            "",
+            "eggs | bacon (side plate)"
+          ],
+          [
+            "OUT → side plate: the eggs, next to the bacon.",
+            "",
+            "empty | bacon, eggs (side plate)"
+          ],
+          [
+            "IN: **rice (R)** + scallion whites. Turn heat to medium-high. Press it flat, leave it **1 min**, then stir. Repeat for **5 min**.",
+            "Little crispy bits are the goal.",
+            "rice | bacon, eggs (side plate)"
+          ],
+          [
+            "IN: **peas + chicken (V)**. **2 min**, until hot.",
+            "",
+            "rice, peas, chicken | bacon, eggs (side plate)"
+          ],
+          [
+            "IN: **sauce (S)**, stir to coat.",
+            "",
+            "rice, peas, chicken, sauce | bacon, eggs (side plate)"
+          ],
+          [
+            "BACK IN: **bacon and eggs** from the side plate, plus scallion greens. Toss **30 sec**. Heat off.",
+            "",
+            "everything | nothing waiting"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Scoop his bowl first.",
+      "Grown-ups: chili crisp at the table if you want heat."
+    ],
+    "forTomorrow": [
+      "Leftover fried rice is Friday's lunchbox.",
+      "Friday is Shabbat and the 8th night of Hanukkah."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> fried rice, packed warm. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "Fried rice",
+        "items": [
+          "4 cups cold cooked rice",
+          "leftover bacon (4–6 slices)",
+          "3 eggs",
+          "1 cup frozen peas",
+          "leftover chicken (optional)",
+          "4 scallions"
+        ]
+      },
+      {
+        "name": "Sauce",
+        "items": [
+          "2 tbsp soy sauce",
+          "1 tsp toasted sesame oil",
+          "pinch white pepper (optional)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Mise en place: fill bowls B, E, R, V, S.",
+        "secs": 0
+      },
+      {
+        "text": "IN: bacon in a cold pan, then medium, until crisp.",
+        "secs": 240,
+        "note": "4 min",
+        "pan": "bacon | nothing yet"
+      },
+      {
+        "text": "OUT → side plate: the bacon. Leave 1–2 tbsp fat.",
+        "secs": 0,
+        "pan": "bacon fat | bacon (side plate)"
+      },
+      {
+        "text": "IN: eggs. Scramble soft.",
+        "secs": 60,
+        "note": "1 min",
+        "pan": "eggs | bacon (side plate)"
+      },
+      {
+        "text": "OUT → side plate: the eggs.",
+        "secs": 0,
+        "pan": "empty | bacon, eggs (side plate)"
+      },
+      {
+        "text": "IN: rice + scallion whites, medium-high. Press, wait, stir. Repeat.",
+        "secs": 300,
+        "note": "5 min",
+        "pan": "rice | bacon, eggs (side plate)"
+      },
+      {
+        "text": "IN: peas + chicken until hot.",
+        "secs": 120,
+        "note": "2 min",
+        "pan": "rice, peas, chicken | bacon, eggs"
+      },
+      {
+        "text": "IN: soy, sesame oil, white pepper. Stir to coat.",
+        "secs": 0
+      },
+      {
+        "text": "BACK IN: bacon and eggs, plus scallion greens. Toss, heat off.",
+        "secs": 30,
+        "pan": "everything | nothing waiting"
+      }
+    ]
+  }
+}
