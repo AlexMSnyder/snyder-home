@@ -3,7 +3,7 @@
   "sample": false,
   "dinner": {
     "title": "Slow Cooker Chipotle-Honey Chicken Tacos",
-    "meta": "Slow cooker on 7:30 AM (Dan, 5 min) · rice at 4:45 · his: plain chicken pouch + cheese quesadilla"
+    "meta": "Slow cooker on 8:00 AM (Dan, 5 min) · rice at 5:00 · his: plain chicken pouch + cheese quesadilla"
   },
   "useFirst": [
     {
@@ -18,11 +18,11 @@
   ],
   "today": [
     [
-      "7:30 AM",
+      "8:00 AM",
       "Slow cooker on (LOW)"
     ],
     [
-      "4:45 PM",
+      "5:00 PM",
       "Rice on (3 cups, double)"
     ],
     [
@@ -151,7 +151,7 @@
     "facts": [
       [
         "Slow cooker on",
-        "7:30 AM"
+        "8:00 AM"
       ],
       [
         "Hands-on",
@@ -181,9 +181,9 @@
     ],
     "prepAhead": [
       "**Morning (Dan, 5 min):** fill bowls C, S, O and P, then slow cooker on **LOW 6–7 hr**.",
-      "**4:45 PM:** rice on in the Zojirushi, **3 cups** (a double pot: half is Friday's fried rice)."
+      "**5:00 PM:** rice on in the Zojirushi, **3 cups** (a double pot: half is Friday's fried rice)."
     ],
-    "prepNote": "5 minutes before work, then rice at 4:45",
+    "prepNote": "5 minutes before work, then rice at 5:00",
     "bowlsNote": "Bowls C, S, O and P are the morning. Bowls T and K are 5:15 PM.",
     "bowls": [
       {
@@ -250,12 +250,12 @@
     ],
     "gamePlan": [
       {
-        "time": "7:30 AM",
+        "time": "8:00 AM",
         "text": "**Slow cooker:** onion (O), chicken (C), sauce (S), his pouch (P) on top. **LOW 6–7 hr.**",
         "big": true
       },
       {
-        "time": "4:45",
+        "time": "5:00",
         "lane": "pot",
         "text": "Rice on, **3 cups** (Zojirushi)."
       },
@@ -281,7 +281,7 @@
     ],
     "cook": [
       {
-        "title": "Morning · 7:30 AM (Dan, 5 min)",
+        "title": "Morning · 8:00 AM (Dan, 5 min)",
         "note": "Dump and go. No browning needed.",
         "steps": [
           [
@@ -388,7 +388,7 @@
         "secs": 0
       },
       {
-        "text": "4:45: rice on, 3 cups.",
+        "text": "5:00: rice on, 3 cups.",
         "secs": 0
       },
       {
