@@ -2,32 +2,32 @@
   "date": "2026-12-09",
   "sample": false,
   "dinner": {
-    "title": "Crispy Ramen Salad with Chipotle Chicken",
-    "meta": "20 min · uses Tuesday's chicken · his: plain chicken + a few noodles"
+    "title": "Slow Cooker Chipotle-Honey Chicken Tacos",
+    "meta": "Slow cooker on 7:30 AM (Dan, 5 min) · rice at 4:45 · his: plain chicken pouch + cheese quesadilla"
   },
   "useFirst": [
     {
-      "item": "Tuesday's chicken",
-      "when": "Tonight",
+      "item": "Chicken thighs",
+      "when": "This morning",
       "hot": true
     },
     {
-      "item": "Coleslaw mix",
+      "item": "Sour cream",
       "when": "Tonight"
     }
   ],
   "today": [
     [
-      "Morning",
-      "Work + daycare"
+      "7:30 AM",
+      "Slow cooker on (LOW)"
     ],
     [
-      "5:20 PM",
-      "Mise en place"
+      "4:45 PM",
+      "Rice on (3 cups, double)"
     ],
     [
-      "5:25 PM",
-      "Toast noodles"
+      "5:15 PM",
+      "Crema + toppings"
     ],
     [
       "Sunset",
@@ -38,7 +38,7 @@
       "Dinner"
     ]
   ],
-  "tomorrow": "Bacon fried rice",
+  "tomorrow": "Crispy ramen salad with chipotle chicken",
   "groceries": "Tue–Thu list is in Reminders · chicken, slaw mix, tortillas, ramen, peas, limes, scallions, sour cream",
   "scenes": [],
   "daily": {
@@ -47,10 +47,10 @@
       "he": "נַקְנִיקִיָּה",
       "en": "hot dog"
     },
-    "lunch": "<b>Little guy:</b> Tuesday's plain chicken + rice. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> Tuesday's dog pieces + beans. <b>Daycare: OK.</b>",
     "admin": [
-      "Toast the noodles right before dinner so they stay crunchy.",
-      "Pack any extra chicken for Thursday's fried rice.",
+      "Slow cooker on before work: onion, chicken, sauce, his foil pouch on top.",
+      "Pack 2 cups chicken for Thursday; chill the extra rice for Friday.",
       "Hanukkah night 6 tonight: 6 candles + the shamash."
     ],
     "wisdom": "“I'm not overextended. I'm scored on the diagonal, so I can expand under pressure without bursting.”",
@@ -147,15 +147,15 @@
     ]
   },
   "recipe": {
-    "title": "Crispy Ramen Salad with Chipotle Chicken",
+    "title": "Slow Cooker Chipotle-Honey Chicken Tacos",
     "facts": [
       [
-        "Start",
-        "5:20"
+        "Slow cooker on",
+        "7:30 AM"
       ],
       [
         "Hands-on",
-        "20 min"
+        "5 min AM + 20 min PM"
       ],
       [
         "Dinner",
@@ -163,183 +163,265 @@
       ],
       [
         "Yields",
-        "3 + lunch"
+        "3 + Thu salad + lunches"
       ],
       [
         "Daycare",
-        "OK (no almonds)"
+        "OK"
       ]
     ],
     "tags": [
-      "Rotation winner",
-      "Uses Tuesday's chicken"
+      "Slow cooker",
+      "Feeds Wed + Wed"
     ],
-    "kidTag": "plain chicken, a few toasted noodles, cucumber if you have it",
+    "kidTag": "his 2 thighs cook plain in a foil pouch on top · plain chicken + a cheese quesadilla",
     "shop": [
-      "Bought: coleslaw mix **with red cabbage**, instant ramen, scallions, limes",
-      "Home: Tuesday's **2 cups chicken**, soy, sesame oil, rice vinegar, honey, sesame seeds"
+      "Bought: **3 lb** boneless skinless chicken thighs, tortillas, limes, sour cream",
+      "Home: chipotles in adobo, salsa verde, honey, garlic, onion, cumin, cheddar, pickled jalapeños"
     ],
     "prepAhead": [
-      "Chicken was packed last night. Nothing else ahead."
+      "**Morning (Dan, 5 min):** fill bowls C, S, O and P, then slow cooker on **LOW 6–7 hr**.",
+      "**4:45 PM:** rice on in the Zojirushi, **3 cups** (a double pot: half is Friday's fried rice)."
     ],
-    "prepNote": "Tuesday did the work",
-    "bowlsNote": "Fill these at 5:20.",
+    "prepNote": "5 minutes before work, then rice at 4:45",
+    "bowlsNote": "Bowls C, S, O and P are the morning. Bowls T and K are 5:15 PM.",
     "bowls": [
-      {
-        "tag": "N",
-        "name": "Noodles",
-        "when": "toasted 1st",
-        "items": [
-          "**2** packs instant ramen, crushed (toss the seasoning packets)",
-          "**2 tbsp** sesame seeds",
-          "**1 tbsp** neutral oil"
-        ]
-      },
-      {
-        "tag": "D",
-        "name": "Dressing",
-        "when": "shake in a jar",
-        "items": [
-          "**¼ cup** neutral oil",
-          "**3 tbsp** rice vinegar",
-          "**2 tbsp** soy sauce",
-          "**1 tbsp** toasted sesame oil",
-          "**1 tbsp** honey",
-          "juice of **½** lime"
-        ]
-      },
       {
         "tag": "C",
         "name": "Chicken",
-        "when": "warmed 2nd",
+        "when": "morning · into the slow cooker",
         "items": [
-          "**2 cups** Tuesday's chipotle chicken",
-          "splash of water"
+          "**2½ lb** chicken thighs (all but 2)",
+          "**1 tsp** salt"
         ]
       },
       {
-        "tag": "V",
-        "name": "Slaw",
-        "when": "big bowl · no cooking",
+        "tag": "P",
+        "name": "His pouch",
+        "when": "morning · on top of the chicken",
         "items": [
-          "**1** bag (12–14 oz) coleslaw mix with red cabbage",
-          "**4** scallions, sliced"
+          "**2** chicken thighs",
+          "pinch of salt",
+          "wrapped tight in foil"
+        ]
+      },
+      {
+        "tag": "S",
+        "name": "Sauce",
+        "when": "morning · poured over the chicken",
+        "items": [
+          "**2** chipotles, minced + **1 tbsp** adobo sauce",
+          "**3 tbsp** honey",
+          "**½ cup** salsa verde",
+          "**4** garlic cloves, grated",
+          "juice of **1** lime",
+          "**1 tsp** cumin"
+        ]
+      },
+      {
+        "tag": "O",
+        "name": "Onion",
+        "when": "morning · bottom of the pot",
+        "items": [
+          "**1** yellow onion, sliced"
+        ]
+      },
+      {
+        "tag": "K",
+        "name": "Lime crema",
+        "when": "5:15 PM · stir and fridge",
+        "items": [
+          "**½ cup** sour cream",
+          "juice of **½** lime",
+          "pinch of salt"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Toppings · on the table",
+        "when": "5:15 PM · no cooking",
+        "items": [
+          "**1 cup** cheddar, shredded",
+          "pickled jalapeños",
+          "lime wedges",
+          "**12** tortillas"
         ]
       }
     ],
     "gamePlan": [
       {
-        "time": "5:20",
-        "text": "**Mise en place:** bowls N, D, C, V.",
+        "time": "7:30 AM",
+        "text": "**Slow cooker:** onion (O), chicken (C), sauce (S), his pouch (P) on top. **LOW 6–7 hr.**",
         "big": true
       },
       {
-        "time": "5:25",
-        "lane": "stove",
-        "text": "Skillet, medium: toast noodles (N), **4–5 min**."
+        "time": "4:45",
+        "lane": "pot",
+        "text": "Rice on, **3 cups** (Zojirushi)."
       },
       {
-        "time": "5:31",
-        "lane": "stove",
-        "text": "Same skillet: warm chicken (C), **3 min**."
+        "time": "5:15",
+        "text": "**Mise en place:** crema (K) and toppings (T)."
       },
       {
-        "time": "5:40",
-        "text": "**Toss** (bring it together). Dinner at 5:45.",
+        "time": "5:20",
+        "lane": "stove",
+        "text": "OUT his pouch. Shred the chicken in the pot, **15 min** on warm."
+      },
+      {
+        "time": "5:35",
+        "lane": "stove",
+        "text": "Tortillas warm in a dry skillet. His quesadilla, **2 min** a side."
+      },
+      {
+        "time": "5:45",
+        "text": "**Build** (bring it together). Dinner.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Skillet · 5:25",
-        "note": "Toast the noodles right before eating so they stay crunchy.",
+        "title": "Morning · 7:30 AM (Dan, 5 min)",
+        "note": "Dump and go. No browning needed.",
         "steps": [
           [
-            "IN: **noodles (N)**: oil, crushed ramen and sesame seeds. Medium, stir often, **4–5 min**, until golden.",
-            "Watch them. They go from golden to burnt fast.",
-            "noodles | chicken (bowl C)"
+            "IN: **onion (O)**, spread over the bottom.",
+            "",
+            "onion | nothing yet"
           ],
           [
-            "OUT → side plate: the noodles. Let them cool so they crisp up.",
+            "IN: **chicken (C)** on the onion, then pour **sauce (S)** over.",
             "",
-            "empty | noodles (side plate)"
+            "onion, chicken, sauce | his pouch (counter)"
           ],
           [
-            "IN: **chicken (C)** + a splash of water. **3 min**, until hot.",
+            "IN: **his pouch (P)**, sitting on top. Lid on, **LOW 6–7 hr** (or HIGH 3–4 hr).",
             "",
-            "chicken | noodles (side plate)"
+            "everything | nothing waiting"
+          ]
+        ]
+      },
+      {
+        "title": "Dinner · 5:20",
+        "note": "The chicken is done when it falls apart with a fork.",
+        "steps": [
+          [
+            "OUT → his plate: **his pouch (P)**. Open it carefully, it's steamy. Shred his thighs small.",
+            "",
+            "chicken in sauce | his chicken (his plate)"
           ],
           [
-            "OUT → his plate: a small scoop of chicken. OUT → board: the rest. Heat off.",
+            "STAYS: the chicken. Shred it right in the pot with two forks and stir it into the sauce. Warm setting, lid off, **15 min** to thicken.",
+            "While it thickens, mix the crema (K) and set out the toppings (T).",
+            "shredded chicken | toppings (table)"
+          ],
+          [
+            "OUT → container: **2 cups** chicken for Thursday's salad. Fridge it.",
             "",
-            "empty | chicken, noodles, slaw"
+            "chicken | Thu chicken (fridge)"
+          ],
+          [
+            "Skillet, medium: warm tortillas **30 sec** a side. Stack them in a towel.",
+            "",
+            "tortillas | chicken (slow cooker)"
+          ],
+          [
+            "His quesadilla: tortilla, cheddar, fold. **2 min** a side. Cut in triangles.",
+            "",
+            "quesadilla | ready to build"
           ]
         ]
       }
     ],
     "together": [
-      "Big bowl: slaw (V) + dressing (D), toss.",
-      "Add the chicken, toss again.",
-      "Top with the noodles right at the table.",
-      "His plate: plain chicken, a few noodles, cucumber."
+      "Tortilla, then chicken.",
+      "Cheddar, pickled jalapeños, crema, squeeze of lime.",
+      "His plate: plain shredded chicken + quesadilla triangles + rice."
     ],
     "forTomorrow": [
-      "Leftover salad goes soggy. Pack any extra chicken separately for **Thursday's fried rice**.",
-      "Rice from Tuesday is in the fridge, ready for tomorrow."
+      "**2 cups chicken** in the fridge for Thursday's ramen salad.",
+      "Leftover rice: spread on a plate, cool, then fridge uncovered for an hour, then cover. **That's Friday's fried rice.**"
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> his plain chicken + rice. Noodles get soggy, so skip them. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain shredded chicken + rice, crema on the side. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Salad",
+        "name": "Slow cooker",
         "items": [
-          "1 bag coleslaw mix with red cabbage (12–14 oz)",
-          "4 scallions",
-          "2 cups chipotle chicken",
-          "2 packs instant ramen",
-          "2 tbsp sesame seeds",
-          "1 tbsp neutral oil"
+          "3 lb boneless skinless chicken thighs",
+          "1 yellow onion, sliced",
+          "2 chipotles in adobo + 1 tbsp adobo",
+          "3 tbsp honey",
+          "½ cup salsa verde",
+          "4 garlic cloves",
+          "1 lime",
+          "1 tsp cumin",
+          "1 tsp salt"
         ]
       },
       {
-        "name": "Dressing",
+        "name": "Tacos",
         "items": [
-          "¼ cup neutral oil",
-          "3 tbsp rice vinegar",
-          "2 tbsp soy sauce",
-          "1 tbsp toasted sesame oil",
-          "1 tbsp honey",
-          "½ lime"
+          "12 tortillas",
+          "1 cup shredded cheddar",
+          "pickled jalapeños",
+          "lime wedges"
+        ]
+      },
+      {
+        "name": "Lime crema",
+        "items": [
+          "½ cup sour cream",
+          "½ lime",
+          "pinch salt"
+        ]
+      },
+      {
+        "name": "Rice",
+        "items": [
+          "3 cups rice (double pot)"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Mise en place: fill bowls N, D, C, V. Shake the dressing in a jar.",
+        "text": "Morning: IN onion, then chicken, then sauce. His foil pouch on top. LOW 6–7 hr.",
         "secs": 0
       },
       {
-        "text": "IN: noodles, oil and sesame seeds. Medium, stir often, until golden.",
-        "secs": 270,
-        "note": "4–5 min",
-        "pan": "noodles | chicken (bowl C)"
+        "text": "4:45: rice on, 3 cups.",
+        "secs": 0
       },
       {
-        "text": "OUT → side plate: the noodles. Let them cool.",
+        "text": "5:15: mix the lime crema, set out the toppings.",
+        "secs": 0
+      },
+      {
+        "text": "OUT → his plate: his pouch. Shred his thighs small.",
         "secs": 0,
-        "pan": "empty | noodles (side plate)"
+        "pan": "chicken in sauce | his chicken (his plate)"
       },
       {
-        "text": "IN: chicken + a splash of water until hot.",
-        "secs": 180,
-        "note": "3 min",
-        "pan": "chicken | noodles (side plate)"
+        "text": "STAYS: shred the chicken in the pot, stir into the sauce. Lid off on warm to thicken.",
+        "secs": 900,
+        "note": "15 min",
+        "pan": "shredded chicken | toppings (table)"
       },
       {
-        "text": "OUT → his plate: a scoop of chicken. OUT → board: the rest. Heat off.",
+        "text": "OUT → container: 2 cups chicken for Thursday. Fridge it.",
         "secs": 0
       },
       {
-        "text": "Toss slaw + dressing, then chicken. Noodles on top at the table.",
+        "text": "Warm the tortillas in a dry skillet.",
+        "secs": 30,
+        "note": "30 sec a side"
+      },
+      {
+        "text": "His quesadilla: tortilla, cheddar, fold. Cook until melty.",
+        "secs": 120,
+        "note": "2 min a side"
+      },
+      {
+        "text": "Build: tortilla, chicken, cheddar, jalapeños, crema, lime.",
         "secs": 0
       }
     ]

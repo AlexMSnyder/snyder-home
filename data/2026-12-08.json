@@ -2,43 +2,43 @@
   "date": "2026-12-08",
   "sample": false,
   "dinner": {
-    "title": "Slow Cooker Chipotle-Honey Chicken Tacos",
-    "meta": "Slow cooker on 7:30 AM (Dan, 5 min) · rice at 4:45 · his: plain chicken pouch + cheese quesadilla"
+    "title": "Sonoran Dogs",
+    "meta": "Moved again (out to eat Monday) · skillet, about 30 min · his: plain dog, beans on the side"
   },
   "useFirst": [
     {
-      "item": "Chicken thighs",
-      "when": "This morning",
+      "item": "Last 4 hot dogs",
+      "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Sour cream",
+      "item": "Pico + salsa verde",
       "when": "Tonight"
     }
   ],
   "today": [
     [
-      "7:30 AM",
-      "Slow cooker on (LOW)"
-    ],
-    [
-      "4:45 PM",
-      "Rice on (3 cups, double)"
+      "Morning",
+      "Work + daycare"
     ],
     [
       "5:15 PM",
-      "Crema + toppings"
+      "Mise en place"
+    ],
+    [
+      "5:30 PM",
+      "Skillet on"
     ],
     [
       "Sunset",
       "{sunset}"
     ],
     [
-      "5:45 PM",
+      "5:50 PM",
       "Dinner"
     ]
   ],
-  "tomorrow": "Crispy ramen salad with chipotle chicken",
+  "tomorrow": "Slow cooker chipotle-honey chicken tacos (slow cooker on at 7:30 AM)",
   "groceries": "Tue–Thu list is in Reminders · chicken, slaw mix, tortillas, ramen, peas, limes, scallions, sour cream",
   "scenes": [],
   "daily": {
@@ -47,10 +47,10 @@
       "he": "נַקְנִיקִיָּה",
       "en": "hot dog"
     },
-    "lunch": "<b>Little guy:</b> Monday's dog pieces + beans. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> leftovers first. <b>Daycare: OK.</b>",
     "admin": [
-      "Slow cooker on before work: onion, chicken, sauce, his foil pouch on top.",
-      "Pack 2 cups chicken for Wednesday; chill the extra rice for Thursday.",
+      "Tonight: chicken thighs in the fridge, slow cooker on the counter for the morning.",
+      "Last 4 hot dogs tonight.",
       "Hanukkah night 5 tonight: 5 candles + the shamash."
     ],
     "wisdom": "“I'm not overextended. I'm scored on the diagonal, so I can expand under pressure without bursting.”",
@@ -147,23 +147,23 @@
     ]
   },
   "recipe": {
-    "title": "Slow Cooker Chipotle-Honey Chicken Tacos",
+    "title": "Sonoran Dogs",
     "facts": [
       [
-        "Slow cooker on",
-        "7:30 AM"
+        "Start",
+        "5:15"
       ],
       [
         "Hands-on",
-        "5 min AM + 20 min PM"
+        "30 min"
       ],
       [
         "Dinner",
-        "5:45"
+        "5:50"
       ],
       [
         "Yields",
-        "3 + Wed salad + lunches"
+        "3 + lunch"
       ],
       [
         "Daycare",
@@ -171,257 +171,225 @@
       ]
     ],
     "tags": [
-      "Slow cooker",
-      "Feeds Tue + Wed"
+      "Rotation winner"
     ],
-    "kidTag": "his 2 thighs cook plain in a foil pouch on top · plain chicken + a cheese quesadilla",
+    "kidTag": "plain dog, cut lengthwise in quarters then small pieces · beans on the side",
     "shop": [
-      "Bought: **3 lb** boneless skinless chicken thighs, tortillas, limes, sour cream",
-      "Home: chipotles in adobo, salsa verde, honey, garlic, onion, cumin, cheddar, pickled jalapeños"
+      "Already home: the last 4 hot dogs, bolillo rolls, 1 can pinto beans, pico, salsa verde, limes",
+      "Check: **1 onion** + **1 jalapeño** for charring (skip if you're out)"
     ],
     "prepAhead": [
-      "**Morning (Dan, 5 min):** fill bowls C, S, O and P, then slow cooker on **LOW 6–7 hr**.",
-      "**4:45 PM:** rice on in the Zojirushi, **3 cups** (a double pot: half is Thursday's fried rice)."
+      "Nothing ahead tonight. All prep fits in 15 minutes at 5:15.",
+      "Use the **last 4 dogs** and the **second can of pinto beans** (Sunday used the other half)."
     ],
-    "prepNote": "5 minutes before work, then rice at 4:45",
-    "bowlsNote": "Bowls C, S, O and P are the morning. Bowls T and K are 5:15 PM.",
+    "prepNote": "tonight is a short one",
+    "bowlsNote": "Fill these at 5:15, before any heat goes on.",
     "bowls": [
       {
-        "tag": "C",
-        "name": "Chicken",
-        "when": "morning · into the slow cooker",
+        "tag": "D",
+        "name": "Dogs",
+        "when": "go in the skillet 2nd",
         "items": [
-          "**2½ lb** chicken thighs (all but 2)",
-          "**1 tsp** salt"
+          "**4** all-beef hot dogs, each scored with shallow diagonal cuts"
         ]
       },
       {
-        "tag": "P",
-        "name": "His pouch",
-        "when": "morning · on top of the chicken",
+        "tag": "V",
+        "name": "Char veg",
+        "when": "go in the skillet 1st",
         "items": [
-          "**2** chicken thighs",
-          "pinch of salt",
-          "wrapped tight in foil"
+          "**1** onion, sliced",
+          "**1** jalapeño, sliced",
+          "**1 tbsp** neutral oil, salt"
         ]
       },
       {
-        "tag": "S",
-        "name": "Sauce",
-        "when": "morning · poured over the chicken",
+        "tag": "B",
+        "name": "Beans",
+        "when": "small pot, low heat",
         "items": [
-          "**2** chipotles, minced + **1 tbsp** adobo sauce",
-          "**3 tbsp** honey",
-          "**½ cup** salsa verde",
-          "**4** garlic cloves, grated",
-          "juice of **1** lime",
-          "**1 tsp** cumin"
-        ]
-      },
-      {
-        "tag": "O",
-        "name": "Onion",
-        "when": "morning · bottom of the pot",
-        "items": [
-          "**1** yellow onion, sliced"
-        ]
-      },
-      {
-        "tag": "K",
-        "name": "Lime crema",
-        "when": "5:15 PM · stir and fridge",
-        "items": [
-          "**½ cup** sour cream",
-          "juice of **½** lime",
-          "pinch of salt"
+          "**1** can pinto beans, drained",
+          "**½ tsp** cumin, pinch salt"
         ]
       },
       {
         "tag": "T",
         "name": "Toppings · on the table",
-        "when": "5:15 PM · no cooking",
+        "when": "no cooking",
         "items": [
-          "**1 cup** cheddar, shredded",
-          "pickled jalapeños",
-          "lime wedges",
-          "**12** tortillas"
+          "Pico de gallo",
+          "Salsa verde",
+          "**Lime-mayo:** 3 tbsp mayo + squeeze of lime",
+          "Yellow mustard"
+        ]
+      },
+      {
+        "tag": "R",
+        "name": "Rolls",
+        "when": "toasted last",
+        "items": [
+          "**4** bolillo rolls, split, not all the way through"
         ]
       }
     ],
     "gamePlan": [
       {
-        "time": "7:30 AM",
-        "text": "**Slow cooker:** onion (O), chicken (C), sauce (S), his pouch (P) on top. **LOW 6–7 hr.**",
+        "time": "5:15",
+        "text": "**Mise en place.** Fill bowls D, V, B, T, R.",
         "big": true
       },
       {
-        "time": "4:45",
+        "time": "5:30",
+        "lane": "stove",
+        "text": "Skillet, high: char veg (V), **7 min**."
+      },
+      {
+        "time": "5:32",
         "lane": "pot",
-        "text": "Rice on, **3 cups** (Zojirushi)."
+        "text": "Beans (B) on low, mash a little."
       },
       {
-        "time": "5:15",
-        "text": "**Mise en place:** crema (K) and toppings (T)."
-      },
-      {
-        "time": "5:20",
+        "time": "5:37",
         "lane": "stove",
-        "text": "OUT his pouch. Shred the chicken in the pot, **15 min** on warm."
+        "text": "Same skillet: dogs (D), **5 min**."
       },
       {
-        "time": "5:35",
+        "time": "5:43",
         "lane": "stove",
-        "text": "Tortillas warm in a dry skillet. His quesadilla, **2 min** a side."
+        "text": "Rolls (R) cut-side down, **30 sec**."
       },
       {
         "time": "5:45",
-        "text": "**Build** (bring it together). Dinner.",
+        "text": "**Build** (bring it together). Dinner at 5:50.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Morning · 7:30 AM (Dan, 5 min)",
-        "note": "Dump and go. No browning needed.",
+        "title": "Skillet · 5:30",
+        "note": "Cast iron or the Woodfire griddle. One pan does everything.",
         "steps": [
           [
-            "IN: **onion (O)**, spread over the bottom.",
+            "IN: **char veg (V)**. High heat, **6–8 min**, until blistered and soft. Salt.",
             "",
-            "onion | nothing yet"
+            "veg | nothing yet"
           ],
           [
-            "IN: **chicken (C)** on the onion, then pour **sauce (S)** over.",
+            "OUT → veg plate: the charred veg.",
             "",
-            "onion, chicken, sauce | his pouch (counter)"
+            "empty | charred veg (veg plate)"
           ],
           [
-            "IN: **his pouch (P)**, sitting on top. Lid on, **LOW 6–7 hr** (or HIGH 3–4 hr).",
-            "",
-            "everything | nothing waiting"
-          ]
-        ]
-      },
-      {
-        "title": "Dinner · 5:20",
-        "note": "The chicken is done when it falls apart with a fork.",
-        "steps": [
-          [
-            "OUT → his plate: **his pouch (P)**. Open it carefully, it's steamy. Shred his thighs small.",
-            "",
-            "chicken in sauce | his chicken (his plate)"
+            "IN: **dogs (D)**. Medium-high, **4–5 min**, turning, until crackly and split along the cuts.",
+            "While the dogs cook, stir the beans (B) and mash them lightly so they hold together.",
+            "dogs | charred veg (veg plate) · beans (pot)"
           ],
           [
-            "STAYS: the chicken. Shred it right in the pot with two forks and stir it into the sauce. Warm setting, lid off, **15 min** to thicken.",
-            "While it thickens, mix the crema (K) and set out the toppings (T).",
-            "shredded chicken | toppings (table)"
+            "OUT → his plate: **1 plain dog**. Cut it lengthwise in quarters, then into small pieces.",
+            "",
+            "3 dogs | his dog (his plate)"
           ],
           [
-            "OUT → container: **2 cups** chicken for Wednesday's salad. Fridge it.",
+            "OUT → dog plate: the other 3 dogs.",
             "",
-            "chicken | Wed chicken (fridge)"
+            "empty | dogs (dog plate) · veg (veg plate)"
           ],
           [
-            "Skillet, medium: warm tortillas **30 sec** a side. Stack them in a towel.",
+            "IN: **rolls (R)**, cut-side down, **30 sec**, until toasty.",
             "",
-            "tortillas | chicken (slow cooker)"
+            "rolls | everything else is waiting"
           ],
           [
-            "His quesadilla: tortilla, cheddar, fold. **2 min** a side. Cut in triangles.",
+            "OUT → board: the rolls. Heat off.",
             "",
-            "quesadilla | ready to build"
+            "empty | all of it, ready to build"
           ]
         ]
       }
     ],
     "together": [
-      "Tortilla, then chicken.",
-      "Cheddar, pickled jalapeños, crema, squeeze of lime.",
-      "His plate: plain shredded chicken + quesadilla triangles + rice."
+      "Smear **beans** inside each roll.",
+      "Add a **dog**, then **charred veg** and **pico**.",
+      "Zigzag **mustard** and **lime-mayo**, then salsa verde to taste.",
+      "His plate: dog pieces, beans on the side, a little roll."
     ],
     "forTomorrow": [
-      "**2 cups chicken** in the fridge for Wednesday's ramen salad.",
-      "Leftover rice: spread on a plate, cool, then fridge uncovered for an hour, then cover. **That's Thursday's fried rice.**"
+      "Pack leftover dog pieces + beans for Wednesday's lunch. Daycare OK.",
+      "Tonight: chicken thighs in the fridge, slow cooker on the counter. Tomorrow it goes on at 7:30 AM."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain shredded chicken + rice, crema on the side. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> dog pieces and beans packed warm, pico cold on the side. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Slow cooker",
+        "name": "Dogs",
         "items": [
-          "3 lb boneless skinless chicken thighs",
-          "1 yellow onion, sliced",
-          "2 chipotles in adobo + 1 tbsp adobo",
-          "3 tbsp honey",
-          "½ cup salsa verde",
-          "4 garlic cloves",
-          "1 lime",
-          "1 tsp cumin",
-          "1 tsp salt"
+          "4 all-beef hot dogs",
+          "4 bolillo rolls",
+          "1 tbsp neutral oil"
         ]
       },
       {
-        "name": "Tacos",
+        "name": "Char veg + beans",
         "items": [
-          "12 tortillas",
-          "1 cup shredded cheddar",
-          "pickled jalapeños",
-          "lime wedges"
+          "1 onion, sliced",
+          "1 jalapeño, sliced",
+          "1 can pinto beans",
+          "½ tsp cumin"
         ]
       },
       {
-        "name": "Lime crema",
+        "name": "Toppings",
         "items": [
-          "½ cup sour cream",
-          "½ lime",
-          "pinch salt"
-        ]
-      },
-      {
-        "name": "Rice",
-        "items": [
-          "3 cups rice (double pot)"
+          "Pico de gallo",
+          "Salsa verde",
+          "3 tbsp mayo + lime",
+          "Yellow mustard"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Morning: IN onion, then chicken, then sauce. His foil pouch on top. LOW 6–7 hr.",
+        "text": "Mise en place: fill bowls D, V, B, T, R.",
         "secs": 0
       },
       {
-        "text": "4:45: rice on, 3 cups.",
-        "secs": 0
+        "text": "IN: char veg (V). High heat until blistered and soft. Salt.",
+        "secs": 420,
+        "note": "6–8 min",
+        "pan": "veg"
       },
       {
-        "text": "5:15: mix the lime crema, set out the toppings.",
-        "secs": 0
-      },
-      {
-        "text": "OUT → his plate: his pouch. Shred his thighs small.",
+        "text": "OUT → veg plate: the charred veg.",
         "secs": 0,
-        "pan": "chicken in sauce | his chicken (his plate)"
+        "pan": "empty | charred veg (veg plate)"
       },
       {
-        "text": "STAYS: shred the chicken in the pot, stir into the sauce. Lid off on warm to thicken.",
-        "secs": 900,
-        "note": "15 min",
-        "pan": "shredded chicken | toppings (table)"
+        "text": "IN: dogs (D), medium-high, turning, until crackly. Beans (B) on low in a small pot, mash a little.",
+        "secs": 300,
+        "note": "4–5 min",
+        "pan": "dogs | veg (veg plate) · beans (pot)"
       },
       {
-        "text": "OUT → container: 2 cups chicken for Wednesday. Fridge it.",
-        "secs": 0
+        "text": "OUT → his plate: 1 plain dog. Cut lengthwise in quarters, then small pieces.",
+        "secs": 0,
+        "pan": "3 dogs | his dog (his plate)"
       },
       {
-        "text": "Warm the tortillas in a dry skillet.",
+        "text": "OUT → dog plate: the other 3 dogs.",
+        "secs": 0,
+        "pan": "empty | dogs, veg, beans"
+      },
+      {
+        "text": "IN: rolls (R), cut-side down, until toasty.",
         "secs": 30,
-        "note": "30 sec a side"
+        "pan": "rolls | everything else"
       },
       {
-        "text": "His quesadilla: tortilla, cheddar, fold. Cook until melty.",
-        "secs": 120,
-        "note": "2 min a side"
+        "text": "OUT → board: the rolls. Heat off.",
+        "secs": 0,
+        "pan": "empty | ready to build"
       },
       {
-        "text": "Build: tortilla, chicken, cheddar, jalapeños, crema, lime.",
+        "text": "Build: beans in the roll, dog, charred veg, pico, mustard + lime-mayo zigzag, salsa verde.",
         "secs": 0
       }
     ]
