@@ -1,14 +1,19 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "sample": false,
   "dinner": {
-    "title": "Eating out tonight",
-    "meta": "No cooking · everything moved back a day"
+    "title": "Sonoran Dogs",
+    "meta": "Moved again (out to eat Monday) · skillet, about 30 min · his: plain dog, beans on the side"
   },
   "useFirst": [
     {
       "item": "Last 4 hot dogs",
-      "when": "Tomorrow"
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Pico + salsa verde",
+      "when": "Tonight"
     }
   ],
   "today": [
@@ -17,124 +22,376 @@
       "Work + daycare"
     ],
     [
+      "5:15 PM",
+      "Mise en place"
+    ],
+    [
+      "5:30 PM",
+      "Skillet on"
+    ],
+    [
       "Sunset",
       "{sunset}"
     ],
     [
-      "Evening",
-      "Dinner out"
-    ],
-    [
-      "After",
-      "Hanukkah night 4"
+      "5:50 PM",
+      "Dinner"
     ]
   ],
-  "tomorrow": "Sonoran Dogs",
+  "tomorrow": "Slow cooker chipotle-honey chicken tacos (slow cooker on at 8:00 AM)",
   "groceries": "Tue–Thu list is in Reminders · chicken, slaw mix, tortillas, ramen, peas, limes, scallions, sour cream",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "naknikiyah",
-      "he": "נַקְנִיקִיָּה",
-      "en": "hot dog"
+      "translit": "chardal",
+      "he": "חַרְדָּל",
+      "en": "mustard"
     },
-    "lunch": "<b>Little guy:</b> Saturday's plain meatballs + rice. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> leftovers first. <b>Daycare: OK.</b>",
     "admin": [
-      "Dinner out tonight: everything moved back a day.",
-      "Hanukkah night 4 tonight: 4 candles + the shamash."
+      "Tonight: chicken thighs in the fridge, slow cooker on the counter for the morning.",
+      "Last 4 hot dogs tonight.",
+      "Hanukkah night 5 tonight: 5 candles + the shamash."
     ],
-    "wisdom": "“I'm not overextended. I'm scored on the diagonal, so I can expand under pressure without bursting.”",
-    "deploy": "Deploy it in: Monday standup, the moment someone adds a fourth priority.",
-    "activity": "<b>Activity:</b> roll playdough “hot dogs” and tuck each one into a little playdough bun",
+    "wisdom": "“I don't micromanage. I apply feedback in a confident yellow zigzag, end to end, and let the deliverable sing.”",
+    "deploy": "Deploy it in: any review where someone asks for “just a few light comments.”",
+    "activity": "<b>Activity:</b> puff air from a clean, empty squeeze bottle and race a pom-pom across the table",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "decisive",
-        "fun": "Assigning the toppings bar like a reorg: pico leads, salsa verde reports to lime-mayo.",
-        "lucky": "Lucky: salsa green · four · 5:45",
-        "reading": "Venus favors anything built in balanced layers, and tonight's Sonoran dogs are a masterclass: beans, dog, charred veg, then the zigzag. Keep Monday's meetings tight so you're out the door on time. Four candles after dinner, and the glow is yours to enjoy.",
-        "overview": "Venus favors anything built in balanced layers, and tonight's Sonoran dogs are a masterclass: beans, dog, charred veg, then the zigzag. Keep Monday's meetings tight so you're out the door on time. Four candles after dinner, and the glow is yours to enjoy.",
+        "energy": "radiant",
+        "fun": "Running the toppings bar like a board meeting: pico has the floor, mustard gets the last word.",
+        "lucky": "Lucky: candle gold · five · 5:45",
+        "reading": "Venus loves a balanced plate, and tonight's Sonoran dogs deliver: beans, dog, charred veg, then that zigzag on top. Keep Tuesday's calendar honest so you're home for the build. Five candles after dinner make the brightest night of the week so far.",
+        "overview": "Venus loves a balanced plate, and tonight's Sonoran dogs deliver: beans, dog, charred veg, then that zigzag on top. Keep Tuesday's calendar honest so you're home for the build. Five candles after dinner make the brightest night of the week so far.",
         "sections": [
           [
             "Work",
-            "Close one open loop before lunch and the rest of Monday follows."
+            "Say no to one thing before noon and the afternoon opens right up."
           ],
           [
             "Love",
-            "Let Daddy run the skillet; you run the build line."
+            "You build, Daddy runs the skillet. Equal billing, as Venus intended."
           ],
           [
             "Money",
-            "Using the last 4 dogs means zero waste and zero extra spend. Efficient."
+            "The last 4 hot dogs go to work tonight. No waste, no extra trip."
           ],
           [
             "Wellness",
-            "Ten quiet minutes by the menorah, no screens."
+            "Sit with the five flames for a few quiet minutes before bedtime."
           ]
         ],
-        "do": "Do the lime-mayo zigzag with full confidence.",
-        "dont": "Scheduling a 5 PM call."
+        "do": "Let the lime-mayo zigzag be bold.",
+        "dont": "Taking a call that runs past 5."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "precise",
-        "fun": "Scoring each hot dog at perfect diagonal intervals, then admiring the work for a moment.",
-        "lucky": "Lucky: cast-iron black · seven · 5:30",
-        "reading": "Mercury wants a plan, and tonight has one down to the minute: bowls at 5:15, skillet at 5:30, dinner at 5:50. Trust the timeline and let the veg char a little longer than feels comfortable. Pack Tuesday's lunch before the candles so the evening stays easy.",
-        "overview": "Mercury wants a plan, and tonight has one down to the minute: bowls at 5:15, skillet at 5:30, dinner at 5:50. Trust the timeline and let the veg char a little longer than feels comfortable. Pack Tuesday's lunch before the candles so the evening stays easy.",
+        "energy": "steady",
+        "fun": "Toasting each roll for exactly 30 seconds and checking the cut side like a quality inspector.",
+        "lucky": "Lucky: cast-iron black · eight · 5:30",
+        "reading": "Mercury rewards a clean timeline, and tonight's is crisp: bowls at 5:15, skillet at 5:30, dinner at 5:50. Let the onions char a beat longer than feels comfortable. Before the candles, set the chicken thighs in the fridge and the slow cooker on the counter so tomorrow starts itself at 8:00.",
+        "overview": "Mercury rewards a clean timeline, and tonight's is crisp: bowls at 5:15, skillet at 5:30, dinner at 5:50. Let the onions char a beat longer than feels comfortable. Before the candles, set the chicken thighs in the fridge and the slow cooker on the counter so tomorrow starts itself at 8:00.",
         "sections": [
           [
             "Work",
-            "A short list on Monday morning saves the whole week."
+            "Clear the inbox down to one screen and call it a win."
           ],
           [
             "Love",
-            "Cut his dog into tiny pieces exactly the way he likes it."
+            "Cut his dog into tiny pieces, beans on the side, just how he likes it."
           ],
           [
             "Money",
-            "The second can of beans finally earns its keep."
+            "One skillet, one pot, one tiny grocery bill."
           ],
           [
             "Wellness",
-            "Stretch after dinner; the skillet arm deserves it."
+            "Stretch the skillet arm after the dishes."
           ]
         ],
-        "do": "Toast the rolls for exactly 30 seconds.",
-        "dont": "Rushing the char on the onions."
+        "do": "Set up tomorrow's slow cooker tonight.",
+        "dont": "Crowding the dogs in the pan."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "bouncy",
-        "fun": "Will eat every bean one at a time and announce each one like a new discovery.",
-        "lucky": "Lucky: mustard yellow · four · after bath",
-        "reading": "The stars predict a plate of tiny dog pieces, a very serious bean investigation and at least one attempt to share with the menorah. Four candles tonight means four big pointing moments.",
-        "overview": "The stars predict a plate of tiny dog pieces, a very serious bean investigation and at least one attempt to share with the menorah. Four candles tonight means four big pointing moments.",
+        "energy": "giggly",
+        "fun": "Plans to say “chardal!” at every yellow thing in the house, including the cat's toy.",
+        "lucky": "Lucky: mustard yellow · five · bath time",
+        "reading": "The stars see a plate of tiny dog pieces, a bean-by-bean inspection and a very important lookout post by the menorah. Five candles means five big gasps and possibly a round of applause for each.",
+        "overview": "The stars see a plate of tiny dog pieces, a bean-by-bean inspection and a very important lookout post by the menorah. Five candles means five big gasps and possibly a round of applause for each.",
         "sections": [
           [
             "Play",
-            "Rolling anything round across the kitchen floor."
+            "Racing pom-poms across the table with big puffs of air."
           ],
           [
             "Words",
-            "“Naknikiyah!” said loudly, maybe at a carrot."
+            "“Chardal!” Shouted, proudly, at a banana."
           ],
           [
             "Snacks",
-            "Beans, one at a time, inspected first."
+            "Beans, examined one at a time like treasure."
           ],
           [
             "Nap",
-            "Dreams of a bun as big as a bed."
+            "Dreams of a hot dog parade with a marching band of beans."
           ]
         ],
-        "do": "Point at all four candles.",
-        "dont": "Feeding beans to the floor."
+        "do": "Clap for every candle.",
+        "dont": "Painting the high chair with beans."
       }
     ]
   },
-  "recipe": null
+  "recipe": {
+    "title": "Sonoran Dogs",
+    "facts": [
+      [
+        "Start",
+        "5:15"
+      ],
+      [
+        "Hands-on",
+        "30 min"
+      ],
+      [
+        "Dinner",
+        "5:50"
+      ],
+      [
+        "Yields",
+        "3 + lunch"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ],
+    "tags": [
+      "Rotation winner"
+    ],
+    "kidTag": "plain dog, cut lengthwise in quarters then small pieces · beans on the side",
+    "shop": [
+      "Already home: the last 4 hot dogs, bolillo rolls, 1 can pinto beans, pico, salsa verde, limes",
+      "Check: **1 onion** + **1 jalapeño** for charring (skip if you're out)"
+    ],
+    "prepAhead": [
+      "Nothing ahead tonight. All prep fits in 15 minutes at 5:15.",
+      "Use the **last 4 dogs** and the **second can of pinto beans** (Sunday used the other half)."
+    ],
+    "prepNote": "tonight is a short one",
+    "bowlsNote": "Fill these at 5:15, before any heat goes on.",
+    "bowls": [
+      {
+        "tag": "D",
+        "name": "Dogs",
+        "when": "go in the skillet 2nd",
+        "items": [
+          "**4** all-beef hot dogs, each scored with shallow diagonal cuts"
+        ]
+      },
+      {
+        "tag": "V",
+        "name": "Char veg",
+        "when": "go in the skillet 1st",
+        "items": [
+          "**1** onion, sliced",
+          "**1** jalapeño, sliced",
+          "**1 tbsp** neutral oil, salt"
+        ]
+      },
+      {
+        "tag": "B",
+        "name": "Beans",
+        "when": "small pot, low heat",
+        "items": [
+          "**1** can pinto beans, drained",
+          "**½ tsp** cumin, pinch salt"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Toppings · on the table",
+        "when": "no cooking",
+        "items": [
+          "Pico de gallo",
+          "Salsa verde",
+          "**Lime-mayo:** 3 tbsp mayo + squeeze of lime",
+          "Yellow mustard"
+        ]
+      },
+      {
+        "tag": "R",
+        "name": "Rolls",
+        "when": "toasted last",
+        "items": [
+          "**4** bolillo rolls, split, not all the way through"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "time": "5:15",
+        "text": "**Mise en place.** Fill bowls D, V, B, T, R.",
+        "big": true
+      },
+      {
+        "time": "5:30",
+        "lane": "stove",
+        "text": "Skillet, high: char veg (V), **7 min**."
+      },
+      {
+        "time": "5:32",
+        "lane": "pot",
+        "text": "Beans (B) on low, mash a little."
+      },
+      {
+        "time": "5:37",
+        "lane": "stove",
+        "text": "Same skillet: dogs (D), **5 min**."
+      },
+      {
+        "time": "5:43",
+        "lane": "stove",
+        "text": "Rolls (R) cut-side down, **30 sec**."
+      },
+      {
+        "time": "5:45",
+        "text": "**Build** (bring it together). Dinner at 5:50.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "Skillet · 5:30",
+        "note": "Cast iron or the Woodfire griddle. One pan does everything.",
+        "steps": [
+          [
+            "IN: **char veg (V)**. High heat, **6–8 min**, until blistered and soft. Salt.",
+            "",
+            "veg | nothing yet"
+          ],
+          [
+            "OUT → veg plate: the charred veg.",
+            "",
+            "empty | charred veg (veg plate)"
+          ],
+          [
+            "IN: **dogs (D)**. Medium-high, **4–5 min**, turning, until crackly and split along the cuts.",
+            "While the dogs cook, stir the beans (B) and mash them lightly so they hold together.",
+            "dogs | charred veg (veg plate) · beans (pot)"
+          ],
+          [
+            "OUT → his plate: **1 plain dog**. Cut it lengthwise in quarters, then into small pieces.",
+            "",
+            "3 dogs | his dog (his plate)"
+          ],
+          [
+            "OUT → dog plate: the other 3 dogs.",
+            "",
+            "empty | dogs (dog plate) · veg (veg plate)"
+          ],
+          [
+            "IN: **rolls (R)**, cut-side down, **30 sec**, until toasty.",
+            "",
+            "rolls | everything else is waiting"
+          ],
+          [
+            "OUT → board: the rolls. Heat off.",
+            "",
+            "empty | all of it, ready to build"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Smear **beans** inside each roll.",
+      "Add a **dog**, then **charred veg** and **pico**.",
+      "Zigzag **mustard** and **lime-mayo**, then salsa verde to taste.",
+      "His plate: dog pieces, beans on the side, a little roll."
+    ],
+    "forTomorrow": [
+      "Pack leftover dog pieces + beans for Wednesday's lunch. Daycare OK.",
+      "Tonight: chicken thighs in the fridge, slow cooker on the counter. Tomorrow it goes on at 8:00 AM."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> dog pieces and beans packed warm, pico cold on the side. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "Dogs",
+        "items": [
+          "4 all-beef hot dogs",
+          "4 bolillo rolls",
+          "1 tbsp neutral oil"
+        ]
+      },
+      {
+        "name": "Char veg + beans",
+        "items": [
+          "1 onion, sliced",
+          "1 jalapeño, sliced",
+          "1 can pinto beans",
+          "½ tsp cumin"
+        ]
+      },
+      {
+        "name": "Toppings",
+        "items": [
+          "Pico de gallo",
+          "Salsa verde",
+          "3 tbsp mayo + lime",
+          "Yellow mustard"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Mise en place: fill bowls D, V, B, T, R.",
+        "secs": 0
+      },
+      {
+        "text": "IN: char veg (V). High heat until blistered and soft. Salt.",
+        "secs": 420,
+        "note": "6–8 min",
+        "pan": "veg"
+      },
+      {
+        "text": "OUT → veg plate: the charred veg.",
+        "secs": 0,
+        "pan": "empty | charred veg (veg plate)"
+      },
+      {
+        "text": "IN: dogs (D), medium-high, turning, until crackly. Beans (B) on low in a small pot, mash a little.",
+        "secs": 300,
+        "note": "4–5 min",
+        "pan": "dogs | veg (veg plate) · beans (pot)"
+      },
+      {
+        "text": "OUT → his plate: 1 plain dog. Cut lengthwise in quarters, then small pieces.",
+        "secs": 0,
+        "pan": "3 dogs | his dog (his plate)"
+      },
+      {
+        "text": "OUT → dog plate: the other 3 dogs.",
+        "secs": 0,
+        "pan": "empty | dogs, veg, beans"
+      },
+      {
+        "text": "IN: rolls (R), cut-side down, until toasty.",
+        "secs": 30,
+        "pan": "rolls | everything else"
+      },
+      {
+        "text": "OUT → board: the rolls. Heat off.",
+        "secs": 0,
+        "pan": "empty | ready to build"
+      },
+      {
+        "text": "Build: beans in the roll, dog, charred veg, pico, mustard + lime-mayo zigzag, salsa verde.",
+        "secs": 0
+      }
+    ]
+  }
 }
