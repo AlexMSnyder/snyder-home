@@ -2,8 +2,8 @@
   "date": "2026-12-09",
   "sample": false,
   "dinner": {
-    "title": "Slow Cooker Chipotle-Honey Chicken Tacos",
-    "meta": "Slow cooker on 8:00 AM (Dan, 5 min) · rice at 5:00 · his: plain chicken pouch + cheese quesadilla"
+    "title": "Instant Pot Chipotle-Honey Chicken Tacos",
+    "meta": "Instant Pot at 2:00, holds on Keep Warm · rice at 5:00 · his: cheese quesadilla"
   },
   "useFirst": [
     {
@@ -18,16 +18,16 @@
   ],
   "today": [
     [
-      "8:00 AM",
-      "Slow cooker on (LOW)"
+      "2:00 PM",
+      "Instant Pot on"
+    ],
+    [
+      "2:45 PM",
+      "Keep Warm until dinner"
     ],
     [
       "5:00 PM",
-      "Rice on (3 cups, double)"
-    ],
-    [
-      "5:15 PM",
-      "Crema + toppings"
+      "Rice + crema"
     ],
     [
       "Sunset",
@@ -49,7 +49,7 @@
     },
     "lunch": "<b>Little guy:</b> Tuesday's dog pieces + beans. <b>Daycare: OK.</b>",
     "admin": [
-      "Slow cooker on before work: onion, chicken, sauce, his foil pouch on top.",
+      "Instant Pot at 2:00: liquid, chicken, chipotle on top. Don't stir.",
       "Pack 2 cups chicken for Thursday; chill the extra rice for Friday.",
       "Hanukkah night 6 tonight: 6 candles + the shamash."
     ],
@@ -147,15 +147,15 @@
     ]
   },
   "recipe": {
-    "title": "Slow Cooker Chipotle-Honey Chicken Tacos",
+    "title": "Instant Pot Chipotle-Honey Chicken Tacos",
     "facts": [
       [
-        "Slow cooker on",
-        "8:00 AM"
+        "Cook",
+        "2:00"
       ],
       [
-        "Hands-on",
-        "5 min AM + 20 min PM"
+        "Build",
+        "5:15"
       ],
       [
         "Dinner",
@@ -171,199 +171,226 @@
       ]
     ],
     "tags": [
-      "Slow cooker",
-      "Feeds Wed + Wed"
+      "Instant Pot",
+      "Feeds Wed + Thu"
     ],
-    "kidTag": "his 2 thighs cook plain in a foil pouch on top · plain chicken + a cheese quesadilla",
+    "kidTag": "cheese quesadilla strips + a little plain chicken (taste it first for spice)",
     "shop": [
-      "Bought: **3 lb** boneless skinless chicken thighs, tortillas, limes, sour cream",
-      "Home: chipotles in adobo, salsa verde, honey, garlic, onion, cumin, cheddar, pickled jalapeños"
+      "Already home: **3 lb** boneless chicken thighs, tortillas, sour cream, limes",
+      "Chipotles in adobo, salsa verde, cheddar, pickled jalapeños, honey, rice, chicken stock (or water)"
     ],
     "prepAhead": [
-      "**Morning (Dan, 5 min):** fill bowls C, S, O and P, then slow cooker on **LOW 6–7 hr**.",
-      "**5:00 PM:** rice on in the Zojirushi, **3 cups** (a double pot: half is Friday's fried rice)."
+      "**2:00:** Instant Pot cooks, then holds on Keep Warm until dinner.",
+      "**5:00:** rice on, **3 cups** (half is Friday's fried rice)."
     ],
-    "prepNote": "5 minutes before work, then rice at 5:00",
-    "bowlsNote": "Bowls C, S, O and P are the morning. Bowls T and K are 5:15 PM.",
+    "prepNote": "cook at 2:00, hold on Keep Warm",
+    "bowlsNote": "Bowls L, C, F, H at 1:55. Bowls S, T, Q at 5:00.",
     "bowls": [
       {
-        "tag": "C",
-        "name": "Chicken",
-        "when": "morning · into the slow cooker",
+        "tag": "L",
+        "name": "Liquid",
+        "when": "in the pot 1st, on the bottom",
         "items": [
-          "**2½ lb** chicken thighs (all but 2)",
-          "**1 tsp** salt"
+          "**½ cup** chicken stock or water",
+          "**¼ cup** salsa verde",
+          "juice of **1** lime"
         ]
       },
       {
-        "tag": "P",
-        "name": "His pouch",
-        "when": "morning · on top of the chicken",
+        "tag": "C",
+        "name": "Chicken",
+        "when": "in 2nd, on top of the liquid",
         "items": [
-          "**2** chicken thighs",
-          "pinch of salt",
-          "wrapped tight in foil"
+          "**3 lb** boneless thighs",
+          "**1½ tsp** salt · **1 tsp** cumin, rubbed on"
+        ]
+      },
+      {
+        "tag": "F",
+        "name": "Flavor",
+        "when": "in 3rd, on top of the chicken. Don't stir.",
+        "items": [
+          "**2** chipotles, chopped + **1 tbsp** adobo",
+          "**3** garlic cloves, smashed"
+        ]
+      },
+      {
+        "tag": "H",
+        "name": "Honey",
+        "when": "after pressure cooking",
+        "items": [
+          "**2 tbsp** honey"
         ]
       },
       {
         "tag": "S",
-        "name": "Sauce",
-        "when": "morning · poured over the chicken",
-        "items": [
-          "**2** chipotles, minced + **1 tbsp** adobo sauce",
-          "**3 tbsp** honey",
-          "**½ cup** salsa verde",
-          "**4** garlic cloves, grated",
-          "juice of **1** lime",
-          "**1 tsp** cumin"
-        ]
-      },
-      {
-        "tag": "O",
-        "name": "Onion",
-        "when": "morning · bottom of the pot",
-        "items": [
-          "**1** yellow onion, sliced"
-        ]
-      },
-      {
-        "tag": "K",
         "name": "Lime crema",
-        "when": "5:15 PM · stir and fridge",
+        "when": "mix at 5:00",
         "items": [
           "**½ cup** sour cream",
-          "juice of **½** lime",
-          "pinch of salt"
+          "zest + juice of **½** lime, pinch of salt"
         ]
       },
       {
         "tag": "T",
-        "name": "Toppings · on the table",
-        "when": "5:15 PM · no cooking",
+        "name": "Toppings · table",
+        "when": "5:00",
         "items": [
-          "**1 cup** cheddar, shredded",
-          "pickled jalapeños",
-          "lime wedges",
-          "**12** tortillas"
+          "**1 cup** shredded cheddar",
+          "pickled jalapeños · salsa verde · lime wedges"
+        ]
+      },
+      {
+        "tag": "Q",
+        "name": "His quesadilla",
+        "when": "5:30",
+        "items": [
+          "**1** tortilla + **¼ cup** cheddar"
         ]
       }
     ],
     "gamePlan": [
       {
-        "time": "8:00 AM",
-        "text": "**Slow cooker:** onion (O), chicken (C), sauce (S), his pouch (P) on top. **LOW 6–7 hr.**",
+        "time": "2:00",
+        "lane": "pot",
+        "text": "**IN** L → C → F. High pressure **10 min**.",
+        "big": true
+      },
+      {
+        "time": "2:25",
+        "lane": "pot",
+        "text": "Natural release **10 min**, then vent."
+      },
+      {
+        "time": "2:35",
+        "lane": "pot",
+        "text": "Shred, **IN** honey, Sauté **5 min**. Then Keep Warm."
+      },
+      {
+        "time": "2:45",
+        "text": "Lid on. It waits on Keep Warm until dinner.",
         "big": true
       },
       {
         "time": "5:00",
-        "lane": "pot",
-        "text": "Rice on, **3 cups** (Zojirushi)."
+        "text": "Rice on (3 cups). Mix crema (S). Shred cheese (T)."
       },
       {
-        "time": "5:15",
-        "text": "**Mise en place:** crema (K) and toppings (T)."
-      },
-      {
-        "time": "5:20",
+        "time": "5:30",
         "lane": "stove",
-        "text": "OUT his pouch. Shred the chicken in the pot, **15 min** on warm."
-      },
-      {
-        "time": "5:35",
-        "lane": "stove",
-        "text": "Tortillas warm in a dry skillet. His quesadilla, **2 min** a side."
+        "text": "Warm tortillas. His quesadilla (Q)."
       },
       {
         "time": "5:45",
-        "text": "**Build** (bring it together). Dinner.",
+        "text": "**Build tacos.** Dinner.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Morning · 8:00 AM (Dan, 5 min)",
-        "note": "Dump and go. No browning needed.",
+        "title": "Instant Pot · 2:00",
+        "note": "About 45 minutes, mostly hands-off.",
         "steps": [
           [
-            "IN: **onion (O)**, spread over the bottom.",
+            "IN (pot): **liquid (L)**, on the bottom.",
             "",
-            "onion | nothing yet"
+            "liquid | chicken, flavor, honey"
           ],
           [
-            "IN: **chicken (C)** on the onion, then pour **sauce (S)** over.",
+            "IN (pot): **chicken (C)** in a layer on top.",
             "",
-            "onion, chicken, sauce | his pouch (counter)"
+            "liquid + chicken | flavor, honey"
           ],
           [
-            "IN: **his pouch (P)**, sitting on top. Lid on, **LOW 6–7 hr** (or HIGH 3–4 hr).",
+            "IN (pot): **flavor (F)** on top of the chicken. **Don't stir.** Keeping the chipotle off the bottom prevents the burn warning.",
             "",
-            "everything | nothing waiting"
+            "liquid + chicken + flavor | honey"
+          ],
+          [
+            "**Seal.** High pressure, **10 min**. Natural release **10 min**, then vent.",
+            "Takes about 35 min total with build-up time.",
+            ""
+          ],
+          [
+            "STAYS: **the chicken.** Shred it right in the pot with 2 forks.",
+            "Taste a piece. If it's spicy for him, he gets the cheese quesadilla.",
+            "shredded chicken | honey"
+          ],
+          [
+            "IN (pot): **honey (H)**. Sauté, **5 min**, stirring, until saucy, not soupy.",
+            "",
+            "saucy chicken | —"
+          ],
+          [
+            "HOLD: **Keep Warm**, lid on, until dinner.",
+            "Up to 4 hours is fine. Stir once around 4:00; add a splash of water if it looks dry.",
+            "chicken (Keep Warm) | —"
           ]
         ]
       },
       {
-        "title": "Dinner · 5:20",
-        "note": "The chicken is done when it falls apart with a fork.",
+        "title": "Build · 5:30",
+        "note": "",
         "steps": [
           [
-            "OUT → his plate: **his pouch (P)**. Open it carefully, it's steamy. Shred his thighs small.",
+            "OUT → container: **2 cups** chicken for Thursday. Fridge.",
             "",
-            "chicken in sauce | his chicken (his plate)"
+            "chicken (Keep Warm) | Thursday's chicken (fridge)"
           ],
           [
-            "STAYS: the chicken. Shred it right in the pot with two forks and stir it into the sauce. Warm setting, lid off, **15 min** to thicken.",
-            "While it thickens, mix the crema (K) and set out the toppings (T).",
-            "shredded chicken | toppings (table)"
+            "IN (skillet): **tortillas**, dry pan, **30 sec** per side.",
+            "",
+            "tortillas | chicken (pot)"
           ],
           [
-            "OUT → container: **2 cups** chicken for Thursday's salad. Fridge it.",
+            "OUT → towel: tortillas, wrapped to stay warm.",
             "",
-            "chicken | Thu chicken (fridge)"
+            "empty | tortillas (towel)"
           ],
           [
-            "Skillet, medium: warm tortillas **30 sec** a side. Stack them in a towel.",
+            "IN (skillet): **his quesadilla (Q)**, medium, **2 min** per side.",
             "",
-            "tortillas | chicken (slow cooker)"
+            "quesadilla | tortillas, chicken"
           ],
           [
-            "His quesadilla: tortilla, cheddar, fold. **2 min** a side. Cut in triangles.",
+            "OUT → his plate: quesadilla, cut into strips.",
             "",
-            "quesadilla | ready to build"
+            "empty | everything ready"
           ]
         ]
       }
     ],
     "together": [
-      "Tortilla, then chicken.",
-      "Cheddar, pickled jalapeños, crema, squeeze of lime.",
-      "His plate: plain shredded chicken + quesadilla triangles + rice."
+      "Tacos: chicken, cheddar, pickled jalapeños, lime crema, salsa verde.",
+      "His plate: quesadilla strips + a little plain chicken."
     ],
     "forTomorrow": [
-      "**2 cups chicken** in the fridge for Thursday's ramen salad.",
-      "Leftover rice: spread on a plate, cool, then fridge uncovered for an hour, then cover. **That's Friday's fried rice.**"
+      "**Rice:** spread half on a tray 15 min, then fridge. That's Friday's fried rice.",
+      "Thursday's chicken is already packed."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain shredded chicken + rice, crema on the side. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> quesadilla strips + chicken. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Slow cooker",
+        "name": "Instant Pot",
         "items": [
-          "3 lb boneless skinless chicken thighs",
-          "1 yellow onion, sliced",
-          "2 chipotles in adobo + 1 tbsp adobo",
-          "3 tbsp honey",
-          "½ cup salsa verde",
-          "4 garlic cloves",
-          "1 lime",
+          "3 lb boneless chicken thighs",
+          "1½ tsp salt",
           "1 tsp cumin",
-          "1 tsp salt"
+          "½ cup chicken stock or water",
+          "¼ cup salsa verde",
+          "1 lime",
+          "2 chipotles in adobo + 1 tbsp adobo",
+          "3 garlic cloves",
+          "2 tbsp honey"
         ]
       },
       {
         "name": "Tacos",
         "items": [
-          "12 tortillas",
+          "tortillas",
           "1 cup shredded cheddar",
           "pickled jalapeños",
+          "salsa verde",
           "lime wedges"
         ]
       },
@@ -378,50 +405,59 @@
       {
         "name": "Rice",
         "items": [
-          "3 cups rice (double pot)"
+          "3 cups rice (double batch)"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Morning: IN onion, then chicken, then sauce. His foil pouch on top. LOW 6–7 hr.",
-        "secs": 0
-      },
-      {
-        "text": "5:00: rice on, 3 cups.",
-        "secs": 0
-      },
-      {
-        "text": "5:15: mix the lime crema, set out the toppings.",
-        "secs": 0
-      },
-      {
-        "text": "OUT → his plate: his pouch. Shred his thighs small.",
+        "text": "IN: liquid on the bottom, then chicken, then chipotle + garlic on top. Don't stir.",
         "secs": 0,
-        "pan": "chicken in sauce | his chicken (his plate)"
+        "pan": "liquid + chicken + flavor | honey"
       },
       {
-        "text": "STAYS: shred the chicken in the pot, stir into the sauce. Lid off on warm to thicken.",
-        "secs": 900,
-        "note": "15 min",
-        "pan": "shredded chicken | toppings (table)"
+        "text": "Seal. High pressure 10 min.",
+        "secs": 600,
+        "note": "plus build-up time"
       },
       {
-        "text": "OUT → container: 2 cups chicken for Thursday. Fridge it.",
+        "text": "Natural release, then vent.",
+        "secs": 600,
+        "note": "10 min"
+      },
+      {
+        "text": "STAYS: shred the chicken in the pot.",
         "secs": 0
       },
       {
-        "text": "Warm the tortillas in a dry skillet.",
+        "text": "IN: honey. Sauté until saucy.",
+        "secs": 300,
+        "note": "5 min"
+      },
+      {
+        "text": "HOLD: Keep Warm, lid on. Stir once around 4:00.",
+        "secs": 0
+      },
+      {
+        "text": "5:00: rice on (3 cups). Mix crema. Shred cheese.",
+        "secs": 0
+      },
+      {
+        "text": "OUT → container: 2 cups chicken for Thursday.",
+        "secs": 0
+      },
+      {
+        "text": "Warm tortillas in a dry pan.",
         "secs": 30,
         "note": "30 sec a side"
       },
       {
-        "text": "His quesadilla: tortilla, cheddar, fold. Cook until melty.",
+        "text": "His quesadilla, medium.",
         "secs": 120,
         "note": "2 min a side"
       },
       {
-        "text": "Build: tortilla, chicken, cheddar, jalapeños, crema, lime.",
+        "text": "Build tacos. Dinner.",
         "secs": 0
       }
     ]
