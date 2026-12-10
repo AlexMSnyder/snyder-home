@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "sample": false,
   "dinner": {
-    "title": "Instant Pot Chipotle-Honey Chicken Tacos",
-    "meta": "Instant Pot at 2:00, holds on Keep Warm · rice at 5:00 · his: cheese quesadilla"
+    "title": "Crispy Ramen Salad with Chipotle Chicken",
+    "meta": "20 min · uses Wednesday's chicken · his: plain chicken + a few noodles"
   },
   "useFirst": [
     {
-      "item": "Chicken thighs",
-      "when": "This morning",
+      "item": "Wednesday's chicken",
+      "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Sour cream",
+      "item": "Coleslaw mix",
       "when": "Tonight"
     }
   ],
   "today": [
     [
-      "2:00 PM",
-      "Instant Pot on"
+      "Morning",
+      "Work + daycare"
     ],
     [
-      "2:45 PM",
-      "Keep Warm until dinner"
+      "5:20 PM",
+      "Mise en place"
     ],
     [
-      "5:00 PM",
-      "Rice + crema"
+      "5:25 PM",
+      "Toast noodles"
     ],
     [
       "Sunset",
@@ -38,124 +38,124 @@
       "Dinner"
     ]
   ],
-  "tomorrow": "Crispy ramen salad with chipotle chicken",
+  "tomorrow": "Korean fried chicken + bacon fried rice (Shabbat, last night of Hanukkah)",
   "groceries": "Tue–Thu list is in Reminders · chicken, slaw mix, tortillas, ramen, peas, limes, scallions, sour cream",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "gvinah",
-      "he": "גְּבִינָה",
-      "en": "cheese"
+      "translit": "itriyot",
+      "he": "אִטְרִיּוֹת",
+      "en": "noodles"
     },
-    "lunch": "<b>Little guy:</b> Tuesday's dog pieces + beans. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> Wednesday's plain chicken + rice. <b>Daycare: OK.</b>",
     "admin": [
-      "Instant Pot at 2:00: liquid, chicken, chipotle on top. Don't stir.",
-      "Pack 2 cups chicken for Thursday; chill the extra rice for Friday.",
-      "Hanukkah night 6 tonight: 6 candles + the shamash."
+      "Toast the noodles right before dinner so they stay crunchy.",
+      "Pack any extra chicken for Friday's fried rice.",
+      "Hanukkah night 7 tonight: 7 candles + the shamash."
     ],
-    "wisdom": "“I'm not slow. I'm on LOW for seven hours, and when I'm done, everything falls apart exactly the way I planned.”",
-    "deploy": "Deploy it in: the Wednesday status check, when someone asks why your project isn't “done” yet.",
-    "activity": "<b>Activity:</b> sprinkle a pinch of shredded cheese onto a plate, then pick up the strands one by one and count them",
+    "wisdom": "“I'm not brittle. I'm toasted to golden, and I only go soggy if you leave me in the dressing overnight.”",
+    "deploy": "Deploy it in: Thursday's sync, when someone asks if the plan can hold until Monday.",
+    "activity": "<b>Activity:</b> crunch one dry ramen square inside a zip bag and let him squish the crumbs flat",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "unhurried",
-        "fun": "Coming home to a house that smells like chipotle-honey and taking full credit for the vibe.",
-        "lucky": "Lucky: candle gold · six · 5:45",
-        "reading": "Venus loves a day that does the work while you're away, and the slow cooker is on your side from 8:00 AM. Keep Wednesday's meetings moving so you're home for crema and toppings by 5:15. Six candles tonight, and the extra glow suits you.",
-        "overview": "Venus loves a day that does the work while you're away, and the slow cooker is on your side from 8:00 AM. Keep Wednesday's meetings moving so you're home for crema and toppings by 5:15. Six candles tonight, and the extra glow suits you.",
+        "energy": "crisp",
+        "fun": "Treating the dressing jar like a quarterly offsite: everyone shakes it up, nobody leaves unchanged.",
+        "lucky": "Lucky: sesame gold · seven · 5:40",
+        "reading": "Venus loves a contrast, and tonight delivers: cool slaw, warm chipotle chicken and noodles toasted to a crunch. Wednesday already did the heavy lifting, so this is a 20-minute dinner with your name on the toss. Seven candles after dinner, and the kitchen glows almost as bright as you.",
+        "overview": "Venus loves a contrast, and tonight delivers: cool slaw, warm chipotle chicken and noodles toasted to a crunch. Wednesday already did the heavy lifting, so this is a 20-minute dinner with your name on the toss. Seven candles after dinner, and the kitchen glows almost as bright as you.",
         "sections": [
           [
             "Work",
-            "Delegate one thing midweek and watch it simmer into something good."
+            "Wrap one thing before Friday so Shabbat starts with a clean inbox."
           ],
           [
             "Love",
-            "A squeeze of lime on Daddy's taco, no comment needed."
+            "Hand Daddy the jar and let him shake it; you call the final toss."
           ],
           [
             "Money",
-            "One pot of chicken covers tonight, Thursday's salad and lunches. That's ROI."
+            "Leftover chicken becomes a second dinner. That's margin."
           ],
           [
             "Wellness",
-            "Sit with the menorah for a few minutes before bath time."
+            "Sit down for the full meal tonight. The noodles wait for no one."
           ]
         ],
-        "do": "Pile on the pickled jalapeños with confidence.",
-        "dont": "Adding a 5 PM meeting on a slow-cooker day."
+        "do": "Top the noodles at the table, with ceremony.",
+        "dont": "Dressing the noodles early."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "steady",
-        "fun": "Five minutes at 8:00 AM, perfectly layered: onion, chicken, sauce, pouch. Chef's kiss before coffee.",
-        "lucky": "Lucky: adobo red · eight · 8:00 AM",
-        "reading": "Mercury rewards the person with a sequence, and yours starts early: onion on the bottom, chicken, sauce, his pouch on top. Trust LOW and leave the lid alone all day. At 5:20, shred it in the pot and pack Thursday's 2 cups before anyone gets seconds.",
-        "overview": "Mercury rewards the person with a sequence, and yours starts early: onion on the bottom, chicken, sauce, his pouch on top. Trust LOW and leave the lid alone all day. At 5:20, shred it in the pot and pack Thursday's 2 cups before anyone gets seconds.",
+        "energy": "watchful",
+        "fun": "Standing guard over the skillet like the noodles owe him a status update.",
+        "lucky": "Lucky: toasted brown · five · 5:25",
+        "reading": "Mercury rewards close attention, and the toasted noodles need exactly that: medium heat, steady stirring, golden in four or five minutes. Then the chicken warms in the same pan and you're done by 5:45. Set aside any extra chicken for Friday's fried rice before the candles.",
+        "overview": "Mercury rewards close attention, and the toasted noodles need exactly that: medium heat, steady stirring, golden in four or five minutes. Then the chicken warms in the same pan and you're done by 5:45. Set aside any extra chicken for Friday's fried rice before the candles.",
         "sections": [
           [
             "Work",
-            "Write tomorrow's top three before you log off."
+            "Close out the week's small tasks today so tomorrow stays light."
           ],
           [
             "Love",
-            "Cut his quesadilla into perfect triangles; he will notice."
+            "A few noodles and plain chicken on his plate, just the way he likes it."
           ],
           [
             "Money",
-            "The double pot of rice is already Friday's fried rice. Efficiency."
+            "One skillet, two jobs. Fewer dishes is its own savings."
           ],
           [
             "Wellness",
-            "Stretch your forearms; two forks of shredding counts as a workout."
+            "Step away from the stove for a minute once the toss is done."
           ]
         ],
-        "do": "Spread Friday's rice on a plate to cool.",
-        "dont": "Lifting the slow cooker lid to check."
+        "do": "Pull the noodles at golden, not a shade past.",
+        "dont": "Looking away from the skillet."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "cheesy",
-        "fun": "Will request “more gvinah” in a tone suggesting the quesadilla was his idea all along.",
-        "lucky": "Lucky: cheddar orange · six · after bath",
-        "reading": "The stars predict quesadilla triangles, a plate of tiny chicken pieces and a lot of rice on the high chair tray. Six candles tonight means six chances to point and say “wow.”",
-        "overview": "The stars predict quesadilla triangles, a plate of tiny chicken pieces and a lot of rice on the high chair tray. Six candles tonight means six chances to point and say “wow.”",
+        "energy": "crunchy",
+        "fun": "Will hold up each toasted noodle like a tiny trophy before it goes in his mouth.",
+        "lucky": "Lucky: candle orange · seven · after dinner",
+        "reading": "The stars see a plate of plain chicken, a few very important crunchy noodles and a lot of pointing at the menorah. Seven candles tonight means seven chances to say “wow.”",
+        "overview": "The stars see a plate of plain chicken, a few very important crunchy noodles and a lot of pointing at the menorah. Seven candles tonight means seven chances to say “wow.”",
         "sections": [
           [
             "Play",
-            "Sprinkling cheese like snow onto absolutely everything."
+            "Squishing anything that crunches."
           ],
           [
             "Words",
-            "“Gvinah!” said proudly while holding a triangle."
+            "“Itriyot!” with a noodle in each hand."
           ],
           [
             "Snacks",
-            "Rice, one grain at a time, with deep concentration."
+            "Chicken bits, inspected one at a time."
           ],
           [
             "Nap",
-            "Dreams of a quesadilla as big as a blanket."
+            "Dreams of a noodle as long as the hallway."
           ]
         ],
-        "do": "Count all six candles, plus the shamash.",
-        "dont": "Throwing the rice to the floor."
+        "do": "Count all seven candles.",
+        "dont": "Sharing noodles with the floor."
       }
     ]
   },
   "recipe": {
-    "title": "Instant Pot Chipotle-Honey Chicken Tacos",
+    "title": "Crispy Ramen Salad with Chipotle Chicken",
     "facts": [
       [
-        "Cook",
-        "2:00"
+        "Start",
+        "5:20"
       ],
       [
-        "Build",
-        "5:15"
+        "Hands-on",
+        "20 min"
       ],
       [
         "Dinner",
@@ -163,301 +163,183 @@
       ],
       [
         "Yields",
-        "3 + Thu salad + lunches"
+        "3 + lunch"
       ],
       [
         "Daycare",
-        "OK"
+        "OK (no almonds)"
       ]
     ],
     "tags": [
-      "Instant Pot",
-      "Feeds Wed + Thu"
+      "Rotation winner",
+      "Uses Wednesday's chicken"
     ],
-    "kidTag": "cheese quesadilla strips + a little plain chicken (taste it first for spice)",
+    "kidTag": "plain chicken, a few toasted noodles, cucumber if you have it",
     "shop": [
-      "Already home: **3 lb** boneless chicken thighs, tortillas, sour cream, limes",
-      "Chipotles in adobo, salsa verde, cheddar, pickled jalapeños, honey, rice, chicken stock (or water)"
+      "Bought: coleslaw mix **with red cabbage**, instant ramen, scallions, limes",
+      "Home: Wednesday's **2 cups chicken**, soy, sesame oil, rice vinegar, honey, sesame seeds"
     ],
     "prepAhead": [
-      "**2:00:** Instant Pot cooks, then holds on Keep Warm until dinner.",
-      "**5:00:** rice on, **3 cups** (half is Friday's fried rice)."
+      "Chicken was packed last night. Nothing else ahead."
     ],
-    "prepNote": "cook at 2:00, hold on Keep Warm",
-    "bowlsNote": "Bowls L, C, F, H at 1:55. Bowls S, T, Q at 5:00.",
+    "prepNote": "Wednesday did the work",
+    "bowlsNote": "Fill these at 5:20.",
     "bowls": [
       {
-        "tag": "L",
-        "name": "Liquid",
-        "when": "in the pot 1st, on the bottom",
+        "tag": "N",
+        "name": "Noodles",
+        "when": "toasted 1st",
         "items": [
-          "**½ cup** chicken stock or water",
-          "**¼ cup** salsa verde",
-          "juice of **1** lime"
+          "**2** packs instant ramen, crushed (toss the seasoning packets)",
+          "**2 tbsp** sesame seeds",
+          "**1 tbsp** neutral oil"
+        ]
+      },
+      {
+        "tag": "D",
+        "name": "Dressing",
+        "when": "shake in a jar",
+        "items": [
+          "**¼ cup** neutral oil",
+          "**3 tbsp** rice vinegar",
+          "**2 tbsp** soy sauce",
+          "**1 tbsp** toasted sesame oil",
+          "**1 tbsp** honey",
+          "juice of **½** lime"
         ]
       },
       {
         "tag": "C",
         "name": "Chicken",
-        "when": "in 2nd, on top of the liquid",
+        "when": "warmed 2nd",
         "items": [
-          "**3 lb** boneless thighs",
-          "**1½ tsp** salt · **1 tsp** cumin, rubbed on"
+          "**2 cups** Wednesday's chipotle chicken",
+          "splash of water"
         ]
       },
       {
-        "tag": "F",
-        "name": "Flavor",
-        "when": "in 3rd, on top of the chicken. Don't stir.",
+        "tag": "V",
+        "name": "Slaw",
+        "when": "big bowl · no cooking",
         "items": [
-          "**2** chipotles, chopped + **1 tbsp** adobo",
-          "**3** garlic cloves, smashed"
-        ]
-      },
-      {
-        "tag": "H",
-        "name": "Honey",
-        "when": "after pressure cooking",
-        "items": [
-          "**2 tbsp** honey"
-        ]
-      },
-      {
-        "tag": "S",
-        "name": "Lime crema",
-        "when": "mix at 5:00",
-        "items": [
-          "**½ cup** sour cream",
-          "zest + juice of **½** lime, pinch of salt"
-        ]
-      },
-      {
-        "tag": "T",
-        "name": "Toppings · table",
-        "when": "5:00",
-        "items": [
-          "**1 cup** shredded cheddar",
-          "pickled jalapeños · salsa verde · lime wedges"
-        ]
-      },
-      {
-        "tag": "Q",
-        "name": "His quesadilla",
-        "when": "5:30",
-        "items": [
-          "**1** tortilla + **¼ cup** cheddar"
+          "**1** bag (12–14 oz) coleslaw mix with red cabbage",
+          "**4** scallions, sliced"
         ]
       }
     ],
     "gamePlan": [
       {
-        "time": "2:00",
-        "lane": "pot",
-        "text": "**IN** L → C → F. High pressure **10 min**.",
+        "time": "5:20",
+        "text": "**Mise en place:** bowls N, D, C, V.",
         "big": true
       },
       {
-        "time": "2:25",
-        "lane": "pot",
-        "text": "Natural release **10 min**, then vent."
-      },
-      {
-        "time": "2:35",
-        "lane": "pot",
-        "text": "Shred, **IN** honey, Sauté **5 min**. Then Keep Warm."
-      },
-      {
-        "time": "2:45",
-        "text": "Lid on. It waits on Keep Warm until dinner.",
-        "big": true
-      },
-      {
-        "time": "5:00",
-        "text": "Rice on (3 cups). Mix crema (S). Shred cheese (T)."
-      },
-      {
-        "time": "5:30",
+        "time": "5:25",
         "lane": "stove",
-        "text": "Warm tortillas. His quesadilla (Q)."
+        "text": "Skillet, medium: toast noodles (N), **4–5 min**."
       },
       {
-        "time": "5:45",
-        "text": "**Build tacos.** Dinner.",
+        "time": "5:31",
+        "lane": "stove",
+        "text": "Same skillet: warm chicken (C), **3 min**."
+      },
+      {
+        "time": "5:40",
+        "text": "**Toss** (bring it together). Dinner at 5:45.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Instant Pot · 2:00",
-        "note": "About 45 minutes, mostly hands-off.",
+        "title": "Skillet · 5:25",
+        "note": "Toast the noodles right before eating so they stay crunchy.",
         "steps": [
           [
-            "IN (pot): **liquid (L)**, on the bottom.",
+            "IN: **noodles (N)**: oil, crushed ramen and sesame seeds. Medium, stir often, **4–5 min**, until golden.",
+            "Watch them. They go from golden to burnt fast.",
+            "noodles | chicken (bowl C)"
+          ],
+          [
+            "OUT → side plate: the noodles. Let them cool so they crisp up.",
             "",
-            "liquid | chicken, flavor, honey"
+            "empty | noodles (side plate)"
           ],
           [
-            "IN (pot): **chicken (C)** in a layer on top.",
+            "IN: **chicken (C)** + a splash of water. **3 min**, until hot.",
             "",
-            "liquid + chicken | flavor, honey"
+            "chicken | noodles (side plate)"
           ],
           [
-            "IN (pot): **flavor (F)** on top of the chicken. **Don't stir.** Keeping the chipotle off the bottom prevents the burn warning.",
+            "OUT → his plate: a small scoop of chicken. OUT → board: the rest. Heat off.",
             "",
-            "liquid + chicken + flavor | honey"
-          ],
-          [
-            "**Seal.** High pressure, **10 min**. Natural release **10 min**, then vent.",
-            "Takes about 35 min total with build-up time.",
-            ""
-          ],
-          [
-            "STAYS: **the chicken.** Shred it right in the pot with 2 forks.",
-            "Taste a piece. If it's spicy for him, he gets the cheese quesadilla.",
-            "shredded chicken | honey"
-          ],
-          [
-            "IN (pot): **honey (H)**. Sauté, **5 min**, stirring, until saucy, not soupy.",
-            "",
-            "saucy chicken | —"
-          ],
-          [
-            "HOLD: **Keep Warm**, lid on, until dinner.",
-            "Up to 4 hours is fine. Stir once around 4:00; add a splash of water if it looks dry.",
-            "chicken (Keep Warm) | —"
-          ]
-        ]
-      },
-      {
-        "title": "Build · 5:30",
-        "note": "",
-        "steps": [
-          [
-            "OUT → container: **2 cups** chicken for Thursday. Fridge.",
-            "",
-            "chicken (Keep Warm) | Thursday's chicken (fridge)"
-          ],
-          [
-            "IN (skillet): **tortillas**, dry pan, **30 sec** per side.",
-            "",
-            "tortillas | chicken (pot)"
-          ],
-          [
-            "OUT → towel: tortillas, wrapped to stay warm.",
-            "",
-            "empty | tortillas (towel)"
-          ],
-          [
-            "IN (skillet): **his quesadilla (Q)**, medium, **2 min** per side.",
-            "",
-            "quesadilla | tortillas, chicken"
-          ],
-          [
-            "OUT → his plate: quesadilla, cut into strips.",
-            "",
-            "empty | everything ready"
+            "empty | chicken, noodles, slaw"
           ]
         ]
       }
     ],
     "together": [
-      "Tacos: chicken, cheddar, pickled jalapeños, lime crema, salsa verde.",
-      "His plate: quesadilla strips + a little plain chicken."
+      "Big bowl: slaw (V) + dressing (D), toss.",
+      "Add the chicken, toss again.",
+      "Top with the noodles right at the table.",
+      "His plate: plain chicken, a few noodles, cucumber."
     ],
     "forTomorrow": [
-      "**Rice:** spread half on a tray 15 min, then fridge. That's Friday's fried rice.",
-      "Thursday's chicken is already packed."
+      "Leftover salad goes soggy. Pack any extra chicken separately for **Friday's fried rice**.",
+      "Rice from Wednesday is in the fridge, ready for tomorrow."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> quesadilla strips + chicken. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> his plain chicken + rice. Noodles get soggy, so skip them. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Instant Pot",
+        "name": "Salad",
         "items": [
-          "3 lb boneless chicken thighs",
-          "1½ tsp salt",
-          "1 tsp cumin",
-          "½ cup chicken stock or water",
-          "¼ cup salsa verde",
-          "1 lime",
-          "2 chipotles in adobo + 1 tbsp adobo",
-          "3 garlic cloves",
-          "2 tbsp honey"
+          "1 bag coleslaw mix with red cabbage (12–14 oz)",
+          "4 scallions",
+          "2 cups chipotle chicken",
+          "2 packs instant ramen",
+          "2 tbsp sesame seeds",
+          "1 tbsp neutral oil"
         ]
       },
       {
-        "name": "Tacos",
+        "name": "Dressing",
         "items": [
-          "tortillas",
-          "1 cup shredded cheddar",
-          "pickled jalapeños",
-          "salsa verde",
-          "lime wedges"
-        ]
-      },
-      {
-        "name": "Lime crema",
-        "items": [
-          "½ cup sour cream",
-          "½ lime",
-          "pinch salt"
-        ]
-      },
-      {
-        "name": "Rice",
-        "items": [
-          "3 cups rice (double batch)"
+          "¼ cup neutral oil",
+          "3 tbsp rice vinegar",
+          "2 tbsp soy sauce",
+          "1 tbsp toasted sesame oil",
+          "1 tbsp honey",
+          "½ lime"
         ]
       }
     ],
     "steps": [
       {
-        "text": "IN: liquid on the bottom, then chicken, then chipotle + garlic on top. Don't stir.",
+        "text": "Mise en place: fill bowls N, D, C, V. Shake the dressing in a jar.",
+        "secs": 0
+      },
+      {
+        "text": "IN: noodles, oil and sesame seeds. Medium, stir often, until golden.",
+        "secs": 270,
+        "note": "4–5 min",
+        "pan": "noodles | chicken (bowl C)"
+      },
+      {
+        "text": "OUT → side plate: the noodles. Let them cool.",
         "secs": 0,
-        "pan": "liquid + chicken + flavor | honey"
+        "pan": "empty | noodles (side plate)"
       },
       {
-        "text": "Seal. High pressure 10 min.",
-        "secs": 600,
-        "note": "plus build-up time"
+        "text": "IN: chicken + a splash of water until hot.",
+        "secs": 180,
+        "note": "3 min",
+        "pan": "chicken | noodles (side plate)"
       },
       {
-        "text": "Natural release, then vent.",
-        "secs": 600,
-        "note": "10 min"
-      },
-      {
-        "text": "STAYS: shred the chicken in the pot.",
+        "text": "OUT → his plate: a scoop of chicken. OUT → board: the rest. Heat off.",
         "secs": 0
       },
       {
-        "text": "IN: honey. Sauté until saucy.",
-        "secs": 300,
-        "note": "5 min"
-      },
-      {
-        "text": "HOLD: Keep Warm, lid on. Stir once around 4:00.",
-        "secs": 0
-      },
-      {
-        "text": "5:00: rice on (3 cups). Mix crema. Shred cheese.",
-        "secs": 0
-      },
-      {
-        "text": "OUT → container: 2 cups chicken for Thursday.",
-        "secs": 0
-      },
-      {
-        "text": "Warm tortillas in a dry pan.",
-        "secs": 30,
-        "note": "30 sec a side"
-      },
-      {
-        "text": "His quesadilla, medium.",
-        "secs": 120,
-        "note": "2 min a side"
-      },
-      {
-        "text": "Build tacos. Dinner.",
+        "text": "Toss slaw + dressing, then chicken. Noodles on top at the table.",
         "secs": 0
       }
     ]
