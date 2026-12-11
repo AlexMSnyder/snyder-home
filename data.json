@@ -1,165 +1,169 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "sample": false,
   "dinner": {
-    "title": "Crispy Ramen Salad with Chipotle Chicken",
-    "meta": "20 min · uses Wednesday's chicken · his: plain chicken + a few noodles"
+    "title": "Korean Fried Chicken + Bacon Fried Rice",
+    "meta": "Last night of Hanukkah · first fry before candles, 15 min after · his: plain pieces + mild rice"
   },
   "useFirst": [
     {
-      "item": "Wednesday's chicken",
+      "item": "Thursday's cold rice",
       "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Coleslaw mix",
+      "item": "Leftover bacon",
       "when": "Tonight"
     }
   ],
   "today": [
     [
       "Morning",
-      "Work + daycare"
+      "Marinate, pickle, mix sauce"
     ],
     [
-      "5:20 PM",
-      "Mise en place"
+      "3:00 PM",
+      "Fried rice"
     ],
     [
-      "5:25 PM",
-      "Toast noodles"
+      "3:40 PM",
+      "First fry"
     ],
     [
       "Sunset",
-      "{sunset}"
+      "{sunset} · Shabbat + candles"
     ],
     [
-      "5:45 PM",
+      "5:30 PM",
+      "Second fry"
+    ],
+    [
+      "5:55 PM",
       "Dinner"
     ]
   ],
-  "tomorrow": "Korean fried chicken + bacon fried rice (Shabbat, last night of Hanukkah)",
+  "tomorrow": "Saturday dinner not planned yet",
   "groceries": "Tue–Thu list is in Reminders · chicken, slaw mix, tortillas, ramen, peas, limes, scallions, sour cream",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "itriyot",
-      "he": "אִטְרִיּוֹת",
-      "en": "noodles"
+      "translit": "melafefon",
+      "he": "מְלָפְפוֹן",
+      "en": "cucumber"
     },
-    "lunch": "<b>Little guy:</b> Wednesday's plain chicken + rice. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> Thursday's chicken + rice. <b>Daycare: OK.</b>",
     "admin": [
-      "Toast the noodles right before dinner so they stay crunchy.",
-      "Pack any extra chicken for Friday's fried rice.",
-      "Hanukkah night 7 tonight: 7 candles + the shamash."
+      "Morning (10 min): marinate the chicken, pickle the cucumbers, mix the sauce.",
+      "Shabbat tonight. The first fry is done before candles.",
+      "Hanukkah night 8 tonight: all 8 candles + the shamash."
     ],
-    "wisdom": "“I'm not brittle. I'm toasted to golden, and I only go soggy if you leave me in the dressing overnight.”",
-    "deploy": "Deploy it in: Thursday's sync, when someone asks if the plan can hold until Monday.",
-    "activity": "<b>Activity:</b> crunch one dry ramen square inside a zip bag and let him squish the crumbs flat",
+    "wisdom": "“I'm not reactive. I'm double-fried: I set my position early, let it rest, then come back at 375° with zero soggy follow-ups.”",
+    "deploy": "Deploy it in: Friday's last meeting, the moment someone asks for “one quick change before the weekend.”",
+    "activity": "<b>Activity:</b> hide a cucumber slice under one of three cups, shuffle slowly, and let him find the “melafefon”",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "crisp",
-        "fun": "Treating the dressing jar like a quarterly offsite: everyone shakes it up, nobody leaves unchanged.",
-        "lucky": "Lucky: sesame gold · seven · 5:40",
-        "reading": "Venus loves a contrast, and tonight delivers: cool slaw, warm chipotle chicken and noodles toasted to a crunch. Wednesday already did the heavy lifting, so this is a 20-minute dinner with your name on the toss. Seven candles after dinner, and the kitchen glows almost as bright as you.",
-        "overview": "Venus loves a contrast, and tonight delivers: cool slaw, warm chipotle chicken and noodles toasted to a crunch. Wednesday already did the heavy lifting, so this is a 20-minute dinner with your name on the toss. Seven candles after dinner, and the kitchen glows almost as bright as you.",
+        "energy": "radiant",
+        "fun": "Eight candles, one shamash, and a glaze so glossy it could present the Q4 numbers itself.",
+        "lucky": "Lucky: gochujang red · eight · 5:55",
+        "reading": "Venus loves a finale, and tonight stacks three: the last night of Hanukkah, Shabbat candles and sticky Korean fried chicken. Wrap the work week before the first fry so you can be fully present when the lights go on. Let the glow, and the glaze, carry the evening.",
+        "overview": "Venus loves a finale, and tonight stacks three: the last night of Hanukkah, Shabbat candles and sticky Korean fried chicken. Wrap the work week before the first fry so you can be fully present when the lights go on. Let the glow, and the glaze, carry the evening.",
         "sections": [
           [
             "Work",
-            "Wrap one thing before Friday so Shabbat starts with a clean inbox."
+            "Send the Friday wrap-up note early and log off with nothing pending."
           ],
           [
             "Love",
-            "Hand Daddy the jar and let him shake it; you call the final toss."
+            "Light all eight together and take a moment before anyone reaches for the chicken."
           ],
           [
             "Money",
-            "Leftover chicken becomes a second dinner. That's margin."
+            "Thursday's rice and leftover bacon become a whole side dish. Zero waste, full marks."
           ],
           [
             "Wellness",
-            "Sit down for the full meal tonight. The noodles wait for no one."
+            "A slow Shabbat breath between the first fry and the candles."
           ]
         ],
-        "do": "Top the noodles at the table, with ceremony.",
-        "dont": "Dressing the noodles early."
+        "do": "Do toss the chicken in the sauce right before it hits the table.",
+        "dont": "Opening the laptop after candles."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "watchful",
-        "fun": "Standing guard over the skillet like the noodles owe him a status update.",
-        "lucky": "Lucky: toasted brown · five · 5:25",
-        "reading": "Mercury rewards close attention, and the toasted noodles need exactly that: medium heat, steady stirring, golden in four or five minutes. Then the chicken warms in the same pan and you're done by 5:45. Set aside any extra chicken for Friday's fried rice before the candles.",
-        "overview": "Mercury rewards close attention, and the toasted noodles need exactly that: medium heat, steady stirring, golden in four or five minutes. Then the chicken warms in the same pan and you're done by 5:45. Set aside any extra chicken for Friday's fried rice before the candles.",
+        "energy": "methodical",
+        "fun": "Two fries, three batches, one rack, and a thermometer he will check more often than the clock.",
+        "lucky": "Lucky: sesame tan · three · 3:40",
+        "reading": "Mercury rewards a clean run of show, and today's is tidy: marinate in the morning, fried rice at 3:00, first fry at 3:40, heat off for candles. The second fry at 5:30 is where the crunch is made, so let the oil come all the way back to 375°. Pull his plain pieces before anything touches the sauce.",
+        "overview": "Mercury rewards a clean run of show, and today's is tidy: marinate in the morning, fried rice at 3:00, first fry at 3:40, heat off for candles. The second fry at 5:30 is where the crunch is made, so let the oil come all the way back to 375°. Pull his plain pieces before anything touches the sauce.",
         "sections": [
           [
             "Work",
-            "Close out the week's small tasks today so tomorrow stays light."
+            "Close out the week's list by early afternoon; the stove needs you at 3:00."
           ],
           [
             "Love",
-            "A few noodles and plain chicken on his plate, just the way he likes it."
+            "Cut his chicken small and give him first pick of the cucumbers."
           ],
           [
             "Money",
-            "One skillet, two jobs. Fewer dishes is its own savings."
+            "Strain the oil once it's cool; it earns a second round."
           ],
           [
             "Wellness",
-            "Step away from the stove for a minute once the toss is done."
+            "Step back from the hot oil between batches and drink some water."
           ]
         ],
-        "do": "Pull the noodles at golden, not a shade past.",
-        "dont": "Looking away from the skillet."
+        "do": "Do press the cold rice and wait before tossing. Three times.",
+        "dont": "Crowding the pot to save a batch."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "crunchy",
-        "fun": "Will hold up each toasted noodle like a tiny trophy before it goes in his mouth.",
-        "lucky": "Lucky: candle orange · seven · after dinner",
-        "reading": "The stars see a plate of plain chicken, a few very important crunchy noodles and a lot of pointing at the menorah. Seven candles tonight means seven chances to say “wow.”",
-        "overview": "The stars see a plate of plain chicken, a few very important crunchy noodles and a lot of pointing at the menorah. Seven candles tonight means seven chances to say “wow.”",
+        "energy": "glowy",
+        "fun": "Will count every candle, call each one “mine,” and then demand a cucumber as a reward.",
+        "lucky": "Lucky: candle gold · eight · after candles",
+        "reading": "The stars predict plain chicken pieces, a pile of mild fried rice and a cucumber investigation of great importance. There will be candles, singing and possibly one very loud “Shabbat shalom!” directed at a pea.",
+        "overview": "The stars predict plain chicken pieces, a pile of mild fried rice and a cucumber investigation of great importance. There will be candles, singing and possibly one very loud “Shabbat shalom!” directed at a pea.",
         "sections": [
           [
             "Play",
-            "Squishing anything that crunches."
+            "Cup-and-cucumber shell game. He wins every round."
           ],
           [
             "Words",
-            "“Itriyot!” with a noodle in each hand."
+            "“Melafefon” is a big word. Any version counts."
           ],
           [
             "Snacks",
-            "Chicken bits, inspected one at a time."
+            "Peas, one at a time, picked out of the rice with great care."
           ],
           [
             "Nap",
-            "Dreams of a noodle as long as the hallway."
+            "A long one, so he's ready to stay up for all eight candles."
           ]
         ],
-        "do": "Count all seven candles.",
-        "dont": "Sharing noodles with the floor."
+        "do": "Do blow a kiss at the menorah (from a safe distance).",
+        "dont": "Touching the candles. Admire only."
       }
     ]
   },
   "recipe": {
-    "title": "Crispy Ramen Salad with Chipotle Chicken",
+    "title": "Korean Fried Chicken (Yangnyeom) + Bacon Fried Rice",
     "facts": [
       [
         "Start",
-        "5:20"
+        "3:00"
       ],
       [
-        "Hands-on",
-        "20 min"
+        "After candles",
+        "15 min"
       ],
       [
         "Dinner",
-        "5:45"
+        "5:55"
       ],
       [
         "Yields",
@@ -167,179 +171,416 @@
       ],
       [
         "Daycare",
-        "OK (no almonds)"
+        "OK"
       ]
     ],
     "tags": [
-      "Rotation winner",
-      "Uses Wednesday's chicken"
+      "Last night of Hanukkah",
+      "Shabbat",
+      "Fried twice"
     ],
-    "kidTag": "plain chicken, a few toasted noodles, cucumber if you have it",
+    "kidTag": "6–8 plain chicken pieces, cut small, ketchup on the side · his mild fried rice · a few cucumbers",
     "shop": [
-      "Bought: coleslaw mix **with red cabbage**, instant ramen, scallions, limes",
-      "Home: Wednesday's **2 cups chicken**, soy, sesame oil, rice vinegar, honey, sesame seeds"
+      "On the Groceries list: **2 lb** boneless chicken thighs, **potato starch**, **frying oil** (about 6 cups), **2 cucumbers**",
+      "Already home: cold rice, bacon, eggs, frozen peas, scallions, gochujang, honey, ketchup, soy"
     ],
     "prepAhead": [
-      "Chicken was packed last night. Nothing else ahead."
+      "**Morning:** marinate the chicken (bowl M). Fridge.",
+      "**Morning:** pickle the cucumbers (bowl Q). Fridge.",
+      "**Morning:** mix the yangnyeom sauce (bowl Y) in a small pot. Leave it on the stove, unheated."
     ],
-    "prepNote": "Wednesday did the work",
-    "bowlsNote": "Fill these at 5:20.",
+    "prepNote": "10 minutes in the morning",
+    "bowlsNote": "Fill M, Y and Q in the morning, the rest at 3:00.",
     "bowls": [
       {
-        "tag": "N",
-        "name": "Noodles",
-        "when": "toasted 1st",
+        "tag": "M",
+        "name": "Chicken · morning",
+        "when": "fridge until 3:25",
         "items": [
-          "**2** packs instant ramen, crushed (toss the seasoning packets)",
-          "**2 tbsp** sesame seeds",
-          "**1 tbsp** neutral oil"
+          "**2 lb** boneless thighs, 1½-inch pieces",
+          "**1 tsp** salt · **½ tsp** pepper",
+          "**2** garlic cloves + **1 tsp** ginger, grated"
         ]
       },
       {
-        "tag": "D",
-        "name": "Dressing",
-        "when": "shake in a jar",
+        "tag": "Y",
+        "name": "Yangnyeom sauce · morning",
+        "when": "small pot, heated at 5:35",
         "items": [
-          "**¼ cup** neutral oil",
-          "**3 tbsp** rice vinegar",
-          "**2 tbsp** soy sauce",
-          "**1 tbsp** toasted sesame oil",
-          "**1 tbsp** honey",
-          "juice of **½** lime"
+          "**3 tbsp** gochujang · **3 tbsp** honey",
+          "**2 tbsp** ketchup · **1 tbsp** soy · **1 tbsp** brown sugar",
+          "**3** garlic cloves, grated · **1 tsp** ginger",
+          "**2 tbsp** water · **1 tbsp** butter"
+        ]
+      },
+      {
+        "tag": "Q",
+        "name": "Quick pickles · morning",
+        "when": "fridge until dinner",
+        "items": [
+          "**2** cucumbers, thin coins",
+          "**¼ cup** rice vinegar · **1 tbsp** sugar · **½ tsp** salt"
+        ]
+      },
+      {
+        "tag": "F",
+        "name": "Fried rice",
+        "when": "made at 3:00",
+        "items": [
+          "**4–6** slices bacon, chopped · **3** eggs, beaten",
+          "**1 cup** frozen peas · **3** scallions",
+          "**4 cups** cold rice · **2 tbsp** soy · **1 tsp** sesame oil"
         ]
       },
       {
         "tag": "C",
-        "name": "Chicken",
-        "when": "warmed 2nd",
+        "name": "Coating",
+        "when": "shallow dish, used at 3:25",
         "items": [
-          "**2 cups** Wednesday's chipotle chicken",
-          "splash of water"
+          "**½ cup** potato starch · **¼ cup** flour",
+          "**1 tsp** baking powder · **½ tsp** salt"
         ]
       },
       {
-        "tag": "V",
-        "name": "Slaw",
-        "when": "big bowl · no cooking",
+        "tag": "O",
+        "name": "Oil",
+        "when": "heavy pot or Dutch oven, about 2 inches deep",
         "items": [
-          "**1** bag (12–14 oz) coleslaw mix with red cabbage",
-          "**4** scallions, sliced"
+          "**About 6 cups** neutral oil",
+          "Thermometer, wire rack over a sheet pan"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Toppings",
+        "when": "at the table",
+        "items": [
+          "Toasted sesame seeds · scallion greens"
         ]
       }
     ],
     "gamePlan": [
       {
-        "time": "5:20",
-        "text": "**Mise en place:** bowls N, D, C, V.",
+        "time": "AM",
+        "text": "Marinate (M), pickle (Q), mix the sauce (Y).",
         "big": true
       },
       {
-        "time": "5:25",
+        "time": "3:00",
         "lane": "stove",
-        "text": "Skillet, medium: toast noodles (N), **4–5 min**."
+        "text": "**Fried rice.** Then hold it in a 200°F oven, covered."
       },
       {
-        "time": "5:31",
+        "time": "3:25",
         "lane": "stove",
-        "text": "Same skillet: warm chicken (C), **3 min**."
+        "text": "Oil (O) heating to **350°F**. Coat the chicken (C)."
       },
       {
-        "time": "5:40",
-        "text": "**Toss** (bring it together). Dinner at 5:45.",
+        "time": "3:40",
+        "lane": "stove",
+        "text": "**First fry**, 3 batches, **5–6 min** each. Onto the rack.",
+        "big": true
+      },
+      {
+        "time": "4:00",
+        "text": "Oil off (it stays in the pot). Candles.",
+        "big": true
+      },
+      {
+        "time": "5:30",
+        "lane": "stove",
+        "text": "Oil back up to **375°F** (about 15 min)."
+      },
+      {
+        "time": "5:35",
+        "lane": "pot",
+        "text": "Sauce (Y) on low, **3 min**, until sticky."
+      },
+      {
+        "time": "5:45",
+        "lane": "stove",
+        "text": "**Second fry**, 2 batches, **1–2 min**."
+      },
+      {
+        "time": "5:50",
+        "text": "Toss + serve. Dinner at 5:55.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Skillet · 5:25",
-        "note": "Toast the noodles right before eating so they stay crunchy.",
+        "title": "Fried rice · 3:00",
+        "note": "Biggest skillet.",
         "steps": [
           [
-            "IN: **noodles (N)**: oil, crushed ramen and sesame seeds. Medium, stir often, **4–5 min**, until golden.",
-            "Watch them. They go from golden to burnt fast.",
-            "noodles | chicken (bowl C)"
+            "IN: **bacon** into a cold pan. Medium, **6 min**, until crisp.",
+            "",
+            "bacon | nothing yet"
           ],
           [
-            "OUT → side plate: the noodles. Let them cool so they crisp up.",
-            "",
-            "empty | noodles (side plate)"
+            "OUT → paper towel: the bacon.",
+            "Pour off all but **2 tbsp** fat. The rest STAYS.",
+            "bacon fat | bacon (paper towel)"
           ],
           [
-            "IN: **chicken (C)** + a splash of water. **3 min**, until hot.",
+            "IN: **eggs**. Scramble soft, **1 min**.",
             "",
-            "chicken | noodles (side plate)"
+            "eggs | bacon"
           ],
           [
-            "OUT → his plate: a small scoop of chicken. OUT → board: the rest. Heat off.",
+            "OUT → plate: the eggs.",
             "",
-            "empty | chicken, noodles, slaw"
+            "empty | bacon, eggs"
+          ],
+          [
+            "IN: **peas + scallion whites**, high, **2 min**.",
+            "",
+            "veg | bacon, eggs"
+          ],
+          [
+            "IN: **cold rice**. Press flat, leave **1 min**, toss. 3 times, **5 min** total.",
+            "",
+            "rice + veg | bacon, eggs"
+          ],
+          [
+            "OUT → his container: **a scoop of plain rice + peas** with egg and bacon bits.",
+            "Before the soy, so his stays mild.",
+            "rice + veg | his rice"
+          ],
+          [
+            "BACK IN: **bacon + eggs**, **2 tbsp** soy, **1 tsp** sesame oil. Toss **1 min**.",
+            "",
+            "fried rice | ready"
+          ],
+          [
+            "OUT → oven-safe dish: the fried rice. Cover with foil, into the 200°F oven until dinner.",
+            "",
+            "empty | fried rice (oven)"
+          ]
+        ]
+      },
+      {
+        "title": "First fry · 3:25",
+        "note": "Oil 2 inches deep. Never fill the pot more than halfway.",
+        "steps": [
+          [
+            "**Coat:** toss the chicken (M) in the coating (C). Shake off extra. Let it sit **5 min** so the coating turns pasty.",
+            "",
+            ""
+          ],
+          [
+            "IN (pot): **⅓ of the chicken**, one piece at a time. **350°F**, **5–6 min**, until pale gold and cooked through.",
+            "Don't crowd the pot. Let the oil come back to 350°F before the next batch.",
+            "chicken (batch 1) | the rest (coated)"
+          ],
+          [
+            "OUT → rack: batch 1. Repeat for batches 2 and 3.",
+            "",
+            "oil | all chicken (rack)"
+          ],
+          [
+            "HOLD: heat off. Chicken on the rack at room temp until 5:45 (up to 2 hours is fine).",
+            "",
+            "oil (off) | chicken (rack) · fried rice (oven)"
+          ]
+        ]
+      },
+      {
+        "title": "Second fry + sauce · 5:30",
+        "note": "This is where the crunch comes from.",
+        "steps": [
+          [
+            "IN (small pot): **sauce (Y)**. Low, **3 min**, stirring, until thick and sticky. Heat off.",
+            "",
+            "sauce (small pot) | chicken (rack)"
+          ],
+          [
+            "IN (oil): **half the chicken**. **375°F**, **1–2 min**, until deep golden and crackly.",
+            "",
+            "chicken (batch 1) | the rest (rack)"
+          ],
+          [
+            "OUT → rack: batch 1. Repeat with batch 2.",
+            "",
+            "oil | all chicken (rack)"
+          ],
+          [
+            "OUT → his plate: **6–8 plain pieces**. Cut them small. Ketchup on the side.",
+            "",
+            "— | his chicken (his plate)"
+          ],
+          [
+            "IN (big bowl): **the rest of the chicken + the sauce**. Toss until every piece is coated.",
+            "Toss right before eating. The crunch lasts about 15 minutes under sauce.",
+            "— | glazed chicken (bowl)"
+          ],
+          [
+            "OUT (oven): **the fried rice**.",
+            "",
+            "— | everything ready"
           ]
         ]
       }
     ],
     "together": [
-      "Big bowl: slaw (V) + dressing (D), toss.",
-      "Add the chicken, toss again.",
-      "Top with the noodles right at the table.",
-      "His plate: plain chicken, a few noodles, cucumber."
+      "Platter: glazed chicken, sesame seeds, scallion greens.",
+      "Fried rice + quick pickles on the side.",
+      "His plate: plain chicken pieces (cut small) + his mild fried rice + a few cucumbers.",
+      "Let the oil cool completely, then strain it into its bottle to reuse once."
     ],
     "forTomorrow": [
-      "Leftover salad goes soggy. Pack any extra chicken separately for **Friday's fried rice**.",
-      "Rice from Wednesday is in the fridge, ready for tomorrow."
+      "Leftover chicken + fried rice: weekend lunch. Reheat the chicken in the oven, not the microwave, to keep it crisp.",
+      "Shabbat shalom and happy 8th night."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> his plain chicken + rice. Noodles get soggy, so skip them. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain chicken + fried rice. Nut-free. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Salad",
+        "name": "Chicken + marinade",
         "items": [
-          "1 bag coleslaw mix with red cabbage (12–14 oz)",
-          "4 scallions",
-          "2 cups chipotle chicken",
-          "2 packs instant ramen",
-          "2 tbsp sesame seeds",
-          "1 tbsp neutral oil"
+          "2 lb boneless chicken thighs",
+          "1 tsp salt",
+          "½ tsp pepper",
+          "2 garlic cloves",
+          "1 tsp ginger"
         ]
       },
       {
-        "name": "Dressing",
+        "name": "Coating + frying",
         "items": [
-          "¼ cup neutral oil",
-          "3 tbsp rice vinegar",
-          "2 tbsp soy sauce",
-          "1 tbsp toasted sesame oil",
-          "1 tbsp honey",
-          "½ lime"
+          "½ cup potato starch",
+          "¼ cup flour",
+          "1 tsp baking powder",
+          "½ tsp salt",
+          "about 6 cups neutral oil"
+        ]
+      },
+      {
+        "name": "Yangnyeom sauce",
+        "items": [
+          "3 tbsp gochujang",
+          "3 tbsp honey",
+          "2 tbsp ketchup",
+          "1 tbsp soy",
+          "1 tbsp brown sugar",
+          "3 garlic cloves",
+          "1 tsp ginger",
+          "2 tbsp water",
+          "1 tbsp butter"
+        ]
+      },
+      {
+        "name": "Quick pickles",
+        "items": [
+          "2 cucumbers",
+          "¼ cup rice vinegar",
+          "1 tbsp sugar",
+          "½ tsp salt"
+        ]
+      },
+      {
+        "name": "Fried rice",
+        "items": [
+          "4 cups cold rice",
+          "4–6 slices bacon",
+          "3 eggs",
+          "1 cup frozen peas",
+          "3 scallions",
+          "2 tbsp soy",
+          "1 tsp sesame oil"
+        ]
+      },
+      {
+        "name": "To serve",
+        "items": [
+          "Toasted sesame seeds",
+          "Scallion greens"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Mise en place: fill bowls N, D, C, V. Shake the dressing in a jar.",
+        "text": "Morning: marinate the chicken, pickle the cucumbers, mix the sauce in a small pot.",
         "secs": 0
       },
       {
-        "text": "IN: noodles, oil and sesame seeds. Medium, stir often, until golden.",
-        "secs": 270,
-        "note": "4–5 min",
-        "pan": "noodles | chicken (bowl C)"
+        "text": "IN: bacon into a cold pan. Medium until crisp.",
+        "secs": 360,
+        "note": "6 min",
+        "pan": "bacon | nothing yet"
       },
       {
-        "text": "OUT → side plate: the noodles. Let them cool.",
+        "text": "OUT → paper towel: the bacon. Keep 2 tbsp fat.",
         "secs": 0,
-        "pan": "empty | noodles (side plate)"
+        "pan": "bacon fat | bacon (paper towel)"
       },
       {
-        "text": "IN: chicken + a splash of water until hot.",
-        "secs": 180,
-        "note": "3 min",
-        "pan": "chicken | noodles (side plate)"
+        "text": "IN: eggs. Scramble soft.",
+        "secs": 60,
+        "pan": "eggs | bacon"
       },
       {
-        "text": "OUT → his plate: a scoop of chicken. OUT → board: the rest. Heat off.",
+        "text": "OUT → plate: the eggs.",
+        "secs": 0,
+        "pan": "empty | bacon, eggs"
+      },
+      {
+        "text": "IN: peas + scallion whites, high.",
+        "secs": 120,
+        "pan": "veg | bacon, eggs"
+      },
+      {
+        "text": "IN: cold rice. Press, wait 1 min, toss. Three times.",
+        "secs": 300,
+        "note": "5 min",
+        "pan": "rice + veg | bacon, eggs"
+      },
+      {
+        "text": "OUT → his container: a scoop of plain rice with egg and bacon bits.",
+        "secs": 0,
+        "pan": "rice + veg | his rice"
+      },
+      {
+        "text": "BACK IN: bacon + eggs, soy, sesame oil. Toss.",
+        "secs": 60,
+        "pan": "fried rice | ready"
+      },
+      {
+        "text": "OUT → oven-safe dish, foil, 200°F oven.",
+        "secs": 0,
+        "pan": "empty | fried rice (oven)"
+      },
+      {
+        "text": "Coat the chicken. Let it sit so the coating turns pasty.",
+        "secs": 300,
+        "note": "5 min"
+      },
+      {
+        "text": "First fry at 350°F, batch 1 of 3. OUT → rack. Repeat.",
+        "secs": 330,
+        "note": "5–6 min per batch",
+        "pan": "chicken | the rest (coated)"
+      },
+      {
+        "text": "Heat off. Candles. Chicken waits on the rack.",
         "secs": 0
       },
       {
-        "text": "Toss slaw + dressing, then chicken. Noodles on top at the table.",
+        "text": "5:30: oil back to 375°F. Sauce on low until sticky.",
+        "secs": 180,
+        "note": "3 min"
+      },
+      {
+        "text": "Second fry at 375°F, half the chicken. OUT → rack. Repeat.",
+        "secs": 90,
+        "note": "1–2 min per batch",
+        "pan": "chicken | the rest (rack)"
+      },
+      {
+        "text": "OUT → his plate: 6–8 plain pieces, cut small.",
+        "secs": 0
+      },
+      {
+        "text": "Toss the rest in the sauce. Fried rice out of the oven. Dinner.",
         "secs": 0
       }
     ]
