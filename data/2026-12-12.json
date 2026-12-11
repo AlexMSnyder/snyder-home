@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-12",
+  "sample": false,
+  "dinner": {
+    "title": "Pigs in a Blanket + Dip Board",
+    "meta": "Oven 375°F · 25 min hands-on · his: 6 plain pigs · save 2 dogs for Sunday"
+  },
+  "useFirst": [
+    {
+      "item": "Crescent dough",
+      "when": "Tonight",
+      "hot": true
+    }
+  ],
+  "today": [
+    [
+      "Morning",
+      "Shop the Sat–Mon list"
+    ],
+    [
+      "5:05 PM",
+      "Oven on + mise"
+    ],
+    [
+      "5:25 PM",
+      "Pigs in"
+    ],
+    [
+      "Sunset",
+      "{sunset} · Shabbat ends"
+    ],
+    [
+      "5:45 PM",
+      "Dinner"
+    ]
+  ],
+  "tomorrow": "Instant Pot Japanese curry + octopus hot dogs",
+  "groceries": "Sat–Mon list is in Reminders · hot dogs, chicken thighs, potatoes, carrots, onion, apple, Vermont Curry roux, ground beef, iceberg, tomatoes, cheddar, salsa",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "melafefon",
+      "he": "מְלָפְפוֹן",
+      "en": "cucumber"
+    },
+    "lunch": "<b>Little guy:</b> Friday's fried chicken + rice. <b>Daycare: OK.</b>",
+    "admin": [
+      "Shop the Sat–Mon list (in Reminders).",
+      "Save 2 hot dogs for Sunday's octopus dogs.",
+      "Hanukkah ends tonight at nightfall."
+    ],
+    "wisdom": "“I'm not reactive. I'm double-fried: I set my position early, let it rest, then come back at 375° with zero soggy follow-ups.”",
+    "deploy": "Deploy it in: Friday's last meeting, the moment someone asks for “one quick change before the weekend.”",
+    "activity": "<b>Activity:</b> hide a cucumber slice under one of three cups, shuffle slowly, and let him find the “melafefon”",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "radiant",
+        "fun": "Eight candles, one shamash, and a glaze so glossy it could present the Q4 numbers itself.",
+        "lucky": "Lucky: gochujang red · eight · 5:55",
+        "reading": "Venus loves a finale, and tonight stacks three: the last night of Hanukkah, Shabbat candles and sticky Korean fried chicken. Wrap the work week before the first fry so you can be fully present when the lights go on. Let the glow, and the glaze, carry the evening.",
+        "overview": "Venus loves a finale, and tonight stacks three: the last night of Hanukkah, Shabbat candles and sticky Korean fried chicken. Wrap the work week before the first fry so you can be fully present when the lights go on. Let the glow, and the glaze, carry the evening.",
+        "sections": [
+          [
+            "Work",
+            "Send the Friday wrap-up note early and log off with nothing pending."
+          ],
+          [
+            "Love",
+            "Light all eight together and take a moment before anyone reaches for the chicken."
+          ],
+          [
+            "Money",
+            "Thursday's rice and leftover bacon become a whole side dish. Zero waste, full marks."
+          ],
+          [
+            "Wellness",
+            "A slow Shabbat breath between the first fry and the candles."
+          ]
+        ],
+        "do": "Do toss the chicken in the sauce right before it hits the table.",
+        "dont": "Opening the laptop after candles."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "methodical",
+        "fun": "Two fries, three batches, one rack, and a thermometer he will check more often than the clock.",
+        "lucky": "Lucky: sesame tan · three · 3:40",
+        "reading": "Mercury rewards a clean run of show, and today's is tidy: marinate in the morning, fried rice at 3:00, first fry at 3:40, heat off for candles. The second fry at 5:30 is where the crunch is made, so let the oil come all the way back to 375°. Pull his plain pieces before anything touches the sauce.",
+        "overview": "Mercury rewards a clean run of show, and today's is tidy: marinate in the morning, fried rice at 3:00, first fry at 3:40, heat off for candles. The second fry at 5:30 is where the crunch is made, so let the oil come all the way back to 375°. Pull his plain pieces before anything touches the sauce.",
+        "sections": [
+          [
+            "Work",
+            "Close out the week's list by early afternoon; the stove needs you at 3:00."
+          ],
+          [
+            "Love",
+            "Cut his chicken small and give him first pick of the cucumbers."
+          ],
+          [
+            "Money",
+            "Strain the oil once it's cool; it earns a second round."
+          ],
+          [
+            "Wellness",
+            "Step back from the hot oil between batches and drink some water."
+          ]
+        ],
+        "do": "Do press the cold rice and wait before tossing. Three times.",
+        "dont": "Crowding the pot to save a batch."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "glowy",
+        "fun": "Will count every candle, call each one “mine,” and then demand a cucumber as a reward.",
+        "lucky": "Lucky: candle gold · eight · after candles",
+        "reading": "The stars predict plain chicken pieces, a pile of mild fried rice and a cucumber investigation of great importance. There will be candles, singing and possibly one very loud “Shabbat shalom!” directed at a pea.",
+        "overview": "The stars predict plain chicken pieces, a pile of mild fried rice and a cucumber investigation of great importance. There will be candles, singing and possibly one very loud “Shabbat shalom!” directed at a pea.",
+        "sections": [
+          [
+            "Play",
+            "Cup-and-cucumber shell game. He wins every round."
+          ],
+          [
+            "Words",
+            "“Melafefon” is a big word. Any version counts."
+          ],
+          [
+            "Snacks",
+            "Peas, one at a time, picked out of the rice with great care."
+          ],
+          [
+            "Nap",
+            "A long one, so he's ready to stay up for all eight candles."
+          ]
+        ],
+        "do": "Do blow a kiss at the menorah (from a safe distance).",
+        "dont": "Touching the candles. Admire only."
+      }
+    ]
+  },
+  "recipe": {
+    "title": "Pigs in a Blanket + Dip Board",
+    "facts": [
+      [
+        "Start",
+        "5:05"
+      ],
+      [
+        "Hands-on",
+        "25 min"
+      ],
+      [
+        "Dinner",
+        "5:45"
+      ],
+      [
+        "Yields",
+        "16 pigs"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ],
+    "tags": [
+      "Encore"
+    ],
+    "kidTag": "6 plain pigs, cut in half, ketchup",
+    "shop": [
+      "**Hot dogs** (pack of 8)",
+      "Already home: crescent dough, cheddar, pickled jalapeños, sour cream, Kewpie, gochujang, everything bagel seasoning"
+    ],
+    "prepAhead": [
+      "Up to 2 hours ahead: wrap the pigs, cover, fridge. Egg wash right before baking.",
+      "**Save 2 dogs** for Sunday's octopus hot dogs."
+    ],
+    "prepNote": "optional",
+    "bowlsNote": "Oven to 375°F first, then fill the bowls.",
+    "bowls": [
+      {
+        "tag": "D",
+        "name": "Dogs",
+        "when": "rolled at 5:10",
+        "items": [
+          "**4** hot dogs, each cut in 4 (16 pieces)"
+        ]
+      },
+      {
+        "tag": "C",
+        "name": "Cheddar + jalapeño",
+        "when": "grown-up pigs only",
+        "items": [
+          "**10** thin cheddar sticks",
+          "**10** pickled jalapeño slices"
+        ]
+      },
+      {
+        "tag": "W",
+        "name": "Wrap station",
+        "when": "5:10",
+        "items": [
+          "**1 can** crescent dough, each triangle cut in half lengthwise (16 strips)",
+          "**1** egg + **1 tbsp** water",
+          "**1 tbsp** everything bagel seasoning"
+        ]
+      },
+      {
+        "tag": "S",
+        "name": "Dips · small bowls",
+        "when": "no cooking",
+        "items": [
+          "**Gochujang mayo:** 3 tbsp Kewpie + 1 tsp gochujang",
+          "**Ranch-ish crema:** ¼ cup sour cream + lime + pinch of salt",
+          "Ketchup + mustard"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "time": "5:05",
+        "lane": "oven",
+        "text": "Oven to **375°F**. Fill bowls D, C, W, S.",
+        "big": true
+      },
+      {
+        "time": "5:10",
+        "text": "Roll the pigs. His pan plain (6), ours with cheese (10)."
+      },
+      {
+        "time": "5:25",
+        "lane": "oven",
+        "text": "**IN** both pans, **13–15 min**.",
+        "big": true
+      },
+      {
+        "time": "5:40",
+        "lane": "oven",
+        "text": "**OUT** pigs. Rest 2 min. Dinner 5:45.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "Roll + bake · 5:10",
+        "note": "Two parchment-lined sheet pans.",
+        "steps": [
+          [
+            "**His pan (6):** wrap a dog piece in a dough strip, seam-side down.",
+            "",
+            ""
+          ],
+          [
+            "**Our pan (10):** dog piece + cheddar stick + jalapeño slice, then wrap. Pinch the seam.",
+            "",
+            ""
+          ],
+          [
+            "Brush all with egg wash. Everything bagel seasoning on ours.",
+            "",
+            ""
+          ],
+          [
+            "IN (oven): **both pans**, **13–15 min**, until golden.",
+            "",
+            "pigs (oven) | dips"
+          ],
+          [
+            "OUT (oven): **pigs**. Rest **2 min**.",
+            "His are the plain pan. Cut each in half.",
+            "— | ready"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Board: pigs + dips + any raw veg in the fridge.",
+      "His plate: plain pigs cut in half, ketchup."
+    ],
+    "forTomorrow": [
+      "**2 hot dogs** saved for Sunday's octopus dogs."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain pigs. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "Pigs",
+        "items": [
+          "4 hot dogs",
+          "1 can crescent dough",
+          "10 cheddar sticks",
+          "10 pickled jalapeño slices",
+          "1 egg",
+          "1 tbsp everything bagel seasoning"
+        ]
+      },
+      {
+        "name": "Dips",
+        "items": [
+          "3 tbsp Kewpie + 1 tsp gochujang",
+          "¼ cup sour cream + lime",
+          "ketchup, mustard"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Oven to 375°F. Fill bowls D, C, W, S.",
+        "secs": 0
+      },
+      {
+        "text": "Roll: 6 plain for him, 10 with cheddar + jalapeño.",
+        "secs": 0
+      },
+      {
+        "text": "Egg wash, seasoning on ours.",
+        "secs": 0
+      },
+      {
+        "text": "IN (oven): both pans until golden.",
+        "secs": 840,
+        "note": "13–15 min",
+        "pan": "pigs (oven) | dips"
+      },
+      {
+        "text": "OUT: pigs. Rest, then cut his in half.",
+        "secs": 120
+      }
+    ]
+  }
+}

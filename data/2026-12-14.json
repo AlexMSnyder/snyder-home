@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-14",
+  "sample": false,
+  "dinner": {
+    "title": "Okinawan Taco Rice",
+    "meta": "20 min, one skillet · Sunday's rice · his: plain beef + cheese"
+  },
+  "useFirst": [
+    {
+      "item": "Sunday's rice",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Ground beef",
+      "when": "Tonight"
+    }
+  ],
+  "today": [
+    [
+      "Morning",
+      "Work + daycare"
+    ],
+    [
+      "5:20 PM",
+      "Mise en place"
+    ],
+    [
+      "5:30 PM",
+      "Skillet on"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "5:45 PM",
+      "Dinner"
+    ]
+  ],
+  "tomorrow": "Tuesday dinner not planned yet",
+  "groceries": "Sat–Mon list is in Reminders · hot dogs, chicken thighs, potatoes, carrots, onion, apple, Vermont Curry roux, ground beef, iceberg, tomatoes, cheddar, salsa",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "melafefon",
+      "he": "מְלָפְפוֹן",
+      "en": "cucumber"
+    },
+    "lunch": "<b>Little guy:</b> curry + rice in a thermos. <b>Daycare: OK.</b>",
+    "admin": [
+      "No chili powder? Use 1 tbsp adobo from the chipotle can.",
+      "Plan Tue–Thu dinners."
+    ],
+    "wisdom": "“I'm not reactive. I'm double-fried: I set my position early, let it rest, then come back at 375° with zero soggy follow-ups.”",
+    "deploy": "Deploy it in: Friday's last meeting, the moment someone asks for “one quick change before the weekend.”",
+    "activity": "<b>Activity:</b> hide a cucumber slice under one of three cups, shuffle slowly, and let him find the “melafefon”",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "radiant",
+        "fun": "Eight candles, one shamash, and a glaze so glossy it could present the Q4 numbers itself.",
+        "lucky": "Lucky: gochujang red · eight · 5:55",
+        "reading": "Venus loves a finale, and tonight stacks three: the last night of Hanukkah, Shabbat candles and sticky Korean fried chicken. Wrap the work week before the first fry so you can be fully present when the lights go on. Let the glow, and the glaze, carry the evening.",
+        "overview": "Venus loves a finale, and tonight stacks three: the last night of Hanukkah, Shabbat candles and sticky Korean fried chicken. Wrap the work week before the first fry so you can be fully present when the lights go on. Let the glow, and the glaze, carry the evening.",
+        "sections": [
+          [
+            "Work",
+            "Send the Friday wrap-up note early and log off with nothing pending."
+          ],
+          [
+            "Love",
+            "Light all eight together and take a moment before anyone reaches for the chicken."
+          ],
+          [
+            "Money",
+            "Thursday's rice and leftover bacon become a whole side dish. Zero waste, full marks."
+          ],
+          [
+            "Wellness",
+            "A slow Shabbat breath between the first fry and the candles."
+          ]
+        ],
+        "do": "Do toss the chicken in the sauce right before it hits the table.",
+        "dont": "Opening the laptop after candles."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "methodical",
+        "fun": "Two fries, three batches, one rack, and a thermometer he will check more often than the clock.",
+        "lucky": "Lucky: sesame tan · three · 3:40",
+        "reading": "Mercury rewards a clean run of show, and today's is tidy: marinate in the morning, fried rice at 3:00, first fry at 3:40, heat off for candles. The second fry at 5:30 is where the crunch is made, so let the oil come all the way back to 375°. Pull his plain pieces before anything touches the sauce.",
+        "overview": "Mercury rewards a clean run of show, and today's is tidy: marinate in the morning, fried rice at 3:00, first fry at 3:40, heat off for candles. The second fry at 5:30 is where the crunch is made, so let the oil come all the way back to 375°. Pull his plain pieces before anything touches the sauce.",
+        "sections": [
+          [
+            "Work",
+            "Close out the week's list by early afternoon; the stove needs you at 3:00."
+          ],
+          [
+            "Love",
+            "Cut his chicken small and give him first pick of the cucumbers."
+          ],
+          [
+            "Money",
+            "Strain the oil once it's cool; it earns a second round."
+          ],
+          [
+            "Wellness",
+            "Step back from the hot oil between batches and drink some water."
+          ]
+        ],
+        "do": "Do press the cold rice and wait before tossing. Three times.",
+        "dont": "Crowding the pot to save a batch."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "glowy",
+        "fun": "Will count every candle, call each one “mine,” and then demand a cucumber as a reward.",
+        "lucky": "Lucky: candle gold · eight · after candles",
+        "reading": "The stars predict plain chicken pieces, a pile of mild fried rice and a cucumber investigation of great importance. There will be candles, singing and possibly one very loud “Shabbat shalom!” directed at a pea.",
+        "overview": "The stars predict plain chicken pieces, a pile of mild fried rice and a cucumber investigation of great importance. There will be candles, singing and possibly one very loud “Shabbat shalom!” directed at a pea.",
+        "sections": [
+          [
+            "Play",
+            "Cup-and-cucumber shell game. He wins every round."
+          ],
+          [
+            "Words",
+            "“Melafefon” is a big word. Any version counts."
+          ],
+          [
+            "Snacks",
+            "Peas, one at a time, picked out of the rice with great care."
+          ],
+          [
+            "Nap",
+            "A long one, so he's ready to stay up for all eight candles."
+          ]
+        ],
+        "do": "Do blow a kiss at the menorah (from a safe distance).",
+        "dont": "Touching the candles. Admire only."
+      }
+    ]
+  },
+  "recipe": {
+    "title": "Okinawan Taco Rice",
+    "facts": [
+      [
+        "Start",
+        "5:20"
+      ],
+      [
+        "Hands-on",
+        "20 min"
+      ],
+      [
+        "Dinner",
+        "5:45"
+      ],
+      [
+        "Yields",
+        "3 + lunch"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ],
+    "tags": [
+      "Japanese-Mexican",
+      "New",
+      "One skillet"
+    ],
+    "kidTag": "rice, plain beef (scooped before seasoning), cheese",
+    "shop": [
+      "**1 lb** ground beef, iceberg lettuce, **2** tomatoes, shredded cheddar, salsa",
+      "Already home: Sunday's rice, soy, ketchup, cumin, chili powder or chipotle adobo"
+    ],
+    "prepAhead": [
+      "Nothing. The rice is cold and waiting."
+    ],
+    "prepNote": "Sunday did it",
+    "bowlsNote": "Fill at 5:20.",
+    "bowls": [
+      {
+        "tag": "B",
+        "name": "Beef",
+        "when": "skillet",
+        "items": [
+          "**1 lb** ground beef"
+        ]
+      },
+      {
+        "tag": "S",
+        "name": "Taco seasoning",
+        "when": "in with the beef",
+        "items": [
+          "**1 tbsp** chili powder (or **1 tbsp** adobo from the chipotle can) · **1 tsp** cumin",
+          "**½ tsp** garlic powder · **½ tsp** salt",
+          "**1 tbsp** ketchup · **1 tsp** soy · **2 tbsp** water"
+        ]
+      },
+      {
+        "tag": "R",
+        "name": "Rice",
+        "when": "microwave",
+        "items": [
+          "Sunday's rice, **1 cup** per person, sprinkled with water, covered"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Toppings",
+        "when": "the table",
+        "items": [
+          "**2 cups** iceberg, shredded thin",
+          "**2** tomatoes, diced",
+          "**1 cup** shredded cheddar · salsa"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "time": "5:20",
+        "text": "Fill bowls B, S, R, T.",
+        "big": true
+      },
+      {
+        "time": "5:30",
+        "lane": "stove",
+        "text": "**IN** beef 5 min → **IN** seasoning 2 min."
+      },
+      {
+        "time": "5:37",
+        "text": "Microwave the rice **2 min**."
+      },
+      {
+        "time": "5:40",
+        "text": "Build bowls. Dinner 5:45.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "Skillet · 5:30",
+        "note": "",
+        "steps": [
+          [
+            "IN (skillet): **beef (B)**, medium-high, **5 min**, breaking it up until browned.",
+            "",
+            "beef | seasoning, rice, toppings"
+          ],
+          [
+            "OUT → his plate: **a scoop of plain beef** before seasoning, if he'd rather it plain.",
+            "",
+            "beef | his beef"
+          ],
+          [
+            "IN (skillet): **seasoning (S)**. Stir **2 min** until saucy and coated. Heat off.",
+            "",
+            "taco beef | rice, toppings"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Bowls: hot rice, taco beef, cheese (so it melts), lettuce, tomato, salsa.",
+      "His bowl: rice, beef, cheese. Lettuce and tomato on the side if he wants them.",
+      "Hot sauce or chili crisp at the table."
+    ],
+    "forTomorrow": [
+      "Leftover taco beef + rice is Tuesday's lunchbox."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> taco beef + rice + cheese. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "Taco beef",
+        "items": [
+          "1 lb ground beef",
+          "1 tbsp chili powder (or adobo)",
+          "1 tsp cumin",
+          "½ tsp garlic powder",
+          "½ tsp salt",
+          "1 tbsp ketchup",
+          "1 tsp soy",
+          "2 tbsp water"
+        ]
+      },
+      {
+        "name": "Bowls",
+        "items": [
+          "Sunday's rice",
+          "2 cups iceberg",
+          "2 tomatoes",
+          "1 cup shredded cheddar",
+          "salsa"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Fill bowls B, S, R, T.",
+        "secs": 0
+      },
+      {
+        "text": "IN: beef, medium-high, breaking it up until browned.",
+        "secs": 300,
+        "pan": "beef | seasoning"
+      },
+      {
+        "text": "OUT → his plate: a scoop of plain beef.",
+        "secs": 0
+      },
+      {
+        "text": "IN: seasoning. Stir until saucy. Heat off.",
+        "secs": 120,
+        "pan": "taco beef | rice, toppings"
+      },
+      {
+        "text": "Microwave the rice, covered.",
+        "secs": 120
+      },
+      {
+        "text": "Build bowls: rice, beef, cheese, lettuce, tomato, salsa.",
+        "secs": 0
+      }
+    ]
+  }
+}
