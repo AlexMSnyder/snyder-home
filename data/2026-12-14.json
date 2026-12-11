@@ -2,32 +2,28 @@
   "date": "2026-12-14",
   "sample": false,
   "dinner": {
-    "title": "Okinawan Taco Rice",
-    "meta": "20 min, one skillet · Sunday's rice · his: plain beef + cheese"
+    "title": "Japanese Chicken Curry + Octopus Hot Dogs",
+    "meta": "Instant Pot, 5 min high pressure · rice at 4:45 (double) · his: octopus dogs"
   },
   "useFirst": [
     {
-      "item": "Sunday's rice",
+      "item": "2 saved hot dogs",
       "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Ground beef",
+      "item": "Chicken thighs",
       "when": "Tonight"
     }
   ],
   "today": [
     [
-      "Morning",
-      "Work + daycare"
+      "4:45 PM",
+      "Rice on (double)"
     ],
     [
-      "5:20 PM",
-      "Mise en place"
-    ],
-    [
-      "5:30 PM",
-      "Skillet on"
+      "5:05 PM",
+      "Instant Pot"
     ],
     [
       "Sunset",
@@ -38,8 +34,8 @@
       "Dinner"
     ]
   ],
-  "tomorrow": "Tuesday dinner not planned yet",
-  "groceries": "Sat–Mon list is in Reminders · hot dogs, chicken thighs, potatoes, carrots, onion, apple, Vermont Curry roux, ground beef, iceberg, tomatoes, cheddar, salsa",
+  "tomorrow": "Okinawan taco rice",
+  "groceries": "Sun–Tue list is in Reminders · hot dogs, chicken thighs, potatoes, carrots, onion, apple, Vermont Curry roux, ground beef, iceberg, tomatoes, cheddar, salsa",
   "scenes": [],
   "daily": {
     "word": {
@@ -47,10 +43,10 @@
       "he": "מְלָפְפוֹן",
       "en": "cucumber"
     },
-    "lunch": "<b>Little guy:</b> curry + rice in a thermos. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> leftover pigs. <b>Daycare: OK.</b>",
     "admin": [
-      "No chili powder? Use 1 tbsp adobo from the chipotle can.",
-      "Plan Tue–Thu dinners."
+      "Double the rice: half is Tuesday's taco rice.",
+      "Leftover curry keeps 4 days."
     ],
     "wisdom": "“I'm not reactive. I'm double-fried: I set my position early, let it rest, then come back at 375° with zero soggy follow-ups.”",
     "deploy": "Deploy it in: Friday's last meeting, the moment someone asks for “one quick change before the weekend.”",
@@ -146,15 +142,15 @@
     ]
   },
   "recipe": {
-    "title": "Okinawan Taco Rice",
+    "title": "Japanese Chicken Curry + Octopus Hot Dogs",
     "facts": [
       [
         "Start",
-        "5:20"
+        "4:45"
       ],
       [
         "Hands-on",
-        "20 min"
+        "25 min"
       ],
       [
         "Dinner",
@@ -162,7 +158,7 @@
       ],
       [
         "Yields",
-        "3 + lunch"
+        "3 + leftovers"
       ],
       [
         "Daycare",
@@ -170,161 +166,224 @@
       ]
     ],
     "tags": [
-      "Japanese-Mexican",
-      "New",
-      "One skillet"
+      "Instant Pot",
+      "New"
     ],
-    "kidTag": "rice, plain beef (scooped before seasoning), cheese",
+    "kidTag": "rice, octopus hot dogs, a few potatoes and carrots, a little curry sauce if he wants it",
     "shop": [
-      "**1 lb** ground beef, iceberg lettuce, **2** tomatoes, shredded cheddar, salsa",
-      "Already home: Sunday's rice, soy, ketchup, cumin, chili powder or chipotle adobo"
+      "**2 lb** chicken thighs, **3** potatoes, **3** carrots, **1** onion, **1** apple, **Vermont Curry, Mild** (Asian market)",
+      "Already home: 2 saved hot dogs, rice, ketchup, soy"
     ],
     "prepAhead": [
-      "Nothing. The rice is cold and waiting."
+      "Nothing ahead. Optional: chop the veg in the afternoon and fridge it."
     ],
-    "prepNote": "Sunday did it",
-    "bowlsNote": "Fill at 5:20.",
+    "prepNote": "optional",
+    "bowlsNote": "Fill at 4:45, right after the rice goes on.",
     "bowls": [
       {
-        "tag": "B",
-        "name": "Beef",
-        "when": "skillet",
-        "items": [
-          "**1 lb** ground beef"
-        ]
-      },
-      {
-        "tag": "S",
-        "name": "Taco seasoning",
-        "when": "in with the beef",
-        "items": [
-          "**1 tbsp** chili powder (or **1 tbsp** adobo from the chipotle can) · **1 tsp** cumin",
-          "**½ tsp** garlic powder · **½ tsp** salt",
-          "**1 tbsp** ketchup · **1 tsp** soy · **2 tbsp** water"
-        ]
-      },
-      {
         "tag": "R",
-        "name": "Rice",
-        "when": "microwave",
+        "name": "Rice · double batch",
+        "when": "Zojirushi at 4:45",
         "items": [
-          "Sunday's rice, **1 cup** per person, sprinkled with water, covered"
+          "**3 cups** rice (half is for Tuesday's taco rice)"
         ]
       },
       {
-        "tag": "T",
-        "name": "Toppings",
-        "when": "the table",
+        "tag": "O",
+        "name": "Onion",
+        "when": "Instant Pot 1st",
         "items": [
-          "**2 cups** iceberg, shredded thin",
-          "**2** tomatoes, diced",
-          "**1 cup** shredded cheddar · salsa"
+          "**1** onion, sliced",
+          "**1 tbsp** oil"
+        ]
+      },
+      {
+        "tag": "K",
+        "name": "Chicken",
+        "when": "Instant Pot 2nd",
+        "items": [
+          "**2 lb** boneless thighs, 1½-inch pieces, salted"
+        ]
+      },
+      {
+        "tag": "V",
+        "name": "Veg + water",
+        "when": "Instant Pot 3rd",
+        "items": [
+          "**3** potatoes, big chunks",
+          "**3** carrots, thick coins",
+          "**3 cups** water"
+        ]
+      },
+      {
+        "tag": "X",
+        "name": "Finish",
+        "when": "after pressure cooking",
+        "items": [
+          "**½ box** (4–5 cubes) Vermont Curry roux, broken up",
+          "**½** apple, grated",
+          "**1 tbsp** ketchup · **1 tsp** soy"
+        ]
+      },
+      {
+        "tag": "H",
+        "name": "Octopus dogs",
+        "when": "small pot of water",
+        "items": [
+          "**2** hot dogs, cut in half crosswise",
+          "Slice the bottom half of each piece into **6–8 legs**"
         ]
       }
     ],
     "gamePlan": [
       {
-        "time": "5:20",
-        "text": "Fill bowls B, S, R, T.",
+        "time": "4:45",
+        "text": "Rice on. Fill bowls O, K, V, X, H.",
         "big": true
       },
       {
+        "time": "5:05",
+        "lane": "pot",
+        "text": "Sauté: **IN** onion 3 min → **IN** chicken 3 min."
+      },
+      {
+        "time": "5:11",
+        "lane": "pot",
+        "text": "**IN** veg + water. High pressure **5 min**, quick release."
+      },
+      {
         "time": "5:30",
+        "lane": "pot",
+        "text": "Sauté: **IN** finish (X), stir **4 min** until thick."
+      },
+      {
+        "time": "5:35",
         "lane": "stove",
-        "text": "**IN** beef 5 min → **IN** seasoning 2 min."
+        "text": "Octopus dogs: simmer **3 min** until the legs curl."
       },
       {
-        "time": "5:37",
-        "text": "Microwave the rice **2 min**."
-      },
-      {
-        "time": "5:40",
-        "text": "Build bowls. Dinner 5:45.",
+        "time": "5:45",
+        "text": "Rice + curry. Dinner.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Skillet · 5:30",
+        "title": "Instant Pot · 5:05",
         "note": "",
         "steps": [
           [
-            "IN (skillet): **beef (B)**, medium-high, **5 min**, breaking it up until browned.",
+            "IN (pot, Sauté): **onion (O)**, **3 min**, until soft.",
             "",
-            "beef | seasoning, rice, toppings"
+            "onion | chicken, veg, finish"
           ],
           [
-            "OUT → his plate: **a scoop of plain beef** before seasoning, if he'd rather it plain.",
+            "IN (pot): **chicken (K)**, **3 min**, stirring, until no longer pink outside.",
             "",
-            "beef | his beef"
+            "onion + chicken | veg, finish"
           ],
           [
-            "IN (skillet): **seasoning (S)**. Stir **2 min** until saucy and coated. Heat off.",
+            "IN (pot): **veg + water (V)**. Scrape the bottom so nothing sticks.",
             "",
-            "taco beef | rice, toppings"
+            "everything but the finish | finish (X)"
+          ],
+          [
+            "Seal. High pressure **5 min**. **Quick release.**",
+            "About 15 min total with build-up time.",
+            ""
+          ],
+          [
+            "IN (pot, Sauté): **finish (X)**. Stir **3–4 min** until the roux melts and the sauce turns thick and glossy. Then Keep Warm.",
+            "Too thick? Splash of water. Too thin? 1 more roux cube.",
+            "curry | —"
+          ],
+          [
+            "IN (small pot): **octopus dogs (H)** in simmering water, **3 min**, until the legs curl.",
+            "",
+            "dogs | curry (Keep Warm)"
+          ],
+          [
+            "OUT → his plate: the octopus dogs.",
+            "",
+            "— | ready"
           ]
         ]
       }
     ],
     "together": [
-      "Bowls: hot rice, taco beef, cheese (so it melts), lettuce, tomato, salsa.",
-      "His bowl: rice, beef, cheese. Lettuce and tomato on the side if he wants them.",
-      "Hot sauce or chili crisp at the table."
+      "Rice on one side of the plate, curry spooned beside it.",
+      "His plate: rice, octopus dogs, a few potatoes and carrots, a little curry sauce if he wants it.",
+      "Chili crisp at the table for the grown-ups."
     ],
     "forTomorrow": [
-      "Leftover taco beef + rice is Tuesday's lunchbox."
+      "**Rice:** spread half on a tray 15 min, then fridge for Tuesday.",
+      "Leftover curry keeps 4 days. It's better the next day."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> taco beef + rice + cheese. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> curry + rice in a thermos, or octopus dogs + rice. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Taco beef",
+        "name": "Curry",
         "items": [
-          "1 lb ground beef",
-          "1 tbsp chili powder (or adobo)",
-          "1 tsp cumin",
-          "½ tsp garlic powder",
-          "½ tsp salt",
+          "2 lb boneless chicken thighs",
+          "1 onion",
+          "1 tbsp oil",
+          "3 potatoes",
+          "3 carrots",
+          "3 cups water",
+          "½ box Vermont Curry Mild roux",
+          "½ apple",
           "1 tbsp ketchup",
-          "1 tsp soy",
-          "2 tbsp water"
+          "1 tsp soy"
         ]
       },
       {
-        "name": "Bowls",
+        "name": "Octopus dogs",
         "items": [
-          "Sunday's rice",
-          "2 cups iceberg",
-          "2 tomatoes",
-          "1 cup shredded cheddar",
-          "salsa"
+          "2 hot dogs"
+        ]
+      },
+      {
+        "name": "Rice",
+        "items": [
+          "3 cups rice (double batch)"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Fill bowls B, S, R, T.",
+        "text": "4:45: rice on (3 cups). Fill the bowls.",
         "secs": 0
       },
       {
-        "text": "IN: beef, medium-high, breaking it up until browned.",
+        "text": "IN (Sauté): onion until soft.",
+        "secs": 180,
+        "pan": "onion | chicken, veg"
+      },
+      {
+        "text": "IN: chicken, stirring.",
+        "secs": 180,
+        "pan": "onion + chicken | veg"
+      },
+      {
+        "text": "IN: veg + water. Scrape the bottom.",
+        "secs": 0
+      },
+      {
+        "text": "Seal. High pressure, then quick release.",
         "secs": 300,
-        "pan": "beef | seasoning"
+        "note": "5 min + build-up"
       },
       {
-        "text": "OUT → his plate: a scoop of plain beef.",
-        "secs": 0
+        "text": "IN (Sauté): roux, apple, ketchup, soy. Stir until thick and glossy.",
+        "secs": 240,
+        "note": "3–4 min"
       },
       {
-        "text": "IN: seasoning. Stir until saucy. Heat off.",
-        "secs": 120,
-        "pan": "taco beef | rice, toppings"
+        "text": "Octopus dogs: simmer until the legs curl.",
+        "secs": 180
       },
       {
-        "text": "Microwave the rice, covered.",
-        "secs": 120
-      },
-      {
-        "text": "Build bowls: rice, beef, cheese, lettuce, tomato, salsa.",
+        "text": "Rice + curry. Dinner.",
         "secs": 0
       }
     ]
