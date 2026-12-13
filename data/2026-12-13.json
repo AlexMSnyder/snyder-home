@@ -2,28 +2,32 @@
   "date": "2026-12-13",
   "sample": false,
   "dinner": {
-    "title": "Pigs in a Blanket + Dip Board",
-    "meta": "Oven 375°F · 25 min hands-on · his: 6 plain pigs · save 2 dogs for Monday"
+    "title": "Japanese Chicken Curry + Octopus Hot Dogs",
+    "meta": "Instant Pot, 5 min high pressure · rice at 4:45 (double) · his: octopus dogs"
   },
   "useFirst": [
     {
-      "item": "Crescent dough",
+      "item": "Chicken thighs",
       "when": "Tonight",
       "hot": true
+    },
+    {
+      "item": "Hot dogs (2 for octopus)",
+      "when": "Tonight"
     }
   ],
   "today": [
     [
-      "Morning",
-      "Shop the list"
+      "Afternoon",
+      "Chop veg (optional)"
+    ],
+    [
+      "4:45 PM",
+      "Rice on (double)"
     ],
     [
       "5:05 PM",
-      "Oven on + mise"
-    ],
-    [
-      "5:25 PM",
-      "Pigs in"
+      "Instant Pot"
     ],
     [
       "Sunset",
@@ -34,7 +38,7 @@
       "Dinner"
     ]
   ],
-  "tomorrow": "Instant Pot Japanese curry + octopus hot dogs",
+  "tomorrow": "Okinawan taco rice",
   "groceries": "Sun–Tue list is in Reminders · hot dogs, chicken thighs, potatoes, carrots, onion, apple, Vermont Curry roux, ground beef, iceberg, tomatoes, cheddar, salsa",
   "scenes": [],
   "daily": {
@@ -45,8 +49,9 @@
     },
     "lunch": "<b>Little guy:</b> Saturday's plain fried chicken + rice. <b>Daycare: OK.</b>",
     "admin": [
-      "Shop the list (in Reminders).",
-      "Save 2 hot dogs for Monday's octopus dogs."
+      "Double the rice: half is Monday's taco rice.",
+      "Use 2 hot dogs tonight; save the rest for Tuesday's pigs.",
+      "Leftover curry keeps 4 days."
     ],
     "wisdom": "“I didn't miss the reply-all. I simply refuse to be cc'd into existence by a stakeholder who calls a calendar invite ‘alignment.’”",
     "deploy": "Sign-off of the day: “Yours in synergy, pending legal review of the word ‘yours,’”",
@@ -142,11 +147,11 @@
     ]
   },
   "recipe": {
-    "title": "Pigs in a Blanket + Dip Board",
+    "title": "Japanese Chicken Curry + Octopus Hot Dogs",
     "facts": [
       [
         "Start",
-        "5:05"
+        "4:45"
       ],
       [
         "Hands-on",
@@ -158,7 +163,7 @@
       ],
       [
         "Yields",
-        "16 pigs"
+        "3 + leftovers"
       ],
       [
         "Daycare",
@@ -166,166 +171,225 @@
       ]
     ],
     "tags": [
-      "Encore"
+      "Instant Pot",
+      "New"
     ],
-    "kidTag": "6 plain pigs, cut in half, ketchup",
+    "kidTag": "rice, octopus hot dogs, a few potatoes and carrots, a little curry sauce if he wants it",
     "shop": [
-      "**Hot dogs** (pack of 8)",
-      "Already home: crescent dough, cheddar, pickled jalapeños, sour cream, Kewpie, gochujang, everything bagel seasoning"
+      "**2 lb** chicken thighs, **3** potatoes, **3** carrots, **1** onion, **1** apple, **Vermont Curry, Mild** (Asian market)",
+      "Already home: 2 hot dogs (rest saved for Tuesday's pigs), rice, ketchup, soy"
     ],
     "prepAhead": [
-      "Up to 2 hours ahead: wrap the pigs, cover, fridge. Egg wash right before baking.",
-      "**Save 2 dogs** for Monday's octopus hot dogs."
+      "Nothing ahead. Optional: chop the veg in the afternoon and fridge it."
     ],
     "prepNote": "optional",
-    "bowlsNote": "Oven to 375°F first, then fill the bowls.",
+    "bowlsNote": "Fill at 4:45, right after the rice goes on.",
     "bowls": [
       {
-        "tag": "D",
-        "name": "Dogs",
-        "when": "rolled at 5:10",
+        "tag": "R",
+        "name": "Rice · double batch",
+        "when": "Zojirushi at 4:45",
         "items": [
-          "**4** hot dogs, each cut in 4 (16 pieces)"
+          "**3 cups** rice (half is for Monday's taco rice)"
         ]
       },
       {
-        "tag": "C",
-        "name": "Cheddar + jalapeño",
-        "when": "grown-up pigs only",
+        "tag": "O",
+        "name": "Onion",
+        "when": "Instant Pot 1st",
         "items": [
-          "**10** thin cheddar sticks",
-          "**10** pickled jalapeño slices"
+          "**1** onion, sliced",
+          "**1 tbsp** oil"
         ]
       },
       {
-        "tag": "W",
-        "name": "Wrap station",
-        "when": "5:10",
+        "tag": "K",
+        "name": "Chicken",
+        "when": "Instant Pot 2nd",
         "items": [
-          "**1 can** crescent dough, each triangle cut in half lengthwise (16 strips)",
-          "**1** egg + **1 tbsp** water",
-          "**1 tbsp** everything bagel seasoning"
+          "**2 lb** boneless thighs, 1½-inch pieces, salted"
         ]
       },
       {
-        "tag": "S",
-        "name": "Dips · small bowls",
-        "when": "no cooking",
+        "tag": "V",
+        "name": "Veg + water",
+        "when": "Instant Pot 3rd",
         "items": [
-          "**Gochujang mayo:** 3 tbsp Kewpie + 1 tsp gochujang",
-          "**Ranch-ish crema:** ¼ cup sour cream + lime + pinch of salt",
-          "Ketchup + mustard"
+          "**3** potatoes, big chunks",
+          "**3** carrots, thick coins",
+          "**3 cups** water"
+        ]
+      },
+      {
+        "tag": "X",
+        "name": "Finish",
+        "when": "after pressure cooking",
+        "items": [
+          "**½ box** (4–5 cubes) Vermont Curry roux, broken up",
+          "**½** apple, grated",
+          "**1 tbsp** ketchup · **1 tsp** soy"
+        ]
+      },
+      {
+        "tag": "H",
+        "name": "Octopus dogs",
+        "when": "small pot of water",
+        "items": [
+          "**2** hot dogs, cut in half crosswise",
+          "Slice the bottom half of each piece into **6–8 legs**"
         ]
       }
     ],
     "gamePlan": [
       {
+        "time": "4:45",
+        "text": "Rice on. Fill bowls O, K, V, X, H.",
+        "big": true
+      },
+      {
         "time": "5:05",
-        "lane": "oven",
-        "text": "Oven to **375°F**. Fill bowls D, C, W, S.",
-        "big": true
+        "lane": "pot",
+        "text": "Sauté: **IN** onion 3 min → **IN** chicken 3 min."
       },
       {
-        "time": "5:10",
-        "text": "Roll the pigs. His pan plain (6), ours with cheese (10)."
+        "time": "5:11",
+        "lane": "pot",
+        "text": "**IN** veg + water. High pressure **5 min**, quick release."
       },
       {
-        "time": "5:25",
-        "lane": "oven",
-        "text": "**IN** both pans, **13–15 min**.",
-        "big": true
+        "time": "5:30",
+        "lane": "pot",
+        "text": "Sauté: **IN** finish (X), stir **4 min** until thick."
       },
       {
-        "time": "5:40",
-        "lane": "oven",
-        "text": "**OUT** pigs. Rest 2 min. Dinner 5:45.",
+        "time": "5:35",
+        "lane": "stove",
+        "text": "Octopus dogs: simmer **3 min** until the legs curl."
+      },
+      {
+        "time": "5:45",
+        "text": "Rice + curry. Dinner.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Roll + bake · 5:10",
-        "note": "Two parchment-lined sheet pans.",
+        "title": "Instant Pot · 5:05",
+        "note": "",
         "steps": [
           [
-            "**His pan (6):** wrap a dog piece in a dough strip, seam-side down.",
+            "IN (pot, Sauté): **onion (O)**, **3 min**, until soft.",
             "",
+            "onion | chicken, veg, finish"
+          ],
+          [
+            "IN (pot): **chicken (K)**, **3 min**, stirring, until no longer pink outside.",
+            "",
+            "onion + chicken | veg, finish"
+          ],
+          [
+            "IN (pot): **veg + water (V)**. Scrape the bottom so nothing sticks.",
+            "",
+            "everything but the finish | finish (X)"
+          ],
+          [
+            "Seal. High pressure **5 min**. **Quick release.**",
+            "About 15 min total with build-up time.",
             ""
           ],
           [
-            "**Our pan (10):** dog piece + cheddar stick + jalapeño slice, then wrap. Pinch the seam.",
-            "",
-            ""
+            "IN (pot, Sauté): **finish (X)**. Stir **3–4 min** until the roux melts and the sauce turns thick and glossy. Then Keep Warm.",
+            "Too thick? Splash of water. Too thin? 1 more roux cube.",
+            "curry | —"
           ],
           [
-            "Brush all with egg wash. Everything bagel seasoning on ours.",
+            "IN (small pot): **octopus dogs (H)** in simmering water, **3 min**, until the legs curl.",
             "",
-            ""
+            "dogs | curry (Keep Warm)"
           ],
           [
-            "IN (oven): **both pans**, **13–15 min**, until golden.",
+            "OUT → his plate: the octopus dogs.",
             "",
-            "pigs (oven) | dips"
-          ],
-          [
-            "OUT (oven): **pigs**. Rest **2 min**.",
-            "His are the plain pan. Cut each in half.",
             "— | ready"
           ]
         ]
       }
     ],
     "together": [
-      "Board: pigs + dips + any raw veg in the fridge.",
-      "His plate: plain pigs cut in half, ketchup."
+      "Rice on one side of the plate, curry spooned beside it.",
+      "His plate: rice, octopus dogs, a few potatoes and carrots, a little curry sauce if he wants it.",
+      "Chili crisp at the table for the grown-ups."
     ],
     "forTomorrow": [
-      "**2 hot dogs** saved for Monday's octopus dogs."
+      "**Rice:** spread half on a tray 15 min, then fridge for Monday.",
+      "Leftover curry keeps 4 days. It's better the next day."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain pigs. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> curry + rice in a thermos, or octopus dogs + rice. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Pigs",
+        "name": "Curry",
         "items": [
-          "4 hot dogs",
-          "1 can crescent dough",
-          "10 cheddar sticks",
-          "10 pickled jalapeño slices",
-          "1 egg",
-          "1 tbsp everything bagel seasoning"
+          "2 lb boneless chicken thighs",
+          "1 onion",
+          "1 tbsp oil",
+          "3 potatoes",
+          "3 carrots",
+          "3 cups water",
+          "½ box Vermont Curry Mild roux",
+          "½ apple",
+          "1 tbsp ketchup",
+          "1 tsp soy"
         ]
       },
       {
-        "name": "Dips",
+        "name": "Octopus dogs",
         "items": [
-          "3 tbsp Kewpie + 1 tsp gochujang",
-          "¼ cup sour cream + lime",
-          "ketchup, mustard"
+          "2 hot dogs"
+        ]
+      },
+      {
+        "name": "Rice",
+        "items": [
+          "3 cups rice (double batch)"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Oven to 375°F. Fill bowls D, C, W, S.",
+        "text": "4:45: rice on (3 cups). Fill the bowls.",
         "secs": 0
       },
       {
-        "text": "Roll: 6 plain for him, 10 with cheddar + jalapeño.",
+        "text": "IN (Sauté): onion until soft.",
+        "secs": 180,
+        "pan": "onion | chicken, veg"
+      },
+      {
+        "text": "IN: chicken, stirring.",
+        "secs": 180,
+        "pan": "onion + chicken | veg"
+      },
+      {
+        "text": "IN: veg + water. Scrape the bottom.",
         "secs": 0
       },
       {
-        "text": "Egg wash, seasoning on ours.",
+        "text": "Seal. High pressure, then quick release.",
+        "secs": 300,
+        "note": "5 min + build-up"
+      },
+      {
+        "text": "IN (Sauté): roux, apple, ketchup, soy. Stir until thick and glossy.",
+        "secs": 240,
+        "note": "3–4 min"
+      },
+      {
+        "text": "Octopus dogs: simmer until the legs curl.",
+        "secs": 180
+      },
+      {
+        "text": "Rice + curry. Dinner.",
         "secs": 0
-      },
-      {
-        "text": "IN (oven): both pans until golden.",
-        "secs": 840,
-        "note": "13–15 min",
-        "pan": "pigs (oven) | dips"
-      },
-      {
-        "text": "OUT: pigs. Rest, then cut his in half.",
-        "secs": 120
       }
     ]
   }
