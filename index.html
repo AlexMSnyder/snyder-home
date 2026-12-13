@@ -375,8 +375,8 @@ body.night .act.out{background:#4A2A14;color:#FFC690}body.night .act.back{backgr
     </div>
   </div>
 
-  <div class="between" style="font-size:14px;font-weight:600;color:var(--muted)">
-    <span id="dActivity"></span><span id="dSun"></span><span>Back to the dashboard at 9 AM</span>
+  <div class="row" style="font-size:14px;font-weight:600;color:var(--muted);gap:18px;white-space:nowrap;min-width:0;flex-shrink:0">
+    <span id="dActivity" style="flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis"></span><span id="dSun" style="flex-shrink:0"></span><span style="flex-shrink:0">Back to the dashboard at 9 AM</span>
   </div>
 </section>
 
@@ -534,6 +534,7 @@ body.night .act.out{background:#4A2A14;color:#FFC690}body.night .act.back{backgr
     <input id="cNum" type="text" inputmode="email" autocomplete="off" style="font:inherit;font-size:20px;padding:12px 14px;border-radius:14px;border:2px solid var(--line)">
     <label class="label" for="cPic">Photo</label>
     <input id="cPic" type="file" accept="image/*" style="font:inherit;font-size:16px">
+    <span id="cPicNote" style="font-size:14px;color:var(--muted)"></span>
     <button class="bigbtn" id="cSave">Save</button>
   </div>
 </div>
@@ -1249,7 +1250,8 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
     if (pic) { ph.style.backgroundImage = "url(" + pic + ")"; ph.textContent = ""; } else { ph.style.backgroundImage = ""; ph.textContent = "A"; }
     $("cHint").textContent = num ? "FaceTime · tap my face" : "Grown-ups: hold to set up";
   }
-  function setup(){ $("cNum").value = store("abbaFaceTime") || ""; openOverlay("callSetup"); }
+  function setup(){ $("cNum").value = store("abbaFaceTime") || ""; $("cPic").value = ""; $("cPicNote").textContent = store("abbaPhoto") ? "Photo saved. Choose a new one to replace it." : "No photo saved yet."; openOverlay("callSetup"); }
+  function alertMsg(m){ var t = $("toast"); if (t) { t.textContent = m; t.classList.add("on"); setTimeout(function(){ t.classList.remove("on"); }, 3500); } }
   btn.addEventListener("pointerdown", function(){ longPress = false; held = setTimeout(function(){ longPress = true; setup(); }, 1500); });
   ["pointerup","pointerleave","pointercancel"].forEach(function(ev){ btn.addEventListener(ev, function(){ clearTimeout(held); }); });
   btn.addEventListener("click", function(){
@@ -1264,14 +1266,19 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
     var f = $("cPic").files[0];
     function done(){ paint(); closeOverlays(); }
     if (!f) return done();
-    var img = new Image(), r = new FileReader();
-    r.onload = function(){ img.onload = function(){
-      var c = document.createElement("canvas"), n = 320, sc = Math.max(n / img.width, n / img.height);
-      c.width = c.height = n; var x = c.getContext("2d");
-      x.drawImage(img, (n - img.width * sc) / 2, (n - img.height * sc) / 2, img.width * sc, img.height * sc);
-      store("abbaPhoto", c.toDataURL("image/jpeg", .85)); done();
-    }; img.src = r.result; };
-    r.readAsDataURL(f);
+    var img = new Image(), url = URL.createObjectURL(f);
+    img.onload = function(){
+      try {
+        var c = document.createElement("canvas"), n = 320, sc = Math.max(n / img.naturalWidth, n / img.naturalHeight);
+        c.width = c.height = n; var x = c.getContext("2d");
+        x.drawImage(img, (n - img.naturalWidth * sc) / 2, (n - img.naturalHeight * sc) / 2, img.naturalWidth * sc, img.naturalHeight * sc);
+        var data = c.toDataURL("image/jpeg", .85);
+        try { localStorage.setItem("abbaPhoto", data); } catch(e){ alertMsg("Couldn't save the photo on this iPad."); }
+      } catch(e){ alertMsg("That photo couldn't be read. Try a JPEG or a screenshot of it."); }
+      URL.revokeObjectURL(url); done();
+    };
+    img.onerror = function(){ alertMsg("That photo couldn't be read. Try a JPEG or a screenshot of it."); URL.revokeObjectURL(url); done(); };
+    img.src = url;
   });
   paint();
 })();
