@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-16",
+  "sample": false,
+  "dinner": {
+    "title": "Chicken Al Pastor Bao",
+    "meta": "Instant Pot, 8 min high pressure · double chicken for Thursday · his: plain bao + chicken + pineapple"
+  },
+  "useFirst": [
+    {
+      "item": "Fresh chicken thighs",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Pineapple",
+      "when": "Tonight + Thursday slaw leftovers"
+    }
+  ],
+  "today": [
+    [
+      "3:00 PM",
+      "Rice for Thursday"
+    ],
+    [
+      "4:45 PM",
+      "Mise en place"
+    ],
+    [
+      "5:00 PM",
+      "Instant Pot"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "5:45 PM",
+      "Dinner"
+    ]
+  ],
+  "tomorrow": "Elote fried rice",
+  "groceries": "Wed–Fri list is in Reminders · chicken thighs, pineapple, bao buns, cucumber, red + yellow onion, cilantro, limes, frozen corn, scallions, cotija, chorizo, ground pork, tofu, ginger",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "melafefon",
+      "he": "מְלָפְפוֹן",
+      "en": "cucumber"
+    },
+    "lunch": "<b>Little guy:</b> plain pigs from Tuesday. <b>Daycare: OK.</b>",
+    "admin": [
+      "3:00: cook 2 cups rice for Thursday and refrigerate it.",
+      "Half the chicken is Thursday's. Don't eat it all."
+    ],
+    "wisdom": "“I'm not reactive. I'm double-fried: I set my position early, let it rest, then come back at 375° with zero soggy follow-ups.”",
+    "deploy": "Deploy it in: Friday's last meeting, the moment someone asks for “one quick change before the weekend.”",
+    "activity": "<b>Activity:</b> hide a cucumber slice under one of three cups, shuffle slowly, and let him find the “melafefon”",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "radiant",
+        "fun": "Eight candles, one shamash, and a glaze so glossy it could present the Q4 numbers itself.",
+        "lucky": "Lucky: gochujang red · eight · 5:55",
+        "reading": "Venus loves a finale, and tonight stacks three: the last night of Hanukkah, Shabbat candles and sticky Korean fried chicken. Wrap the work week before the first fry so you can be fully present when the lights go on. Let the glow, and the glaze, carry the evening.",
+        "overview": "Venus loves a finale, and tonight stacks three: the last night of Hanukkah, Shabbat candles and sticky Korean fried chicken. Wrap the work week before the first fry so you can be fully present when the lights go on. Let the glow, and the glaze, carry the evening.",
+        "sections": [
+          [
+            "Work",
+            "Send the Friday wrap-up note early and log off with nothing pending."
+          ],
+          [
+            "Love",
+            "Light all eight together and take a moment before anyone reaches for the chicken."
+          ],
+          [
+            "Money",
+            "Thursday's rice and leftover bacon become a whole side dish. Zero waste, full marks."
+          ],
+          [
+            "Wellness",
+            "A slow Shabbat breath between the first fry and the candles."
+          ]
+        ],
+        "do": "Do toss the chicken in the sauce right before it hits the table.",
+        "dont": "Opening the laptop after candles."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "methodical",
+        "fun": "Two fries, three batches, one rack, and a thermometer he will check more often than the clock.",
+        "lucky": "Lucky: sesame tan · three · 3:40",
+        "reading": "Mercury rewards a clean run of show, and today's is tidy: marinate in the morning, fried rice at 3:00, first fry at 3:40, heat off for candles. The second fry at 5:30 is where the crunch is made, so let the oil come all the way back to 375°. Pull his plain pieces before anything touches the sauce.",
+        "overview": "Mercury rewards a clean run of show, and today's is tidy: marinate in the morning, fried rice at 3:00, first fry at 3:40, heat off for candles. The second fry at 5:30 is where the crunch is made, so let the oil come all the way back to 375°. Pull his plain pieces before anything touches the sauce.",
+        "sections": [
+          [
+            "Work",
+            "Close out the week's list by early afternoon; the stove needs you at 3:00."
+          ],
+          [
+            "Love",
+            "Cut his chicken small and give him first pick of the cucumbers."
+          ],
+          [
+            "Money",
+            "Strain the oil once it's cool; it earns a second round."
+          ],
+          [
+            "Wellness",
+            "Step back from the hot oil between batches and drink some water."
+          ]
+        ],
+        "do": "Do press the cold rice and wait before tossing. Three times.",
+        "dont": "Crowding the pot to save a batch."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "glowy",
+        "fun": "Will count every candle, call each one “mine,” and then demand a cucumber as a reward.",
+        "lucky": "Lucky: candle gold · eight · after candles",
+        "reading": "The stars predict plain chicken pieces, a pile of mild fried rice and a cucumber investigation of great importance. There will be candles, singing and possibly one very loud “Shabbat shalom!” directed at a pea.",
+        "overview": "The stars predict plain chicken pieces, a pile of mild fried rice and a cucumber investigation of great importance. There will be candles, singing and possibly one very loud “Shabbat shalom!” directed at a pea.",
+        "sections": [
+          [
+            "Play",
+            "Cup-and-cucumber shell game. He wins every round."
+          ],
+          [
+            "Words",
+            "“Melafefon” is a big word. Any version counts."
+          ],
+          [
+            "Snacks",
+            "Peas, one at a time, picked out of the rice with great care."
+          ],
+          [
+            "Nap",
+            "A long one, so he's ready to stay up for all eight candles."
+          ]
+        ],
+        "do": "Do blow a kiss at the menorah (from a safe distance).",
+        "dont": "Touching the candles. Admire only."
+      }
+    ]
+  },
+  "recipe": {
+    "title": "Chicken Al Pastor Bao",
+    "facts": [
+      [
+        "Start",
+        "4:45"
+      ],
+      [
+        "Hands-on",
+        "30 min"
+      ],
+      [
+        "Dinner",
+        "5:45"
+      ],
+      [
+        "Yields",
+        "3 + Thursday"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ],
+    "tags": [
+      "Instant Pot",
+      "New",
+      "Mexi-Asian"
+    ],
+    "kidTag": "a bao with a little chicken, pineapple chunks, cucumber sticks",
+    "shop": [
+      "**3 lb** boneless skinless chicken thighs · **1 can (20 oz)** pineapple chunks in juice · **1 pack** frozen bao buns (Asian market) · **1** English cucumber · **1** red onion · **1** yellow onion · cilantro · **2** limes",
+      "Already home: chipotles in adobo · soy · honey · garlic · cumin · dried oregano · cornstarch · Kewpie · rice · Tajín (buy if out)"
+    ],
+    "prepAhead": [
+      "**3:00, rice for Thursday:** cook **2 cups** dry rice. Spread it on a sheet pan, cool 15 min, then cover and refrigerate. Cold rice is what makes Thursday's fried rice work.",
+      "Optional, the morning of: whisk the sauce (bowl S) and refrigerate it."
+    ],
+    "prepNote": "do the rice",
+    "bowlsNote": "Fill at 4:45.",
+    "bowls": [
+      {
+        "tag": "C",
+        "name": "Chicken",
+        "when": "Instant Pot, bottom",
+        "items": [
+          "**3 lb** boneless thighs, whole",
+          "**½** yellow onion, sliced"
+        ]
+      },
+      {
+        "tag": "S",
+        "name": "Al pastor sauce",
+        "when": "poured over C",
+        "items": [
+          "**1** chipotle in adobo, minced + **1 tbsp** adobo sauce (mild; adults add heat with the mayo)",
+          "**¼ cup** pineapple juice (from the can) · **2 tbsp** soy · **1 tbsp** honey",
+          "**3** garlic cloves, grated · **1 tsp** cumin · **1 tsp** dried oregano · **½ tsp** salt"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Thickener",
+        "when": "after pressure",
+        "items": [
+          "**1 tbsp** cornstarch + **2 tbsp** water, stirred"
+        ]
+      },
+      {
+        "tag": "P",
+        "name": "Pineapple for the pan",
+        "when": "broils with the chicken",
+        "items": [
+          "**1 cup** pineapple chunks, patted dry"
+        ]
+      },
+      {
+        "tag": "L",
+        "name": "Slaw",
+        "when": "the table",
+        "items": [
+          "**1 cup** pineapple chunks, diced small",
+          "**1** English cucumber, diced small",
+          "**¼** red onion, diced fine · **¼ cup** cilantro, chopped",
+          "juice of **1** lime · pinch of salt · Tajín to taste"
+        ]
+      },
+      {
+        "tag": "M",
+        "name": "Chipotle mayo",
+        "when": "the table",
+        "items": [
+          "**¼ cup** Kewpie · **1 tsp** adobo sauce · squeeze of lime"
+        ]
+      },
+      {
+        "tag": "B",
+        "name": "Bao",
+        "when": "steam at 5:35",
+        "items": [
+          "**10–12** frozen bao buns, still frozen"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "time": "4:45",
+        "text": "Fill bowls C, S, T, P, L, M. Bao stays in the freezer.",
+        "big": true
+      },
+      {
+        "time": "5:00",
+        "text": "**IN** C, pour S over. Seal. High pressure **8 min**, natural release **5 min**.",
+        "lane": "pot"
+      },
+      {
+        "time": "5:00",
+        "text": "mix slaw (L) and mayo (M). Line a sheet pan with foil."
+      },
+      {
+        "time": "5:25",
+        "text": "Release. **OUT** chicken → board, shred. Sauté + **IN** T, 2–3 min until saucy.",
+        "lane": "pot"
+      },
+      {
+        "time": "5:30",
+        "text": "Broiler on high. Chicken + pineapple (P) on the pan, glazed with sauce, **3–4 min**.",
+        "lane": "oven"
+      },
+      {
+        "time": "5:35",
+        "text": "Steam bao per the package (microwave under a damp towel, about **1 min**)."
+      },
+      {
+        "time": "5:40",
+        "text": "**HOLD** half the chicken for Thursday. Build bao. Dinner 5:45.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "Instant Pot · 5:00",
+        "note": "",
+        "steps": [
+          [
+            "IN (Instant Pot): **chicken + onion (C)**. Pour **sauce (S)** over. Don't stir.",
+            "",
+            "chicken, sauce | T, P, slaw, mayo, bao"
+          ],
+          [
+            "Seal. **High pressure 8 min**, then **natural release 5 min**, then quick-release the rest.",
+            "Mix the slaw (L) and mayo (M). Foil a sheet pan.",
+            "chicken, sauce | T, P, bao"
+          ],
+          [
+            "OUT → cutting board: **chicken**. Shred with two forks.",
+            "",
+            "sauce | chicken (shredded), T, P"
+          ],
+          [
+            "Sauté on. IN: **thickener (T)**. Simmer **2–3 min** until it coats a spoon. Heat off.",
+            "",
+            "glaze | chicken, P"
+          ],
+          [
+            "BACK IN: **chicken**. Toss to coat.",
+            "",
+            "al pastor chicken | P, bao"
+          ]
+        ]
+      },
+      {
+        "title": "Broil + bao · 5:30",
+        "note": "The broil is what makes it taste like al pastor. Skip it if the night is going sideways.",
+        "steps": [
+          [
+            "IN (oven): **half the chicken + pineapple (P)** spread on the foil pan. Broil on high **3–4 min**, until the edges char. Watch it.",
+            "",
+            "pan: chicken + pineapple | bao"
+          ],
+          [
+            "OUT → serving bowl: **broiled chicken + pineapple**.",
+            "",
+            "done | bao"
+          ],
+          [
+            "Steam **bao (B)** per the package. Microwave covered with a damp paper towel, about **1 min** for 4.",
+            "",
+            "bao | the table"
+          ],
+          [
+            "HOLD → fridge container: **the unbroiled half of the chicken**, about **3 cups**. That's Thursday.",
+            "",
+            "Thursday's chicken | dinner"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Bao: chicken, slaw, a drizzle of chipotle mayo, cilantro.",
+      "His plate: an open bao with a little chicken, pineapple chunks, cucumber sticks.",
+      "Extra lime and Tajín at the table."
+    ],
+    "forTomorrow": [
+      "**About 3 cups chicken** in the fridge for Thursday's fried rice.",
+      "**Rice** cooked at 3:00 is cold and waiting in the fridge."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> chicken + a bao + pineapple. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "Chicken",
+        "items": [
+          "3 lb boneless chicken thighs",
+          "½ yellow onion"
+        ]
+      },
+      {
+        "name": "Al pastor sauce",
+        "items": [
+          "1 chipotle in adobo + 1 tbsp adobo",
+          "¼ cup pineapple juice",
+          "2 tbsp soy",
+          "1 tbsp honey",
+          "3 garlic cloves",
+          "1 tsp cumin",
+          "1 tsp dried oregano",
+          "½ tsp salt",
+          "1 tbsp cornstarch + 2 tbsp water"
+        ]
+      },
+      {
+        "name": "Slaw + mayo",
+        "items": [
+          "2 cups pineapple chunks (1 for slaw, 1 to broil)",
+          "1 English cucumber",
+          "¼ red onion",
+          "¼ cup cilantro",
+          "1 lime",
+          "Tajín",
+          "¼ cup Kewpie + 1 tsp adobo"
+        ]
+      },
+      {
+        "name": "To serve",
+        "items": [
+          "10–12 frozen bao buns"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Fill bowls C, S, T, P, L, M.",
+        "secs": 0
+      },
+      {
+        "text": "IN: chicken + onion, pour sauce over. Seal. High pressure 8 min.",
+        "secs": 480,
+        "pan": "chicken, sauce | slaw, mayo"
+      },
+      {
+        "text": "Natural release. Mix slaw and mayo while you wait.",
+        "secs": 300
+      },
+      {
+        "text": "OUT: chicken. Shred. Sauté on, IN: thickener until saucy.",
+        "secs": 180,
+        "pan": "glaze | chicken"
+      },
+      {
+        "text": "BACK IN: chicken, toss. Half + pineapple on foil, broil on high.",
+        "secs": 210,
+        "pan": "pan: chicken + pineapple"
+      },
+      {
+        "text": "Steam the bao, covered with a damp towel.",
+        "secs": 60
+      },
+      {
+        "text": "HOLD half the chicken for Thursday. Build bao.",
+        "secs": 0
+      }
+    ]
+  }
+}

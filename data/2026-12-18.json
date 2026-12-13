@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-18",
+  "sample": false,
+  "dinner": {
+    "title": "Mapo con Chorizo with Rice Cakes",
+    "meta": "One skillet + a pot of water · uses the frozen rice cakes, shiitake, chilies · his: mini meatballs + plain rice cakes"
+  },
+  "useFirst": [
+    {
+      "item": "Rice cakes (frozen)",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Dried shiitake + Sichuan chilies",
+      "when": "Tonight"
+    }
+  ],
+  "today": [
+    [
+      "Morning",
+      "Work + daycare"
+    ],
+    [
+      "4:45 PM",
+      "Soak rice cakes"
+    ],
+    [
+      "5:10 PM",
+      "Mise en place"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "5:45 PM",
+      "Dinner"
+    ]
+  ],
+  "tomorrow": "Weekend: plan the next half week",
+  "groceries": "Wed–Fri list is in Reminders · chicken thighs, pineapple, bao buns, cucumber, red + yellow onion, cilantro, limes, frozen corn, scallions, cotija, chorizo, ground pork, tofu, ginger",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "melafefon",
+      "he": "מְלָפְפוֹן",
+      "en": "cucumber"
+    },
+    "lunch": "<b>Little guy:</b> fried rice + hot dog coins. <b>Daycare: OK.</b>",
+    "admin": [
+      "4:45: rice cakes + shiitake into warm water.",
+      "Plan next half week this weekend."
+    ],
+    "wisdom": "“I'm not reactive. I'm double-fried: I set my position early, let it rest, then come back at 375° with zero soggy follow-ups.”",
+    "deploy": "Deploy it in: Friday's last meeting, the moment someone asks for “one quick change before the weekend.”",
+    "activity": "<b>Activity:</b> hide a cucumber slice under one of three cups, shuffle slowly, and let him find the “melafefon”",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "radiant",
+        "fun": "Eight candles, one shamash, and a glaze so glossy it could present the Q4 numbers itself.",
+        "lucky": "Lucky: gochujang red · eight · 5:55",
+        "reading": "Venus loves a finale, and tonight stacks three: the last night of Hanukkah, Shabbat candles and sticky Korean fried chicken. Wrap the work week before the first fry so you can be fully present when the lights go on. Let the glow, and the glaze, carry the evening.",
+        "overview": "Venus loves a finale, and tonight stacks three: the last night of Hanukkah, Shabbat candles and sticky Korean fried chicken. Wrap the work week before the first fry so you can be fully present when the lights go on. Let the glow, and the glaze, carry the evening.",
+        "sections": [
+          [
+            "Work",
+            "Send the Friday wrap-up note early and log off with nothing pending."
+          ],
+          [
+            "Love",
+            "Light all eight together and take a moment before anyone reaches for the chicken."
+          ],
+          [
+            "Money",
+            "Thursday's rice and leftover bacon become a whole side dish. Zero waste, full marks."
+          ],
+          [
+            "Wellness",
+            "A slow Shabbat breath between the first fry and the candles."
+          ]
+        ],
+        "do": "Do toss the chicken in the sauce right before it hits the table.",
+        "dont": "Opening the laptop after candles."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "methodical",
+        "fun": "Two fries, three batches, one rack, and a thermometer he will check more often than the clock.",
+        "lucky": "Lucky: sesame tan · three · 3:40",
+        "reading": "Mercury rewards a clean run of show, and today's is tidy: marinate in the morning, fried rice at 3:00, first fry at 3:40, heat off for candles. The second fry at 5:30 is where the crunch is made, so let the oil come all the way back to 375°. Pull his plain pieces before anything touches the sauce.",
+        "overview": "Mercury rewards a clean run of show, and today's is tidy: marinate in the morning, fried rice at 3:00, first fry at 3:40, heat off for candles. The second fry at 5:30 is where the crunch is made, so let the oil come all the way back to 375°. Pull his plain pieces before anything touches the sauce.",
+        "sections": [
+          [
+            "Work",
+            "Close out the week's list by early afternoon; the stove needs you at 3:00."
+          ],
+          [
+            "Love",
+            "Cut his chicken small and give him first pick of the cucumbers."
+          ],
+          [
+            "Money",
+            "Strain the oil once it's cool; it earns a second round."
+          ],
+          [
+            "Wellness",
+            "Step back from the hot oil between batches and drink some water."
+          ]
+        ],
+        "do": "Do press the cold rice and wait before tossing. Three times.",
+        "dont": "Crowding the pot to save a batch."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "glowy",
+        "fun": "Will count every candle, call each one “mine,” and then demand a cucumber as a reward.",
+        "lucky": "Lucky: candle gold · eight · after candles",
+        "reading": "The stars predict plain chicken pieces, a pile of mild fried rice and a cucumber investigation of great importance. There will be candles, singing and possibly one very loud “Shabbat shalom!” directed at a pea.",
+        "overview": "The stars predict plain chicken pieces, a pile of mild fried rice and a cucumber investigation of great importance. There will be candles, singing and possibly one very loud “Shabbat shalom!” directed at a pea.",
+        "sections": [
+          [
+            "Play",
+            "Cup-and-cucumber shell game. He wins every round."
+          ],
+          [
+            "Words",
+            "“Melafefon” is a big word. Any version counts."
+          ],
+          [
+            "Snacks",
+            "Peas, one at a time, picked out of the rice with great care."
+          ],
+          [
+            "Nap",
+            "A long one, so he's ready to stay up for all eight candles."
+          ]
+        ],
+        "do": "Do blow a kiss at the menorah (from a safe distance).",
+        "dont": "Touching the candles. Admire only."
+      }
+    ]
+  },
+  "recipe": {
+    "title": "Mapo con Chorizo with Rice Cakes",
+    "facts": [
+      [
+        "Soak",
+        "4:45"
+      ],
+      [
+        "Hands-on",
+        "35 min"
+      ],
+      [
+        "Dinner",
+        "5:45"
+      ],
+      [
+        "Yields",
+        "3 + lunch"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ],
+    "tags": [
+      "Mexi-Asian",
+      "New",
+      "Pantry night"
+    ],
+    "kidTag": "mini pork meatballs, plain rice cakes, a few plain tofu cubes",
+    "shop": [
+      "**½ lb** raw Mexican pork chorizo · **¾ lb** ground pork · **1 block (14–16 oz)** soft or medium tofu · fresh ginger · **1** bunch scallions",
+      "Already home: frozen rice cakes (about half a bag) · dried shiitake · Sichuan lantern chilies · Pixian doubanjiang · Shaoxing wine · dark soy · soy · sugar · cornstarch · garlic"
+    ],
+    "prepAhead": [
+      "**4:45:** rice cakes from the freezer into a bowl of warm water, **20–30 min**. Shiitake in **1 cup** hot water, same time. Keep the shiitake water: it's the stock.",
+      "Optional, morning: roll his mini meatballs and refrigerate them."
+    ],
+    "prepNote": "soak at 4:45",
+    "bowlsNote": "Fill at 5:10, while the rice cakes and shiitake soak.",
+    "bowls": [
+      {
+        "tag": "M",
+        "name": "His meatballs",
+        "when": "goes in 1st",
+        "items": [
+          "**¼ lb** of the ground pork + pinch of salt + **1 tsp** soy, rolled into **10** marble-size balls"
+        ]
+      },
+      {
+        "tag": "W",
+        "name": "Pot of water",
+        "when": "boils at 5:15",
+        "items": [
+          "Medium pot of salted water"
+        ]
+      },
+      {
+        "tag": "C",
+        "name": "Rice cakes + tofu",
+        "when": "into the water",
+        "items": [
+          "Rice cakes, soaked and drained",
+          "**1 block** tofu, in **1-inch** cubes"
+        ]
+      },
+      {
+        "tag": "P",
+        "name": "Meat",
+        "when": "goes in 2nd",
+        "items": [
+          "**½ lb** chorizo, out of the casing · **½ lb** ground pork"
+        ]
+      },
+      {
+        "tag": "H",
+        "name": "Heat",
+        "when": "goes in 3rd",
+        "items": [
+          "**2 tbsp** Pixian doubanjiang",
+          "**6–8** Sichuan lantern chilies, snipped in half, seeds shaken out"
+        ]
+      },
+      {
+        "tag": "A",
+        "name": "Aromatics",
+        "when": "goes in 4th",
+        "items": [
+          "**4** garlic cloves, minced · **1 tbsp** ginger, minced",
+          "**4** shiitake, soaked and sliced thin",
+          "scallion whites, sliced"
+        ]
+      },
+      {
+        "tag": "S",
+        "name": "Sauce",
+        "when": "goes in 5th",
+        "items": [
+          "**1 cup** shiitake soaking water (pour carefully, leave the grit behind)",
+          "**1 tbsp** Shaoxing · **1 tsp** dark soy · **1 tsp** soy · **1 tsp** sugar"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Thickener",
+        "when": "goes in last",
+        "items": [
+          "**1 tbsp** cornstarch + **2 tbsp** water, stirred",
+          "scallion greens, for the top"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "time": "4:45",
+        "text": "Soak rice cakes + shiitake in warm water.",
+        "big": true
+      },
+      {
+        "time": "5:10",
+        "text": "Fill bowls M, C, P, H, A, S, T. Water on to boil (W)."
+      },
+      {
+        "time": "5:15",
+        "text": "His meatballs **6–7 min** → **OUT**.",
+        "lane": "stove"
+      },
+      {
+        "time": "5:18",
+        "text": "Rice cakes + tofu into the boiling water **2 min** → drain. His rice cakes + tofu **OUT**.",
+        "lane": "pot"
+      },
+      {
+        "time": "5:23",
+        "text": "Meat **5 min** → heat **1 min** → aromatics **1 min** → sauce.",
+        "lane": "stove"
+      },
+      {
+        "time": "5:31",
+        "text": "**IN** rice cakes + tofu, simmer **4 min** → thickener **1 min**.",
+        "lane": "stove"
+      },
+      {
+        "time": "5:38",
+        "text": "Scallion greens on top. Dinner 5:45.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "His meatballs · 5:15",
+        "note": "",
+        "steps": [
+          [
+            "IN (skillet, 1 tsp oil, medium): **meatballs (M)**. Roll them around **6–7 min** until browned and cooked through.",
+            "Water (W) comes to a boil.",
+            "meatballs | everything else"
+          ],
+          [
+            "OUT → his plate: **meatballs**. Don't wipe the pan.",
+            "",
+            "empty | rice cakes, tofu, meat"
+          ]
+        ]
+      },
+      {
+        "title": "Rice cakes + tofu · 5:18",
+        "note": "Blanching keeps the tofu from breaking and wakes up the rice cakes.",
+        "steps": [
+          [
+            "IN (pot of boiling water): **rice cakes + tofu (C)**, **2 min**. Drain gently.",
+            "",
+            "drained in the colander | his share"
+          ],
+          [
+            "OUT → his plate: **a few rice cakes + tofu cubes**, plain.",
+            "",
+            "rice cakes + tofu (HOLD in colander) | meat"
+          ]
+        ]
+      },
+      {
+        "title": "The mapo · 5:23",
+        "note": "",
+        "steps": [
+          [
+            "IN (skillet, medium-high): **meat (P)**. Break it up, **5 min**, until the chorizo renders red oil and the pork browns.",
+            "",
+            "meat | heat, aromatics, sauce"
+          ],
+          [
+            "IN: **heat (H)**. Stir **1 min** until the oil turns deep red.",
+            "",
+            "meat, doubanjiang, chilies | aromatics, sauce"
+          ],
+          [
+            "IN: **aromatics (A)**. Stir **1 min**.",
+            "",
+            "meat + aromatics | sauce, rice cakes"
+          ],
+          [
+            "IN: **sauce (S)**. Bring to a simmer.",
+            "",
+            "mapo base | rice cakes + tofu"
+          ],
+          [
+            "BACK IN: **rice cakes + tofu**. Push them under, don't stir hard. Simmer **4 min**.",
+            "",
+            "mapo | thickener"
+          ],
+          [
+            "IN: **thickener (T)**, drizzled in. Gently fold **1 min** until glossy. Heat off.",
+            "",
+            "mapo con chorizo | scallion greens"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Shallow bowls: mapo with rice cakes, scallion greens on top.",
+      "His plate: meatballs, plain rice cakes, plain tofu. A spoonful of the sauce on the side only if he's brave.",
+      "Pull out the whole chilies as you serve. They're for flavor, not eating."
+    ],
+    "forTomorrow": [
+      "Leftover mapo reheats well. Add a splash of water.",
+      "The weekend is open: plan the next half week."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> meatballs + plain rice cakes, or leftover fried rice. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "His meatballs",
+        "items": [
+          "¼ lb ground pork",
+          "pinch of salt",
+          "1 tsp soy"
+        ]
+      },
+      {
+        "name": "Mapo",
+        "items": [
+          "½ lb Mexican chorizo",
+          "½ lb ground pork",
+          "2 tbsp Pixian doubanjiang",
+          "6–8 Sichuan lantern chilies",
+          "4 garlic cloves",
+          "1 tbsp ginger",
+          "4 dried shiitake + 1 cup soaking water",
+          "4 scallions",
+          "1 tbsp Shaoxing",
+          "1 tsp dark soy",
+          "1 tsp soy",
+          "1 tsp sugar",
+          "1 tbsp cornstarch + 2 tbsp water"
+        ]
+      },
+      {
+        "name": "Rice cakes + tofu",
+        "items": [
+          "about half a bag Korean rice cakes (frozen)",
+          "1 block soft or medium tofu"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Soak the rice cakes and shiitake in warm water.",
+        "secs": 1500
+      },
+      {
+        "text": "Fill bowls. Water on to boil.",
+        "secs": 0
+      },
+      {
+        "text": "IN: meatballs, roll them around until cooked through. OUT to his plate.",
+        "secs": 400,
+        "pan": "meatballs | everything else"
+      },
+      {
+        "text": "IN (pot): rice cakes + tofu. Drain. OUT his share.",
+        "secs": 120,
+        "pan": "rice cakes + tofu | meat"
+      },
+      {
+        "text": "IN: chorizo + pork, break it up.",
+        "secs": 300,
+        "pan": "meat | heat, aromatics"
+      },
+      {
+        "text": "IN: doubanjiang + chilies.",
+        "secs": 60,
+        "pan": "meat, doubanjiang | aromatics"
+      },
+      {
+        "text": "IN: garlic, ginger, shiitake, scallion whites.",
+        "secs": 60,
+        "pan": "meat + aromatics | sauce"
+      },
+      {
+        "text": "IN: sauce. BACK IN: rice cakes + tofu. Simmer.",
+        "secs": 240,
+        "pan": "mapo | thickener"
+      },
+      {
+        "text": "IN: thickener, fold until glossy. Heat off.",
+        "secs": 60,
+        "pan": "mapo con chorizo | scallions"
+      }
+    ]
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-17",
+  "sample": false,
+  "dinner": {
+    "title": "Elote Fried Rice",
+    "meta": "25 min, one skillet · Wednesday's chicken + rice · his: hot dog coins"
+  },
+  "useFirst": [
+    {
+      "item": "Wednesday's chicken + cold rice",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Last hot dogs",
+      "when": "Tonight"
+    }
+  ],
+  "today": [
+    [
+      "Morning",
+      "Work + daycare"
+    ],
+    [
+      "5:10 PM",
+      "Mise en place"
+    ],
+    [
+      "5:20 PM",
+      "Skillet on"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ],
+    [
+      "5:45 PM",
+      "Dinner"
+    ]
+  ],
+  "tomorrow": "Mapo con chorizo with rice cakes",
+  "groceries": "Wed–Fri list is in Reminders · chicken thighs, pineapple, bao buns, cucumber, red + yellow onion, cilantro, limes, frozen corn, scallions, cotija, chorizo, ground pork, tofu, ginger",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "melafefon",
+      "he": "מְלָפְפוֹן",
+      "en": "cucumber"
+    },
+    "lunch": "<b>Little guy:</b> chicken + a bao + pineapple. <b>Daycare: OK.</b>",
+    "admin": [
+      "Corn from the freezer to the fridge this morning.",
+      "Friday: soak the rice cakes at 4:45."
+    ],
+    "wisdom": "“I'm not reactive. I'm double-fried: I set my position early, let it rest, then come back at 375° with zero soggy follow-ups.”",
+    "deploy": "Deploy it in: Friday's last meeting, the moment someone asks for “one quick change before the weekend.”",
+    "activity": "<b>Activity:</b> hide a cucumber slice under one of three cups, shuffle slowly, and let him find the “melafefon”",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "radiant",
+        "fun": "Eight candles, one shamash, and a glaze so glossy it could present the Q4 numbers itself.",
+        "lucky": "Lucky: gochujang red · eight · 5:55",
+        "reading": "Venus loves a finale, and tonight stacks three: the last night of Hanukkah, Shabbat candles and sticky Korean fried chicken. Wrap the work week before the first fry so you can be fully present when the lights go on. Let the glow, and the glaze, carry the evening.",
+        "overview": "Venus loves a finale, and tonight stacks three: the last night of Hanukkah, Shabbat candles and sticky Korean fried chicken. Wrap the work week before the first fry so you can be fully present when the lights go on. Let the glow, and the glaze, carry the evening.",
+        "sections": [
+          [
+            "Work",
+            "Send the Friday wrap-up note early and log off with nothing pending."
+          ],
+          [
+            "Love",
+            "Light all eight together and take a moment before anyone reaches for the chicken."
+          ],
+          [
+            "Money",
+            "Thursday's rice and leftover bacon become a whole side dish. Zero waste, full marks."
+          ],
+          [
+            "Wellness",
+            "A slow Shabbat breath between the first fry and the candles."
+          ]
+        ],
+        "do": "Do toss the chicken in the sauce right before it hits the table.",
+        "dont": "Opening the laptop after candles."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "methodical",
+        "fun": "Two fries, three batches, one rack, and a thermometer he will check more often than the clock.",
+        "lucky": "Lucky: sesame tan · three · 3:40",
+        "reading": "Mercury rewards a clean run of show, and today's is tidy: marinate in the morning, fried rice at 3:00, first fry at 3:40, heat off for candles. The second fry at 5:30 is where the crunch is made, so let the oil come all the way back to 375°. Pull his plain pieces before anything touches the sauce.",
+        "overview": "Mercury rewards a clean run of show, and today's is tidy: marinate in the morning, fried rice at 3:00, first fry at 3:40, heat off for candles. The second fry at 5:30 is where the crunch is made, so let the oil come all the way back to 375°. Pull his plain pieces before anything touches the sauce.",
+        "sections": [
+          [
+            "Work",
+            "Close out the week's list by early afternoon; the stove needs you at 3:00."
+          ],
+          [
+            "Love",
+            "Cut his chicken small and give him first pick of the cucumbers."
+          ],
+          [
+            "Money",
+            "Strain the oil once it's cool; it earns a second round."
+          ],
+          [
+            "Wellness",
+            "Step back from the hot oil between batches and drink some water."
+          ]
+        ],
+        "do": "Do press the cold rice and wait before tossing. Three times.",
+        "dont": "Crowding the pot to save a batch."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "glowy",
+        "fun": "Will count every candle, call each one “mine,” and then demand a cucumber as a reward.",
+        "lucky": "Lucky: candle gold · eight · after candles",
+        "reading": "The stars predict plain chicken pieces, a pile of mild fried rice and a cucumber investigation of great importance. There will be candles, singing and possibly one very loud “Shabbat shalom!” directed at a pea.",
+        "overview": "The stars predict plain chicken pieces, a pile of mild fried rice and a cucumber investigation of great importance. There will be candles, singing and possibly one very loud “Shabbat shalom!” directed at a pea.",
+        "sections": [
+          [
+            "Play",
+            "Cup-and-cucumber shell game. He wins every round."
+          ],
+          [
+            "Words",
+            "“Melafefon” is a big word. Any version counts."
+          ],
+          [
+            "Snacks",
+            "Peas, one at a time, picked out of the rice with great care."
+          ],
+          [
+            "Nap",
+            "A long one, so he's ready to stay up for all eight candles."
+          ]
+        ],
+        "do": "Do blow a kiss at the menorah (from a safe distance).",
+        "dont": "Touching the candles. Admire only."
+      }
+    ]
+  },
+  "recipe": {
+    "title": "Elote Fried Rice",
+    "facts": [
+      [
+        "Start",
+        "5:10"
+      ],
+      [
+        "Hands-on",
+        "25 min"
+      ],
+      [
+        "Dinner",
+        "5:45"
+      ],
+      [
+        "Yields",
+        "3 + lunch"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ],
+    "tags": [
+      "Mexi-Asian",
+      "New",
+      "Leftover night"
+    ],
+    "kidTag": "fried rice with egg and corn, hot dog coins, before the Tajín",
+    "shop": [
+      "**1 bag** frozen corn · **1** bunch scallions · cotija cheese (a small wedge)",
+      "Already home: Wednesday's chicken + cold rice · eggs · butter · soy · Kewpie · Tajín · cilantro + lime from Wednesday · **1–2** hot dogs left from Tuesday"
+    ],
+    "prepAhead": [
+      "Nothing. Wednesday did it: the chicken and rice are in the fridge.",
+      "Optional, morning: put the corn in the fridge to thaw."
+    ],
+    "prepNote": "Wednesday did it",
+    "bowlsNote": "Fill at 5:10. The skillet moves fast once it starts.",
+    "bowls": [
+      {
+        "tag": "K",
+        "name": "Corn",
+        "when": "goes in 1st, dry pan",
+        "items": [
+          "**1½ cups** frozen corn, thawed and patted very dry"
+        ]
+      },
+      {
+        "tag": "E",
+        "name": "Eggs",
+        "when": "goes in 2nd",
+        "items": [
+          "**3** eggs, beaten with a pinch of salt"
+        ]
+      },
+      {
+        "tag": "A",
+        "name": "Aromatics",
+        "when": "goes in 3rd",
+        "items": [
+          "**4** scallions, whites and greens sliced separately",
+          "**2** garlic cloves, minced"
+        ]
+      },
+      {
+        "tag": "R",
+        "name": "Rice + chicken",
+        "when": "goes in 4th",
+        "items": [
+          "**4 cups** cold rice, broken up with your hands",
+          "**2–3 cups** al pastor chicken, chopped"
+        ]
+      },
+      {
+        "tag": "S",
+        "name": "Sauce",
+        "when": "goes in last",
+        "items": [
+          "**2 tbsp** soy · **1 tbsp** butter"
+        ]
+      },
+      {
+        "tag": "H",
+        "name": "His hot dogs",
+        "when": "small pan or first",
+        "items": [
+          "**1–2** hot dogs, sliced into coins"
+        ]
+      },
+      {
+        "tag": "F",
+        "name": "Finish",
+        "when": "the table",
+        "items": [
+          "**½ cup** crumbled cotija · Kewpie in a squeeze bottle",
+          "Tajín · **1** lime in wedges · cilantro · scallion greens"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "time": "5:10",
+        "text": "Fill bowls K, E, A, R, S, H, F.",
+        "big": true
+      },
+      {
+        "time": "5:20",
+        "text": "Hot dog coins **3 min** → **OUT**. Corn **4 min**, dry → **OUT**.",
+        "lane": "stove"
+      },
+      {
+        "time": "5:27",
+        "text": "Butter + eggs, soft scramble **1 min** → **OUT**.",
+        "lane": "stove"
+      },
+      {
+        "time": "5:29",
+        "text": "Oil + aromatics 30 sec → rice **4 min** → chicken **2 min**.",
+        "lane": "stove"
+      },
+      {
+        "time": "5:36",
+        "text": "**BACK IN** corn + eggs + sauce. His portion **OUT** first.",
+        "lane": "stove"
+      },
+      {
+        "time": "5:40",
+        "text": "Finish with cotija, Kewpie, Tajín, lime. Dinner 5:45.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "The skillet · 5:20",
+        "note": "Biggest skillet or wok, medium-high. Don't stir the rice too much: let it sit and crisp.",
+        "steps": [
+          [
+            "IN (skillet): **hot dog coins (H)**, **3 min** until browned.",
+            "",
+            "hot dogs | corn, eggs, rice"
+          ],
+          [
+            "OUT → his bowl: **hot dog coins**.",
+            "",
+            "empty | corn, eggs, rice"
+          ],
+          [
+            "IN (dry skillet): **corn (K)**. Don't stir for **2 min**, then toss, **4 min** total until charred spots.",
+            "",
+            "corn | eggs, rice"
+          ],
+          [
+            "OUT → plate: **corn**.",
+            "",
+            "empty | corn, eggs, rice"
+          ],
+          [
+            "IN: **½ tbsp butter**, then **eggs (E)**. Soft scramble **1 min**, still a little wet.",
+            "",
+            "eggs | corn, rice"
+          ],
+          [
+            "OUT → same plate as corn: **eggs**.",
+            "",
+            "empty | corn + eggs, rice"
+          ],
+          [
+            "IN: **1 tbsp oil**, then **aromatics (A)**, whites + garlic only, **30 sec**.",
+            "",
+            "aromatics | rice, corn + eggs"
+          ],
+          [
+            "IN: **rice + chicken (R)**. Press flat. Leave **2 min**, toss, press again, **4 min** total.",
+            "",
+            "rice, chicken | corn + eggs, sauce"
+          ],
+          [
+            "BACK IN: **corn + eggs**. IN: **sauce (S)**. Toss **1 min**. Heat off.",
+            "",
+            "fried rice | his portion"
+          ],
+          [
+            "OUT → his bowl: **his portion**, over the hot dog coins.",
+            "",
+            "fried rice | finish"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Bowls: fried rice, cotija, a zigzag of Kewpie, Tajín, scallion greens, cilantro, lime wedge.",
+      "His bowl: fried rice + hot dog coins, plain. Cotija on top if he wants it.",
+      "Chili crisp at the table for the grown-ups (check the jar for peanuts before it goes near his lunchbox)."
+    ],
+    "forTomorrow": [
+      "**Morning:** nothing. Friday's rice cakes soak at 4:45.",
+      "Leftover fried rice is Friday's lunchbox."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> fried rice + hot dog coins. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "Fried rice",
+        "items": [
+          "4 cups cold rice (Wednesday)",
+          "2–3 cups al pastor chicken (Wednesday)",
+          "1½ cups frozen corn",
+          "3 eggs",
+          "4 scallions",
+          "2 garlic cloves",
+          "2 tbsp soy",
+          "1½ tbsp butter",
+          "1 tbsp oil"
+        ]
+      },
+      {
+        "name": "Finish",
+        "items": [
+          "½ cup cotija",
+          "Kewpie",
+          "Tajín",
+          "1 lime",
+          "cilantro"
+        ]
+      },
+      {
+        "name": "His",
+        "items": [
+          "1–2 hot dogs, in coins"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Fill bowls K, E, A, R, S, H, F.",
+        "secs": 0
+      },
+      {
+        "text": "IN: hot dog coins until browned. OUT to his bowl.",
+        "secs": 180,
+        "pan": "hot dogs | corn, eggs, rice"
+      },
+      {
+        "text": "IN: corn in the dry pan, toss once halfway. OUT.",
+        "secs": 240,
+        "pan": "corn | eggs, rice"
+      },
+      {
+        "text": "IN: butter, eggs. Soft scramble. OUT with the corn.",
+        "secs": 60,
+        "pan": "eggs | rice"
+      },
+      {
+        "text": "IN: oil, scallion whites, garlic.",
+        "secs": 30,
+        "pan": "aromatics | rice"
+      },
+      {
+        "text": "IN: rice + chicken. Press flat, let it crisp, toss.",
+        "secs": 240,
+        "pan": "rice, chicken | corn + eggs"
+      },
+      {
+        "text": "BACK IN: corn + eggs. IN: soy + butter. Toss. OUT his portion.",
+        "secs": 60,
+        "pan": "fried rice | finish"
+      },
+      {
+        "text": "Finish: cotija, Kewpie, Tajín, lime, scallion greens.",
+        "secs": 0
+      }
+    ]
+  }
+}
