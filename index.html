@@ -71,6 +71,12 @@ body.night .pill.outline{border-color:var(--muted)}
 .scene b{font-size:20px;font-weight:800}
 .scene small{font-size:14px;font-weight:600;opacity:.8}
 .scene.off{opacity:.45}
+.callabba{flex-grow:1;min-height:0;border:none;border-radius:26px;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;gap:20px;padding:18px 22px;font:inherit;position:relative;box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.callabba:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.18)}
+.cphoto{flex-shrink:0;width:132px;height:132px;border-radius:50%;background:var(--dark) center/cover no-repeat;color:var(--accent);border:6px solid #fff;display:flex;align-items:center;justify-content:center;font-size:60px;font-weight:900}
+.cicon{position:absolute;right:20px;top:18px;opacity:.85}
+.callabba.ringing .cphoto{animation:ring .5s ease-in-out 3}
+@keyframes ring{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
 .overlay{position:absolute;inset:0;background:rgba(13,15,17,.55);display:none;align-items:center;justify-content:center;z-index:5}
 .overlay.on{display:flex}
 .sheet{background:var(--white);border-radius:26px;padding:28px 30px;display:flex;flex-direction:column;gap:14px}
@@ -325,12 +331,19 @@ body.night .act.out{background:#4A2A14;color:#FFC690}body.night .act.back{backgr
 
   <div class="grid3" style="gap:14px">
     <div class="col">
-      <button class="card dark grow" data-go="recipe" style="border:none;text-align:left;padding:20px">
+      <button class="card dark" data-go="recipe" style="border:none;text-align:left;padding:18px 20px;gap:8px">
         <span class="label">Tonight's dinner</span>
         <span class="serif" style="font-size:28px;line-height:1.12" id="dDinner"></span>
-        <span class="txt soft" style="font-size:16px" id="dDinnerMeta"></span>
-        <span class="grow"></span>
-        <span class="bigbtn" style="min-height:52px;font-size:18px">Open the recipe</span>
+        <span class="txt soft" style="font-size:15px" id="dDinnerMeta"></span>
+        <span class="bigbtn" style="min-height:44px;font-size:17px;margin-top:4px">Open the recipe</span>
+      </button>
+      <button class="callabba" id="callAbba">
+        <span class="cphoto" id="cPhoto">A</span>
+        <span style="display:flex;flex-direction:column;gap:4px;text-align:left">
+          <span style="font-size:34px;font-weight:900;line-height:1">Call Abba</span>
+          <span style="font-size:15px;font-weight:700;opacity:.75" id="cHint">FaceTime · tap my face</span>
+        </span>
+        <svg class="cicon" width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="3"/><path d="M16 10.5l6-3.5v10l-6-3.5z"/></svg>
       </button>
       <div class="card" style="padding:16px 20px;gap:8px">
         <div class="label">Lunch desk</div>
@@ -510,6 +523,18 @@ body.night .act.out{background:#4A2A14;color:#FFC690}body.night .act.back{backgr
       <span style="font-size:14px;color:var(--muted)">Moon and sun positions are calculated live. The readings are written for fun.</span>
       <a class="pill accent" id="stLink" target="_blank" rel="noopener" style="font-size:16px">Full reading at Hindustan Times</a>
     </div>
+  </div>
+</div>
+
+<div class="overlay" id="callSetup">
+  <div class="sheet" style="width:560px">
+    <div class="between"><span class="serif" style="font-size:30px">Set up "Call Abba"</span><button class="pill" style="background:var(--chip)" data-close>Close</button></div>
+    <span style="font-size:15px;color:var(--muted)">Saved only on this iPad. Never uploaded or put on the website.</span>
+    <label class="label" for="cNum">Abba's FaceTime (phone number or Apple ID email)</label>
+    <input id="cNum" type="text" inputmode="email" autocomplete="off" style="font:inherit;font-size:20px;padding:12px 14px;border-radius:14px;border:2px solid var(--line)">
+    <label class="label" for="cPic">Photo</label>
+    <input id="cPic" type="file" accept="image/*" style="font:inherit;font-size:16px">
+    <button class="bigbtn" id="cSave">Save</button>
   </div>
 </div>
 
@@ -1214,6 +1239,42 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
   if (main && main.date === TODAY_KEY) return main;              // today's data.json wins
   return getJSON("data/" + TODAY_KEY + ".json").catch(function(){ return main; });
 }).then(function(j){ if (j) DATA = j; start(); }).catch(start);
+
+/* ---------- Call Abba (FaceTime). Number + photo live only in this iPad's storage. ---------- */
+(function(){
+  var btn = $("callAbba"), held = null, longPress = false;
+  function paint(){
+    var pic = store("abbaPhoto"), num = store("abbaFaceTime");
+    var ph = $("cPhoto");
+    if (pic) { ph.style.backgroundImage = "url(" + pic + ")"; ph.textContent = ""; } else { ph.style.backgroundImage = ""; ph.textContent = "A"; }
+    $("cHint").textContent = num ? "FaceTime · tap my face" : "Grown-ups: hold to set up";
+  }
+  function setup(){ $("cNum").value = store("abbaFaceTime") || ""; openOverlay("callSetup"); }
+  btn.addEventListener("pointerdown", function(){ longPress = false; held = setTimeout(function(){ longPress = true; setup(); }, 1500); });
+  ["pointerup","pointerleave","pointercancel"].forEach(function(ev){ btn.addEventListener(ev, function(){ clearTimeout(held); }); });
+  btn.addEventListener("click", function(){
+    if (longPress) return;
+    var num = store("abbaFaceTime");
+    if (!num) { setup(); return; }
+    btn.classList.add("ringing"); setTimeout(function(){ btn.classList.remove("ringing"); }, 1600);
+    location.href = "facetime://" + encodeURIComponent(num.replace(/\s/g, ""));
+  });
+  $("cSave").addEventListener("click", function(){
+    var v = $("cNum").value.trim(); if (v) store("abbaFaceTime", v);
+    var f = $("cPic").files[0];
+    function done(){ paint(); closeOverlays(); }
+    if (!f) return done();
+    var img = new Image(), r = new FileReader();
+    r.onload = function(){ img.onload = function(){
+      var c = document.createElement("canvas"), n = 320, sc = Math.max(n / img.width, n / img.height);
+      c.width = c.height = n; var x = c.getContext("2d");
+      x.drawImage(img, (n - img.width * sc) / 2, (n - img.height * sc) / 2, img.width * sc, img.height * sc);
+      store("abbaPhoto", c.toDataURL("image/jpeg", .85)); done();
+    }; img.src = r.result; };
+    r.readAsDataURL(f);
+  });
+  paint();
+})();
 </script>
 </body>
 </html>
