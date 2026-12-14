@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "sample": false,
   "dinner": {
-    "title": "Japanese Chicken Curry + Octopus Hot Dogs",
-    "meta": "Instant Pot, 5 min high pressure · rice at 4:45 (double) · his: octopus dogs"
+    "title": "Okinawan Taco Rice",
+    "meta": "20 min, one skillet · Sunday's rice · his: plain beef + cheese"
   },
   "useFirst": [
     {
-      "item": "Chicken thighs",
+      "item": "Ground beef",
       "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Hot dogs (2 for octopus)",
+      "item": "Sunday's rice",
       "when": "Tonight"
     }
   ],
   "today": [
     [
-      "Afternoon",
-      "Chop veg (optional)"
+      "Morning",
+      "Work + daycare"
     ],
     [
-      "4:45 PM",
-      "Rice on (double)"
+      "5:20 PM",
+      "Mise en place"
     ],
     [
-      "5:05 PM",
-      "Instant Pot"
+      "5:30 PM",
+      "Skillet on"
     ],
     [
       "Sunset",
@@ -38,124 +38,123 @@
       "Dinner"
     ]
   ],
-  "tomorrow": "Okinawan taco rice",
+  "tomorrow": "Pigs in a blanket + dip board",
   "groceries": "Sun–Tue list is in Reminders · hot dogs, chicken thighs, potatoes, carrots, onion, apple, Vermont Curry roux, ground beef, iceberg, tomatoes, cheddar, salsa",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "batzek",
-      "he": "בָּצֵק",
-      "en": "dough"
+      "translit": "agvaniyah",
+      "he": "עַגְבָנִיָּה",
+      "en": "tomato"
     },
-    "lunch": "<b>Little guy:</b> Saturday's plain fried chicken + rice. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> curry + rice in a thermos, or octopus dogs + rice. <b>Daycare: OK.</b>",
     "admin": [
-      "Double the rice: half is Monday's taco rice.",
-      "Use 2 hot dogs tonight; save the rest for Tuesday's pigs.",
-      "Leftover curry keeps 4 days."
+      "No chili powder? Use 1 tbsp adobo from the chipotle can.",
+      "Fridge any extra rice after dinner."
     ],
-    "wisdom": "“I didn't miss the reply-all. I simply refuse to be cc'd into existence by a stakeholder who calls a calendar invite ‘alignment.’”",
-    "deploy": "Sign-off of the day: “Yours in synergy, pending legal review of the word ‘yours,’”",
-    "activity": "<b>Activity:</b> give him a small ball of playdough “batzek” and let him roll it flat with his palms, then poke it full of finger holes",
+    "wisdom": "“I didn't skip your offsite. I sent my energy as a calendar hold, and frankly it aligned more stakeholders than you did.”",
+    "deploy": "Sign-off of the day: “Circling back indefinitely, like a hawk with a project plan,”",
+    "activity": "<b>Activity:</b> roll a few cherry tomatoes (or red balls) across the floor and race him to catch the “agvaniyah”",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "grounded",
-        "fun": "Keynote speaker energy, but the keynote is a pot of curry and the audience is one toddler.",
-        "lucky": "Lucky: warm cream · six · 4:15 PM",
-        "reading": "Home and family pull hardest today, and it's a good day to put something toward savings. At the same time, work could deliver a surprisingly big result, so keep an eye on messages even on a Sunday. Lean on the support around you instead of carrying it all.",
+        "energy": "steady",
+        "fun": "Monday plan: one skillet, twenty minutes, and a taco rice bowl that looks suspiciously like a KPI dashboard.",
+        "lucky": "Lucky: tomato red · 6 · 5:45 PM",
+        "reading": "A grounded Monday that rewards order over speed. Set two or three clear priorities early and let the rest wait; balance comes from finishing, not juggling. Evening brings an easy, warm close to the day.",
+        "overview": "A grounded Monday that rewards order over speed. Set two or three clear priorities early and let the rest wait; balance comes from finishing, not juggling. Evening brings an easy, warm close to the day.",
         "sections": [
           [
             "Love",
-            "Family time is the priority. Slow down and be present at home tonight."
+            "Small gestures land better than big statements today. Ask about their day and actually listen to the answer."
           ],
           [
             "Career",
-            "A strong professional result may land out of nowhere. Helpful contacts make a current goal feel closer."
+            "A conversation you've been postponing goes more smoothly than expected. Keep it brief, factual and kind."
           ],
           [
             "Money",
-            "Good day to move a little into savings and review what you're building toward."
+            "Review a recurring expense or subscription; a small trim now adds up. Avoid impulse buys after a long day."
           ],
           [
             "Health",
-            "Rest counts as progress. Keep the evening quiet and screens down."
+            "Stand up and stretch between meetings. Tension collects in the shoulders, so breathe slowly and drink water."
           ]
         ],
-        "do": "Accept help when it's offered.",
-        "dont": "Snapping at friends over shared plans. Joint ventures can turn testy today.",
-        "overview": "Home and family pull hardest today, and it's a good day to put something toward savings. At the same time, work could deliver a surprisingly big result, so keep an eye on messages even on a Sunday. Lean on the support around you instead of carrying it all."
+        "do": "Do write tomorrow's top three before logging off.",
+        "dont": "Saying yes to a late request out of politeness."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "methodical",
-        "fun": "Will cut the octopus dogs into exactly eight legs each. Nobody asked. Everybody benefits.",
-        "lucky": "Lucky: sage green · eight · 5:05 PM",
-        "reading": "A steady, practical day. Small routines pay off more than big moves, and your attention to detail keeps the household running smoothly. Make time for an honest, easy conversation at home this evening.",
+        "energy": "focused",
+        "fun": "Will brown the beef with the precision of a man reconciling a spreadsheet, and set one plain scoop aside.",
+        "lucky": "Lucky: olive green · 3 · 5:30 PM",
+        "reading": "Your eye for detail is an asset today, but not everything needs perfecting. Pick the tasks that matter, finish them well, and release the rest. A calm, practical evening suits you.",
+        "overview": "Your eye for detail is an asset today, but not everything needs perfecting. Pick the tasks that matter, finish them well, and release the rest. A calm, practical evening suits you.",
         "sections": [
           [
             "Love",
-            "Show care through small acts. Your partner notices the details you handle."
+            "Patience with loved ones pays off. Offer help rather than corrections, and share a laugh at the end of the day."
           ],
           [
             "Career",
-            "Prepare for the week ahead. A tidy plan tonight saves stress on Monday."
+            "A careful review catches something others missed. Raise it plainly and propose a fix, and your credibility grows."
           ],
           [
             "Money",
-            "Hold off on non-essential purchases and stick to the plan you already have."
+            "Stick to the plan you've already made; steady, boring choices are the wise ones today."
           ],
           [
             "Health",
-            "Stretch your back and shoulders, and get to bed a little earlier."
+            "Watch for tension headaches from screens. Short breaks, fresh air and an early night will help."
           ]
         ],
-        "do": "Make Monday's list before bed.",
-        "dont": "Re-doing work that's already good enough.",
-        "overview": "A steady, practical day. Small routines pay off more than big moves, and your attention to detail keeps the household running smoothly. Make time for an honest, easy conversation at home this evening."
+        "do": "Do batch your small tasks into one focused block.",
+        "dont": "Re-checking work that is already done."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "cozy",
-        "fun": "Will request a fort, occupy the fort, and accept visitors by appointment only.",
-        "lucky": "Lucky: blanket blue · two · right after bath",
-        "reading": "The stars say today is for a little privacy: forts, quiet corners and a strict no-sharing policy on the best blanket. Budgets are tight in the snack department, so expect firm limits on extras. A cuddle at the end fixes everything.",
+        "energy": "curious",
+        "fun": "Will inspect every tomato cube personally and approve only the ones that pass the squish test.",
+        "lucky": "Lucky: sky blue · 2 · after nap",
+        "reading": "The Aquarius sky favors fresh ideas and friendly connections, which in toddler terms means new games and big hugs. Expect curiosity, one brilliant invention, and a bowl of rice, beef and cheese built just the way he likes it.",
+        "overview": "The Aquarius sky favors fresh ideas and friendly connections, which in toddler terms means new games and big hugs. Expect curiosity, one brilliant invention, and a bowl of rice, beef and cheese built just the way he likes it.",
         "sections": [
           [
             "Love",
-            "Wants hugs, but on his own schedule. Let him come to you."
+            "Friendly energy all around: share a toy at daycare and save the biggest hug for pickup."
           ],
           [
             "Career",
-            "Big project today: building the coziest fort in the house."
+            "New ideas want out. Today's new skill might be stacking three cups or a fresh word: “agvaniyah!”"
           ],
           [
             "Money",
-            "Optional expenses are under review. One cookie, not three."
+            "Smart saving: stash the best toy under the couch for later. Very wise."
           ],
           [
             "Health",
-            "Quiet time and an early bedtime recharge his batteries."
+            "Outside time and a solid nap keep the good mood going through dinner."
           ]
         ],
-        "do": "Build a blanket fort together.",
-        "dont": "Overbooking the afternoon. He wants downtime.",
-        "overview": "The stars say today is for a little privacy: forts, quiet corners and a strict no-sharing policy on the best blanket. Budgets are tight in the snack department, so expect firm limits on extras. A cuddle at the end fixes everything."
+        "do": "Do help sprinkle the cheese.",
+        "dont": "Throwing lettuce to see what happens."
       }
     ]
   },
   "recipe": {
-    "title": "Japanese Chicken Curry + Octopus Hot Dogs",
+    "title": "Okinawan Taco Rice",
     "facts": [
       [
         "Start",
-        "4:45"
+        "5:20"
       ],
       [
         "Hands-on",
-        "25 min"
+        "20 min"
       ],
       [
         "Dinner",
@@ -163,7 +162,7 @@
       ],
       [
         "Yields",
-        "3 + leftovers"
+        "3 + lunch"
       ],
       [
         "Daycare",
@@ -171,224 +170,162 @@
       ]
     ],
     "tags": [
-      "Instant Pot",
-      "New"
+      "Japanese-Mexican",
+      "New",
+      "One skillet"
     ],
-    "kidTag": "rice, octopus hot dogs, a few potatoes and carrots, a little curry sauce if he wants it",
+    "kidTag": "rice, plain beef (scooped before seasoning), cheese",
     "shop": [
-      "**2 lb** chicken thighs, **3** potatoes, **3** carrots, **1** onion, **1** apple, **Vermont Curry, Mild** (Asian market)",
-      "Already home: 2 hot dogs (rest saved for Tuesday's pigs), rice, ketchup, soy"
+      "**1 lb** ground beef, iceberg lettuce, **2** tomatoes, shredded cheddar, salsa",
+      "Already home: Sunday's rice, soy, ketchup, cumin, chili powder or chipotle adobo"
     ],
     "prepAhead": [
-      "Nothing ahead. Optional: chop the veg in the afternoon and fridge it."
+      "Nothing. The rice is cold and waiting."
     ],
-    "prepNote": "optional",
-    "bowlsNote": "Fill at 4:45, right after the rice goes on.",
+    "prepNote": "Sunday did it",
+    "bowlsNote": "Fill at 5:20.",
     "bowls": [
       {
+        "tag": "B",
+        "name": "Beef",
+        "when": "skillet",
+        "items": [
+          "**1 lb** ground beef"
+        ]
+      },
+      {
+        "tag": "S",
+        "name": "Taco seasoning",
+        "when": "in with the beef",
+        "items": [
+          "**1 tbsp** chili powder (or **1 tbsp** adobo from the chipotle can) · **1 tsp** cumin",
+          "**½ tsp** garlic powder · **½ tsp** salt",
+          "**1 tbsp** ketchup · **1 tsp** soy · **2 tbsp** water"
+        ]
+      },
+      {
         "tag": "R",
-        "name": "Rice · double batch",
-        "when": "Zojirushi at 4:45",
+        "name": "Rice",
+        "when": "microwave",
         "items": [
-          "**3 cups** rice (half is for Monday's taco rice)"
+          "Sunday's rice, **1 cup** per person, sprinkled with water, covered"
         ]
       },
       {
-        "tag": "O",
-        "name": "Onion",
-        "when": "Instant Pot 1st",
+        "tag": "T",
+        "name": "Toppings",
+        "when": "the table",
         "items": [
-          "**1** onion, sliced",
-          "**1 tbsp** oil"
-        ]
-      },
-      {
-        "tag": "K",
-        "name": "Chicken",
-        "when": "Instant Pot 2nd",
-        "items": [
-          "**2 lb** boneless thighs, 1½-inch pieces, salted"
-        ]
-      },
-      {
-        "tag": "V",
-        "name": "Veg + water",
-        "when": "Instant Pot 3rd",
-        "items": [
-          "**3** potatoes, big chunks",
-          "**3** carrots, thick coins",
-          "**3 cups** water"
-        ]
-      },
-      {
-        "tag": "X",
-        "name": "Finish",
-        "when": "after pressure cooking",
-        "items": [
-          "**½ box** (4–5 cubes) Vermont Curry roux, broken up",
-          "**½** apple, grated",
-          "**1 tbsp** ketchup · **1 tsp** soy"
-        ]
-      },
-      {
-        "tag": "H",
-        "name": "Octopus dogs",
-        "when": "small pot of water",
-        "items": [
-          "**2** hot dogs, cut in half crosswise",
-          "Slice the bottom half of each piece into **6–8 legs**"
+          "**2 cups** iceberg, shredded thin",
+          "**2** tomatoes, diced",
+          "**1 cup** shredded cheddar · salsa"
         ]
       }
     ],
     "gamePlan": [
       {
-        "time": "4:45",
-        "text": "Rice on. Fill bowls O, K, V, X, H.",
+        "time": "5:20",
+        "text": "Fill bowls B, S, R, T.",
         "big": true
       },
       {
-        "time": "5:05",
-        "lane": "pot",
-        "text": "Sauté: **IN** onion 3 min → **IN** chicken 3 min."
-      },
-      {
-        "time": "5:11",
-        "lane": "pot",
-        "text": "**IN** veg + water. High pressure **5 min**, quick release."
-      },
-      {
         "time": "5:30",
-        "lane": "pot",
-        "text": "Sauté: **IN** finish (X), stir **4 min** until thick."
-      },
-      {
-        "time": "5:35",
         "lane": "stove",
-        "text": "Octopus dogs: simmer **3 min** until the legs curl."
+        "text": "**IN** beef 5 min → **IN** seasoning 2 min."
       },
       {
-        "time": "5:45",
-        "text": "Rice + curry. Dinner.",
+        "time": "5:37",
+        "text": "Microwave the rice **2 min**."
+      },
+      {
+        "time": "5:40",
+        "text": "Build bowls. Dinner 5:45.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Instant Pot · 5:05",
+        "title": "Skillet · 5:30",
         "note": "",
         "steps": [
           [
-            "IN (pot, Sauté): **onion (O)**, **3 min**, until soft.",
+            "IN (skillet): **beef (B)**, medium-high, **5 min**, breaking it up until browned.",
             "",
-            "onion | chicken, veg, finish"
+            "beef | seasoning, rice, toppings"
           ],
           [
-            "IN (pot): **chicken (K)**, **3 min**, stirring, until no longer pink outside.",
+            "OUT → his plate: **a scoop of plain beef** before seasoning, if he'd rather it plain.",
             "",
-            "onion + chicken | veg, finish"
+            "beef | his beef"
           ],
           [
-            "IN (pot): **veg + water (V)**. Scrape the bottom so nothing sticks.",
+            "IN (skillet): **seasoning (S)**. Stir **2 min** until saucy and coated. Heat off.",
             "",
-            "everything but the finish | finish (X)"
-          ],
-          [
-            "Seal. High pressure **5 min**. **Quick release.**",
-            "About 15 min total with build-up time.",
-            ""
-          ],
-          [
-            "IN (pot, Sauté): **finish (X)**. Stir **3–4 min** until the roux melts and the sauce turns thick and glossy. Then Keep Warm.",
-            "Too thick? Splash of water. Too thin? 1 more roux cube.",
-            "curry | —"
-          ],
-          [
-            "IN (small pot): **octopus dogs (H)** in simmering water, **3 min**, until the legs curl.",
-            "",
-            "dogs | curry (Keep Warm)"
-          ],
-          [
-            "OUT → his plate: the octopus dogs.",
-            "",
-            "— | ready"
+            "taco beef | rice, toppings"
           ]
         ]
       }
     ],
     "together": [
-      "Rice on one side of the plate, curry spooned beside it.",
-      "His plate: rice, octopus dogs, a few potatoes and carrots, a little curry sauce if he wants it.",
-      "Chili crisp at the table for the grown-ups."
+      "Bowls: hot rice, taco beef, cheese (so it melts), lettuce, tomato, salsa.",
+      "His bowl: rice, beef, cheese. Lettuce and tomato on the side if he wants them.",
+      "Hot sauce or chili crisp at the table."
     ],
     "forTomorrow": [
-      "**Rice:** spread half on a tray 15 min, then fridge for Monday.",
-      "Leftover curry keeps 4 days. It's better the next day."
+      "Leftover taco beef + rice is Tuesday's lunchbox.",
+      "Hot dogs + crescent dough wait for Tuesday's pigs."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> curry + rice in a thermos, or octopus dogs + rice. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> taco beef + rice + cheese. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Curry",
+        "name": "Taco beef",
         "items": [
-          "2 lb boneless chicken thighs",
-          "1 onion",
-          "1 tbsp oil",
-          "3 potatoes",
-          "3 carrots",
-          "3 cups water",
-          "½ box Vermont Curry Mild roux",
-          "½ apple",
+          "1 lb ground beef",
+          "1 tbsp chili powder (or adobo)",
+          "1 tsp cumin",
+          "½ tsp garlic powder",
+          "½ tsp salt",
           "1 tbsp ketchup",
-          "1 tsp soy"
+          "1 tsp soy",
+          "2 tbsp water"
         ]
       },
       {
-        "name": "Octopus dogs",
+        "name": "Bowls",
         "items": [
-          "2 hot dogs"
-        ]
-      },
-      {
-        "name": "Rice",
-        "items": [
-          "3 cups rice (double batch)"
+          "Sunday's rice",
+          "2 cups iceberg",
+          "2 tomatoes",
+          "1 cup shredded cheddar",
+          "salsa"
         ]
       }
     ],
     "steps": [
       {
-        "text": "4:45: rice on (3 cups). Fill the bowls.",
+        "text": "Fill bowls B, S, R, T.",
         "secs": 0
       },
       {
-        "text": "IN (Sauté): onion until soft.",
-        "secs": 180,
-        "pan": "onion | chicken, veg"
-      },
-      {
-        "text": "IN: chicken, stirring.",
-        "secs": 180,
-        "pan": "onion + chicken | veg"
-      },
-      {
-        "text": "IN: veg + water. Scrape the bottom.",
-        "secs": 0
-      },
-      {
-        "text": "Seal. High pressure, then quick release.",
+        "text": "IN: beef, medium-high, breaking it up until browned.",
         "secs": 300,
-        "note": "5 min + build-up"
+        "pan": "beef | seasoning"
       },
       {
-        "text": "IN (Sauté): roux, apple, ketchup, soy. Stir until thick and glossy.",
-        "secs": 240,
-        "note": "3–4 min"
+        "text": "OUT → his plate: a scoop of plain beef.",
+        "secs": 0
       },
       {
-        "text": "Octopus dogs: simmer until the legs curl.",
-        "secs": 180
+        "text": "IN: seasoning. Stir until saucy. Heat off.",
+        "secs": 120,
+        "pan": "taco beef | rice, toppings"
       },
       {
-        "text": "Rice + curry. Dinner.",
+        "text": "Microwave the rice, covered.",
+        "secs": 120
+      },
+      {
+        "text": "Build bowls: rice, beef, cheese, lettuce, tomato, salsa.",
         "secs": 0
       }
     ]
