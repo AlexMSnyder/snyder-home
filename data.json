@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "sample": false,
   "dinner": {
-    "title": "Okinawan Taco Rice",
-    "meta": "20 min, one skillet · Sunday's rice · his: plain beef + cheese"
+    "title": "Pigs in a Blanket + Dip Board",
+    "meta": "Oven 375°F · 25 min hands-on · his: 6 plain pigs · use the dogs left from Sunday"
   },
   "useFirst": [
     {
-      "item": "Ground beef",
+      "item": "Crescent dough",
       "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Sunday's rice",
+      "item": "Leftover hot dogs",
       "when": "Tonight"
     }
   ],
@@ -22,12 +22,12 @@
       "Work + daycare"
     ],
     [
-      "5:20 PM",
-      "Mise en place"
+      "5:05 PM",
+      "Oven on + mise"
     ],
     [
-      "5:30 PM",
-      "Skillet on"
+      "5:25 PM",
+      "Pigs in"
     ],
     [
       "Sunset",
@@ -38,123 +38,123 @@
       "Dinner"
     ]
   ],
-  "tomorrow": "Pigs in a blanket + dip board",
+  "tomorrow": "Chicken al pastor bao (Instant Pot)",
   "groceries": "Sun–Tue list is in Reminders · hot dogs, chicken thighs, potatoes, carrots, onion, apple, Vermont Curry roux, ground beef, iceberg, tomatoes, cheddar, salsa",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "agvaniyah",
-      "he": "עַגְבָנִיָּה",
-      "en": "tomato"
+      "translit": "tanur",
+      "he": "תַּנּוּר",
+      "en": "oven"
     },
-    "lunch": "<b>Little guy:</b> curry + rice in a thermos, or octopus dogs + rice. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> taco beef + rice + cheese. <b>Daycare: OK.</b>",
     "admin": [
-      "No chili powder? Use 1 tbsp adobo from the chipotle can.",
-      "Fridge any extra rice after dinner."
+      "Buy fresh chicken thighs for Wednesday's al pastor bao.",
+      "Wed–Fri: al pastor bao, elote fried rice, mapo con chorizo."
     ],
-    "wisdom": "“I didn't skip your offsite. I sent my energy as a calendar hold, and frankly it aligned more stakeholders than you did.”",
-    "deploy": "Sign-off of the day: “Circling back indefinitely, like a hawk with a project plan,”",
-    "activity": "<b>Activity:</b> roll a few cherry tomatoes (or red balls) across the floor and race him to catch the “agvaniyah”",
+    "wisdom": "“I didn't quiet quit. I loudly aligned my OKRs with my nap schedule and rebranded it a strategic offsite for one.”",
+    "deploy": "Sign-off of the day: “Best regards, from inside a meeting about the meeting,”",
+    "activity": "<b>Activity:</b> turn a cardboard box into a pretend “tanur,” slide a toy in, count to three, and pull it out with a big “cham!” (hot!)",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "steady",
-        "fun": "Monday plan: one skillet, twenty minutes, and a taco rice bowl that looks suspiciously like a KPI dashboard.",
-        "lucky": "Lucky: tomato red · 6 · 5:45 PM",
-        "reading": "A grounded Monday that rewards order over speed. Set two or three clear priorities early and let the rest wait; balance comes from finishing, not juggling. Evening brings an easy, warm close to the day.",
-        "overview": "A grounded Monday that rewards order over speed. Set two or three clear priorities early and let the rest wait; balance comes from finishing, not juggling. Evening brings an easy, warm close to the day.",
+        "energy": "balanced",
+        "fun": "Diplomacy by day, dip-board curator by 5:45. Both require knowing exactly who gets the ranch.",
+        "lucky": "Lucky: soft rose · 6 · 4:15",
+        "reading": "Venus favors steady give-and-take today, so let conversations find their own pace rather than forcing a verdict. A small misunderstanding at work clears up once you put the facts in writing. Evening brings a lighter, easier mood at home.",
+        "overview": "Venus favors steady give-and-take today, so let conversations find their own pace rather than forcing a verdict. A small misunderstanding at work clears up once you put the facts in writing. Evening brings a lighter, easier mood at home.",
         "sections": [
           [
             "Love",
-            "Small gestures land better than big statements today. Ask about their day and actually listen to the answer."
+            "Warmth comes from small gestures, not big statements. A shared laugh over dinner says plenty."
           ],
           [
             "Career",
-            "A conversation you've been postponing goes more smoothly than expected. Keep it brief, factual and kind."
+            "A colleague may push for a quick decision; ask one clarifying question before you agree."
           ],
           [
             "Money",
-            "Review a recurring expense or subscription; a small trim now adds up. Avoid impulse buys after a long day."
+            "Hold off on non-essential purchases until later in the week, when the picture is clearer."
           ],
           [
             "Health",
-            "Stand up and stretch between meetings. Tension collects in the shoulders, so breathe slowly and drink water."
+            "Tension can settle in the shoulders. Stand up and stretch between calls."
           ]
         ],
-        "do": "Do write tomorrow's top three before logging off.",
-        "dont": "Saying yes to a late request out of politeness."
+        "do": "Do write down the decision before the meeting ends.",
+        "dont": "Agreeing to a deadline just to keep the peace."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "focused",
-        "fun": "Will brown the beef with the precision of a man reconciling a spreadsheet, and set one plain scoop aside.",
-        "lucky": "Lucky: olive green · 3 · 5:30 PM",
-        "reading": "Your eye for detail is an asset today, but not everything needs perfecting. Pick the tasks that matter, finish them well, and release the rest. A calm, practical evening suits you.",
-        "overview": "Your eye for detail is an asset today, but not everything needs perfecting. Pick the tasks that matter, finish them well, and release the rest. A calm, practical evening suits you.",
+        "energy": "precise",
+        "fun": "Oven at 5:05, pigs in at 5:25, dinner at 5:45. Somewhere, a project manager weeps with joy.",
+        "lucky": "Lucky: forest green · 4 · 5:05",
+        "reading": "Mercury rewards careful planning today, and the details you sort out early save time later. Work moves best when you tackle one task fully before starting the next. A calm, unhurried evening is within reach if you keep the schedule simple.",
+        "overview": "Mercury rewards careful planning today, and the details you sort out early save time later. Work moves best when you tackle one task fully before starting the next. A calm, unhurried evening is within reach if you keep the schedule simple.",
         "sections": [
           [
             "Love",
-            "Patience with loved ones pays off. Offer help rather than corrections, and share a laugh at the end of the day."
+            "Offer help without being asked; a practical gesture lands better than advice."
           ],
           [
             "Career",
-            "A careful review catches something others missed. Raise it plainly and propose a fix, and your credibility grows."
+            "A task you've been refining is ready. Ship it instead of polishing once more."
           ],
           [
             "Money",
-            "Stick to the plan you've already made; steady, boring choices are the wise ones today."
+            "Review a recurring expense; a small trim now adds up over the month."
           ],
           [
             "Health",
-            "Watch for tension headaches from screens. Short breaks, fresh air and an early night will help."
+            "Eat a proper lunch and step outside for a few minutes of daylight."
           ]
         ],
-        "do": "Do batch your small tasks into one focused block.",
-        "dont": "Re-checking work that is already done."
+        "do": "Do set the timer and trust it.",
+        "dont": "Re-checking the same list a fourth time."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "curious",
-        "fun": "Will inspect every tomato cube personally and approve only the ones that pass the squish test.",
-        "lucky": "Lucky: sky blue · 2 · after nap",
-        "reading": "The Aquarius sky favors fresh ideas and friendly connections, which in toddler terms means new games and big hugs. Expect curiosity, one brilliant invention, and a bowl of rice, beef and cheese built just the way he likes it.",
-        "overview": "The Aquarius sky favors fresh ideas and friendly connections, which in toddler terms means new games and big hugs. Expect curiosity, one brilliant invention, and a bowl of rice, beef and cheese built just the way he likes it.",
+        "energy": "inventive",
+        "fun": "Has six plain pigs in a blanket and a firm, detailed plan for every single one of them.",
+        "lucky": "Lucky: sky blue · 6 · after nap",
+        "reading": "The Aquarius sky points to friendly connections and original ideas, which in toddler terms means new daycare games and a fresh word or two. Expect curiosity all day and a very serious dinner of six plain pigs, counted carefully.",
+        "overview": "The Aquarius sky points to friendly connections and original ideas, which in toddler terms means new daycare games and a fresh word or two. Expect curiosity all day and a very serious dinner of six plain pigs, counted carefully.",
         "sections": [
           [
             "Love",
-            "Friendly energy all around: share a toy at daycare and save the biggest hug for pickup."
+            "Friendship energy is strong: a high-five at daycare and the biggest hug saved for pickup."
           ],
           [
             "Career",
-            "New ideas want out. Today's new skill might be stacking three cups or a fresh word: “agvaniyah!”"
+            "A new idea wants out. Today's breakthrough might be saying “tanur” and pointing at the oven (from a distance)."
           ],
           [
             "Money",
-            "Smart saving: stash the best toy under the couch for later. Very wise."
+            "Smart saving: keep one pig in a blanket on the plate for the very end. Strategic."
           ],
           [
             "Health",
-            "Outside time and a solid nap keep the good mood going through dinner."
+            "Plenty of running around plus a good nap keep the sunny mood going till bedtime."
           ]
         ],
-        "do": "Do help sprinkle the cheese.",
-        "dont": "Throwing lettuce to see what happens."
+        "do": "Do count the pigs out loud: echad, shtayim, shalosh!",
+        "dont": "Touching the oven. Wave at it instead."
       }
     ]
   },
   "recipe": {
-    "title": "Okinawan Taco Rice",
+    "title": "Pigs in a Blanket + Dip Board",
     "facts": [
       [
         "Start",
-        "5:20"
+        "5:05"
       ],
       [
         "Hands-on",
-        "20 min"
+        "25 min"
       ],
       [
         "Dinner",
@@ -162,7 +162,7 @@
       ],
       [
         "Yields",
-        "3 + lunch"
+        "16 pigs"
       ],
       [
         "Daycare",
@@ -170,163 +170,166 @@
       ]
     ],
     "tags": [
-      "Japanese-Mexican",
-      "New",
-      "One skillet"
+      "Encore"
     ],
-    "kidTag": "rice, plain beef (scooped before seasoning), cheese",
+    "kidTag": "6 plain pigs, cut in half, ketchup",
     "shop": [
-      "**1 lb** ground beef, iceberg lettuce, **2** tomatoes, shredded cheddar, salsa",
-      "Already home: Sunday's rice, soy, ketchup, cumin, chili powder or chipotle adobo"
+      "Hot dogs: use what's left from Sunday's pack (need 4); buy a pack if short",
+      "Already home: crescent dough, cheddar, pickled jalapeños, sour cream, Kewpie, gochujang, everything bagel seasoning"
     ],
     "prepAhead": [
-      "Nothing. The rice is cold and waiting."
+      "Up to 2 hours ahead: wrap the pigs, cover, fridge. Egg wash right before baking."
     ],
-    "prepNote": "Sunday did it",
-    "bowlsNote": "Fill at 5:20.",
+    "prepNote": "optional",
+    "bowlsNote": "Oven to 375°F first, then fill the bowls.",
     "bowls": [
       {
-        "tag": "B",
-        "name": "Beef",
-        "when": "skillet",
+        "tag": "D",
+        "name": "Dogs",
+        "when": "rolled at 5:10",
         "items": [
-          "**1 lb** ground beef"
+          "**4** hot dogs, each cut in 4 (16 pieces)"
+        ]
+      },
+      {
+        "tag": "C",
+        "name": "Cheddar + jalapeño",
+        "when": "grown-up pigs only",
+        "items": [
+          "**10** thin cheddar sticks",
+          "**10** pickled jalapeño slices"
+        ]
+      },
+      {
+        "tag": "W",
+        "name": "Wrap station",
+        "when": "5:10",
+        "items": [
+          "**1 can** crescent dough, each triangle cut in half lengthwise (16 strips)",
+          "**1** egg + **1 tbsp** water",
+          "**1 tbsp** everything bagel seasoning"
         ]
       },
       {
         "tag": "S",
-        "name": "Taco seasoning",
-        "when": "in with the beef",
+        "name": "Dips · small bowls",
+        "when": "no cooking",
         "items": [
-          "**1 tbsp** chili powder (or **1 tbsp** adobo from the chipotle can) · **1 tsp** cumin",
-          "**½ tsp** garlic powder · **½ tsp** salt",
-          "**1 tbsp** ketchup · **1 tsp** soy · **2 tbsp** water"
-        ]
-      },
-      {
-        "tag": "R",
-        "name": "Rice",
-        "when": "microwave",
-        "items": [
-          "Sunday's rice, **1 cup** per person, sprinkled with water, covered"
-        ]
-      },
-      {
-        "tag": "T",
-        "name": "Toppings",
-        "when": "the table",
-        "items": [
-          "**2 cups** iceberg, shredded thin",
-          "**2** tomatoes, diced",
-          "**1 cup** shredded cheddar · salsa"
+          "**Gochujang mayo:** 3 tbsp Kewpie + 1 tsp gochujang",
+          "**Ranch-ish crema:** ¼ cup sour cream + lime + pinch of salt",
+          "Ketchup + mustard"
         ]
       }
     ],
     "gamePlan": [
       {
-        "time": "5:20",
-        "text": "Fill bowls B, S, R, T.",
+        "time": "5:05",
+        "lane": "oven",
+        "text": "Oven to **375°F**. Fill bowls D, C, W, S.",
         "big": true
       },
       {
-        "time": "5:30",
-        "lane": "stove",
-        "text": "**IN** beef 5 min → **IN** seasoning 2 min."
+        "time": "5:10",
+        "text": "Roll the pigs. His pan plain (6), ours with cheese (10)."
       },
       {
-        "time": "5:37",
-        "text": "Microwave the rice **2 min**."
+        "time": "5:25",
+        "lane": "oven",
+        "text": "**IN** both pans, **13–15 min**.",
+        "big": true
       },
       {
         "time": "5:40",
-        "text": "Build bowls. Dinner 5:45.",
+        "lane": "oven",
+        "text": "**OUT** pigs. Rest 2 min. Dinner 5:45.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Skillet · 5:30",
-        "note": "",
+        "title": "Roll + bake · 5:10",
+        "note": "Two parchment-lined sheet pans.",
         "steps": [
           [
-            "IN (skillet): **beef (B)**, medium-high, **5 min**, breaking it up until browned.",
+            "**His pan (6):** wrap a dog piece in a dough strip, seam-side down.",
             "",
-            "beef | seasoning, rice, toppings"
+            ""
           ],
           [
-            "OUT → his plate: **a scoop of plain beef** before seasoning, if he'd rather it plain.",
+            "**Our pan (10):** dog piece + cheddar stick + jalapeño slice, then wrap. Pinch the seam.",
             "",
-            "beef | his beef"
+            ""
           ],
           [
-            "IN (skillet): **seasoning (S)**. Stir **2 min** until saucy and coated. Heat off.",
+            "Brush all with egg wash. Everything bagel seasoning on ours.",
             "",
-            "taco beef | rice, toppings"
+            ""
+          ],
+          [
+            "IN (oven): **both pans**, **13–15 min**, until golden.",
+            "",
+            "pigs (oven) | dips"
+          ],
+          [
+            "OUT (oven): **pigs**. Rest **2 min**.",
+            "His are the plain pan. Cut each in half.",
+            "— | ready"
           ]
         ]
       }
     ],
     "together": [
-      "Bowls: hot rice, taco beef, cheese (so it melts), lettuce, tomato, salsa.",
-      "His bowl: rice, beef, cheese. Lettuce and tomato on the side if he wants them.",
-      "Hot sauce or chili crisp at the table."
+      "Board: pigs + dips + any raw veg in the fridge.",
+      "His plate: plain pigs cut in half, ketchup."
     ],
     "forTomorrow": [
-      "Leftover taco beef + rice is Tuesday's lunchbox.",
-      "Hot dogs + crescent dough wait for Tuesday's pigs."
+      "Wednesday: fresh chicken thighs for al pastor bao.",
+      "Cook a fresh pot of rice Wednesday afternoon and fridge it for Thursday's fried rice."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> taco beef + rice + cheese. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain pigs. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Taco beef",
+        "name": "Pigs",
         "items": [
-          "1 lb ground beef",
-          "1 tbsp chili powder (or adobo)",
-          "1 tsp cumin",
-          "½ tsp garlic powder",
-          "½ tsp salt",
-          "1 tbsp ketchup",
-          "1 tsp soy",
-          "2 tbsp water"
+          "4 hot dogs",
+          "1 can crescent dough",
+          "10 cheddar sticks",
+          "10 pickled jalapeño slices",
+          "1 egg",
+          "1 tbsp everything bagel seasoning"
         ]
       },
       {
-        "name": "Bowls",
+        "name": "Dips",
         "items": [
-          "Sunday's rice",
-          "2 cups iceberg",
-          "2 tomatoes",
-          "1 cup shredded cheddar",
-          "salsa"
+          "3 tbsp Kewpie + 1 tsp gochujang",
+          "¼ cup sour cream + lime",
+          "ketchup, mustard"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Fill bowls B, S, R, T.",
+        "text": "Oven to 375°F. Fill bowls D, C, W, S.",
         "secs": 0
       },
       {
-        "text": "IN: beef, medium-high, breaking it up until browned.",
-        "secs": 300,
-        "pan": "beef | seasoning"
-      },
-      {
-        "text": "OUT → his plate: a scoop of plain beef.",
+        "text": "Roll: 6 plain for him, 10 with cheddar + jalapeño.",
         "secs": 0
       },
       {
-        "text": "IN: seasoning. Stir until saucy. Heat off.",
-        "secs": 120,
-        "pan": "taco beef | rice, toppings"
+        "text": "Egg wash, seasoning on ours.",
+        "secs": 0
       },
       {
-        "text": "Microwave the rice, covered.",
+        "text": "IN (oven): both pans until golden.",
+        "secs": 840,
+        "note": "13–15 min",
+        "pan": "pigs (oven) | dips"
+      },
+      {
+        "text": "OUT: pigs. Rest, then cut his in half.",
         "secs": 120
-      },
-      {
-        "text": "Build bowls: rice, beef, cheese, lettuce, tomato, salsa.",
-        "secs": 0
       }
     ]
   }
