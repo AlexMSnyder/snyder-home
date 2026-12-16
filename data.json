@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "sample": false,
   "dinner": {
-    "title": "Pigs in a Blanket + Dip Board",
-    "meta": "Oven 375°F · 25 min hands-on · his: 6 plain pigs · use the dogs left from Sunday"
+    "title": "Chicken Al Pastor Bao",
+    "meta": "Instant Pot, 8 min high pressure · double chicken for Thursday · his: plain bao + chicken + pineapple"
   },
   "useFirst": [
     {
-      "item": "Crescent dough",
+      "item": "Fresh chicken thighs",
       "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Leftover hot dogs",
-      "when": "Tonight"
+      "item": "Pineapple",
+      "when": "Tonight + Thursday slaw leftovers"
     }
   ],
   "today": [
     [
-      "Morning",
-      "Work + daycare"
+      "3:00 PM",
+      "Rice for Thursday"
     ],
     [
-      "5:05 PM",
-      "Oven on + mise"
+      "4:45 PM",
+      "Mise en place"
     ],
     [
-      "5:25 PM",
-      "Pigs in"
+      "5:00 PM",
+      "Instant Pot"
     ],
     [
       "Sunset",
@@ -38,123 +38,123 @@
       "Dinner"
     ]
   ],
-  "tomorrow": "Chicken al pastor bao (Instant Pot)",
-  "groceries": "Sun–Tue list is in Reminders · hot dogs, chicken thighs, potatoes, carrots, onion, apple, Vermont Curry roux, ground beef, iceberg, tomatoes, cheddar, salsa",
+  "tomorrow": "Elote fried rice",
+  "groceries": "Wed–Fri list is in Reminders · chicken thighs, pineapple, bao buns, cucumber, red + yellow onion, cilantro, limes, frozen corn, scallions, cotija, chorizo, ground pork, tofu, ginger",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "tanur",
-      "he": "תַּנּוּר",
-      "en": "oven"
+      "translit": "ananas",
+      "he": "אֲנָנָס",
+      "en": "pineapple"
     },
-    "lunch": "<b>Little guy:</b> taco beef + rice + cheese. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> plain pigs from Tuesday. <b>Daycare: OK.</b>",
     "admin": [
-      "Buy fresh chicken thighs for Wednesday's al pastor bao.",
-      "Wed–Fri: al pastor bao, elote fried rice, mapo con chorizo."
+      "3:00: cook 2 cups rice for Thursday and refrigerate it.",
+      "Half the chicken is Thursday's. Don't eat it all."
     ],
-    "wisdom": "“I didn't quiet quit. I loudly aligned my OKRs with my nap schedule and rebranded it a strategic offsite for one.”",
-    "deploy": "Sign-off of the day: “Best regards, from inside a meeting about the meeting,”",
-    "activity": "<b>Activity:</b> turn a cardboard box into a pretend “tanur,” slide a toy in, count to three, and pull it out with a big “cham!” (hot!)",
+    "wisdom": "“I wasn't reorged. I was strategically relocated to a new box on the org chart, and I've already posted a twelve-paragraph LinkedIn reflection about resilience.”",
+    "deploy": "Sign-off of the day: “Thanks in advance, and I do mean in advance; this is now legally binding,”",
+    "activity": "<b>Activity:</b> let him gently pat a whole pineapple's bumpy skin and spiky top (with your help), and say “ananas!” together each time",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "balanced",
-        "fun": "Diplomacy by day, dip-board curator by 5:45. Both require knowing exactly who gets the ranch.",
-        "lucky": "Lucky: soft rose · 6 · 4:15",
-        "reading": "Venus favors steady give-and-take today, so let conversations find their own pace rather than forcing a verdict. A small misunderstanding at work clears up once you put the facts in writing. Evening brings a lighter, easier mood at home.",
-        "overview": "Venus favors steady give-and-take today, so let conversations find their own pace rather than forcing a verdict. A small misunderstanding at work clears up once you put the facts in writing. Evening brings a lighter, easier mood at home.",
+        "energy": "decisive",
+        "fun": "Will chair a fair, balanced debate on slaw vs. chipotle mayo, then vote for both.",
+        "lucky": "Lucky: deep teal · 7 · 2:30",
+        "reading": "Today rewards a clear choice over careful hedging. A midweek conversation at work values your sense of fairness, but it also needs you to name a preference. Calm returns in the evening once the loose ends are written down.",
+        "overview": "Today rewards a clear choice over careful hedging. A midweek conversation at work values your sense of fairness, but it also needs you to name a preference. Calm returns in the evening once the loose ends are written down.",
         "sections": [
           [
             "Love",
-            "Warmth comes from small gestures, not big statements. A shared laugh over dinner says plenty."
+            "Listen more than you fix tonight; someone close may simply want to be heard after a long day."
           ],
           [
             "Career",
-            "A colleague may push for a quick decision; ask one clarifying question before you agree."
+            "A colleague needs a straight answer. Give it early and kindly instead of waiting for full consensus."
           ],
           [
             "Money",
-            "Hold off on non-essential purchases until later in the week, when the picture is clearer."
+            "A good day to review one recurring bill or subscription; small trims add up."
           ],
           [
             "Health",
-            "Tension can settle in the shoulders. Stand up and stretch between calls."
+            "Screen fatigue builds by mid-afternoon. Ten minutes of daylight resets it."
           ]
         ],
-        "do": "Do write down the decision before the meeting ends.",
-        "dont": "Agreeing to a deadline just to keep the peace."
+        "do": "Do say your preference first in the meeting.",
+        "dont": "Rewriting the same email three times."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "precise",
-        "fun": "Oven at 5:05, pigs in at 5:25, dinner at 5:45. Somewhere, a project manager weeps with joy.",
-        "lucky": "Lucky: forest green · 4 · 5:05",
-        "reading": "Mercury rewards careful planning today, and the details you sort out early save time later. Work moves best when you tackle one task fully before starting the next. A calm, unhurried evening is within reach if you keep the schedule simple.",
-        "overview": "Mercury rewards careful planning today, and the details you sort out early save time later. Work moves best when you tackle one task fully before starting the next. A calm, unhurried evening is within reach if you keep the schedule simple.",
+        "energy": "focused",
+        "fun": "Has a timer for the pressure, a timer for the release, and a timer for checking the timers.",
+        "lucky": "Lucky: forest green · 4 · 3:00",
+        "reading": "Careful sequencing pays off today: tasks done in the right order go faster than tasks done all at once. A small detail at work turns out to matter, and you're the one who catches it. Let the evening be simpler than you planned.",
+        "overview": "Careful sequencing pays off today: tasks done in the right order go faster than tasks done all at once. A small detail at work turns out to matter, and you're the one who catches it. Let the evening be simpler than you planned.",
         "sections": [
           [
             "Love",
-            "Offer help without being asked; a practical gesture lands better than advice."
+            "Practical help lands better than advice. Quietly take one thing off someone's plate."
           ],
           [
             "Career",
-            "A task you've been refining is ready. Ship it instead of polishing once more."
+            "Double-check a number or date before it goes out; your attention saves a redo later."
           ],
           [
             "Money",
-            "Review a recurring expense; a small trim now adds up over the month."
+            "Skip impulse buys. Give anything non-essential a 24-hour wait."
           ],
           [
             "Health",
-            "Eat a proper lunch and step outside for a few minutes of daylight."
+            "A tight jaw and shoulders mean it's time for water and a short walk."
           ]
         ],
-        "do": "Do set the timer and trust it.",
-        "dont": "Re-checking the same list a fourth time."
+        "do": "Do make a three-item list and stop at three.",
+        "dont": "Fixing things nobody asked you to fix."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "inventive",
-        "fun": "Has six plain pigs in a blanket and a firm, detailed plan for every single one of them.",
-        "lucky": "Lucky: sky blue · 6 · after nap",
-        "reading": "The Aquarius sky points to friendly connections and original ideas, which in toddler terms means new daycare games and a fresh word or two. Expect curiosity all day and a very serious dinner of six plain pigs, counted carefully.",
-        "overview": "The Aquarius sky points to friendly connections and original ideas, which in toddler terms means new daycare games and a fresh word or two. Expect curiosity all day and a very serious dinner of six plain pigs, counted carefully.",
+        "energy": "curious",
+        "fun": "Has strong opinions about steamed buns and will share them loudly, in Hebrew and in squeals.",
+        "lucky": "Lucky: pineapple yellow · 2 · bath time",
+        "reading": "Aquarius gets a spark of fresh ideas today, which for this Aquarius means inventing a brand-new way onto the couch. Helpers and friends matter, so expect a lot of “help” in the kitchen. A cozy, early evening keeps everyone's battery full.",
+        "overview": "Aquarius gets a spark of fresh ideas today, which for this Aquarius means inventing a brand-new way onto the couch. Helpers and friends matter, so expect a lot of “help” in the kitchen. A cozy, early evening keeps everyone's battery full.",
         "sections": [
           [
             "Love",
-            "Friendship energy is strong: a high-five at daycare and the biggest hug saved for pickup."
+            "Big hugs for the grown-ups, and possibly one for the pineapple."
           ],
           [
             "Career",
-            "A new idea wants out. Today's breakthrough might be saying “tanur” and pointing at the oven (from a distance)."
+            "A new skill is ready: opening a bao all by himself, with great ceremony."
           ],
           [
             "Money",
-            "Smart saving: keep one pig in a blanket on the plate for the very end. Strategic."
+            "Stash the favorite toy somewhere safe for later. Very wise investing."
           ],
           [
             "Health",
-            "Plenty of running around plus a good nap keep the sunny mood going till bedtime."
+            "Morning outside time, a solid nap and an early bedtime."
           ]
         ],
-        "do": "Do count the pigs out loud: echad, shtayim, shalosh!",
-        "dont": "Touching the oven. Wave at it instead."
+        "do": "Do offer someone a pineapple chunk (offering counts).",
+        "dont": "Feeding the bao to the floor."
       }
     ]
   },
   "recipe": {
-    "title": "Pigs in a Blanket + Dip Board",
+    "title": "Chicken Al Pastor Bao",
     "facts": [
       [
         "Start",
-        "5:05"
+        "4:45"
       ],
       [
         "Hands-on",
-        "25 min"
+        "30 min"
       ],
       [
         "Dinner",
@@ -162,7 +162,7 @@
       ],
       [
         "Yields",
-        "16 pigs"
+        "3 + Thursday"
       ],
       [
         "Daycare",
@@ -170,166 +170,261 @@
       ]
     ],
     "tags": [
-      "Encore"
+      "Instant Pot",
+      "New",
+      "Mexi-Asian"
     ],
-    "kidTag": "6 plain pigs, cut in half, ketchup",
+    "kidTag": "a bao with a little chicken, pineapple chunks, cucumber sticks",
     "shop": [
-      "Hot dogs: use what's left from Sunday's pack (need 4); buy a pack if short",
-      "Already home: crescent dough, cheddar, pickled jalapeños, sour cream, Kewpie, gochujang, everything bagel seasoning"
+      "**3 lb** boneless skinless chicken thighs · **1 can (20 oz)** pineapple chunks in juice · **1 pack** frozen bao buns (Asian market) · **1** English cucumber · **1** red onion · **1** yellow onion · cilantro · **2** limes",
+      "Already home: chipotles in adobo · soy · honey · garlic · cumin · dried oregano · cornstarch · Kewpie · rice · Tajín (buy if out)"
     ],
     "prepAhead": [
-      "Up to 2 hours ahead: wrap the pigs, cover, fridge. Egg wash right before baking."
+      "**3:00, rice for Thursday:** cook **2 cups** dry rice. Spread it on a sheet pan, cool 15 min, then cover and refrigerate. Cold rice is what makes Thursday's fried rice work.",
+      "Optional, the morning of: whisk the sauce (bowl S) and refrigerate it."
     ],
-    "prepNote": "optional",
-    "bowlsNote": "Oven to 375°F first, then fill the bowls.",
+    "prepNote": "do the rice",
+    "bowlsNote": "Fill at 4:45.",
     "bowls": [
       {
-        "tag": "D",
-        "name": "Dogs",
-        "when": "rolled at 5:10",
-        "items": [
-          "**4** hot dogs, each cut in 4 (16 pieces)"
-        ]
-      },
-      {
         "tag": "C",
-        "name": "Cheddar + jalapeño",
-        "when": "grown-up pigs only",
+        "name": "Chicken",
+        "when": "Instant Pot, bottom",
         "items": [
-          "**10** thin cheddar sticks",
-          "**10** pickled jalapeño slices"
-        ]
-      },
-      {
-        "tag": "W",
-        "name": "Wrap station",
-        "when": "5:10",
-        "items": [
-          "**1 can** crescent dough, each triangle cut in half lengthwise (16 strips)",
-          "**1** egg + **1 tbsp** water",
-          "**1 tbsp** everything bagel seasoning"
+          "**3 lb** boneless thighs, whole",
+          "**½** yellow onion, sliced"
         ]
       },
       {
         "tag": "S",
-        "name": "Dips · small bowls",
-        "when": "no cooking",
+        "name": "Al pastor sauce",
+        "when": "poured over C",
         "items": [
-          "**Gochujang mayo:** 3 tbsp Kewpie + 1 tsp gochujang",
-          "**Ranch-ish crema:** ¼ cup sour cream + lime + pinch of salt",
-          "Ketchup + mustard"
+          "**1** chipotle in adobo, minced + **1 tbsp** adobo sauce (mild; adults add heat with the mayo)",
+          "**¼ cup** pineapple juice (from the can) · **2 tbsp** soy · **1 tbsp** honey",
+          "**3** garlic cloves, grated · **1 tsp** cumin · **1 tsp** dried oregano · **½ tsp** salt"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Thickener",
+        "when": "after pressure",
+        "items": [
+          "**1 tbsp** cornstarch + **2 tbsp** water, stirred"
+        ]
+      },
+      {
+        "tag": "P",
+        "name": "Pineapple for the pan",
+        "when": "broils with the chicken",
+        "items": [
+          "**1 cup** pineapple chunks, patted dry"
+        ]
+      },
+      {
+        "tag": "L",
+        "name": "Slaw",
+        "when": "the table",
+        "items": [
+          "**1 cup** pineapple chunks, diced small",
+          "**1** English cucumber, diced small",
+          "**¼** red onion, diced fine · **¼ cup** cilantro, chopped",
+          "juice of **1** lime · pinch of salt · Tajín to taste"
+        ]
+      },
+      {
+        "tag": "M",
+        "name": "Chipotle mayo",
+        "when": "the table",
+        "items": [
+          "**¼ cup** Kewpie · **1 tsp** adobo sauce · squeeze of lime"
+        ]
+      },
+      {
+        "tag": "B",
+        "name": "Bao",
+        "when": "steam at 5:35",
+        "items": [
+          "**10–12** frozen bao buns, still frozen"
         ]
       }
     ],
     "gamePlan": [
       {
-        "time": "5:05",
-        "lane": "oven",
-        "text": "Oven to **375°F**. Fill bowls D, C, W, S.",
+        "time": "4:45",
+        "text": "Fill bowls C, S, T, P, L, M. Bao stays in the freezer.",
         "big": true
       },
       {
-        "time": "5:10",
-        "text": "Roll the pigs. His pan plain (6), ours with cheese (10)."
+        "time": "5:00",
+        "text": "**IN** C, pour S over. Seal. High pressure **8 min**, natural release **5 min**.",
+        "lane": "pot"
+      },
+      {
+        "time": "5:00",
+        "text": "mix slaw (L) and mayo (M). Line a sheet pan with foil."
       },
       {
         "time": "5:25",
-        "lane": "oven",
-        "text": "**IN** both pans, **13–15 min**.",
-        "big": true
+        "text": "Release. **OUT** chicken → board, shred. Sauté + **IN** T, 2–3 min until saucy.",
+        "lane": "pot"
+      },
+      {
+        "time": "5:30",
+        "text": "Broiler on high. Chicken + pineapple (P) on the pan, glazed with sauce, **3–4 min**.",
+        "lane": "oven"
+      },
+      {
+        "time": "5:35",
+        "text": "Steam bao per the package (microwave under a damp towel, about **1 min**)."
       },
       {
         "time": "5:40",
-        "lane": "oven",
-        "text": "**OUT** pigs. Rest 2 min. Dinner 5:45.",
+        "text": "**HOLD** half the chicken for Thursday. Build bao. Dinner 5:45.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Roll + bake · 5:10",
-        "note": "Two parchment-lined sheet pans.",
+        "title": "Instant Pot · 5:00",
+        "note": "",
         "steps": [
           [
-            "**His pan (6):** wrap a dog piece in a dough strip, seam-side down.",
+            "IN (Instant Pot): **chicken + onion (C)**. Pour **sauce (S)** over. Don't stir.",
             "",
-            ""
+            "chicken, sauce | T, P, slaw, mayo, bao"
           ],
           [
-            "**Our pan (10):** dog piece + cheddar stick + jalapeño slice, then wrap. Pinch the seam.",
-            "",
-            ""
+            "Seal. **High pressure 8 min**, then **natural release 5 min**, then quick-release the rest.",
+            "Mix the slaw (L) and mayo (M). Foil a sheet pan.",
+            "chicken, sauce | T, P, bao"
           ],
           [
-            "Brush all with egg wash. Everything bagel seasoning on ours.",
+            "OUT → cutting board: **chicken**. Shred with two forks.",
             "",
-            ""
+            "sauce | chicken (shredded), T, P"
           ],
           [
-            "IN (oven): **both pans**, **13–15 min**, until golden.",
+            "Sauté on. IN: **thickener (T)**. Simmer **2–3 min** until it coats a spoon. Heat off.",
             "",
-            "pigs (oven) | dips"
+            "glaze | chicken, P"
           ],
           [
-            "OUT (oven): **pigs**. Rest **2 min**.",
-            "His are the plain pan. Cut each in half.",
-            "— | ready"
+            "BACK IN: **chicken**. Toss to coat.",
+            "",
+            "al pastor chicken | P, bao"
+          ]
+        ]
+      },
+      {
+        "title": "Broil + bao · 5:30",
+        "note": "The broil is what makes it taste like al pastor. Skip it if the night is going sideways.",
+        "steps": [
+          [
+            "IN (oven): **half the chicken + pineapple (P)** spread on the foil pan. Broil on high **3–4 min**, until the edges char. Watch it.",
+            "",
+            "pan: chicken + pineapple | bao"
+          ],
+          [
+            "OUT → serving bowl: **broiled chicken + pineapple**.",
+            "",
+            "done | bao"
+          ],
+          [
+            "Steam **bao (B)** per the package. Microwave covered with a damp paper towel, about **1 min** for 4.",
+            "",
+            "bao | the table"
+          ],
+          [
+            "HOLD → fridge container: **the unbroiled half of the chicken**, about **3 cups**. That's Thursday.",
+            "",
+            "Thursday's chicken | dinner"
           ]
         ]
       }
     ],
     "together": [
-      "Board: pigs + dips + any raw veg in the fridge.",
-      "His plate: plain pigs cut in half, ketchup."
+      "Bao: chicken, slaw, a drizzle of chipotle mayo, cilantro.",
+      "His plate: an open bao with a little chicken, pineapple chunks, cucumber sticks.",
+      "Extra lime and Tajín at the table."
     ],
     "forTomorrow": [
-      "Wednesday: fresh chicken thighs for al pastor bao.",
-      "Cook a fresh pot of rice Wednesday afternoon and fridge it for Thursday's fried rice."
+      "**About 3 cups chicken** in the fridge for Thursday's fried rice.",
+      "**Rice** cooked at 3:00 is cold and waiting in the fridge."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain pigs. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> chicken + a bao + pineapple. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Pigs",
+        "name": "Chicken",
         "items": [
-          "4 hot dogs",
-          "1 can crescent dough",
-          "10 cheddar sticks",
-          "10 pickled jalapeño slices",
-          "1 egg",
-          "1 tbsp everything bagel seasoning"
+          "3 lb boneless chicken thighs",
+          "½ yellow onion"
         ]
       },
       {
-        "name": "Dips",
+        "name": "Al pastor sauce",
         "items": [
-          "3 tbsp Kewpie + 1 tsp gochujang",
-          "¼ cup sour cream + lime",
-          "ketchup, mustard"
+          "1 chipotle in adobo + 1 tbsp adobo",
+          "¼ cup pineapple juice",
+          "2 tbsp soy",
+          "1 tbsp honey",
+          "3 garlic cloves",
+          "1 tsp cumin",
+          "1 tsp dried oregano",
+          "½ tsp salt",
+          "1 tbsp cornstarch + 2 tbsp water"
+        ]
+      },
+      {
+        "name": "Slaw + mayo",
+        "items": [
+          "2 cups pineapple chunks (1 for slaw, 1 to broil)",
+          "1 English cucumber",
+          "¼ red onion",
+          "¼ cup cilantro",
+          "1 lime",
+          "Tajín",
+          "¼ cup Kewpie + 1 tsp adobo"
+        ]
+      },
+      {
+        "name": "To serve",
+        "items": [
+          "10–12 frozen bao buns"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Oven to 375°F. Fill bowls D, C, W, S.",
+        "text": "Fill bowls C, S, T, P, L, M.",
         "secs": 0
       },
       {
-        "text": "Roll: 6 plain for him, 10 with cheddar + jalapeño.",
+        "text": "IN: chicken + onion, pour sauce over. Seal. High pressure 8 min.",
+        "secs": 480,
+        "pan": "chicken, sauce | slaw, mayo"
+      },
+      {
+        "text": "Natural release. Mix slaw and mayo while you wait.",
+        "secs": 300
+      },
+      {
+        "text": "OUT: chicken. Shred. Sauté on, IN: thickener until saucy.",
+        "secs": 180,
+        "pan": "glaze | chicken"
+      },
+      {
+        "text": "BACK IN: chicken, toss. Half + pineapple on foil, broil on high.",
+        "secs": 210,
+        "pan": "pan: chicken + pineapple"
+      },
+      {
+        "text": "Steam the bao, covered with a damp towel.",
+        "secs": 60
+      },
+      {
+        "text": "HOLD half the chicken for Thursday. Build bao.",
         "secs": 0
-      },
-      {
-        "text": "Egg wash, seasoning on ours.",
-        "secs": 0
-      },
-      {
-        "text": "IN (oven): both pans until golden.",
-        "secs": 840,
-        "note": "13–15 min",
-        "pan": "pigs (oven) | dips"
-      },
-      {
-        "text": "OUT: pigs. Rest, then cut his in half.",
-        "secs": 120
       }
     ]
   }
