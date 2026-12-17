@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "sample": false,
   "dinner": {
-    "title": "Chicken Al Pastor Bao",
-    "meta": "Instant Pot, 8 min high pressure · double chicken for Thursday · his: plain bao + chicken + pineapple"
+    "title": "Crispy Al Pastor Tacos + Elote Corn Salsa",
+    "meta": "30 min, one skillet · Wednesday's chicken, punched up · his: quesadilla + hot dog coins"
   },
   "useFirst": [
     {
-      "item": "Fresh chicken thighs",
+      "item": "Wednesday's al pastor chicken",
       "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Pineapple",
-      "when": "Tonight + Thursday slaw leftovers"
+      "item": "Last hot dogs",
+      "when": "Tonight"
     }
   ],
   "today": [
     [
-      "3:00 PM",
-      "Rice for Thursday"
+      "Morning",
+      "Corn to the fridge"
     ],
     [
-      "4:45 PM",
+      "5:10 PM",
       "Mise en place"
     ],
     [
-      "5:00 PM",
-      "Instant Pot"
+      "5:15 PM",
+      "Skillet on"
     ],
     [
       "Sunset",
@@ -38,119 +38,120 @@
       "Dinner"
     ]
   ],
-  "tomorrow": "Crispy al pastor tacos + elote corn salsa",
+  "tomorrow": "Mapo con chorizo with rice cakes",
   "groceries": "Wed–Fri list is in Reminders · chicken thighs, pineapple, bao buns, cucumber, red + yellow onion, cilantro, limes, frozen corn, scallions, cotija, chorizo, ground pork, tofu, ginger",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "ananas",
-      "he": "אֲנָנָס",
-      "en": "pineapple"
+      "translit": "tiras",
+      "he": "תִּירָס",
+      "en": "corn"
     },
-    "lunch": "<b>Little guy:</b> plain pigs from Tuesday. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> chicken + a bao + pineapple. <b>Daycare: OK.</b>",
     "admin": [
-      "3:00: cook 2 cups rice for Thursday and refrigerate it.",
-      "Half the chicken is Thursday's. Don't eat it all."
+      "Corn from the freezer to the fridge this morning.",
+      "Tonight: crispy al pastor tacos (swapped in for the fried rice).",
+      "Friday: soak the rice cakes at 4:45."
     ],
-    "wisdom": "“I wasn't reorged. I was strategically relocated to a new box on the org chart, and I've already posted a twelve-paragraph LinkedIn reflection about resilience.”",
-    "deploy": "Sign-off of the day: “Thanks in advance, and I do mean in advance; this is now legally binding,”",
-    "activity": "<b>Activity:</b> let him gently pat a whole pineapple's bumpy skin and spiky top (with your help), and say “ananas!” together each time",
+    "wisdom": "“I didn't decline your 4:30. I won calendar Tetris, cleared three rows of ‘quick syncs’ and ascended to a level of focus your OKRs can't even track.”",
+    "deploy": "Sign-off of the day: “Kind regards, as defined in the attached RACI,”",
+    "activity": "<b>Activity:</b> move thawed corn kernels from one bowl to another with a big spoon, and say “tiras!” with every scoop",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
         "energy": "decisive",
-        "fun": "Will chair a fair, balanced debate on slaw vs. chipotle mayo, then vote for both.",
-        "lucky": "Lucky: deep teal · 7 · 2:30",
-        "reading": "Today rewards a clear choice over careful hedging. A midweek conversation at work values your sense of fairness, but it also needs you to name a preference. Calm returns in the evening once the loose ends are written down.",
-        "overview": "Today rewards a clear choice over careful hedging. A midweek conversation at work values your sense of fairness, but it also needs you to name a preference. Calm returns in the evening once the loose ends are written down.",
+        "fun": "Taco night and a cleared inbox: the two great Thursday miracles.",
+        "lucky": "Lucky: teal · 6 · 2:00 PM",
+        "reading": "Thursday favors finishing over starting. Pending decisions you've been weighing are ready to be made, and a clear answer will earn more respect than another round of balancing options. Keep the evening light and close to home.",
+        "overview": "Thursday favors finishing over starting. Pending decisions you've been weighing are ready to be made, and a clear answer will earn more respect than another round of balancing options. Keep the evening light and close to home.",
         "sections": [
           [
             "Love",
-            "Listen more than you fix tonight; someone close may simply want to be heard after a long day."
+            "Small, attentive gestures land better than big statements today; listen fully before you respond."
           ],
           [
             "Career",
-            "A colleague needs a straight answer. Give it early and kindly instead of waiting for full consensus."
+            "Close the loop on one lingering item before you take on anything new. A colleague may need your judgment more than your time."
           ],
           [
             "Money",
-            "A good day to review one recurring bill or subscription; small trims add up."
+            "A steady day for finances; review a recurring expense rather than adding a new one."
           ],
           [
             "Health",
-            "Screen fatigue builds by mid-afternoon. Ten minutes of daylight resets it."
+            "Mental fatigue builds by afternoon, so step away from the screen for a short walk."
           ]
         ],
-        "do": "Do say your preference first in the meeting.",
-        "dont": "Rewriting the same email three times."
+        "do": "Do make the call you've been postponing.",
+        "dont": "Reopening a decision once it's made."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "focused",
-        "fun": "Has a timer for the pressure, a timer for the release, and a timer for checking the timers.",
-        "lucky": "Lucky: forest green · 4 · 3:00",
-        "reading": "Careful sequencing pays off today: tasks done in the right order go faster than tasks done all at once. A small detail at work turns out to matter, and you're the one who catches it. Let the evening be simpler than you planned.",
-        "overview": "Careful sequencing pays off today: tasks done in the right order go faster than tasks done all at once. A small detail at work turns out to matter, and you're the one who catches it. Let the evening be simpler than you planned.",
+        "energy": "grounded",
+        "fun": "One skillet, no washing between steps. A Virgo's love language, executed in 30 minutes.",
+        "lucky": "Lucky: olive green · 3 · 5:10 PM",
+        "reading": "Your practical instincts are sharp today, and simple systems serve you better than ambitious ones. Progress comes from doing the planned work well, not from adding to it. An early evening routine keeps the day calm.",
+        "overview": "Your practical instincts are sharp today, and simple systems serve you better than ambitious ones. Progress comes from doing the planned work well, not from adding to it. An early evening routine keeps the day calm.",
         "sections": [
           [
             "Love",
-            "Practical help lands better than advice. Quietly take one thing off someone's plate."
+            "Warmth shows up in the details today; share a task rather than taking it all on."
           ],
           [
             "Career",
-            "Double-check a number or date before it goes out; your attention saves a redo later."
+            "Efficiency is your edge. Tidy up a process or a document others rely on and it will be noticed."
           ],
           [
             "Money",
-            "Skip impulse buys. Give anything non-essential a 24-hour wait."
+            "Avoid impulse purchases; using what is already on hand is the wiser move."
           ],
           [
             "Health",
-            "A tight jaw and shoulders mean it's time for water and a short walk."
+            "Watch posture and shoulder tension, and keep water close through the afternoon."
           ]
         ],
-        "do": "Do make a three-item list and stop at three.",
-        "dont": "Fixing things nobody asked you to fix."
+        "do": "Do stick to the plan you already made.",
+        "dont": "Adding one more task at the last minute."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
         "energy": "curious",
-        "fun": "Has strong opinions about steamed buns and will share them loudly, in Hebrew and in squeals.",
-        "lucky": "Lucky: pineapple yellow · 2 · bath time",
-        "reading": "Aquarius gets a spark of fresh ideas today, which for this Aquarius means inventing a brand-new way onto the couch. Helpers and friends matter, so expect a lot of “help” in the kitchen. A cozy, early evening keeps everyone's battery full.",
-        "overview": "Aquarius gets a spark of fresh ideas today, which for this Aquarius means inventing a brand-new way onto the couch. Helpers and friends matter, so expect a lot of “help” in the kitchen. A cozy, early evening keeps everyone's battery full.",
+        "fun": "Has opinions about quesadilla wedges and will share them loudly, mostly in syllables.",
+        "lucky": "Lucky: corn yellow · 2 · after nap",
+        "reading": "The sky says Aquarius is full of fresh ideas and friendly energy today, which for a toddler means inventing a brand-new way to use a spoon. A good mood rides on a solid nap and some time outside.",
+        "overview": "The sky says Aquarius is full of fresh ideas and friendly energy today, which for a toddler means inventing a brand-new way to use a spoon. A good mood rides on a solid nap and some time outside.",
         "sections": [
           [
             "Love",
-            "Big hugs for the grown-ups, and possibly one for the pineapple."
+            "Lots of hugs, and at least one very serious game of peekaboo with Abba or Daddy."
           ],
           [
             "Career",
-            "A new skill is ready: opening a bao all by himself, with great ceremony."
+            "New-idea energy: expect a new trick at daycare, maybe climbing one step higher than yesterday."
           ],
           [
             "Money",
-            "Stash the favorite toy somewhere safe for later. Very wise investing."
+            "Saving day: the best toy gets hidden somewhere safe for later. Possibly the couch cushions."
           ],
           [
             "Health",
-            "Morning outside time, a solid nap and an early bedtime."
+            "A big nap and fresh air keep the stars aligned. Corn makes an excellent finger-food workout."
           ]
         ],
-        "do": "Do offer someone a pineapple chunk (offering counts).",
-        "dont": "Feeding the bao to the floor."
+        "do": "Do say “tiras!” at dinner.",
+        "dont": "Sending quesadilla wedges to the floor."
       }
     ]
   },
   "recipe": {
-    "title": "Chicken Al Pastor Bao",
+    "title": "Crispy Al Pastor Tacos + Elote Corn Salsa",
     "facts": [
       [
         "Start",
-        "4:45"
+        "5:10"
       ],
       [
         "Hands-on",
@@ -162,7 +163,7 @@
       ],
       [
         "Yields",
-        "3 + Thursday"
+        "3"
       ],
       [
         "Daycare",
@@ -170,260 +171,255 @@
       ]
     ],
     "tags": [
-      "Instant Pot",
-      "New",
-      "Mexi-Asian"
+      "Mexi-Asian",
+      "Leftover night",
+      "One skillet"
     ],
-    "kidTag": "a bao with a little chicken, pineapple chunks, cucumber sticks",
+    "kidTag": "chicken + cheese quesadilla, hot dog coins, corn on the side",
     "shop": [
-      "**3 lb** boneless skinless chicken thighs · **1 can (20 oz)** pineapple chunks in juice · **1 pack** frozen bao buns (Asian market) · **1** English cucumber · **1** red onion · **1** yellow onion · cilantro · **2** limes",
-      "Already home: chipotles in adobo · soy · honey · garlic · cumin · dried oregano · cornstarch · Kewpie · rice · Tajín (buy if out)"
+      "Nothing new: corn, cotija, limes, cilantro and scallions are already in from the Wed–Fri shop",
+      "Already home: Wednesday's al pastor chicken · corn tortillas · shredded cheddar (Monday) · chipotles in adobo · pineapple juice or OJ · Kewpie · Tajín · leftover slaw + chipotle mayo · 1–2 hot dogs"
     ],
     "prepAhead": [
-      "**3:00, rice for Thursday:** cook **2 cups** dry rice. Spread it on a sheet pan, cool 15 min, then cover and refrigerate. Cold rice is what makes Thursday's fried rice work.",
-      "Optional, the morning of: whisk the sauce (bowl S) and refrigerate it."
+      "Morning: corn from the freezer to the fridge.",
+      "Optional: chop the chicken into small pieces and fridge it."
     ],
-    "prepNote": "do the rice",
-    "bowlsNote": "Fill at 4:45.",
+    "prepNote": "optional",
+    "bowlsNote": "Fill at 5:10.",
     "bowls": [
       {
         "tag": "C",
         "name": "Chicken",
-        "when": "Instant Pot, bottom",
+        "when": "skillet 1st",
         "items": [
-          "**3 lb** boneless thighs, whole",
-          "**½** yellow onion, sliced"
+          "**2–3 cups** al pastor chicken, chopped small"
         ]
       },
       {
-        "tag": "S",
-        "name": "Al pastor sauce",
-        "when": "poured over C",
+        "tag": "F",
+        "name": "Flavor boost",
+        "when": "onto the crisped chicken",
         "items": [
-          "**1** chipotle in adobo, minced + **1 tbsp** adobo sauce (mild; adults add heat with the mayo)",
-          "**¼ cup** pineapple juice (from the can) · **2 tbsp** soy · **1 tbsp** honey",
-          "**3** garlic cloves, grated · **1 tsp** cumin · **1 tsp** dried oregano · **½ tsp** salt"
+          "**1 tbsp** adobo sauce · **2 tbsp** pineapple juice or OJ",
+          "**½ tsp** cumin · pinch of salt · **½** lime"
+        ]
+      },
+      {
+        "tag": "K",
+        "name": "Corn",
+        "when": "dry pan",
+        "items": [
+          "**1½ cups** corn, thawed and patted dry"
+        ]
+      },
+      {
+        "tag": "E",
+        "name": "Elote mix",
+        "when": "tossed with the charred corn",
+        "items": [
+          "**⅓ cup** crumbled cotija · **1 tbsp** Kewpie",
+          "juice of **½** lime · Tajín · cilantro · **2** scallions, sliced"
         ]
       },
       {
         "tag": "T",
-        "name": "Thickener",
-        "when": "after pressure",
+        "name": "Taco station",
+        "when": "5:30",
         "items": [
-          "**1 tbsp** cornstarch + **2 tbsp** water, stirred"
+          "**8–10** corn tortillas",
+          "**1 cup** shredded cheddar",
+          "oil for the pan"
         ]
       },
       {
-        "tag": "P",
-        "name": "Pineapple for the pan",
-        "when": "broils with the chicken",
+        "tag": "H",
+        "name": "His plate",
+        "when": "quesadilla first",
         "items": [
-          "**1 cup** pineapple chunks, patted dry"
-        ]
-      },
-      {
-        "tag": "L",
-        "name": "Slaw",
-        "when": "the table",
-        "items": [
-          "**1 cup** pineapple chunks, diced small",
-          "**1** English cucumber, diced small",
-          "**¼** red onion, diced fine · **¼ cup** cilantro, chopped",
-          "juice of **1** lime · pinch of salt · Tajín to taste"
-        ]
-      },
-      {
-        "tag": "M",
-        "name": "Chipotle mayo",
-        "when": "the table",
-        "items": [
-          "**¼ cup** Kewpie · **1 tsp** adobo sauce · squeeze of lime"
-        ]
-      },
-      {
-        "tag": "B",
-        "name": "Bao",
-        "when": "steam at 5:35",
-        "items": [
-          "**10–12** frozen bao buns, still frozen"
+          "**1–2** hot dogs in coins · **1** tortilla + cheese + a little chicken"
         ]
       }
     ],
     "gamePlan": [
       {
-        "time": "4:45",
-        "text": "Fill bowls C, S, T, P, L, M. Bao stays in the freezer.",
+        "time": "5:10",
+        "text": "Fill bowls C, F, K, E, T, H.",
         "big": true
       },
       {
-        "time": "5:00",
-        "text": "**IN** C, pour S over. Seal. High pressure **8 min**, natural release **5 min**.",
-        "lane": "pot"
+        "time": "5:15",
+        "lane": "stove",
+        "text": "Corn **4 min**, dry → **OUT**, mix with E."
       },
       {
-        "time": "5:00",
-        "text": "mix slaw (L) and mayo (M). Line a sheet pan with foil."
+        "time": "5:20",
+        "lane": "stove",
+        "text": "Chicken crisp **4 min** → **IN** F, **2 min** → **OUT**."
       },
       {
-        "time": "5:25",
-        "text": "Release. **OUT** chicken → board, shred. Sauté + **IN** T, 2–3 min until saucy.",
-        "lane": "pot"
+        "time": "5:27",
+        "lane": "stove",
+        "text": "Hot dog coins **3 min** → **OUT**. His quesadilla **2 min** a side."
       },
       {
-        "time": "5:30",
-        "text": "Broiler on high. Chicken + pineapple (P) on the pan, glazed with sauce, **3–4 min**.",
-        "lane": "oven"
+        "time": "5:33",
+        "lane": "stove",
+        "text": "Fold + fry tacos, **2 min** a side, in batches."
       },
       {
-        "time": "5:35",
-        "text": "Steam bao per the package (microwave under a damp towel, about **1 min**)."
-      },
-      {
-        "time": "5:40",
-        "text": "**HOLD** half the chicken for Thursday. Build bao. Dinner 5:45.",
+        "time": "5:42",
+        "text": "Top with corn salsa, slaw, chipotle mayo. Dinner 5:45.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Instant Pot · 5:00",
-        "note": "",
+        "title": "Corn + chicken · 5:15",
+        "note": "One skillet the whole night. No need to wash between steps.",
         "steps": [
           [
-            "IN (Instant Pot): **chicken + onion (C)**. Pour **sauce (S)** over. Don't stir.",
+            "IN (dry skillet, medium-high): **corn (K)**. Leave 2 min, toss, **4 min** total until charred spots.",
             "",
-            "chicken, sauce | T, P, slaw, mayo, bao"
+            "corn | chicken, tortillas"
           ],
           [
-            "Seal. **High pressure 8 min**, then **natural release 5 min**, then quick-release the rest.",
-            "Mix the slaw (L) and mayo (M). Foil a sheet pan.",
-            "chicken, sauce | T, P, bao"
+            "OUT → bowl: **corn**. Stir in the **elote mix (E)**.",
+            "",
+            "empty | chicken, tortillas"
           ],
           [
-            "OUT → cutting board: **chicken**. Shred with two forks.",
+            "IN: **1 tbsp oil**, then **chicken (C)**. Press flat, leave **3–4 min** until the edges crisp.",
             "",
-            "sauce | chicken (shredded), T, P"
+            "chicken | flavor boost, tortillas"
           ],
           [
-            "Sauté on. IN: **thickener (T)**. Simmer **2–3 min** until it coats a spoon. Heat off.",
+            "IN: **flavor boost (F)**. Toss **1–2 min** until sticky. Taste: more adobo if you want it bolder.",
             "",
-            "glaze | chicken, P"
+            "al pastor chicken | tortillas"
           ],
           [
-            "BACK IN: **chicken**. Toss to coat.",
+            "OUT → bowl: **chicken**.",
             "",
-            "al pastor chicken | P, bao"
+            "empty | tortillas, hot dogs"
           ]
         ]
       },
       {
-        "title": "Broil + bao · 5:30",
-        "note": "The broil is what makes it taste like al pastor. Skip it if the night is going sideways.",
+        "title": "His plate + tacos · 5:27",
+        "note": "",
         "steps": [
           [
-            "IN (oven): **half the chicken + pineapple (P)** spread on the foil pan. Broil on high **3–4 min**, until the edges char. Watch it.",
+            "IN: **hot dog coins (H)**, **3 min**. OUT → his plate.",
             "",
-            "pan: chicken + pineapple | bao"
+            "hot dogs | quesadilla, tacos"
           ],
           [
-            "OUT → serving bowl: **broiled chicken + pineapple**.",
+            "IN: **his tortilla** + cheese + a little chicken, folded. **2 min** a side. OUT → his plate, cut in wedges.",
             "",
-            "done | bao"
+            "his quesadilla | tacos"
           ],
           [
-            "Steam **bao (B)** per the package. Microwave covered with a damp paper towel, about **1 min** for 4.",
+            "IN: thin film of oil. Tortillas **30 sec** a side to soften. Fill half with chicken + cheese, fold.",
             "",
-            "bao | the table"
+            "tacos | toppings"
           ],
           [
-            "HOLD → fridge container: **the unbroiled half of the chicken**, about **3 cups**. That's Thursday.",
+            "Fry **2 min** a side until golden and crisp. OUT → platter. Repeat in batches.",
             "",
-            "Thursday's chicken | dinner"
+            "tacos | toppings"
           ]
         ]
       }
     ],
     "together": [
-      "Bao: chicken, slaw, a drizzle of chipotle mayo, cilantro.",
-      "His plate: an open bao with a little chicken, pineapple chunks, cucumber sticks.",
-      "Extra lime and Tajín at the table."
+      "Tacos: open them up a little and spoon in corn salsa, slaw and chipotle mayo.",
+      "His plate: quesadilla wedges, hot dog coins, plain corn on the side.",
+      "Hot sauce and lime at the table."
     ],
     "forTomorrow": [
-      "**About 3 cups chicken** in the fridge for Thursday's fried rice.",
-      "**Rice** cooked at 3:00 is cold and waiting in the fridge."
+      "Friday: soak the rice cakes + shiitake at 4:45.",
+      "Wednesday's cold rice keeps through Saturday: serve it on the side with Friday's mapo."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> chicken + a bao + pineapple. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> quesadilla wedges + corn. Daycare OK.",
     "ingredientGroups": [
       {
         "name": "Chicken",
         "items": [
-          "3 lb boneless chicken thighs",
-          "½ yellow onion"
+          "2–3 cups al pastor chicken",
+          "1 tbsp adobo sauce",
+          "2 tbsp pineapple juice or OJ",
+          "½ tsp cumin",
+          "salt",
+          "½ lime",
+          "1 tbsp oil"
         ]
       },
       {
-        "name": "Al pastor sauce",
+        "name": "Elote corn salsa",
         "items": [
-          "1 chipotle in adobo + 1 tbsp adobo",
-          "¼ cup pineapple juice",
-          "2 tbsp soy",
-          "1 tbsp honey",
-          "3 garlic cloves",
-          "1 tsp cumin",
-          "1 tsp dried oregano",
-          "½ tsp salt",
-          "1 tbsp cornstarch + 2 tbsp water"
-        ]
-      },
-      {
-        "name": "Slaw + mayo",
-        "items": [
-          "2 cups pineapple chunks (1 for slaw, 1 to broil)",
-          "1 English cucumber",
-          "¼ red onion",
-          "¼ cup cilantro",
-          "1 lime",
+          "1½ cups corn",
+          "⅓ cup cotija",
+          "1 tbsp Kewpie",
+          "½ lime",
           "Tajín",
-          "¼ cup Kewpie + 1 tsp adobo"
+          "cilantro",
+          "2 scallions"
         ]
       },
       {
-        "name": "To serve",
+        "name": "Tacos",
         "items": [
-          "10–12 frozen bao buns"
+          "8–10 corn tortillas",
+          "1 cup shredded cheddar",
+          "oil",
+          "leftover slaw + chipotle mayo"
+        ]
+      },
+      {
+        "name": "His",
+        "items": [
+          "1–2 hot dogs",
+          "1 tortilla + cheese"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Fill bowls C, S, T, P, L, M.",
+        "text": "Fill bowls C, F, K, E, T, H.",
         "secs": 0
       },
       {
-        "text": "IN: chicken + onion, pour sauce over. Seal. High pressure 8 min.",
-        "secs": 480,
-        "pan": "chicken, sauce | slaw, mayo"
+        "text": "IN: corn, dry pan. Toss once. OUT, mix with elote mix.",
+        "secs": 240,
+        "pan": "corn | chicken"
       },
       {
-        "text": "Natural release. Mix slaw and mayo while you wait.",
-        "secs": 300
+        "text": "IN: oil + chicken. Press flat, let it crisp.",
+        "secs": 240,
+        "pan": "chicken | flavor boost"
       },
       {
-        "text": "OUT: chicken. Shred. Sauté on, IN: thickener until saucy.",
+        "text": "IN: adobo, juice, cumin, salt, lime. Toss until sticky. OUT.",
+        "secs": 90,
+        "pan": "al pastor chicken | tortillas"
+      },
+      {
+        "text": "IN: hot dog coins. OUT to his plate.",
         "secs": 180,
-        "pan": "glaze | chicken"
+        "pan": "hot dogs | quesadilla"
       },
       {
-        "text": "BACK IN: chicken, toss. Half + pineapple on foil, broil on high.",
-        "secs": 210,
-        "pan": "pan: chicken + pineapple"
+        "text": "His quesadilla, then flip.",
+        "secs": 240,
+        "pan": "quesadilla | tacos"
       },
       {
-        "text": "Steam the bao, covered with a damp towel.",
-        "secs": 60
+        "text": "Tacos: soften, fill, fold, fry until crisp. Flip halfway.",
+        "secs": 240,
+        "pan": "tacos | toppings"
       },
       {
-        "text": "HOLD half the chicken for Thursday. Build bao.",
+        "text": "Top with corn salsa, slaw, chipotle mayo.",
         "secs": 0
       }
     ]
