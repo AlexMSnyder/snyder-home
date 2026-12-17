@@ -2,12 +2,12 @@
   "date": "2026-12-17",
   "sample": false,
   "dinner": {
-    "title": "Elote Fried Rice",
-    "meta": "25 min, one skillet · Wednesday's chicken + rice · his: hot dog coins"
+    "title": "Crispy Al Pastor Tacos + Elote Corn Salsa",
+    "meta": "30 min, one skillet · Wednesday's chicken, punched up · his: quesadilla + hot dog coins"
   },
   "useFirst": [
     {
-      "item": "Wednesday's chicken + cold rice",
+      "item": "Wednesday's al pastor chicken",
       "when": "Tonight",
       "hot": true
     },
@@ -19,14 +19,14 @@
   "today": [
     [
       "Morning",
-      "Work + daycare"
+      "Corn to the fridge"
     ],
     [
       "5:10 PM",
       "Mise en place"
     ],
     [
-      "5:20 PM",
+      "5:15 PM",
       "Skillet on"
     ],
     [
@@ -50,6 +50,7 @@
     "lunch": "<b>Little guy:</b> chicken + a bao + pineapple. <b>Daycare: OK.</b>",
     "admin": [
       "Corn from the freezer to the fridge this morning.",
+      "Tonight: crispy al pastor tacos (swapped in for the fried rice).",
       "Friday: soak the rice cakes at 4:45."
     ],
     "wisdom": "“I'm not reactive. I'm double-fried: I set my position early, let it rest, then come back at 375° with zero soggy follow-ups.”",
@@ -146,7 +147,7 @@
     ]
   },
   "recipe": {
-    "title": "Elote Fried Rice",
+    "title": "Crispy Al Pastor Tacos + Elote Corn Salsa",
     "facts": [
       [
         "Start",
@@ -154,7 +155,7 @@
       ],
       [
         "Hands-on",
-        "25 min"
+        "30 min"
       ],
       [
         "Dinner",
@@ -162,7 +163,7 @@
       ],
       [
         "Yields",
-        "3 + lunch"
+        "3"
       ],
       [
         "Daycare",
@@ -171,250 +172,254 @@
     ],
     "tags": [
       "Mexi-Asian",
-      "New",
-      "Leftover night"
+      "Leftover night",
+      "One skillet"
     ],
-    "kidTag": "fried rice with egg and corn, hot dog coins, before the Tajín",
+    "kidTag": "chicken + cheese quesadilla, hot dog coins, corn on the side",
     "shop": [
-      "**1 bag** frozen corn · **1** bunch scallions · cotija cheese (a small wedge)",
-      "Already home: Wednesday's chicken + cold rice · eggs · butter · soy · Kewpie · Tajín · cilantro + lime from Wednesday · **1–2** hot dogs left from Tuesday"
+      "Nothing new: corn, cotija, limes, cilantro and scallions are already in from the Wed–Fri shop",
+      "Already home: Wednesday's al pastor chicken · corn tortillas · shredded cheddar (Monday) · chipotles in adobo · pineapple juice or OJ · Kewpie · Tajín · leftover slaw + chipotle mayo · 1–2 hot dogs"
     ],
     "prepAhead": [
-      "Nothing. Wednesday did it: the chicken and rice are in the fridge.",
-      "Optional, morning: put the corn in the fridge to thaw."
+      "Morning: corn from the freezer to the fridge.",
+      "Optional: chop the chicken into small pieces and fridge it."
     ],
-    "prepNote": "Wednesday did it",
-    "bowlsNote": "Fill at 5:10. The skillet moves fast once it starts.",
+    "prepNote": "optional",
+    "bowlsNote": "Fill at 5:10.",
     "bowls": [
       {
-        "tag": "K",
-        "name": "Corn",
-        "when": "goes in 1st, dry pan",
+        "tag": "C",
+        "name": "Chicken",
+        "when": "skillet 1st",
         "items": [
-          "**1½ cups** frozen corn, thawed and patted very dry"
-        ]
-      },
-      {
-        "tag": "E",
-        "name": "Eggs",
-        "when": "goes in 2nd",
-        "items": [
-          "**3** eggs, beaten with a pinch of salt"
-        ]
-      },
-      {
-        "tag": "A",
-        "name": "Aromatics",
-        "when": "goes in 3rd",
-        "items": [
-          "**4** scallions, whites and greens sliced separately",
-          "**2** garlic cloves, minced"
-        ]
-      },
-      {
-        "tag": "R",
-        "name": "Rice + chicken",
-        "when": "goes in 4th",
-        "items": [
-          "**4 cups** cold rice, broken up with your hands",
-          "**2–3 cups** al pastor chicken, chopped"
-        ]
-      },
-      {
-        "tag": "S",
-        "name": "Sauce",
-        "when": "goes in last",
-        "items": [
-          "**2 tbsp** soy · **1 tbsp** butter"
-        ]
-      },
-      {
-        "tag": "H",
-        "name": "His hot dogs",
-        "when": "small pan or first",
-        "items": [
-          "**1–2** hot dogs, sliced into coins"
+          "**2–3 cups** al pastor chicken, chopped small"
         ]
       },
       {
         "tag": "F",
-        "name": "Finish",
-        "when": "the table",
+        "name": "Flavor boost",
+        "when": "onto the crisped chicken",
         "items": [
-          "**½ cup** crumbled cotija · Kewpie in a squeeze bottle",
-          "Tajín · **1** lime in wedges · cilantro · scallion greens"
+          "**1 tbsp** adobo sauce · **2 tbsp** pineapple juice or OJ",
+          "**½ tsp** cumin · pinch of salt · **½** lime"
+        ]
+      },
+      {
+        "tag": "K",
+        "name": "Corn",
+        "when": "dry pan",
+        "items": [
+          "**1½ cups** corn, thawed and patted dry"
+        ]
+      },
+      {
+        "tag": "E",
+        "name": "Elote mix",
+        "when": "tossed with the charred corn",
+        "items": [
+          "**⅓ cup** crumbled cotija · **1 tbsp** Kewpie",
+          "juice of **½** lime · Tajín · cilantro · **2** scallions, sliced"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Taco station",
+        "when": "5:30",
+        "items": [
+          "**8–10** corn tortillas",
+          "**1 cup** shredded cheddar",
+          "oil for the pan"
+        ]
+      },
+      {
+        "tag": "H",
+        "name": "His plate",
+        "when": "quesadilla first",
+        "items": [
+          "**1–2** hot dogs in coins · **1** tortilla + cheese + a little chicken"
         ]
       }
     ],
     "gamePlan": [
       {
         "time": "5:10",
-        "text": "Fill bowls K, E, A, R, S, H, F.",
+        "text": "Fill bowls C, F, K, E, T, H.",
         "big": true
       },
       {
+        "time": "5:15",
+        "lane": "stove",
+        "text": "Corn **4 min**, dry → **OUT**, mix with E."
+      },
+      {
         "time": "5:20",
-        "text": "Hot dog coins **3 min** → **OUT**. Corn **4 min**, dry → **OUT**.",
-        "lane": "stove"
+        "lane": "stove",
+        "text": "Chicken crisp **4 min** → **IN** F, **2 min** → **OUT**."
       },
       {
         "time": "5:27",
-        "text": "Butter + eggs, soft scramble **1 min** → **OUT**.",
-        "lane": "stove"
+        "lane": "stove",
+        "text": "Hot dog coins **3 min** → **OUT**. His quesadilla **2 min** a side."
       },
       {
-        "time": "5:29",
-        "text": "Oil + aromatics 30 sec → rice **4 min** → chicken **2 min**.",
-        "lane": "stove"
+        "time": "5:33",
+        "lane": "stove",
+        "text": "Fold + fry tacos, **2 min** a side, in batches."
       },
       {
-        "time": "5:36",
-        "text": "**BACK IN** corn + eggs + sauce. His portion **OUT** first.",
-        "lane": "stove"
-      },
-      {
-        "time": "5:40",
-        "text": "Finish with cotija, Kewpie, Tajín, lime. Dinner 5:45.",
+        "time": "5:42",
+        "text": "Top with corn salsa, slaw, chipotle mayo. Dinner 5:45.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "The skillet · 5:20",
-        "note": "Biggest skillet or wok, medium-high. Don't stir the rice too much: let it sit and crisp.",
+        "title": "Corn + chicken · 5:15",
+        "note": "One skillet the whole night. No need to wash between steps.",
         "steps": [
           [
-            "IN (skillet): **hot dog coins (H)**, **3 min** until browned.",
+            "IN (dry skillet, medium-high): **corn (K)**. Leave 2 min, toss, **4 min** total until charred spots.",
             "",
-            "hot dogs | corn, eggs, rice"
+            "corn | chicken, tortillas"
           ],
           [
-            "OUT → his bowl: **hot dog coins**.",
+            "OUT → bowl: **corn**. Stir in the **elote mix (E)**.",
             "",
-            "empty | corn, eggs, rice"
+            "empty | chicken, tortillas"
           ],
           [
-            "IN (dry skillet): **corn (K)**. Don't stir for **2 min**, then toss, **4 min** total until charred spots.",
+            "IN: **1 tbsp oil**, then **chicken (C)**. Press flat, leave **3–4 min** until the edges crisp.",
             "",
-            "corn | eggs, rice"
+            "chicken | flavor boost, tortillas"
           ],
           [
-            "OUT → plate: **corn**.",
+            "IN: **flavor boost (F)**. Toss **1–2 min** until sticky. Taste: more adobo if you want it bolder.",
             "",
-            "empty | corn, eggs, rice"
+            "al pastor chicken | tortillas"
           ],
           [
-            "IN: **½ tbsp butter**, then **eggs (E)**. Soft scramble **1 min**, still a little wet.",
+            "OUT → bowl: **chicken**.",
             "",
-            "eggs | corn, rice"
+            "empty | tortillas, hot dogs"
+          ]
+        ]
+      },
+      {
+        "title": "His plate + tacos · 5:27",
+        "note": "",
+        "steps": [
+          [
+            "IN: **hot dog coins (H)**, **3 min**. OUT → his plate.",
+            "",
+            "hot dogs | quesadilla, tacos"
           ],
           [
-            "OUT → same plate as corn: **eggs**.",
+            "IN: **his tortilla** + cheese + a little chicken, folded. **2 min** a side. OUT → his plate, cut in wedges.",
             "",
-            "empty | corn + eggs, rice"
+            "his quesadilla | tacos"
           ],
           [
-            "IN: **1 tbsp oil**, then **aromatics (A)**, whites + garlic only, **30 sec**.",
+            "IN: thin film of oil. Tortillas **30 sec** a side to soften. Fill half with chicken + cheese, fold.",
             "",
-            "aromatics | rice, corn + eggs"
+            "tacos | toppings"
           ],
           [
-            "IN: **rice + chicken (R)**. Press flat. Leave **2 min**, toss, press again, **4 min** total.",
+            "Fry **2 min** a side until golden and crisp. OUT → platter. Repeat in batches.",
             "",
-            "rice, chicken | corn + eggs, sauce"
-          ],
-          [
-            "BACK IN: **corn + eggs**. IN: **sauce (S)**. Toss **1 min**. Heat off.",
-            "",
-            "fried rice | his portion"
-          ],
-          [
-            "OUT → his bowl: **his portion**, over the hot dog coins.",
-            "",
-            "fried rice | finish"
+            "tacos | toppings"
           ]
         ]
       }
     ],
     "together": [
-      "Bowls: fried rice, cotija, a zigzag of Kewpie, Tajín, scallion greens, cilantro, lime wedge.",
-      "His bowl: fried rice + hot dog coins, plain. Cotija on top if he wants it.",
-      "Chili crisp at the table for the grown-ups (check the jar for peanuts before it goes near his lunchbox)."
+      "Tacos: open them up a little and spoon in corn salsa, slaw and chipotle mayo.",
+      "His plate: quesadilla wedges, hot dog coins, plain corn on the side.",
+      "Hot sauce and lime at the table."
     ],
     "forTomorrow": [
-      "**Morning:** nothing. Friday's rice cakes soak at 4:45.",
-      "Leftover fried rice is Friday's lunchbox."
+      "Friday: soak the rice cakes + shiitake at 4:45.",
+      "Wednesday's cold rice keeps through Saturday: serve it on the side with Friday's mapo."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> fried rice + hot dog coins. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> quesadilla wedges + corn. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Fried rice",
+        "name": "Chicken",
         "items": [
-          "4 cups cold rice (Wednesday)",
-          "2–3 cups al pastor chicken (Wednesday)",
-          "1½ cups frozen corn",
-          "3 eggs",
-          "4 scallions",
-          "2 garlic cloves",
-          "2 tbsp soy",
-          "1½ tbsp butter",
+          "2–3 cups al pastor chicken",
+          "1 tbsp adobo sauce",
+          "2 tbsp pineapple juice or OJ",
+          "½ tsp cumin",
+          "salt",
+          "½ lime",
           "1 tbsp oil"
         ]
       },
       {
-        "name": "Finish",
+        "name": "Elote corn salsa",
         "items": [
-          "½ cup cotija",
-          "Kewpie",
+          "1½ cups corn",
+          "⅓ cup cotija",
+          "1 tbsp Kewpie",
+          "½ lime",
           "Tajín",
-          "1 lime",
-          "cilantro"
+          "cilantro",
+          "2 scallions"
+        ]
+      },
+      {
+        "name": "Tacos",
+        "items": [
+          "8–10 corn tortillas",
+          "1 cup shredded cheddar",
+          "oil",
+          "leftover slaw + chipotle mayo"
         ]
       },
       {
         "name": "His",
         "items": [
-          "1–2 hot dogs, in coins"
+          "1–2 hot dogs",
+          "1 tortilla + cheese"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Fill bowls K, E, A, R, S, H, F.",
+        "text": "Fill bowls C, F, K, E, T, H.",
         "secs": 0
       },
       {
-        "text": "IN: hot dog coins until browned. OUT to his bowl.",
+        "text": "IN: corn, dry pan. Toss once. OUT, mix with elote mix.",
+        "secs": 240,
+        "pan": "corn | chicken"
+      },
+      {
+        "text": "IN: oil + chicken. Press flat, let it crisp.",
+        "secs": 240,
+        "pan": "chicken | flavor boost"
+      },
+      {
+        "text": "IN: adobo, juice, cumin, salt, lime. Toss until sticky. OUT.",
+        "secs": 90,
+        "pan": "al pastor chicken | tortillas"
+      },
+      {
+        "text": "IN: hot dog coins. OUT to his plate.",
         "secs": 180,
-        "pan": "hot dogs | corn, eggs, rice"
+        "pan": "hot dogs | quesadilla"
       },
       {
-        "text": "IN: corn in the dry pan, toss once halfway. OUT.",
+        "text": "His quesadilla, then flip.",
         "secs": 240,
-        "pan": "corn | eggs, rice"
+        "pan": "quesadilla | tacos"
       },
       {
-        "text": "IN: butter, eggs. Soft scramble. OUT with the corn.",
-        "secs": 60,
-        "pan": "eggs | rice"
-      },
-      {
-        "text": "IN: oil, scallion whites, garlic.",
-        "secs": 30,
-        "pan": "aromatics | rice"
-      },
-      {
-        "text": "IN: rice + chicken. Press flat, let it crisp, toss.",
+        "text": "Tacos: soften, fill, fold, fry until crisp. Flip halfway.",
         "secs": 240,
-        "pan": "rice, chicken | corn + eggs"
+        "pan": "tacos | toppings"
       },
       {
-        "text": "BACK IN: corn + eggs. IN: soy + butter. Toss. OUT his portion.",
-        "secs": 60,
-        "pan": "fried rice | finish"
-      },
-      {
-        "text": "Finish: cotija, Kewpie, Tajín, lime, scallion greens.",
+        "text": "Top with corn salsa, slaw, chipotle mayo.",
         "secs": 0
       }
     ]

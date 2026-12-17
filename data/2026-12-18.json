@@ -14,6 +14,10 @@
     {
       "item": "Dried shiitake + Sichuan chilies",
       "when": "Tonight"
+    },
+    {
+      "item": "Wednesday's cold rice",
+      "when": "Tonight, on the side"
     }
   ],
   "today": [
@@ -47,7 +51,7 @@
       "he": "מְלָפְפוֹן",
       "en": "cucumber"
     },
-    "lunch": "<b>Little guy:</b> fried rice + hot dog coins. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> quesadilla wedges + corn. <b>Daycare: OK.</b>",
     "admin": [
       "4:45: rice cakes + shiitake into warm water.",
       "Plan next half week this weekend."
