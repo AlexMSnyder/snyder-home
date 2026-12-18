@@ -1,33 +1,37 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "sample": false,
   "dinner": {
-    "title": "Crispy Al Pastor Tacos + Elote Corn Salsa",
-    "meta": "30 min, one skillet · Wednesday's chicken, punched up · his: quesadilla + hot dog coins"
+    "title": "Mapo con Chorizo with Rice Cakes",
+    "meta": "One skillet + a pot of water · uses the frozen rice cakes, shiitake, chilies · his: mini meatballs + plain rice cakes"
   },
   "useFirst": [
     {
-      "item": "Wednesday's al pastor chicken",
+      "item": "Rice cakes (frozen)",
       "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Last hot dogs",
+      "item": "Dried shiitake + Sichuan chilies",
       "when": "Tonight"
+    },
+    {
+      "item": "Wednesday's cold rice",
+      "when": "Tonight, on the side"
     }
   ],
   "today": [
     [
       "Morning",
-      "Corn to the fridge"
+      "Work + daycare"
+    ],
+    [
+      "4:45 PM",
+      "Soak rice cakes"
     ],
     [
       "5:10 PM",
       "Mise en place"
-    ],
-    [
-      "5:15 PM",
-      "Skillet on"
     ],
     [
       "Sunset",
@@ -38,124 +42,123 @@
       "Dinner"
     ]
   ],
-  "tomorrow": "Mapo con chorizo with rice cakes",
+  "tomorrow": "Weekend: plan the next half week",
   "groceries": "Wed–Fri list is in Reminders · chicken thighs, pineapple, bao buns, cucumber, red + yellow onion, cilantro, limes, frozen corn, scallions, cotija, chorizo, ground pork, tofu, ginger",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "tiras",
-      "he": "תִּירָס",
-      "en": "corn"
+      "translit": "machvat",
+      "he": "מַחֲבַת",
+      "en": "frying pan"
     },
-    "lunch": "<b>Little guy:</b> chicken + a bao + pineapple. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> quesadilla wedges + corn. <b>Daycare: OK.</b>",
     "admin": [
-      "Corn from the freezer to the fridge this morning.",
-      "Tonight: crispy al pastor tacos (swapped in for the fried rice).",
-      "Friday: soak the rice cakes at 4:45."
+      "4:45: rice cakes + shiitake into warm water.",
+      "Plan next half week this weekend."
     ],
-    "wisdom": "“I didn't decline your 4:30. I won calendar Tetris, cleared three rows of ‘quick syncs’ and ascended to a level of focus your OKRs can't even track.”",
-    "deploy": "Sign-off of the day: “Kind regards, as defined in the attached RACI,”",
-    "activity": "<b>Activity:</b> move thawed corn kernels from one bowl to another with a big spoon, and say “tiras!” with every scoop",
+    "wisdom": "“I'm not unresponsive. I'm a pioneer of asynchronous presence: my out-of-office auto-reply gets more engagement than your entire quarterly all-hands.”",
+    "deploy": "Sign-off of the day: “Best, and by best I mean whatever survives the reorg,”",
+    "activity": "<b>Activity:</b> give him a toy pan and a soft block “pancake,” count “achat, shtayim, shalosh,” and let him flip it out of the “machvat”",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "decisive",
-        "fun": "Taco night and a cleared inbox: the two great Thursday miracles.",
-        "lucky": "Lucky: teal · 6 · 2:00 PM",
-        "reading": "Thursday favors finishing over starting. Pending decisions you've been weighing are ready to be made, and a clear answer will earn more respect than another round of balancing options. Keep the evening light and close to home.",
-        "overview": "Thursday favors finishing over starting. Pending decisions you've been weighing are ready to be made, and a clear answer will earn more respect than another round of balancing options. Keep the evening light and close to home.",
+        "energy": "settled",
+        "fun": "Chorizo, chilies and Shabbat candles: the most balanced Friday a Libra could ask for.",
+        "lucky": "Lucky: deep red · 6 · 5:45",
+        "reading": "Venus favors finishing over starting today. Tie off the week's open threads by mid-afternoon and resist adding one more commitment before the weekend. The evening rewards a calm, unhurried presence at home.",
+        "overview": "Venus favors finishing over starting today. Tie off the week's open threads by mid-afternoon and resist adding one more commitment before the weekend. The evening rewards a calm, unhurried presence at home.",
         "sections": [
           [
             "Love",
-            "Small, attentive gestures land better than big statements today; listen fully before you respond."
+            "Warmth comes through small rituals rather than grand gestures; slow down and be fully there at the table."
           ],
           [
             "Career",
-            "Close the loop on one lingering item before you take on anything new. A colleague may need your judgment more than your time."
+            "A pending decision benefits from a clear, polite no. Protect your focus and close one loop cleanly."
           ],
           [
             "Money",
-            "A steady day for finances; review a recurring expense rather than adding a new one."
+            "Hold off on impulse spending; a review of a subscription or recurring cost pays off quietly."
           ],
           [
             "Health",
-            "Mental fatigue builds by afternoon, so step away from the screen for a short walk."
+            "Tension may settle in the shoulders by afternoon. Stretch, hydrate and step outside briefly."
           ]
         ],
-        "do": "Do make the call you've been postponing.",
-        "dont": "Reopening a decision once it's made."
+        "do": "Do send the weekly wrap-up before lunch.",
+        "dont": "Agreeing to a Friday-afternoon “quick favor.”"
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "grounded",
-        "fun": "One skillet, no washing between steps. A Virgo's love language, executed in 30 minutes.",
-        "lucky": "Lucky: olive green · 3 · 5:10 PM",
-        "reading": "Your practical instincts are sharp today, and simple systems serve you better than ambitious ones. Progress comes from doing the planned work well, not from adding to it. An early evening routine keeps the day calm.",
-        "overview": "Your practical instincts are sharp today, and simple systems serve you better than ambitious ones. Progress comes from doing the planned work well, not from adding to it. An early evening routine keeps the day calm.",
+        "energy": "steady",
+        "fun": "Rice cakes soaked at 4:45 sharp, mise en place at 5:10, and a skillet that answers only to him.",
+        "lucky": "Lucky: forest green · 4 · 4:45",
+        "reading": "Mercury supports careful, orderly work, and your precision earns quiet recognition today. Keep plans simple and stick to the sequence you set. Let the evening be about rest, not perfection.",
+        "overview": "Mercury supports careful, orderly work, and your precision earns quiet recognition today. Keep plans simple and stick to the sequence you set. Let the evening be about rest, not perfection.",
         "sections": [
           [
             "Love",
-            "Warmth shows up in the details today; share a task rather than taking it all on."
+            "Patience at home goes further than advice; let someone else set the pace for an hour."
           ],
           [
             "Career",
-            "Efficiency is your edge. Tidy up a process or a document others rely on and it will be noticed."
+            "Detail-oriented tasks go smoothly. A colleague may lean on your judgment, so offer it clearly and briefly."
           ],
           [
             "Money",
-            "Avoid impulse purchases; using what is already on hand is the wiser move."
+            "A practical day for money: track what's already spent before planning anything new."
           ],
           [
             "Health",
-            "Watch posture and shoulder tension, and keep water close through the afternoon."
+            "Watch for eye strain and a tight neck. Short breaks away from screens help more than coffee."
           ]
         ],
-        "do": "Do stick to the plan you already made.",
-        "dont": "Adding one more task at the last minute."
+        "do": "Do lay out every bowl before the pan heats.",
+        "dont": "Re-checking a finished task one more time."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "curious",
-        "fun": "Has opinions about quesadilla wedges and will share them loudly, mostly in syllables.",
-        "lucky": "Lucky: corn yellow · 2 · after nap",
-        "reading": "The sky says Aquarius is full of fresh ideas and friendly energy today, which for a toddler means inventing a brand-new way to use a spoon. A good mood rides on a solid nap and some time outside.",
-        "overview": "The sky says Aquarius is full of fresh ideas and friendly energy today, which for a toddler means inventing a brand-new way to use a spoon. A good mood rides on a solid nap and some time outside.",
+        "energy": "bouncy",
+        "fun": "Will greet each mini meatball by name and treat a plain rice cake like a squishy trophy.",
+        "lucky": "Lucky: sky blue · 3 · after nap",
+        "reading": "Aquarius gets friendly, sociable energy today, which in toddler terms means waving at everyone at daycare twice. Fresh ideas are in the air, and at least one of them will involve a spoon used in a brand-new way.",
+        "overview": "Aquarius gets friendly, sociable energy today, which in toddler terms means waving at everyone at daycare twice. Fresh ideas are in the air, and at least one of them will involve a spoon used in a brand-new way.",
         "sections": [
           [
             "Love",
-            "Lots of hugs, and at least one very serious game of peekaboo with Abba or Daddy."
+            "Social stars shine: big hugs at pickup and maybe a Shabbat song with Abba and Daddy."
           ],
           [
             "Career",
-            "New-idea energy: expect a new trick at daycare, maybe climbing one step higher than yesterday."
+            "New-idea day: expect a surprising new skill, like stacking one block higher or a brand-new word."
           ],
           [
             "Money",
-            "Saving day: the best toy gets hidden somewhere safe for later. Possibly the couch cushions."
+            "Saving energy: one favorite toy gets tucked away somewhere secret for later."
           ],
           [
             "Health",
-            "A big nap and fresh air keep the stars aligned. Corn makes an excellent finger-food workout."
+            "A good nap and some outside time keep the whole forecast sunny. Rice cakes count as chewing practice."
           ]
         ],
-        "do": "Do say “tiras!” at dinner.",
-        "dont": "Sending quesadilla wedges to the floor."
+        "do": "Do say “machvat!” when the pan comes out.",
+        "dont": "Tossing meatballs to the floor to test gravity."
       }
     ]
   },
   "recipe": {
-    "title": "Crispy Al Pastor Tacos + Elote Corn Salsa",
+    "title": "Mapo con Chorizo with Rice Cakes",
     "facts": [
       [
-        "Start",
-        "5:10"
+        "Soak",
+        "4:45"
       ],
       [
         "Hands-on",
-        "30 min"
+        "35 min"
       ],
       [
         "Dinner",
@@ -163,7 +166,7 @@
       ],
       [
         "Yields",
-        "3"
+        "3 + lunch"
       ],
       [
         "Daycare",
@@ -172,255 +175,286 @@
     ],
     "tags": [
       "Mexi-Asian",
-      "Leftover night",
-      "One skillet"
+      "New",
+      "Pantry night"
     ],
-    "kidTag": "chicken + cheese quesadilla, hot dog coins, corn on the side",
+    "kidTag": "mini pork meatballs, plain rice cakes, a few plain tofu cubes",
     "shop": [
-      "Nothing new: corn, cotija, limes, cilantro and scallions are already in from the Wed–Fri shop",
-      "Already home: Wednesday's al pastor chicken · corn tortillas · shredded cheddar (Monday) · chipotles in adobo · pineapple juice or OJ · Kewpie · Tajín · leftover slaw + chipotle mayo · 1–2 hot dogs"
+      "**½ lb** raw Mexican pork chorizo · **¾ lb** ground pork · **1 block (14–16 oz)** soft or medium tofu · fresh ginger · **1** bunch scallions",
+      "Already home: frozen rice cakes (about half a bag) · dried shiitake · Sichuan lantern chilies · Pixian doubanjiang · Shaoxing wine · dark soy · soy · sugar · cornstarch · garlic"
     ],
     "prepAhead": [
-      "Morning: corn from the freezer to the fridge.",
-      "Optional: chop the chicken into small pieces and fridge it."
+      "**4:45:** rice cakes from the freezer into a bowl of warm water, **20–30 min**. Shiitake in **1 cup** hot water, same time. Keep the shiitake water: it's the stock.",
+      "Optional, morning: roll his mini meatballs and refrigerate them."
     ],
-    "prepNote": "optional",
-    "bowlsNote": "Fill at 5:10.",
+    "prepNote": "soak at 4:45",
+    "bowlsNote": "Fill at 5:10, while the rice cakes and shiitake soak.",
     "bowls": [
       {
+        "tag": "M",
+        "name": "His meatballs",
+        "when": "goes in 1st",
+        "items": [
+          "**¼ lb** of the ground pork + pinch of salt + **1 tsp** soy, rolled into **10** marble-size balls"
+        ]
+      },
+      {
+        "tag": "W",
+        "name": "Pot of water",
+        "when": "boils at 5:15",
+        "items": [
+          "Medium pot of salted water"
+        ]
+      },
+      {
         "tag": "C",
-        "name": "Chicken",
-        "when": "skillet 1st",
+        "name": "Rice cakes + tofu",
+        "when": "into the water",
         "items": [
-          "**2–3 cups** al pastor chicken, chopped small"
+          "Rice cakes, soaked and drained",
+          "**1 block** tofu, in **1-inch** cubes"
         ]
       },
       {
-        "tag": "F",
-        "name": "Flavor boost",
-        "when": "onto the crisped chicken",
+        "tag": "P",
+        "name": "Meat",
+        "when": "goes in 2nd",
         "items": [
-          "**1 tbsp** adobo sauce · **2 tbsp** pineapple juice or OJ",
-          "**½ tsp** cumin · pinch of salt · **½** lime"
-        ]
-      },
-      {
-        "tag": "K",
-        "name": "Corn",
-        "when": "dry pan",
-        "items": [
-          "**1½ cups** corn, thawed and patted dry"
-        ]
-      },
-      {
-        "tag": "E",
-        "name": "Elote mix",
-        "when": "tossed with the charred corn",
-        "items": [
-          "**⅓ cup** crumbled cotija · **1 tbsp** Kewpie",
-          "juice of **½** lime · Tajín · cilantro · **2** scallions, sliced"
-        ]
-      },
-      {
-        "tag": "T",
-        "name": "Taco station",
-        "when": "5:30",
-        "items": [
-          "**8–10** corn tortillas",
-          "**1 cup** shredded cheddar",
-          "oil for the pan"
+          "**½ lb** chorizo, out of the casing · **½ lb** ground pork"
         ]
       },
       {
         "tag": "H",
-        "name": "His plate",
-        "when": "quesadilla first",
+        "name": "Heat",
+        "when": "goes in 3rd",
         "items": [
-          "**1–2** hot dogs in coins · **1** tortilla + cheese + a little chicken"
+          "**2 tbsp** Pixian doubanjiang",
+          "**6–8** Sichuan lantern chilies, snipped in half, seeds shaken out"
+        ]
+      },
+      {
+        "tag": "A",
+        "name": "Aromatics",
+        "when": "goes in 4th",
+        "items": [
+          "**4** garlic cloves, minced · **1 tbsp** ginger, minced",
+          "**4** shiitake, soaked and sliced thin",
+          "scallion whites, sliced"
+        ]
+      },
+      {
+        "tag": "S",
+        "name": "Sauce",
+        "when": "goes in 5th",
+        "items": [
+          "**1 cup** shiitake soaking water (pour carefully, leave the grit behind)",
+          "**1 tbsp** Shaoxing · **1 tsp** dark soy · **1 tsp** soy · **1 tsp** sugar"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Thickener",
+        "when": "goes in last",
+        "items": [
+          "**1 tbsp** cornstarch + **2 tbsp** water, stirred",
+          "scallion greens, for the top"
         ]
       }
     ],
     "gamePlan": [
       {
-        "time": "5:10",
-        "text": "Fill bowls C, F, K, E, T, H.",
+        "time": "4:45",
+        "text": "Soak rice cakes + shiitake in warm water.",
         "big": true
       },
       {
+        "time": "5:10",
+        "text": "Fill bowls M, C, P, H, A, S, T. Water on to boil (W)."
+      },
+      {
         "time": "5:15",
-        "lane": "stove",
-        "text": "Corn **4 min**, dry → **OUT**, mix with E."
+        "text": "His meatballs **6–7 min** → **OUT**.",
+        "lane": "stove"
       },
       {
-        "time": "5:20",
-        "lane": "stove",
-        "text": "Chicken crisp **4 min** → **IN** F, **2 min** → **OUT**."
+        "time": "5:18",
+        "text": "Rice cakes + tofu into the boiling water **2 min** → drain. His rice cakes + tofu **OUT**.",
+        "lane": "pot"
       },
       {
-        "time": "5:27",
-        "lane": "stove",
-        "text": "Hot dog coins **3 min** → **OUT**. His quesadilla **2 min** a side."
+        "time": "5:23",
+        "text": "Meat **5 min** → heat **1 min** → aromatics **1 min** → sauce.",
+        "lane": "stove"
       },
       {
-        "time": "5:33",
-        "lane": "stove",
-        "text": "Fold + fry tacos, **2 min** a side, in batches."
+        "time": "5:31",
+        "text": "**IN** rice cakes + tofu, simmer **4 min** → thickener **1 min**.",
+        "lane": "stove"
       },
       {
-        "time": "5:42",
-        "text": "Top with corn salsa, slaw, chipotle mayo. Dinner 5:45.",
+        "time": "5:38",
+        "text": "Scallion greens on top. Dinner 5:45.",
         "big": true
       }
     ],
     "cook": [
       {
-        "title": "Corn + chicken · 5:15",
-        "note": "One skillet the whole night. No need to wash between steps.",
+        "title": "His meatballs · 5:15",
+        "note": "",
         "steps": [
           [
-            "IN (dry skillet, medium-high): **corn (K)**. Leave 2 min, toss, **4 min** total until charred spots.",
-            "",
-            "corn | chicken, tortillas"
+            "IN (skillet, 1 tsp oil, medium): **meatballs (M)**. Roll them around **6–7 min** until browned and cooked through.",
+            "Water (W) comes to a boil.",
+            "meatballs | everything else"
           ],
           [
-            "OUT → bowl: **corn**. Stir in the **elote mix (E)**.",
+            "OUT → his plate: **meatballs**. Don't wipe the pan.",
             "",
-            "empty | chicken, tortillas"
-          ],
-          [
-            "IN: **1 tbsp oil**, then **chicken (C)**. Press flat, leave **3–4 min** until the edges crisp.",
-            "",
-            "chicken | flavor boost, tortillas"
-          ],
-          [
-            "IN: **flavor boost (F)**. Toss **1–2 min** until sticky. Taste: more adobo if you want it bolder.",
-            "",
-            "al pastor chicken | tortillas"
-          ],
-          [
-            "OUT → bowl: **chicken**.",
-            "",
-            "empty | tortillas, hot dogs"
+            "empty | rice cakes, tofu, meat"
           ]
         ]
       },
       {
-        "title": "His plate + tacos · 5:27",
+        "title": "Rice cakes + tofu · 5:18",
+        "note": "Blanching keeps the tofu from breaking and wakes up the rice cakes.",
+        "steps": [
+          [
+            "IN (pot of boiling water): **rice cakes + tofu (C)**, **2 min**. Drain gently.",
+            "",
+            "drained in the colander | his share"
+          ],
+          [
+            "OUT → his plate: **a few rice cakes + tofu cubes**, plain.",
+            "",
+            "rice cakes + tofu (HOLD in colander) | meat"
+          ]
+        ]
+      },
+      {
+        "title": "The mapo · 5:23",
         "note": "",
         "steps": [
           [
-            "IN: **hot dog coins (H)**, **3 min**. OUT → his plate.",
+            "IN (skillet, medium-high): **meat (P)**. Break it up, **5 min**, until the chorizo renders red oil and the pork browns.",
             "",
-            "hot dogs | quesadilla, tacos"
+            "meat | heat, aromatics, sauce"
           ],
           [
-            "IN: **his tortilla** + cheese + a little chicken, folded. **2 min** a side. OUT → his plate, cut in wedges.",
+            "IN: **heat (H)**. Stir **1 min** until the oil turns deep red.",
             "",
-            "his quesadilla | tacos"
+            "meat, doubanjiang, chilies | aromatics, sauce"
           ],
           [
-            "IN: thin film of oil. Tortillas **30 sec** a side to soften. Fill half with chicken + cheese, fold.",
+            "IN: **aromatics (A)**. Stir **1 min**.",
             "",
-            "tacos | toppings"
+            "meat + aromatics | sauce, rice cakes"
           ],
           [
-            "Fry **2 min** a side until golden and crisp. OUT → platter. Repeat in batches.",
+            "IN: **sauce (S)**. Bring to a simmer.",
             "",
-            "tacos | toppings"
+            "mapo base | rice cakes + tofu"
+          ],
+          [
+            "BACK IN: **rice cakes + tofu**. Push them under, don't stir hard. Simmer **4 min**.",
+            "",
+            "mapo | thickener"
+          ],
+          [
+            "IN: **thickener (T)**, drizzled in. Gently fold **1 min** until glossy. Heat off.",
+            "",
+            "mapo con chorizo | scallion greens"
           ]
         ]
       }
     ],
     "together": [
-      "Tacos: open them up a little and spoon in corn salsa, slaw and chipotle mayo.",
-      "His plate: quesadilla wedges, hot dog coins, plain corn on the side.",
-      "Hot sauce and lime at the table."
+      "Shallow bowls: mapo with rice cakes, scallion greens on top.",
+      "His plate: meatballs, plain rice cakes, plain tofu. A spoonful of the sauce on the side only if he's brave.",
+      "Pull out the whole chilies as you serve. They're for flavor, not eating."
     ],
     "forTomorrow": [
-      "Friday: soak the rice cakes + shiitake at 4:45.",
-      "Wednesday's cold rice keeps through Saturday: serve it on the side with Friday's mapo."
+      "Leftover mapo reheats well. Add a splash of water.",
+      "The weekend is open: plan the next half week."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> quesadilla wedges + corn. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> meatballs + plain rice cakes, or leftover fried rice. Daycare OK.",
     "ingredientGroups": [
       {
-        "name": "Chicken",
+        "name": "His meatballs",
         "items": [
-          "2–3 cups al pastor chicken",
-          "1 tbsp adobo sauce",
-          "2 tbsp pineapple juice or OJ",
-          "½ tsp cumin",
-          "salt",
-          "½ lime",
-          "1 tbsp oil"
+          "¼ lb ground pork",
+          "pinch of salt",
+          "1 tsp soy"
         ]
       },
       {
-        "name": "Elote corn salsa",
+        "name": "Mapo",
         "items": [
-          "1½ cups corn",
-          "⅓ cup cotija",
-          "1 tbsp Kewpie",
-          "½ lime",
-          "Tajín",
-          "cilantro",
-          "2 scallions"
+          "½ lb Mexican chorizo",
+          "½ lb ground pork",
+          "2 tbsp Pixian doubanjiang",
+          "6–8 Sichuan lantern chilies",
+          "4 garlic cloves",
+          "1 tbsp ginger",
+          "4 dried shiitake + 1 cup soaking water",
+          "4 scallions",
+          "1 tbsp Shaoxing",
+          "1 tsp dark soy",
+          "1 tsp soy",
+          "1 tsp sugar",
+          "1 tbsp cornstarch + 2 tbsp water"
         ]
       },
       {
-        "name": "Tacos",
+        "name": "Rice cakes + tofu",
         "items": [
-          "8–10 corn tortillas",
-          "1 cup shredded cheddar",
-          "oil",
-          "leftover slaw + chipotle mayo"
-        ]
-      },
-      {
-        "name": "His",
-        "items": [
-          "1–2 hot dogs",
-          "1 tortilla + cheese"
+          "about half a bag Korean rice cakes (frozen)",
+          "1 block soft or medium tofu"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Fill bowls C, F, K, E, T, H.",
+        "text": "Soak the rice cakes and shiitake in warm water.",
+        "secs": 1500
+      },
+      {
+        "text": "Fill bowls. Water on to boil.",
         "secs": 0
       },
       {
-        "text": "IN: corn, dry pan. Toss once. OUT, mix with elote mix.",
+        "text": "IN: meatballs, roll them around until cooked through. OUT to his plate.",
+        "secs": 400,
+        "pan": "meatballs | everything else"
+      },
+      {
+        "text": "IN (pot): rice cakes + tofu. Drain. OUT his share.",
+        "secs": 120,
+        "pan": "rice cakes + tofu | meat"
+      },
+      {
+        "text": "IN: chorizo + pork, break it up.",
+        "secs": 300,
+        "pan": "meat | heat, aromatics"
+      },
+      {
+        "text": "IN: doubanjiang + chilies.",
+        "secs": 60,
+        "pan": "meat, doubanjiang | aromatics"
+      },
+      {
+        "text": "IN: garlic, ginger, shiitake, scallion whites.",
+        "secs": 60,
+        "pan": "meat + aromatics | sauce"
+      },
+      {
+        "text": "IN: sauce. BACK IN: rice cakes + tofu. Simmer.",
         "secs": 240,
-        "pan": "corn | chicken"
+        "pan": "mapo | thickener"
       },
       {
-        "text": "IN: oil + chicken. Press flat, let it crisp.",
-        "secs": 240,
-        "pan": "chicken | flavor boost"
-      },
-      {
-        "text": "IN: adobo, juice, cumin, salt, lime. Toss until sticky. OUT.",
-        "secs": 90,
-        "pan": "al pastor chicken | tortillas"
-      },
-      {
-        "text": "IN: hot dog coins. OUT to his plate.",
-        "secs": 180,
-        "pan": "hot dogs | quesadilla"
-      },
-      {
-        "text": "His quesadilla, then flip.",
-        "secs": 240,
-        "pan": "quesadilla | tacos"
-      },
-      {
-        "text": "Tacos: soften, fill, fold, fry until crisp. Flip halfway.",
-        "secs": 240,
-        "pan": "tacos | toppings"
-      },
-      {
-        "text": "Top with corn salsa, slaw, chipotle mayo.",
-        "secs": 0
+        "text": "IN: thickener, fold until glossy. Heat off.",
+        "secs": 60,
+        "pan": "mapo con chorizo | scallions"
       }
     ]
   }
