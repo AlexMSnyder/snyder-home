@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-19",
+  "sample": false,
+  "dinner": {
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
+  },
+  "useFirst": [],
+  "today": [
+    [
+      "All day",
+      "Saturday"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "kova",
+      "he": "כּוֹבַע",
+      "en": "hat"
+    },
+    "lunch": "Leftovers first.",
+    "admin": [
+      "Plan the next half week in Snyder Hub before the big shop.",
+      "Check the fridge and freezer before writing the grocery list.",
+      "Eat up leftovers first: reheat with a splash of water."
+    ],
+    "wisdom": "“I don't attend meetings that could have been emails. I send my calendar hold as a spiritual proxy, and it has already aligned more stakeholders than your entire offsite.”",
+    "deploy": "Sign-off of the day: “Cheers, from my third offsite of the quarter and my fourth vision statement,”",
+    "activity": "<b>Activity:</b> pile a few hats by the door, take turns putting one on each other's head, and say “kova!” every time one goes on (or falls off)",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "restful",
+        "fun": "Shabbat morning, zero reply-alls, and a whole weekend calendar with nothing color-coded. Venus approves.",
+        "lucky": "Lucky: soft rose · 7 · late morning",
+        "reading": "Venus asks you to slow the pace and let balance come back on its own today. Rest is productive work right now, and the people closest to you notice when you're fully present. Keep plans light and leave room for an unhurried afternoon.",
+        "overview": "Venus asks you to slow the pace and let balance come back on its own today. Rest is productive work right now, and the people closest to you notice when you're fully present. Keep plans light and leave room for an unhurried afternoon.",
+        "sections": [
+          [
+            "Love",
+            "Shared quiet time deepens a bond more than any plan; a simple walk or a long lunch together says plenty."
+          ],
+          [
+            "Career",
+            "Work thoughts may creep in, but nothing needs a decision before Monday. Jot ideas down and let them wait."
+          ],
+          [
+            "Money",
+            "A calm day to glance at the month's spending, not to act on it. Hold off on weekend impulse buys."
+          ],
+          [
+            "Health",
+            "Sleep and gentle movement restore you best. Fresh air in the middle of the day clears lingering tension."
+          ]
+        ],
+        "do": "Do take a real break from the inbox.",
+        "dont": "Answering a work message “just quickly.”"
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "grounded",
+        "fun": "A blank Saturday on the dinner board: the rare chance for a Virgo to plan the week from scratch, color-coded.",
+        "lucky": "Lucky: olive green · 5 · early afternoon",
+        "reading": "Mercury supports thoughtful planning today, making it a good moment to map out the days ahead without pressure. Your practical sense is sharp, but the stars favor easing up on yourself. Organize in the morning, then let the rest of the day stay loose.",
+        "overview": "Mercury supports thoughtful planning today, making it a good moment to map out the days ahead without pressure. Your practical sense is sharp, but the stars favor easing up on yourself. Organize in the morning, then let the rest of the day stay loose.",
+        "sections": [
+          [
+            "Love",
+            "A relaxed, playful mood at home works better than fixing things; let small messes be small today."
+          ],
+          [
+            "Career",
+            "Ideas for the week ahead come easily. Capture them in a simple list instead of starting the work early."
+          ],
+          [
+            "Money",
+            "Good day for a practical review: compare what's planned with what's in the pantry before buying more."
+          ],
+          [
+            "Health",
+            "Digestion and posture deserve attention. Eat at regular times and stretch after sitting for long."
+          ]
+        ],
+        "do": "Do sketch the next few dinners on paper.",
+        "dont": "Turning a rest day into a to-do marathon."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "curious",
+        "fun": "Has big plans for every hat in the house, plus at least one unauthorized hat (a bowl).",
+        "lucky": "Lucky: bright teal · 2 · after nap",
+        "reading": "Aquarius gets an inventive, independent streak today, which in toddler terms means doing it himself, his way, twice. Friendly energy is strong too, so expect plenty of giggles and hugs on a slow family Saturday.",
+        "overview": "Aquarius gets an inventive, independent streak today, which in toddler terms means doing it himself, his way, twice. Friendly energy is strong too, so expect plenty of giggles and hugs on a slow family Saturday.",
+        "sections": [
+          [
+            "Love",
+            "Warm, social stars: lots of cuddles with Abba and Daddy and a big wave for anyone at the window."
+          ],
+          [
+            "Career",
+            "Independent-streak day: he may master a new trick, like putting on a hat (or shoe) all by himself."
+          ],
+          [
+            "Money",
+            "Savings energy: one treasured toy gets hidden in a very secret spot, to be revealed at dinner."
+          ],
+          [
+            "Health",
+            "A long nap and some time outside in the cold air keep the forecast bright. Bundle up first."
+          ]
+        ],
+        "do": "Do say “kova!” every time a hat goes on.",
+        "dont": "Wearing a bowl of anything as a hat."
+      }
+    ]
+  },
+  "recipe": null
+}

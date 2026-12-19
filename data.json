@@ -1,461 +1,128 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "sample": false,
   "dinner": {
-    "title": "Mapo con Chorizo with Rice Cakes",
-    "meta": "One skillet + a pot of water · uses the frozen rice cakes, shiitake, chilies · his: mini meatballs + plain rice cakes"
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
   },
-  "useFirst": [
-    {
-      "item": "Rice cakes (frozen)",
-      "when": "Tonight",
-      "hot": true
-    },
-    {
-      "item": "Dried shiitake + Sichuan chilies",
-      "when": "Tonight"
-    },
-    {
-      "item": "Wednesday's cold rice",
-      "when": "Tonight, on the side"
-    }
-  ],
+  "useFirst": [],
   "today": [
     [
-      "Morning",
-      "Work + daycare"
-    ],
-    [
-      "4:45 PM",
-      "Soak rice cakes"
-    ],
-    [
-      "5:10 PM",
-      "Mise en place"
+      "All day",
+      "Saturday"
     ],
     [
       "Sunset",
       "{sunset}"
-    ],
-    [
-      "5:45 PM",
-      "Dinner"
     ]
   ],
-  "tomorrow": "Weekend: plan the next half week",
-  "groceries": "Wed–Fri list is in Reminders · chicken thighs, pineapple, bao buns, cucumber, red + yellow onion, cilantro, limes, frozen corn, scallions, cotija, chorizo, ground pork, tofu, ginger",
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "machvat",
-      "he": "מַחֲבַת",
-      "en": "frying pan"
+      "translit": "kova",
+      "he": "כּוֹבַע",
+      "en": "hat"
     },
-    "lunch": "<b>Little guy:</b> quesadilla wedges + corn. <b>Daycare: OK.</b>",
+    "lunch": "Leftovers first.",
     "admin": [
-      "4:45: rice cakes + shiitake into warm water.",
-      "Plan next half week this weekend."
+      "Plan the next half week in Snyder Hub before the big shop.",
+      "Check the fridge and freezer before writing the grocery list.",
+      "Eat up leftovers first: reheat with a splash of water."
     ],
-    "wisdom": "“I'm not unresponsive. I'm a pioneer of asynchronous presence: my out-of-office auto-reply gets more engagement than your entire quarterly all-hands.”",
-    "deploy": "Sign-off of the day: “Best, and by best I mean whatever survives the reorg,”",
-    "activity": "<b>Activity:</b> give him a toy pan and a soft block “pancake,” count “achat, shtayim, shalosh,” and let him flip it out of the “machvat”",
+    "wisdom": "“I don't attend meetings that could have been emails. I send my calendar hold as a spiritual proxy, and it has already aligned more stakeholders than your entire offsite.”",
+    "deploy": "Sign-off of the day: “Cheers, from my third offsite of the quarter and my fourth vision statement,”",
+    "activity": "<b>Activity:</b> pile a few hats by the door, take turns putting one on each other's head, and say “kova!” every time one goes on (or falls off)",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "settled",
-        "fun": "Chorizo, chilies and Shabbat candles: the most balanced Friday a Libra could ask for.",
-        "lucky": "Lucky: deep red · 6 · 5:45",
-        "reading": "Venus favors finishing over starting today. Tie off the week's open threads by mid-afternoon and resist adding one more commitment before the weekend. The evening rewards a calm, unhurried presence at home.",
-        "overview": "Venus favors finishing over starting today. Tie off the week's open threads by mid-afternoon and resist adding one more commitment before the weekend. The evening rewards a calm, unhurried presence at home.",
+        "energy": "restful",
+        "fun": "Shabbat morning, zero reply-alls, and a whole weekend calendar with nothing color-coded. Venus approves.",
+        "lucky": "Lucky: soft rose · 7 · late morning",
+        "reading": "Venus asks you to slow the pace and let balance come back on its own today. Rest is productive work right now, and the people closest to you notice when you're fully present. Keep plans light and leave room for an unhurried afternoon.",
+        "overview": "Venus asks you to slow the pace and let balance come back on its own today. Rest is productive work right now, and the people closest to you notice when you're fully present. Keep plans light and leave room for an unhurried afternoon.",
         "sections": [
           [
             "Love",
-            "Warmth comes through small rituals rather than grand gestures; slow down and be fully there at the table."
+            "Shared quiet time deepens a bond more than any plan; a simple walk or a long lunch together says plenty."
           ],
           [
             "Career",
-            "A pending decision benefits from a clear, polite no. Protect your focus and close one loop cleanly."
+            "Work thoughts may creep in, but nothing needs a decision before Monday. Jot ideas down and let them wait."
           ],
           [
             "Money",
-            "Hold off on impulse spending; a review of a subscription or recurring cost pays off quietly."
+            "A calm day to glance at the month's spending, not to act on it. Hold off on weekend impulse buys."
           ],
           [
             "Health",
-            "Tension may settle in the shoulders by afternoon. Stretch, hydrate and step outside briefly."
+            "Sleep and gentle movement restore you best. Fresh air in the middle of the day clears lingering tension."
           ]
         ],
-        "do": "Do send the weekly wrap-up before lunch.",
-        "dont": "Agreeing to a Friday-afternoon “quick favor.”"
+        "do": "Do take a real break from the inbox.",
+        "dont": "Answering a work message “just quickly.”"
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "steady",
-        "fun": "Rice cakes soaked at 4:45 sharp, mise en place at 5:10, and a skillet that answers only to him.",
-        "lucky": "Lucky: forest green · 4 · 4:45",
-        "reading": "Mercury supports careful, orderly work, and your precision earns quiet recognition today. Keep plans simple and stick to the sequence you set. Let the evening be about rest, not perfection.",
-        "overview": "Mercury supports careful, orderly work, and your precision earns quiet recognition today. Keep plans simple and stick to the sequence you set. Let the evening be about rest, not perfection.",
+        "energy": "grounded",
+        "fun": "A blank Saturday on the dinner board: the rare chance for a Virgo to plan the week from scratch, color-coded.",
+        "lucky": "Lucky: olive green · 5 · early afternoon",
+        "reading": "Mercury supports thoughtful planning today, making it a good moment to map out the days ahead without pressure. Your practical sense is sharp, but the stars favor easing up on yourself. Organize in the morning, then let the rest of the day stay loose.",
+        "overview": "Mercury supports thoughtful planning today, making it a good moment to map out the days ahead without pressure. Your practical sense is sharp, but the stars favor easing up on yourself. Organize in the morning, then let the rest of the day stay loose.",
         "sections": [
           [
             "Love",
-            "Patience at home goes further than advice; let someone else set the pace for an hour."
+            "A relaxed, playful mood at home works better than fixing things; let small messes be small today."
           ],
           [
             "Career",
-            "Detail-oriented tasks go smoothly. A colleague may lean on your judgment, so offer it clearly and briefly."
+            "Ideas for the week ahead come easily. Capture them in a simple list instead of starting the work early."
           ],
           [
             "Money",
-            "A practical day for money: track what's already spent before planning anything new."
+            "Good day for a practical review: compare what's planned with what's in the pantry before buying more."
           ],
           [
             "Health",
-            "Watch for eye strain and a tight neck. Short breaks away from screens help more than coffee."
+            "Digestion and posture deserve attention. Eat at regular times and stretch after sitting for long."
           ]
         ],
-        "do": "Do lay out every bowl before the pan heats.",
-        "dont": "Re-checking a finished task one more time."
+        "do": "Do sketch the next few dinners on paper.",
+        "dont": "Turning a rest day into a to-do marathon."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "bouncy",
-        "fun": "Will greet each mini meatball by name and treat a plain rice cake like a squishy trophy.",
-        "lucky": "Lucky: sky blue · 3 · after nap",
-        "reading": "Aquarius gets friendly, sociable energy today, which in toddler terms means waving at everyone at daycare twice. Fresh ideas are in the air, and at least one of them will involve a spoon used in a brand-new way.",
-        "overview": "Aquarius gets friendly, sociable energy today, which in toddler terms means waving at everyone at daycare twice. Fresh ideas are in the air, and at least one of them will involve a spoon used in a brand-new way.",
+        "energy": "curious",
+        "fun": "Has big plans for every hat in the house, plus at least one unauthorized hat (a bowl).",
+        "lucky": "Lucky: bright teal · 2 · after nap",
+        "reading": "Aquarius gets an inventive, independent streak today, which in toddler terms means doing it himself, his way, twice. Friendly energy is strong too, so expect plenty of giggles and hugs on a slow family Saturday.",
+        "overview": "Aquarius gets an inventive, independent streak today, which in toddler terms means doing it himself, his way, twice. Friendly energy is strong too, so expect plenty of giggles and hugs on a slow family Saturday.",
         "sections": [
           [
             "Love",
-            "Social stars shine: big hugs at pickup and maybe a Shabbat song with Abba and Daddy."
+            "Warm, social stars: lots of cuddles with Abba and Daddy and a big wave for anyone at the window."
           ],
           [
             "Career",
-            "New-idea day: expect a surprising new skill, like stacking one block higher or a brand-new word."
+            "Independent-streak day: he may master a new trick, like putting on a hat (or shoe) all by himself."
           ],
           [
             "Money",
-            "Saving energy: one favorite toy gets tucked away somewhere secret for later."
+            "Savings energy: one treasured toy gets hidden in a very secret spot, to be revealed at dinner."
           ],
           [
             "Health",
-            "A good nap and some outside time keep the whole forecast sunny. Rice cakes count as chewing practice."
+            "A long nap and some time outside in the cold air keep the forecast bright. Bundle up first."
           ]
         ],
-        "do": "Do say “machvat!” when the pan comes out.",
-        "dont": "Tossing meatballs to the floor to test gravity."
+        "do": "Do say “kova!” every time a hat goes on.",
+        "dont": "Wearing a bowl of anything as a hat."
       }
     ]
   },
-  "recipe": {
-    "title": "Mapo con Chorizo with Rice Cakes",
-    "facts": [
-      [
-        "Soak",
-        "4:45"
-      ],
-      [
-        "Hands-on",
-        "35 min"
-      ],
-      [
-        "Dinner",
-        "5:45"
-      ],
-      [
-        "Yields",
-        "3 + lunch"
-      ],
-      [
-        "Daycare",
-        "OK"
-      ]
-    ],
-    "tags": [
-      "Mexi-Asian",
-      "New",
-      "Pantry night"
-    ],
-    "kidTag": "mini pork meatballs, plain rice cakes, a few plain tofu cubes",
-    "shop": [
-      "**½ lb** raw Mexican pork chorizo · **¾ lb** ground pork · **1 block (14–16 oz)** soft or medium tofu · fresh ginger · **1** bunch scallions",
-      "Already home: frozen rice cakes (about half a bag) · dried shiitake · Sichuan lantern chilies · Pixian doubanjiang · Shaoxing wine · dark soy · soy · sugar · cornstarch · garlic"
-    ],
-    "prepAhead": [
-      "**4:45:** rice cakes from the freezer into a bowl of warm water, **20–30 min**. Shiitake in **1 cup** hot water, same time. Keep the shiitake water: it's the stock.",
-      "Optional, morning: roll his mini meatballs and refrigerate them."
-    ],
-    "prepNote": "soak at 4:45",
-    "bowlsNote": "Fill at 5:10, while the rice cakes and shiitake soak.",
-    "bowls": [
-      {
-        "tag": "M",
-        "name": "His meatballs",
-        "when": "goes in 1st",
-        "items": [
-          "**¼ lb** of the ground pork + pinch of salt + **1 tsp** soy, rolled into **10** marble-size balls"
-        ]
-      },
-      {
-        "tag": "W",
-        "name": "Pot of water",
-        "when": "boils at 5:15",
-        "items": [
-          "Medium pot of salted water"
-        ]
-      },
-      {
-        "tag": "C",
-        "name": "Rice cakes + tofu",
-        "when": "into the water",
-        "items": [
-          "Rice cakes, soaked and drained",
-          "**1 block** tofu, in **1-inch** cubes"
-        ]
-      },
-      {
-        "tag": "P",
-        "name": "Meat",
-        "when": "goes in 2nd",
-        "items": [
-          "**½ lb** chorizo, out of the casing · **½ lb** ground pork"
-        ]
-      },
-      {
-        "tag": "H",
-        "name": "Heat",
-        "when": "goes in 3rd",
-        "items": [
-          "**2 tbsp** Pixian doubanjiang",
-          "**6–8** Sichuan lantern chilies, snipped in half, seeds shaken out"
-        ]
-      },
-      {
-        "tag": "A",
-        "name": "Aromatics",
-        "when": "goes in 4th",
-        "items": [
-          "**4** garlic cloves, minced · **1 tbsp** ginger, minced",
-          "**4** shiitake, soaked and sliced thin",
-          "scallion whites, sliced"
-        ]
-      },
-      {
-        "tag": "S",
-        "name": "Sauce",
-        "when": "goes in 5th",
-        "items": [
-          "**1 cup** shiitake soaking water (pour carefully, leave the grit behind)",
-          "**1 tbsp** Shaoxing · **1 tsp** dark soy · **1 tsp** soy · **1 tsp** sugar"
-        ]
-      },
-      {
-        "tag": "T",
-        "name": "Thickener",
-        "when": "goes in last",
-        "items": [
-          "**1 tbsp** cornstarch + **2 tbsp** water, stirred",
-          "scallion greens, for the top"
-        ]
-      }
-    ],
-    "gamePlan": [
-      {
-        "time": "4:45",
-        "text": "Soak rice cakes + shiitake in warm water.",
-        "big": true
-      },
-      {
-        "time": "5:10",
-        "text": "Fill bowls M, C, P, H, A, S, T. Water on to boil (W)."
-      },
-      {
-        "time": "5:15",
-        "text": "His meatballs **6–7 min** → **OUT**.",
-        "lane": "stove"
-      },
-      {
-        "time": "5:18",
-        "text": "Rice cakes + tofu into the boiling water **2 min** → drain. His rice cakes + tofu **OUT**.",
-        "lane": "pot"
-      },
-      {
-        "time": "5:23",
-        "text": "Meat **5 min** → heat **1 min** → aromatics **1 min** → sauce.",
-        "lane": "stove"
-      },
-      {
-        "time": "5:31",
-        "text": "**IN** rice cakes + tofu, simmer **4 min** → thickener **1 min**.",
-        "lane": "stove"
-      },
-      {
-        "time": "5:38",
-        "text": "Scallion greens on top. Dinner 5:45.",
-        "big": true
-      }
-    ],
-    "cook": [
-      {
-        "title": "His meatballs · 5:15",
-        "note": "",
-        "steps": [
-          [
-            "IN (skillet, 1 tsp oil, medium): **meatballs (M)**. Roll them around **6–7 min** until browned and cooked through.",
-            "Water (W) comes to a boil.",
-            "meatballs | everything else"
-          ],
-          [
-            "OUT → his plate: **meatballs**. Don't wipe the pan.",
-            "",
-            "empty | rice cakes, tofu, meat"
-          ]
-        ]
-      },
-      {
-        "title": "Rice cakes + tofu · 5:18",
-        "note": "Blanching keeps the tofu from breaking and wakes up the rice cakes.",
-        "steps": [
-          [
-            "IN (pot of boiling water): **rice cakes + tofu (C)**, **2 min**. Drain gently.",
-            "",
-            "drained in the colander | his share"
-          ],
-          [
-            "OUT → his plate: **a few rice cakes + tofu cubes**, plain.",
-            "",
-            "rice cakes + tofu (HOLD in colander) | meat"
-          ]
-        ]
-      },
-      {
-        "title": "The mapo · 5:23",
-        "note": "",
-        "steps": [
-          [
-            "IN (skillet, medium-high): **meat (P)**. Break it up, **5 min**, until the chorizo renders red oil and the pork browns.",
-            "",
-            "meat | heat, aromatics, sauce"
-          ],
-          [
-            "IN: **heat (H)**. Stir **1 min** until the oil turns deep red.",
-            "",
-            "meat, doubanjiang, chilies | aromatics, sauce"
-          ],
-          [
-            "IN: **aromatics (A)**. Stir **1 min**.",
-            "",
-            "meat + aromatics | sauce, rice cakes"
-          ],
-          [
-            "IN: **sauce (S)**. Bring to a simmer.",
-            "",
-            "mapo base | rice cakes + tofu"
-          ],
-          [
-            "BACK IN: **rice cakes + tofu**. Push them under, don't stir hard. Simmer **4 min**.",
-            "",
-            "mapo | thickener"
-          ],
-          [
-            "IN: **thickener (T)**, drizzled in. Gently fold **1 min** until glossy. Heat off.",
-            "",
-            "mapo con chorizo | scallion greens"
-          ]
-        ]
-      }
-    ],
-    "together": [
-      "Shallow bowls: mapo with rice cakes, scallion greens on top.",
-      "His plate: meatballs, plain rice cakes, plain tofu. A spoonful of the sauce on the side only if he's brave.",
-      "Pull out the whole chilies as you serve. They're for flavor, not eating."
-    ],
-    "forTomorrow": [
-      "Leftover mapo reheats well. Add a splash of water.",
-      "The weekend is open: plan the next half week."
-    ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> meatballs + plain rice cakes, or leftover fried rice. Daycare OK.",
-    "ingredientGroups": [
-      {
-        "name": "His meatballs",
-        "items": [
-          "¼ lb ground pork",
-          "pinch of salt",
-          "1 tsp soy"
-        ]
-      },
-      {
-        "name": "Mapo",
-        "items": [
-          "½ lb Mexican chorizo",
-          "½ lb ground pork",
-          "2 tbsp Pixian doubanjiang",
-          "6–8 Sichuan lantern chilies",
-          "4 garlic cloves",
-          "1 tbsp ginger",
-          "4 dried shiitake + 1 cup soaking water",
-          "4 scallions",
-          "1 tbsp Shaoxing",
-          "1 tsp dark soy",
-          "1 tsp soy",
-          "1 tsp sugar",
-          "1 tbsp cornstarch + 2 tbsp water"
-        ]
-      },
-      {
-        "name": "Rice cakes + tofu",
-        "items": [
-          "about half a bag Korean rice cakes (frozen)",
-          "1 block soft or medium tofu"
-        ]
-      }
-    ],
-    "steps": [
-      {
-        "text": "Soak the rice cakes and shiitake in warm water.",
-        "secs": 1500
-      },
-      {
-        "text": "Fill bowls. Water on to boil.",
-        "secs": 0
-      },
-      {
-        "text": "IN: meatballs, roll them around until cooked through. OUT to his plate.",
-        "secs": 400,
-        "pan": "meatballs | everything else"
-      },
-      {
-        "text": "IN (pot): rice cakes + tofu. Drain. OUT his share.",
-        "secs": 120,
-        "pan": "rice cakes + tofu | meat"
-      },
-      {
-        "text": "IN: chorizo + pork, break it up.",
-        "secs": 300,
-        "pan": "meat | heat, aromatics"
-      },
-      {
-        "text": "IN: doubanjiang + chilies.",
-        "secs": 60,
-        "pan": "meat, doubanjiang | aromatics"
-      },
-      {
-        "text": "IN: garlic, ginger, shiitake, scallion whites.",
-        "secs": 60,
-        "pan": "meat + aromatics | sauce"
-      },
-      {
-        "text": "IN: sauce. BACK IN: rice cakes + tofu. Simmer.",
-        "secs": 240,
-        "pan": "mapo | thickener"
-      },
-      {
-        "text": "IN: thickener, fold until glossy. Heat off.",
-        "secs": 60,
-        "pan": "mapo con chorizo | scallions"
-      }
-    ]
-  }
+  "recipe": null
 }
