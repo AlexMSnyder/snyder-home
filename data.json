@@ -3,7 +3,7 @@
   "sample": false,
   "dinner": {
     "title": "Chipotle Chicken Tinga Tacos + Elote Corn Cheese + Miso Soup",
-    "meta": "Slow cooker · medium-smoky heat · taco bar for 5 · rice for Dad · his: plain chicken"
+    "meta": "Slow cooker · medium-smoky heat · taco bar for 7 · rice for Dad · his: plain chicken"
   },
   "useFirst": [
     {
@@ -163,7 +163,7 @@
       ],
       [
         "Serves",
-        "5 + leftovers"
+        "7 + leftovers"
       ],
       [
         "Heat",
@@ -205,7 +205,7 @@
         "id": "corn",
         "name": "Elote corn cheese",
         "prep": [
-          "Corn out of the freezer by noon so it thaws. Pat it **very dry**."
+          "Cut the kernels off the **6 ears** any time this afternoon. Fridge until 6:45."
         ],
         "together": [
           "Tajín, lime, cilantro, scallion greens on top.",
@@ -244,7 +244,7 @@
       }
     ],
     "shop": [
-      "**3 lb** boneless skinless chicken thighs · **1 can (14.5 oz)** fire-roasted diced tomatoes · **1** red onion · **20** corn tortillas · **2** avocados · sour cream or crema · **3** limes · cilantro · tofu · aburaage · enoki · scallions · **8 oz** shredded low-moisture mozzarella · **3 cups** frozen corn",
+      "**4.5 lb** boneless skinless chicken thighs · **1 can (14.5 oz)** fire-roasted diced tomatoes · **1** red onion · **30** corn tortillas · **3** avocados · sour cream or crema · **3** limes · cilantro · tofu · aburaage · enoki · scallions · **8 oz** shredded low-moisture mozzarella · **6** fresh ears of corn",
       "Already home: green + red cabbage · chipotles in adobo · yellow onion · garlic · cotija · rice vinegar · honey · cumin · oregano · Kewpie · Tajín · dashi · white miso · dried shiitake · wakame or nori · rice"
     ],
     "prepAhead": [
@@ -262,9 +262,9 @@
         "when": "1:00, slow cooker",
         "items": [
           "**1** yellow onion, sliced · **4** garlic cloves, smashed",
-          "**3 lb** chicken thighs, straight from the package",
+          "**4.5 lb** chicken thighs, straight from the package, layered if needed (no more than ⅔ full)",
           "**1 can** fire-roasted tomatoes with juice",
-          "**1 tsp** cumin · **1 tsp** dried oregano · **1 tsp** salt",
+          "**1½ tsp** cumin · **1½ tsp** dried oregano · **1½ tsp** salt",
           "No chipotle yet. No extra liquid."
         ]
       },
@@ -274,8 +274,8 @@
         "name": "Chipotle sauce",
         "when": "6:45, small bowl",
         "items": [
-          "**2** chipotles in adobo, minced",
-          "**2 tbsp** adobo sauce · **1 tbsp** honey",
+          "**2–3** chipotles in adobo, minced",
+          "**3 tbsp** adobo sauce · **1½ tbsp** honey",
           "Extra adobo in a little bowl for the table"
         ]
       },
@@ -308,7 +308,7 @@
         "name": "Corn",
         "when": "6:45, dry skillet",
         "items": [
-          "**3 cups** corn, thawed, patted very dry"
+          "**6** fresh ears: stand each in a big bowl, slice the kernels off, scrape the cob with the back of the knife (about 4 cups)"
         ]
       },
       {
@@ -317,10 +317,10 @@
         "name": "Corn cheese mix",
         "when": "6:45, mixing bowl",
         "items": [
-          "**3 tbsp** Kewpie · **1 tsp** white miso · **2 tsp** honey",
-          "**1 tbsp** butter, melted, plus more for the pan",
-          "**3** scallions: whites in the mix, greens for the top",
-          "**¾ cup** mozzarella (half the bag) for the mix"
+          "**4 tbsp** Kewpie · **1½ tsp** white miso · **1 tbsp** honey",
+          "**1½ tbsp** butter, melted, plus more for the pan",
+          "**4** scallions: whites in the mix, greens for the top",
+          "**1 cup** mozzarella (half the 8 oz bag) for the mix"
         ]
       },
       {
@@ -329,9 +329,9 @@
         "name": "Topping",
         "when": "6:50, on the pan",
         "items": [
-          "**¾ cup** mozzarella (the rest of the bag)",
-          "**⅓ cup** cotija, crumbled",
-          "10-inch cast iron or 8×8 metal pan, buttered"
+          "**1 cup** mozzarella (the rest of the bag)",
+          "**½ cup** cotija, crumbled",
+          "9×13 pan or 12-inch cast iron, buttered"
         ]
       },
       {
@@ -340,7 +340,7 @@
         "name": "Dashi pot",
         "when": "7:05, medium pot",
         "items": [
-          "**6 cups** water + **2** dashi packets",
+          "**7 cups** water + **3** dashi packets",
           "**4** soaked shiitake, stems off, sliced thin + their soaking water (leave the grit)"
         ]
       },
@@ -353,7 +353,7 @@
           "**1 block** tofu, ½-inch cubes · **2** aburaage pouches, sliced thin",
           "**1 pack** enoki, base cut off, pulled apart",
           "Wakame (soak 5 min, snip) or torn nori",
-          "**5 tbsp** white miso in a small bowl · scallions, sliced"
+          "**6 tbsp** white miso in a small bowl · scallions, sliced"
         ]
       },
       {
@@ -372,8 +372,8 @@
         "name": "Taco table",
         "when": "6:45",
         "items": [
-          "Cilantro, chopped · **2** avocados, sliced · lime wedges · sour cream",
-          "**20** corn tortillas + a clean towel"
+          "Cilantro, chopped · **3** avocados, sliced · lime wedges · sour cream",
+          "**30** corn tortillas + a clean towel"
         ]
       }
     ],
@@ -404,7 +404,7 @@
         "part": "corn",
         "time": "6:45",
         "lane": "stove",
-        "text": "Oven **400°F**. Toast corn **4 min** → mix → into the pan."
+        "text": "Oven **400°F**. Toast corn in 2 batches, **4 min** each → mix → into the pan."
       },
       {
         "part": "table",
@@ -421,7 +421,7 @@
         "part": "corn",
         "time": "7:05",
         "lane": "oven",
-        "text": "Corn cheese in, **12–15 min**."
+        "text": "Corn cheese in, **15–18 min**."
       },
       {
         "part": "miso",
@@ -475,7 +475,7 @@
         "note": "",
         "steps": [
           [
-            "OUT → sheet pan: **chicken**. Shred with 2 forks.",
+            "OUT → sheet pan: **chicken**. Shred with 2 forks. Any pieces resist? Back in 15–20 min.",
             "",
             "liquid | chicken, chipotle sauce"
           ],
@@ -490,7 +490,7 @@
             "chipotle sauce | chicken"
           ],
           [
-            "BACK IN: **chicken**. Stir. Set to **Warm**. 15 min to soak it up, holds 2 hr.",
+            "BACK IN: **chicken**. Stir. Set to **Warm**. 15 min to soak it up, holds 2 hr. Taste for salt.",
             "",
             "tinga | —"
           ]
@@ -524,12 +524,12 @@
         "note": "Oven at **400°F** first. Pan buttered.",
         "steps": [
           [
-            "IN (dry skillet, medium-high): **corn (K)**. **4 min**, toss once, until golden spots.",
+            "IN (dry skillet, medium-high): **half the corn (K)**. **4 min**, toss once, until golden spots. OUT → mixing bowl. Repeat with the other half.",
             "",
             "corn | mix"
           ],
           [
-            "OUT → mixing bowl: **corn**. Stir in the **mix (M)**.",
+            "Mixing bowl: all the **corn**. Stir in the **mix (M)**.",
             "",
             "empty | pan"
           ],
@@ -539,7 +539,7 @@
             "— | oven"
           ],
           [
-            "IN (oven, 400°F, at 7:05): **12–15 min**, until bubbly and browned in spots.",
+            "IN (oven, 400°F, at 7:05): **15–18 min**, until bubbly and browned in spots.",
             "",
             "corn cheese | finish"
           ],
@@ -576,7 +576,7 @@
             "soup | miso"
           ],
           [
-            "Heat off. Whisk **5 tbsp miso** into a ladle of broth, then stir it in. Scallions on top.",
+            "Heat off. Whisk **6 tbsp miso** into a ladle of broth, then stir it in. Scallions on top.",
             "",
             "miso soup | —"
           ]
@@ -633,15 +633,15 @@
         "part": "chicken",
         "name": "Chicken tinga",
         "items": [
-          "3 lb boneless chicken thighs",
+          "4.5 lb boneless chicken thighs",
           "1 can (14.5 oz) fire-roasted diced tomatoes",
           "1 yellow onion",
           "4 garlic cloves",
-          "1 tsp cumin",
-          "1 tsp dried oregano",
-          "1 tsp salt",
-          "2 chipotles + 2 tbsp adobo",
-          "1 tbsp honey"
+          "1½ tsp cumin",
+          "1½ tsp dried oregano",
+          "1½ tsp salt",
+          "2–3 chipotles + 3 tbsp adobo",
+          "1½ tbsp honey"
         ]
       },
       {
@@ -663,14 +663,14 @@
         "part": "corn",
         "name": "Elote corn cheese",
         "items": [
-          "3 cups corn",
-          "3 tbsp Kewpie",
-          "1 tsp white miso",
-          "2 tsp honey",
-          "1 tbsp butter + more for the pan",
-          "3 scallions",
-          "1½ cups shredded mozzarella",
-          "⅓ cup cotija",
+          "6 fresh ears corn",
+          "4 tbsp Kewpie",
+          "1½ tsp white miso",
+          "1 tbsp honey",
+          "1½ tbsp butter + more for the pan",
+          "4 scallions",
+          "2 cups (8 oz) shredded mozzarella",
+          "½ cup cotija",
           "Tajín, lime, cilantro, togarashi"
         ]
       },
@@ -678,14 +678,14 @@
         "part": "miso",
         "name": "Miso soup",
         "items": [
-          "6 cups water",
-          "2 dashi packets",
+          "7 cups water",
+          "3 dashi packets",
           "4 dried shiitake + 1 cup hot water",
           "1 block tofu",
           "2 aburaage pouches",
           "1 pack enoki",
           "wakame or nori",
-          "5 tbsp white miso",
+          "6 tbsp white miso",
           "scallions"
         ]
       },
@@ -702,8 +702,8 @@
         "part": "table",
         "name": "Taco table",
         "items": [
-          "20 corn tortillas",
-          "2 avocados",
+          "30 corn tortillas",
+          "3 avocados",
           "sour cream or crema",
           "cilantro",
           "lime wedges"
@@ -734,7 +734,7 @@
       },
       {
         "part": "corn",
-        "text": "Oven 400°F. IN (dry skillet): corn, toss once.",
+        "text": "Oven 400°F. IN (dry skillet): half the corn, toss once. OUT. Repeat.",
         "secs": 240,
         "pan": "corn | mix"
       },
@@ -751,7 +751,7 @@
       {
         "part": "corn",
         "text": "7:05: corn cheese IN the oven.",
-        "secs": 780,
+        "secs": 960,
         "pan": "corn cheese | finish"
       },
       {
