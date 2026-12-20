@@ -1221,7 +1221,7 @@ function renderXmas(now){
   if (sleeps === 0) { head='<span class="big">🎄</span>'; line='<span style="font-size:30px;font-weight:900">Merry Christmas!</span><span style="font-size:15px;opacity:.85">Santa came! Go look under the tree.</span>'; }
   else {
     head='<span class="big">'+sleeps+'</span>';
-    line='<span style="font-size:13px;font-weight:800;letter-spacing:.12em;color:#FFD86B">COUNTDOWN TO CHRISTMAS</span><span style="font-size:26px;font-weight:900">'+(sleeps===1?'1 more sleep! Santa comes tonight!':sleeps+' more sleeps until Santa')+'</span><span style="font-size:14px;opacity:.85">'+XMAS_TIPS[now.getDate()%XMAS_TIPS.length]+' · tap for snow</span>';
+    line='<span style="font-size:13px;font-weight:800;letter-spacing:.12em;color:#FFD86B">COUNTDOWN TO CHRISTMAS</span><span style="font-size:26px;font-weight:900">'+(sleeps===1?'Christmas is tomorrow!':sleeps+' days until Christmas')+'</span><span style="font-size:14px;opacity:.85">'+XMAS_TIPS[now.getDate()%XMAS_TIPS.length]+' · tap for snow</span>';
   }
   box.innerHTML='<span class="lights">'+L+'</span>'+head+'<span style="display:flex;flex-direction:column;gap:2px">'+line+'</span>'+(sleeps>0?'<span class="tick" id="xTick"></span>':'')+'<span class="tree">🎄</span>';
   if (!box.dataset.snow) { box.dataset.snow = 1; snow(box, 14, true); }
