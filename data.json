@@ -2,22 +2,44 @@
   "date": "2026-12-20",
   "sample": false,
   "dinner": {
-    "title": "Not planned yet",
-    "meta": "Plan it in Snyder Hub and it shows up here."
+    "title": "Chipotle Chicken Tinga Tacos + Miso Soup",
+    "meta": "Slow cooker · medium-smoky heat · taco bar for 5 · rice for Dad · his: plain chicken"
   },
-  "useFirst": [],
+  "useFirst": [
+    {
+      "item": "Fresh chicken thighs",
+      "when": "Into the slow cooker by 1:00",
+      "hot": true
+    },
+    {
+      "item": "Cotija + corn",
+      "when": "Tonight"
+    }
+  ],
   "today": [
     [
-      "All day",
-      "Sunday"
+      "1:00 PM",
+      "Slow cooker on"
+    ],
+    [
+      "6:00 PM",
+      "Rice for Dad"
+    ],
+    [
+      "7:00 PM",
+      "Shred + sauce"
     ],
     [
       "Sunset",
       "{sunset}"
+    ],
+    [
+      "7:30 PM",
+      "Dinner with Mom + Dad"
     ]
   ],
   "tomorrow": "Not planned yet",
-  "groceries": "Plan the next meals before the next shop",
+  "groceries": "In Reminders: chicken thighs, fire-roasted tomatoes, red onion, tortillas, avocados, crema, limes, cilantro, tofu, scallions (+ check chipotles, corn, cotija)",
   "scenes": [],
   "daily": {
     "word": {
@@ -27,9 +49,9 @@
     },
     "lunch": "Leftovers first.",
     "admin": [
-      "Sunday reset: plan the week's dinners in Snyder Hub before Monday arrives.",
-      "Check the fridge and freezer before writing the grocery list.",
-      "Lay out daycare clothes and bag tonight so Monday morning runs smoothly."
+      "1:00: slow cooker on. Low 6 hr.",
+      "Parents arrive after a 6.5-hr flight: miso soup ready to sip.",
+      "Chicken holds on Warm up to 2 hr if the flight runs late."
     ],
     "wisdom": "“I don't get the Sunday scaries. I send Monday a pre-read, a pre-meeting invite and a pre-apology, so by 9 AM the week has already been deprioritized.”",
     "deploy": "Sign-off of the day: “Regards, pending stakeholder alignment on whether this email exists,”",
@@ -124,5 +146,369 @@
       }
     ]
   },
-  "recipe": null
+  "recipe": {
+    "title": "Chipotle Chicken Tinga Tacos + Miso Soup",
+    "facts": [
+      [
+        "Slow cooker on",
+        "1:00"
+      ],
+      [
+        "Hands-on",
+        "45 min total"
+      ],
+      [
+        "Dinner",
+        "7:30"
+      ],
+      [
+        "Yields",
+        "5 + leftovers"
+      ],
+      [
+        "Heat",
+        "Medium, smoky"
+      ]
+    ],
+    "tags": [
+      "Slow cooker",
+      "Mexi-Asian",
+      "Guests"
+    ],
+    "kidTag": "plain shredded chicken in a soft tortilla, corn + avocado on the side",
+    "shop": [
+      "**3 lb** boneless skinless chicken thighs · **1 can (14.5 oz)** fire-roasted diced tomatoes · **1** red onion · **20** corn tortillas · **2** avocados · sour cream or crema · **3** limes · cilantro · silken or soft tofu · scallions",
+      "Check / if out: yellow onion · garlic · chipotles in adobo · frozen corn · cotija · rice vinegar · honey · cumin · oregano · Kewpie · Tajín · dashi packets · white miso · rice"
+    ],
+    "prepAhead": [
+      "**1:00:** load the slow cooker (15 min). Everything else happens from 6:00 on.",
+      "Chicken holds on **Warm up to 2 hours** once sauced, so flight delays are fine."
+    ],
+    "prepNote": "slow cooker at 1:00",
+    "bowlsNote": "Fill these from 6:00 to 6:45.",
+    "bowls": [
+      {
+        "tag": "S",
+        "name": "Slow cooker load",
+        "when": "1:00",
+        "items": [
+          "**1** yellow onion, sliced, on the bottom · **4** garlic cloves, smashed",
+          "**3 lb** chicken thighs, straight from the package, laid flat",
+          "**1 can** tomatoes with juice · **1 tsp** cumin · **1 tsp** oregano · **1 tsp** salt",
+          "No chipotle yet, no extra liquid"
+        ]
+      },
+      {
+        "tag": "P",
+        "name": "Pickled onions",
+        "when": "6:15, jar or bowl",
+        "items": [
+          "**1** red onion, sliced thin",
+          "**½ cup** rice vinegar · **1 tsp** sugar · **½ tsp** salt"
+        ]
+      },
+      {
+        "tag": "R",
+        "name": "Rice for Dad",
+        "when": "6:00, Zojirushi",
+        "items": [
+          "**1½ cups** rice",
+          "When done: juice of **½** lime + chopped cilantro"
+        ]
+      },
+      {
+        "tag": "K",
+        "name": "Elote corn",
+        "when": "6:45",
+        "items": [
+          "**1½ cups** corn, patted dry",
+          "Cotija · **1 tbsp** Kewpie · lime · Tajín"
+        ]
+      },
+      {
+        "tag": "C",
+        "name": "Chipotle sauce",
+        "when": "small bowl, 6:45",
+        "items": [
+          "**2** chipotles, minced · **2 tbsp** adobo · **1 tbsp** honey",
+          "Extra adobo in a little bowl for the table"
+        ]
+      },
+      {
+        "tag": "M",
+        "name": "Miso soup",
+        "when": "7:10, medium pot",
+        "items": [
+          "**5 cups** water + **2** dashi packets",
+          "**1 block** tofu, in ½-inch cubes · wakame or torn nori",
+          "**4 tbsp** white miso · scallions, sliced"
+        ]
+      },
+      {
+        "tag": "T",
+        "name": "Table",
+        "when": "6:45",
+        "items": [
+          "Cilantro · avocado slices · lime wedges · sour cream",
+          "**20** corn tortillas + a clean towel"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "time": "1:00",
+        "lane": "pot",
+        "text": "Load slow cooker (S). **Low 6 hr.**",
+        "big": true
+      },
+      {
+        "time": "6:00",
+        "text": "Rice on for Dad (R)."
+      },
+      {
+        "time": "6:15",
+        "text": "Pickled onions (P)."
+      },
+      {
+        "time": "6:45",
+        "lane": "stove",
+        "text": "Elote corn **4 min** → **OUT**. Fill C + T."
+      },
+      {
+        "time": "7:00",
+        "lane": "pot",
+        "text": "Chicken **OUT**, shred. His scoop **OUT**. Sauce in, chicken **BACK IN**, Warm."
+      },
+      {
+        "time": "7:10",
+        "lane": "stove",
+        "text": "Miso soup (M), **10 min**."
+      },
+      {
+        "time": "7:20",
+        "lane": "stove",
+        "text": "Warm tortillas, **30 sec** a side."
+      },
+      {
+        "time": "7:30",
+        "text": "Dinner.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "title": "Slow cooker · 1:00",
+        "note": "",
+        "steps": [
+          [
+            "IN (slow cooker): **onion + garlic** on the bottom.",
+            "",
+            "onion, garlic | chicken"
+          ],
+          [
+            "IN: **chicken thighs**, out of the package, laid flat on the onions.",
+            "",
+            "onion, chicken | tomatoes"
+          ],
+          [
+            "IN: **tomatoes with juice, cumin, oregano, salt** over the top. No chipotle, no extra liquid.",
+            "",
+            "everything | chipotle sauce (7:00)"
+          ],
+          [
+            "Lid on. **Low 6 hours.**",
+            "",
+            "tinga base | —"
+          ]
+        ]
+      },
+      {
+        "title": "Toppings · 6:00–6:45",
+        "note": "",
+        "steps": [
+          [
+            "Rice cooker: **1½ cups** rice for Dad. Start it.",
+            "",
+            "— | —"
+          ],
+          [
+            "Pickled onions: red onion + vinegar + sugar + salt in a jar. Stir, let sit.",
+            "",
+            "— | —"
+          ],
+          [
+            "IN (dry skillet, medium-high): **corn**. **4 min**, toss once, until charred spots.",
+            "",
+            "corn | elote mix"
+          ],
+          [
+            "OUT → bowl: **corn**. Stir in cotija, Kewpie, lime, Tajín.",
+            "",
+            "empty | tortillas"
+          ]
+        ]
+      },
+      {
+        "title": "Finish the chicken · 7:00",
+        "note": "Pull his portion before the chipotle goes in.",
+        "steps": [
+          [
+            "OUT → sheet pan: **chicken**. Shred with 2 forks.",
+            "",
+            "liquid | chicken, chipotle sauce"
+          ],
+          [
+            "OUT → his bowl: **a scoop of plain chicken**.",
+            "",
+            "liquid | chicken, chipotle sauce"
+          ],
+          [
+            "IN (slow cooker liquid): **chipotle sauce (C)**. Stir.",
+            "",
+            "chipotle sauce | chicken"
+          ],
+          [
+            "BACK IN: **chicken**. Stir. Set to **Warm**, 15 min to soak it up.",
+            "",
+            "tinga | —"
+          ]
+        ]
+      },
+      {
+        "title": "Miso soup · 7:10",
+        "note": "Never boil after the miso goes in.",
+        "steps": [
+          [
+            "IN (pot): **5 cups water + 2 dashi packets**. Simmer **5 min**. OUT: packets.",
+            "",
+            "dashi | tofu, miso"
+          ],
+          [
+            "IN: **tofu + wakame/nori**. **2 min.**",
+            "",
+            "soup | miso"
+          ],
+          [
+            "Heat off. Whisk **4 tbsp miso** into a ladle of broth, then stir it in. Scallions on top.",
+            "",
+            "miso soup | —"
+          ]
+        ]
+      },
+      {
+        "title": "Tortillas · 7:20",
+        "note": "",
+        "steps": [
+          [
+            "IN (dry skillet, medium-high): tortillas, **30 sec** a side. OUT → stack in a towel.",
+            "",
+            "tortillas | —"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Taco bar: tinga, pickled onions, elote corn, avocado, crema, cilantro, lime, extra chipotle sauce.",
+      "Dad: tinga over cilantro-lime rice, if he'd rather skip tortillas.",
+      "Elias: plain chicken in a soft tortilla, corn + avocado on the side.",
+      "Miso soup to start, especially after the flight."
+    ],
+    "forTomorrow": [
+      "Leftover tinga: tacos, quesadillas or lunch bowls. Keeps 4 days.",
+      "Leftover pickled onions keep 2 weeks in the fridge."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain tinga chicken quesadilla + corn. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "name": "Tinga",
+        "items": [
+          "3 lb boneless chicken thighs",
+          "1 can (14.5 oz) fire-roasted diced tomatoes",
+          "1 yellow onion",
+          "4 garlic cloves",
+          "1 tsp cumin",
+          "1 tsp dried oregano",
+          "1 tsp salt",
+          "2 chipotles + 2 tbsp adobo",
+          "1 tbsp honey"
+        ]
+      },
+      {
+        "name": "Toppings",
+        "items": [
+          "1 red onion + ½ cup rice vinegar, 1 tsp sugar, ½ tsp salt",
+          "1½ cups corn, cotija, 1 tbsp Kewpie, lime, Tajín",
+          "2 avocados",
+          "sour cream or crema",
+          "cilantro",
+          "3 limes",
+          "20 corn tortillas"
+        ]
+      },
+      {
+        "name": "Miso soup",
+        "items": [
+          "5 cups water",
+          "2 dashi packets",
+          "1 block silken or soft tofu",
+          "wakame or nori",
+          "4 tbsp white miso",
+          "scallions"
+        ]
+      },
+      {
+        "name": "Dad's rice",
+        "items": [
+          "1½ cups rice",
+          "½ lime",
+          "cilantro"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "1:00: onion + garlic, chicken, tomatoes + spices into the slow cooker. Low 6 hr.",
+        "secs": 0
+      },
+      {
+        "text": "6:00: rice on for Dad.",
+        "secs": 0
+      },
+      {
+        "text": "6:15: pickled onions.",
+        "secs": 0
+      },
+      {
+        "text": "6:45: char the corn, dry pan. OUT, mix with cotija, Kewpie, lime, Tajín.",
+        "secs": 240,
+        "pan": "corn | elote mix"
+      },
+      {
+        "text": "7:00: chicken OUT, shred. His scoop OUT. Chipotle sauce in, chicken BACK IN. Warm.",
+        "secs": 0
+      },
+      {
+        "text": "7:10: dashi simmer, then remove packets.",
+        "secs": 300,
+        "pan": "dashi | tofu, miso"
+      },
+      {
+        "text": "Tofu + wakame in.",
+        "secs": 120,
+        "pan": "soup | miso"
+      },
+      {
+        "text": "Heat off, whisk in miso. Scallions.",
+        "secs": 0
+      },
+      {
+        "text": "7:20: warm tortillas, 30 sec a side, into a towel.",
+        "secs": 0
+      },
+      {
+        "text": "7:30: dinner.",
+        "secs": 0
+      }
+    ]
+  }
 }
