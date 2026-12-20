@@ -177,7 +177,7 @@
     ],
     "kidTag": "plain shredded chicken in a soft tortilla, corn + avocado on the side",
     "shop": [
-      "**3 lb** boneless skinless chicken thighs · **1 can (14.5 oz)** fire-roasted diced tomatoes · **1** red onion · **20** corn tortillas · **2** avocados · sour cream or crema · **3** limes · cilantro · silken or soft tofu · scallions",
+      "**3 lb** boneless skinless chicken thighs · **1 can (14.5 oz)** fire-roasted diced tomatoes · **1** red onion · **20** corn tortillas · **2** avocados · sour cream or crema · **3** limes · cilantro · silken or soft tofu · scallions · enoki · baby spinach · aburaage (optional)",
       "Check / if out: yellow onion · garlic · chipotles in adobo · frozen corn · cotija · rice vinegar · honey · cumin · oregano · Kewpie · Tajín · dashi packets · white miso · rice"
     ],
     "prepAhead": [
@@ -236,12 +236,16 @@
       },
       {
         "tag": "M",
-        "name": "Miso soup",
-        "when": "7:10, medium pot",
+        "name": "Miso soup, the works",
+        "when": "soak at 6:15, cook 7:05",
         "items": [
-          "**5 cups** water + **2** dashi packets",
-          "**1 block** tofu, in ½-inch cubes · wakame or torn nori",
-          "**4 tbsp** white miso · scallions, sliced"
+          "**6 cups** water + **2** dashi packets",
+          "**4** dried shiitake, soaked in **1 cup** hot water at 6:15 (sliced; add the soaking water too)",
+          "**1 block** tofu, ½-inch cubes · **2** aburaage pouches, sliced thin (optional)",
+          "**1 pack** enoki, base cut off, pulled apart",
+          "Wakame (soak 5 min, snip) or torn nori",
+          "**2** big handfuls baby spinach",
+          "**5 tbsp** white miso · scallions, sliced"
         ]
       },
       {
@@ -267,6 +271,10 @@
       },
       {
         "time": "6:15",
+        "text": "Shiitake into hot water to soak."
+      },
+      {
+        "time": "6:15",
         "text": "Pickled onions (P)."
       },
       {
@@ -280,9 +288,9 @@
         "text": "Chicken **OUT**, shred. His scoop **OUT**. Sauce in, chicken **BACK IN**, Warm."
       },
       {
-        "time": "7:10",
+        "time": "7:05",
         "lane": "stove",
-        "text": "Miso soup (M), **10 min**."
+        "text": "Miso soup, the works (M), **12 min**."
       },
       {
         "time": "7:20",
@@ -375,21 +383,26 @@
         ]
       },
       {
-        "title": "Miso soup · 7:10",
+        "title": "Miso soup, the works · 7:05",
         "note": "Never boil after the miso goes in.",
         "steps": [
           [
-            "IN (pot): **5 cups water + 2 dashi packets**. Simmer **5 min**. OUT: packets.",
+            "IN (pot): **6 cups water + 2 dashi packets + shiitake and their soaking water** (leave the grit). Simmer **5 min**. OUT: dashi packets.",
             "",
-            "dashi | tofu, miso"
+            "dashi + shiitake | tofu, enoki, greens, miso"
           ],
           [
-            "IN: **tofu + wakame/nori**. **2 min.**",
+            "IN: **tofu, aburaage, enoki**. Simmer **3 min**.",
+            "",
+            "soup | wakame, spinach, miso"
+          ],
+          [
+            "IN: **wakame + spinach**. **1 min**, until the spinach wilts.",
             "",
             "soup | miso"
           ],
           [
-            "Heat off. Whisk **4 tbsp miso** into a ladle of broth, then stir it in. Scallions on top.",
+            "Heat off. Whisk **5 tbsp miso** into a ladle of broth, then stir it in. Scallions on top. Taste: more miso if you want it richer.",
             "",
             "miso soup | —"
           ]
@@ -446,13 +459,17 @@
         ]
       },
       {
-        "name": "Miso soup",
+        "name": "Miso soup, the works",
         "items": [
-          "5 cups water",
+          "6 cups water",
           "2 dashi packets",
+          "4 dried shiitake + 1 cup hot water",
           "1 block silken or soft tofu",
+          "2 aburaage pouches (optional)",
+          "1 pack enoki",
           "wakame or nori",
-          "4 tbsp white miso",
+          "2 handfuls baby spinach",
+          "5 tbsp white miso",
           "scallions"
         ]
       },
