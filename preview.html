@@ -170,6 +170,9 @@ body.night .prep.done{background:#2B3318}
 .xmas .tick span{display:flex;flex-direction:column;align-items:center;background:rgba(255,255,255,.12);border-radius:12px;padding:6px 10px;min-width:58px}
 .xmas .tick b{font-size:26px;font-variant-numeric:tabular-nums}
 .xmas .tick i{font-style:normal;font-size:10px;font-weight:800;letter-spacing:.12em;opacity:.7}
+.snowfall{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
+.snowfall i{position:absolute;top:-20px;color:#fff;font-style:normal;text-shadow:0 0 4px rgba(120,140,170,.6);animation:screenfall linear infinite}
+@keyframes screenfall{to{transform:translate(var(--dx),110vh) rotate(360deg)}}
 .hanuk{grid-column:1/-1;background:#1E2A4A;color:#F4F6F6;border-radius:18px;min-height:74px;display:flex;align-items:center;justify-content:space-between;padding:6px 24px}
 /* finger scrolling inside any area that runs long */
 .card{min-height:0}
@@ -1340,6 +1343,25 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
     img.src = url;
   });
   paint();
+})();
+
+/* ---------- Screen snow: Dec 19–21, 2026 (Alex asked for a couple of snowy days). ?snow=1 forces it on. ---------- */
+(function(){
+  var now = new Date(), on = /snow=1/.test(location.search) || (now >= new Date(2026, 11, 19) && now < new Date(2026, 11, 22));
+  if (!on) return;
+  var layer = document.createElement("div"); layer.className = "snowfall";
+  for (var i = 0; i < 45; i++) {
+    var f = document.createElement("i"), d = 8 + Math.random() * 10;
+    f.textContent = Math.random() < .5 ? "❄" : "•";
+    f.style.left = (Math.random() * 100) + "%";
+    f.style.fontSize = (8 + Math.random() * 16) + "px";
+    f.style.opacity = (.45 + Math.random() * .5).toFixed(2);
+    f.style.setProperty("--dx", (Math.random() * 80 - 40) + "px");
+    f.style.animationDuration = d + "s"; f.style.animationDelay = (-Math.random() * d) + "s";
+    layer.appendChild(f);
+  }
+  document.body.appendChild(layer);
+  setTimeout(function(){ layer.remove(); }, Math.max(0, new Date(2026, 11, 22) - now));
 })();
 </script>
 </body>

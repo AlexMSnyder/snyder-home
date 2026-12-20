@@ -155,6 +155,24 @@ body.night .prep.done{background:#2B3318}
 .candle.sh{height:46px;margin:0 10px}
 .candle.lit{background:#F4F6F6}
 .candle.lit::after{content:"";position:absolute;left:50%;top:-20px;width:12px;height:18px;margin-left:-6px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#FFF6C8 0,#FFD24A 45%,#FF9A1F 80%);box-shadow:0 0 14px 4px rgba(255,190,60,.55)}
+.xmas{grid-column:1/-1;position:relative;overflow:hidden;background:linear-gradient(100deg,#0F3B2E,#145A3F 60%,#0F3B2E);color:#FFF8EC;border-radius:18px;min-height:86px;display:flex;align-items:center;gap:22px;padding:12px 24px 8px;border:none;font:inherit;text-align:left;cursor:pointer}
+.xmas .lights{position:absolute;left:0;right:0;top:0;height:16px;display:flex;justify-content:space-around;pointer-events:none}
+.xmas .lights::before{content:"";position:absolute;left:0;right:0;top:3px;height:2px;background:rgba(0,0,0,.35);border-radius:2px}
+.xmas .bulb{width:9px;height:13px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;margin-top:4px;animation:twinkle 1.6s infinite ease-in-out;box-shadow:0 0 10px currentColor;background:currentColor}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.25}}
+.xmas .flake{position:absolute;top:-12px;color:#fff;opacity:.85;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(120px) rotate(200deg)}}
+.xmas .big{font-family:'Playfair Display',serif;font-weight:900;font-size:64px;line-height:.9;color:#FFD86B;text-shadow:0 3px 0 #9B2C2C;min-width:76px;text-align:center}
+.xmas .tree{font-size:52px;line-height:1;transition:transform .2s}
+.xmas.jiggle .tree{animation:jig .5s ease-in-out 2}
+@keyframes jig{25%{transform:rotate(-12deg) scale(1.1)}75%{transform:rotate(12deg) scale(1.1)}}
+.xmas .tick{margin-left:auto;display:flex;gap:8px}
+.xmas .tick span{display:flex;flex-direction:column;align-items:center;background:rgba(255,255,255,.12);border-radius:12px;padding:6px 10px;min-width:58px}
+.xmas .tick b{font-size:26px;font-variant-numeric:tabular-nums}
+.xmas .tick i{font-style:normal;font-size:10px;font-weight:800;letter-spacing:.12em;opacity:.7}
+.snowfall{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
+.snowfall i{position:absolute;top:-20px;color:#fff;font-style:normal;text-shadow:0 0 4px rgba(120,140,170,.6);animation:screenfall linear infinite}
+@keyframes screenfall{to{transform:translate(var(--dx),110vh) rotate(360deg)}}
 .hanuk{grid-column:1/-1;background:#1E2A4A;color:#F4F6F6;border-radius:18px;min-height:74px;display:flex;align-items:center;justify-content:space-between;padding:6px 24px}
 /* finger scrolling inside any area that runs long */
 .card{min-height:0}
@@ -968,6 +986,7 @@ function tick(){
   renderStrip(now);
   if ($("calGrid")) renderCalendar(now);
   renderHanukkah(now);
+  renderXmas(now);
   // schedule: a tap wins until the next 4 AM / 9 AM / 10 PM switch
   if (override && now.getTime() >= override.until) override = null;
   if (!override && view !== scheduled(now)) { closeOverlays(); show(scheduled(now)); }
@@ -1024,6 +1043,7 @@ setLR(store("lr") || "");
 var KEY_DATES = [
   { date: "2026-12-04", label: "Hanukkah · first candle tonight" },
   { date: "2026-12-11", label: "Hanukkah · eighth candle" },
+  { date: "2026-12-25", label: "Christmas" },
   { date: "2026-12-31", label: "New Year's Eve" },
   { date: "2027-01-30", label: "Little guy turns 3" },
   { date: "2027-08-23", label: "Daddy's birthday" },
@@ -1185,6 +1205,48 @@ function renderHanukkah(now){
 }
 
 
+/* ---------- Christmas countdown (Dec 1 – Dec 25). Preview: ?xmas=N shows N sleeps to go. ---------- */
+var XMAS_TIPS=["Elf check: is everyone being nice?","Cookies for Santa: ready?","Reindeer are stretching.","Leave carrots for the reindeer!","Wrapping-paper level: dangerous.","Santa is checking the list twice.","The North Pole reports: on schedule."];
+function renderXmas(now){
+  var row = $("hScenes"), box = $("xmasBox");
+  var forced = (location.search.match(/xmas=(\d+)/) || [])[1];
+  var target = new Date(now.getFullYear(), 11, 25), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var sleeps = forced != null ? +forced : Math.round((target - today) / 864e5);
+  if (now.getMonth() !== 11 || sleeps < 0 || sleeps > 24) { if (box) box.remove(); return; }
+  if (!box) {
+    box = document.createElement("button"); box.id = "xmasBox"; box.className = "xmas";
+    row.parentNode.insertBefore(box, $("hanukBox") || row);
+    box.addEventListener("click", function(){ box.classList.remove("jiggle"); void box.offsetWidth; box.classList.add("jiggle"); snow(box, 26); });
+  }
+  var cols=["#FF5A5A","#FFD86B","#6BE38B","#6BB8FF","#FF9AE0"], L='';
+  for (var i=0;i<26;i++) L+='<span class="bulb" style="color:'+cols[i%5]+';animation-delay:'+(i%5*0.3)+'s"></span>';
+  var head, line;
+  if (sleeps === 0) { head='<span class="big">🎄</span>'; line='<span style="font-size:30px;font-weight:900">Merry Christmas!</span><span style="font-size:15px;opacity:.85">Santa came! Go look under the tree.</span>'; }
+  else {
+    head='<span class="big">'+sleeps+'</span>';
+    line='<span style="font-size:13px;font-weight:800;letter-spacing:.12em;color:#FFD86B">COUNTDOWN TO CHRISTMAS</span><span style="font-size:26px;font-weight:900">'+(sleeps===1?'Christmas is tomorrow!':sleeps+' days until Christmas')+'</span><span style="font-size:14px;opacity:.85">'+XMAS_TIPS[now.getDate()%XMAS_TIPS.length]+' · tap for snow</span>';
+  }
+  box.innerHTML='<span class="lights">'+L+'</span>'+head+'<span style="display:flex;flex-direction:column;gap:2px">'+line+'</span>'+(sleeps>0?'<span class="tick" id="xTick"></span>':'')+'<span class="tree">🎄</span>';
+  if (!box.dataset.snow) { box.dataset.snow = 1; snow(box, 14, true); }
+  else snow(box, 14, true);
+  tickXmas();
+}
+function snow(box, n, loop){
+  for (var i=0;i<n;i++){ var f=document.createElement("span"); f.className="flake"; f.textContent="❄";
+    f.style.left=(Math.random()*100)+"%"; f.style.fontSize=(10+Math.random()*12)+"px";
+    var d=3+Math.random()*4; f.style.animationDuration=d+"s"; f.style.animationDelay=(loop?Math.random()*d:Math.random()*.4)+"s";
+    if (!loop) { f.style.animationIterationCount=1; setTimeout(function(x){ return function(){ x.remove(); }; }(f), (d+0.5)*1000); }
+    box.appendChild(f); }
+}
+function tickXmas(){
+  var t=$("xTick"); if(!t) return;
+  var now=new Date(), target=new Date(now.getFullYear(),11,25), ms=Math.max(0,target-now);
+  var d=Math.floor(ms/864e5), h=Math.floor(ms/36e5)%24, m=Math.floor(ms/6e4)%60, s2=Math.floor(ms/1e3)%60;
+  function p(x){ return String(x).padStart(2,"0"); }
+  t.innerHTML='<span><b>'+d+'</b><i>DAYS</i></span><span><b>'+p(h)+'</b><i>HRS</i></span><span><b>'+p(m)+'</b><i>MIN</i></span><span><b>'+p(s2)+'</b><i>SEC</i></span>';
+}
+setInterval(tickXmas, 1000);
+
 /* ---------- this day in history (Wikipedia "On this day", family-friendly filter) ---------- */
 var HIST = [], hi = 0;
 var HIST_SKIP = /\b(war|wars|killed|kill|kills|massacre|attack|attacks|bomb|bombing|bombed|death|deaths|died|dies|murder|murdered|shot|shooting|assassinat\w*|terror\w*|genocide|crash|crashes|disaster|executed|execution|battle|invad\w*|invasion|riot|riots|hostage|earthquake|hurricane|tsunami|famine|plague|slave\w*|nazi\w*|holocaust|suicide|abuse|explosion|sinks|sank|wreck|coup|troops|army|military|soldiers|missile|nuclear|weapon\w*|arrested|prison|trial|sentenced|fire kills)\b/i;
@@ -1281,6 +1343,25 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
     img.src = url;
   });
   paint();
+})();
+
+/* ---------- Screen snow: Dec 19–21, 2026 (Alex asked for a couple of snowy days). ?snow=1 forces it on. ---------- */
+(function(){
+  var now = new Date(), on = /snow=1/.test(location.search) || (now >= new Date(2026, 11, 19) && now < new Date(2026, 11, 22));
+  if (!on) return;
+  var layer = document.createElement("div"); layer.className = "snowfall";
+  for (var i = 0; i < 45; i++) {
+    var f = document.createElement("i"), d = 8 + Math.random() * 10;
+    f.textContent = Math.random() < .5 ? "❄" : "•";
+    f.style.left = (Math.random() * 100) + "%";
+    f.style.fontSize = (8 + Math.random() * 16) + "px";
+    f.style.opacity = (.45 + Math.random() * .5).toFixed(2);
+    f.style.setProperty("--dx", (Math.random() * 80 - 40) + "px");
+    f.style.animationDuration = d + "s"; f.style.animationDelay = (-Math.random() * d) + "s";
+    layer.appendChild(f);
+  }
+  document.body.appendChild(layer);
+  setTimeout(function(){ layer.remove(); }, Math.max(0, new Date(2026, 11, 22) - now));
 })();
 </script>
 </body>
