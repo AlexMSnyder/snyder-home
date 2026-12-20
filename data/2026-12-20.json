@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-20",
+  "sample": false,
+  "dinner": {
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
+  },
+  "useFirst": [],
+  "today": [
+    [
+      "All day",
+      "Sunday"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "sheleg",
+      "he": "שֶׁלֶג",
+      "en": "snow"
+    },
+    "lunch": "Leftovers first.",
+    "admin": [
+      "Sunday reset: plan the week's dinners in Snyder Hub before Monday arrives.",
+      "Check the fridge and freezer before writing the grocery list.",
+      "Lay out daycare clothes and bag tonight so Monday morning runs smoothly."
+    ],
+    "wisdom": "“I don't get the Sunday scaries. I send Monday a pre-read, a pre-meeting invite and a pre-apology, so by 9 AM the week has already been deprioritized.”",
+    "deploy": "Sign-off of the day: “Regards, pending stakeholder alignment on whether this email exists,”",
+    "activity": "<b>Activity:</b> tear white paper into little “snowflakes,” toss them up together and shout “sheleg!” as they float down, then race to scoop them into a bowl",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "reflective",
+        "fun": "Sunday energy: inbox at zero, calendar unbooked, and not a single stakeholder in sight. Hold the line.",
+        "lucky": "Lucky: pearl white · 6 · mid-morning",
+        "reading": "A quiet, reflective Sunday helps you restore the balance you value most. The stars favor tidying loose ends at home and setting gentle intentions for the week, rather than rushing into anything new. Small kindnesses come back to you quickly today.",
+        "overview": "A quiet, reflective Sunday helps you restore the balance you value most. The stars favor tidying loose ends at home and setting gentle intentions for the week, rather than rushing into anything new. Small kindnesses come back to you quickly today.",
+        "sections": [
+          [
+            "Love",
+            "Warmth flows easily at home; an unhurried conversation or a shared walk strengthens the bond more than any grand gesture."
+          ],
+          [
+            "Career",
+            "Ideas for the coming week arrive clearly. Note them down and save the action for Monday, when your diplomacy will land best."
+          ],
+          [
+            "Money",
+            "A sensible day to review upcoming expenses and set a simple budget for the busy week ahead. Avoid impulse online buys."
+          ],
+          [
+            "Health",
+            "Rest and fresh air restore you. Keep screens away for a stretch and go to bed a little earlier tonight."
+          ]
+        ],
+        "do": "Do set three calm priorities for the week.",
+        "dont": "Opening the work laptop “just to check.”"
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "steady",
+        "fun": "An unplanned dinner board on a Sunday: for a Virgo, that's not a gap, that's a project.",
+        "lucky": "Lucky: forest green · 4 · early afternoon",
+        "reading": "Your practical side shines today, making it a strong moment to organize the household and prepare for the week ahead. Steady effort pays off, but the stars caution against perfectionism. Finish what matters, then let yourself rest.",
+        "overview": "Your practical side shines today, making it a strong moment to organize the household and prepare for the week ahead. Steady effort pays off, but the stars caution against perfectionism. Finish what matters, then let yourself rest.",
+        "sections": [
+          [
+            "Love",
+            "Patience and a light touch at home go further than solving every small problem; share the load and the laughs."
+          ],
+          [
+            "Career",
+            "A clear plan for the week takes shape easily. Write it down, keep it simple, and trust it on Monday."
+          ],
+          [
+            "Money",
+            "Good day to match plans to what's already in the house before spending. Small savings add up this week."
+          ],
+          [
+            "Health",
+            "Mind your posture and hydration. A short walk after lunch keeps energy even through the evening."
+          ]
+        ],
+        "do": "Do plan the week's dinners in one sitting.",
+        "dont": "Redoing a task that was already good enough."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "inventive",
+        "fun": "Plans to discover that paper snow is, in fact, the best snow. Will demand an encore. Several.",
+        "lucky": "Lucky: sky blue · 3 · after nap",
+        "reading": "Aquarius brings an original, curious spark today, which means testing how everything works, including gravity, several times. Friendly vibes are strong too, so expect giggles, big hugs and a cozy family Sunday.",
+        "overview": "Aquarius brings an original, curious spark today, which means testing how everything works, including gravity, several times. Friendly vibes are strong too, so expect giggles, big hugs and a cozy family Sunday.",
+        "sections": [
+          [
+            "Love",
+            "Social stars: lots of cuddles and silly faces with Abba and Daddy, plus a big wave for anyone at the window."
+          ],
+          [
+            "Career",
+            "Inventive streak: a new skill is in reach, like tossing something up and almost catching it."
+          ],
+          [
+            "Money",
+            "Saver energy: one favorite toy gets tucked away somewhere very secret, to be rediscovered at bedtime."
+          ],
+          [
+            "Health",
+            "A good nap and some time out in the crisp air keep the forecast bright. Bundle up first."
+          ]
+        ],
+        "do": "Do shout “sheleg!” when the paper snow falls.",
+        "dont": "Eating the snowflakes. They are paper."
+      }
+    ]
+  },
+  "recipe": null
+}
