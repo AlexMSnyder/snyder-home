@@ -459,6 +459,7 @@ body.night .act.out{background:#4A2A14;color:#FFC690}body.night .act.back{backgr
     </div>
   </div>
   <div class="row" id="rTags" style="gap:10px"></div>
+  <div class="seg" id="rParts" style="align-self:flex-start;display:none;flex-wrap:wrap"></div>
 
   <div id="rCard" style="display:grid;grid-template-columns:400px minmax(0,1fr);gap:16px;flex-grow:1;min-height:0">
     <div class="card dl" style="gap:6px"><span class="dlh">Ingredients</span><div id="rIng" class="scroll fade-bottom" style="padding-bottom:18px"></div></div>
@@ -823,7 +824,25 @@ function renderStrip(now){
 }
 
 /* ---------- recipe ---------- */
-var R = { mode: "card", i: 0, left: 0, running: false, tick: null, got: [] };
+var R = { mode: "card", i: 0, left: 0, running: false, tick: null, got: [], part: "main" };
+/* Part tabs: a recipe may list parts [{id,name,prep,shop,together}]; bowls, cook sections, gamePlan lines, ingredientGroups and steps carry part:id. Main shows everything. */
+function cur(){
+  var r = DATA.recipe; if (!r || !r.parts || !r.parts.length || !R.part || R.part === "main") return r;
+  var p = R.part, P = r.parts.filter(function(x){ return x.id === p; })[0] || {};
+  function f(a){ return (a || []).filter(function(x){ return x && x.part === p; }); }
+  var o = {}; for (var k in r) o[k] = r[k];
+  o.bowls = f(r.bowls); o.cook = f(r.cook); o.gamePlan = f(r.gamePlan); o.ingredientGroups = f(r.ingredientGroups); o.steps = f(r.steps);
+  if (!o.steps.length) o.steps = [{ text: "Nothing to cook for this part. Check the bowls.", secs: 0 }];
+  o.prepAhead = P.prep || []; o.prepNote = ""; o.shop = P.shop || []; o.together = P.together || []; o.forTomorrow = P.forTomorrow || []; o.lunchbox = "";
+  o.bowlsNote = P.bowlsNote || ""; o.gameNote = "";
+  return o;
+}
+function renderParts(){
+  var r = DATA.recipe, el = $("rParts"); if (!el) return;
+  if (!r || !r.parts || !r.parts.length) { el.style.display = "none"; el.innerHTML = ""; return; }
+  el.style.display = "flex";
+  el.innerHTML = [{ id: "main", name: "Main" }].concat(r.parts).map(function(p){ return '<button data-part="' + esc(p.id) + '" class="' + ((R.part || "main") === p.id ? "sel" : "") + '">' + esc(p.name) + '</button>'; }).join("");
+}
 var QTY = /^((?:about |~)?[\d½¼¾⅓⅔⅛⅜⅝⅞][\d½¼¾⅓⅔⅛⅜⅝⅞\/\.\s–-]*(?:\s?(?:lb|lbs|oz|cups?|tbsp|tsp|qt|quarts?|ml|g|cloves?|large|small|medium|sheets?|bunch(?:es)?|cans?|packets?|pinch))?\.?)(\s)/i;
 function boldQty(t){ return esc(t).replace(QTY, "<b>$1</b>$2"); }
 function ingredientGroups(r){
@@ -853,7 +872,7 @@ function factsFor(r){
 function mdb(t){ return esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>"); }
 /* Action tags: a step that starts "IN:", "OUT → side plate:", "BACK IN:", "STAYS:" or "HOLD:" gets a coloured tag */
 function act(t){
-  var m = String(t).match(/^(BACK IN|IN|OUT(?:\s*(?:→|->)\s*[^:]+)?|STAYS|HOLD)\s*:\s*/);
+  var m = String(t).match(/^((?:BACK IN|IN|STAYS|HOLD)(?:\s*\([^)]*\))?|OUT(?:\s*(?:→|->)\s*[^:]+)?)\s*:\s*/);
   if (!m) return mdb(t);
   var k = m[1].indexOf("BACK") === 0 ? "back" : m[1].indexOf("OUT") === 0 ? "out" : m[1].toLowerCase();
   return '<span class="act ' + k + '">' + esc(m[1].replace("->", "→")) + '</span>' + mdb(t.slice(m[0].length));
@@ -864,7 +883,8 @@ function renderRecipe(){
   $("rTitle").textContent = r.title;
   $("rTags").innerHTML = '<div class="facts">' + factsFor(r).map(function(f){ return '<div><span>' + esc(f[0]) + '</span><b>' + esc(f[1]) + '</b></div>'; }).join("") + '</div>' +
     (r.kidTag ? '<span style="flex:1;min-width:0;font-size:14px;font-weight:800;background:var(--dark);color:var(--accent);border-radius:14px;padding:8px 14px;line-height:1.3">Little guy: ' + esc(r.kidTag) + '</span>' : '');
-  if (r.bowls || r.gamePlan) { renderStandard(r); renderRecipeMode(); return; }
+  renderParts();
+  if (r.bowls || r.gamePlan) { renderStandard(cur()); renderRecipeMode(); return; }
   $("rCard").querySelector(".dlh").textContent = "Ingredients";
   $("rCard").querySelectorAll(".dlh")[1].textContent = "Directions";
   var groups = ingredientGroups(r);
@@ -905,7 +925,7 @@ function renderStandard(r){
 }
 function prepItems(r){ return r.ingredientGroups ? [].concat.apply([], r.ingredientGroups.map(function(g){ return g.items; })) : r.ingredients; }
 function renderRecipeMode(){
-  var r = DATA.recipe;
+  var r = cur();
   [].forEach.call($("rSeg").children, function(b){ b.classList.toggle("sel", b.dataset.mode === R.mode); });
   $("rCard").style.display = R.mode === "card" ? "grid" : "none";
   $("rPrep").style.display = R.mode === "prep" ? "flex" : "none";
@@ -945,10 +965,10 @@ document.addEventListener("click", function(e){
   var t = e.target.closest("[data-mz]"); if (!t) return;
   R.mz = R.mz || []; var k = t.dataset.mz, j = R.mz.indexOf(k);
   if (j === -1) R.mz.push(k); else R.mz.splice(j, 1);
-  renderMise(DATA.recipe);
+  renderMise(cur());
 });
 function stopTick(){ if (R.tick){ clearInterval(R.tick); R.tick = null; } R.running = false; }
-function goStep(i){ stopTick(); R.i = i; R.left = DATA.recipe.steps[i].secs; renderRecipeMode(); }
+function goStep(i){ stopTick(); R.i = i; R.left = cur().steps[i].secs; renderRecipeMode(); }
 function beep(){ try { var c = new (window.AudioContext||window.webkitAudioContext)(); [0, .35, .7].forEach(function(t){ var o=c.createOscillator(), g=c.createGain(); o.frequency.value=880; o.connect(g); g.connect(c.destination); g.gain.setValueAtTime(.25,c.currentTime+t); o.start(c.currentTime+t); o.stop(c.currentTime+t+.22); }); } catch(e){} }
 
 /* ---------- views, schedule, night ---------- */
@@ -998,7 +1018,7 @@ function tick(){
 
 /* ---------- taps ---------- */
 document.addEventListener("click", function(e){
-  var t = e.target.closest("[data-go],[data-open],[data-close],[data-back],[data-star],[data-admin],[data-mode],[data-prep],[data-scene]");
+  var t = e.target.closest("[data-go],[data-open],[data-close],[data-back],[data-star],[data-admin],[data-mode],[data-prep],[data-scene],[data-part]");
   if (!t) return;
   if (t.dataset.go) { closeOverlays(); show(t.dataset.go, true); }
   else if (t.dataset.open) openOverlay(t.dataset.open);
@@ -1010,7 +1030,8 @@ document.addEventListener("click", function(e){
     var i = +t.dataset.admin, k = done.indexOf(i); if (k === -1) done.push(i); else done.splice(k, 1);
     store(key, JSON.stringify(done)); renderAdmin();
   }
-  else if (t.dataset.mode) { stopTick(); R.mode = t.dataset.mode; if (R.mode === "steps") R.left = R.left || DATA.recipe.steps[R.i].secs; renderRecipeMode(); }
+  else if (t.dataset.part) { stopTick(); R.part = t.dataset.part; R.i = 0; R.got = []; R.mz = []; R.left = (cur().steps[0] || {}).secs || 0; renderParts(); if (DATA.recipe.bowls || DATA.recipe.gamePlan) renderStandard(cur()); renderRecipeMode(); }
+  else if (t.dataset.mode) { stopTick(); R.mode = t.dataset.mode; if (R.mode === "steps") R.left = R.left || cur().steps[R.i].secs; renderRecipeMode(); }
   else if (t.dataset.prep) { var p = +t.dataset.prep, j = R.got.indexOf(p); if (j === -1) R.got.push(p); else R.got.splice(j, 1); renderRecipeMode(); }
   else if (t.dataset.scene) {
     var s = DATA.scenes[+t.dataset.scene];
@@ -1024,9 +1045,9 @@ $("tGo").onclick = function(){
   R.tick = setInterval(function(){ R.left--; if (R.left <= 0) { R.left = 0; stopTick(); beep(); toast("Timer done!"); } renderRecipeMode(); }, 1000);
   renderRecipeMode();
 };
-$("tReset").onclick = function(){ stopTick(); R.left = DATA.recipe.steps[R.i].secs; renderRecipeMode(); };
+$("tReset").onclick = function(){ stopTick(); R.left = cur().steps[R.i].secs; renderRecipeMode(); };
 $("sBack").onclick = function(){ goStep(Math.max(0, R.i - 1)); };
-$("sNext").onclick = function(){ if (R.i < DATA.recipe.steps.length - 1) goStep(R.i + 1); else { stopTick(); R.i = 0; R.mode = "card"; renderRecipeMode(); } };
+$("sNext").onclick = function(){ if (R.i < cur().steps.length - 1) goStep(R.i + 1); else { stopTick(); R.i = 0; R.mode = "card"; renderRecipeMode(); } };
 
 function setLR(state){
   store("lr", state);
@@ -1115,7 +1136,7 @@ function renderMenu(){
     var p = x.data && x.data.dinner && x.data.dinner.title && x.data.dinner.title !== "Not planned yet";
     return '<button class="mday' + (k === wi ? ' sel' : '') + (p ? '' : ' open') + '" data-mday="' + k + '"><b>' + (k === 0 ? "Today" : x.d.toLocaleDateString("en-US", { weekday: "short" })) + '</b><small>' + esc(p ? x.data.dinner.title : "Open") + '</small></button>';
   }).join("");
-  var o = $("mOpen"); if (o) o.onclick = function(){ DATA.recipe = w.data.recipe; R = { mode: "card", i: 0, left: 0, running: false, tick: null, got: [] }; renderRecipe(); show("recipe", true); };
+  var o = $("mOpen"); if (o) o.onclick = function(){ DATA.recipe = w.data.recipe; R = { mode: "card", i: 0, left: 0, running: false, tick: null, got: [], part: "main" }; renderRecipe(); show("recipe", true); };
 }
 $("mPrev").onclick = function(){ if (wi > 0) { wi--; renderMenu(); } };
 $("mNext").onclick = function(){ if (wi < WEEK.length - 1) { wi++; renderMenu(); } };
