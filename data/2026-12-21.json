@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-21",
+  "sample": false,
+  "dinner": {
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
+  },
+  "useFirst": [],
+  "today": [
+    [
+      "All day",
+      "Monday"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "choref",
+      "he": "חֹרֶף",
+      "en": "winter"
+    },
+    "lunch": "Leftovers first.",
+    "admin": [
+      "Leftover taco-night chicken and rice: eat or freeze within 3–4 days.",
+      "Run the dishwasher and reset the counters after the big Sunday dinner.",
+      "Pick this week's dinners so the next shop is one trip."
+    ],
+    "wisdom": "“I don't do Mondays. I do a cross-functional re-onboarding of my own soul, with a parking lot for feelings and zero action items.”",
+    "deploy": "Sign-off of the day: “Respectfully, from the shortest day of the year and the longest thread of my career,”",
+    "activity": "<b>Activity:</b> first day of “choref” and the longest night: turn off the lights, make a flashlight “sun” on the ceiling, and watch it rise and set together",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "composed",
+        "fun": "Monday after a full house: the only stakeholder alignment needed today is between you and the coffee.",
+        "lucky": "Lucky: soft rose · 7 · late morning",
+        "reading": "A fresh week opens with a calm, organizing energy that suits you well. The stars favor restoring order after a busy stretch and making fair, measured decisions rather than quick ones. Lean on your diplomacy, and save some energy for yourself.",
+        "overview": "A fresh week opens with a calm, organizing energy that suits you well. The stars favor restoring order after a busy stretch and making fair, measured decisions rather than quick ones. Lean on your diplomacy, and save some energy for yourself.",
+        "sections": [
+          [
+            "Love",
+            "Kindness and patience at home keep the mood light; a short, honest check-in with your partner goes a long way."
+          ],
+          [
+            "Career",
+            "Collaborative work flows smoothly. A pending decision benefits from one more day of reflection before you commit."
+          ],
+          [
+            "Money",
+            "Hold off on non-essential purchases and review recent holiday spending; balance returns quickly with a little attention."
+          ],
+          [
+            "Health",
+            "Ease back into routine with water, a proper lunch and an earlier bedtime after a lively weekend."
+          ]
+        ],
+        "do": "Do set a realistic pace for the week.",
+        "dont": "Agreeing to everything just to keep the peace."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "grounded",
+        "fun": "Post-weekend reset: a Virgo's love language is a clean counter and a cleared fridge shelf.",
+        "lucky": "Lucky: olive green · 5 · early afternoon",
+        "reading": "Practical focus is your strength today, and small, careful steps bring visible progress. The stars suggest finishing what was left half-done before starting anything new. Accept help when it's offered rather than carrying every detail alone.",
+        "overview": "Practical focus is your strength today, and small, careful steps bring visible progress. The stars suggest finishing what was left half-done before starting anything new. Accept help when it's offered rather than carrying every detail alone.",
+        "sections": [
+          [
+            "Love",
+            "Quiet acts of care speak loudly today; share chores and keep expectations gentle."
+          ],
+          [
+            "Career",
+            "Details you handle now save time later in the week. Communicate clearly and don't hesitate to delegate."
+          ],
+          [
+            "Money",
+            "A steady day for money: track small expenses and avoid buying replacements for things you already own."
+          ],
+          [
+            "Health",
+            "Stretch, move a little and keep meals regular; tiredness from the weekend clears with rest."
+          ]
+        ],
+        "do": "Do finish one lingering task before lunch.",
+        "dont": "Polishing work that is already done."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "curious",
+        "fun": "Plans to personally investigate why it's dark so early. Findings to be shouted at the window.",
+        "lucky": "Lucky: electric blue · 2 · after nap",
+        "reading": "Aquarius curiosity is running high, so every light switch, shadow and door hinge is a research project today. Friendly stars bring warm cuddles and a cozy, slower Monday after a big family weekend.",
+        "overview": "Aquarius curiosity is running high, so every light switch, shadow and door hinge is a research project today. Friendly stars bring warm cuddles and a cozy, slower Monday after a big family weekend.",
+        "sections": [
+          [
+            "Love",
+            "Extra snuggles are in the forecast, plus lots of waves and giggles with Abba and Daddy."
+          ],
+          [
+            "Career",
+            "New-idea energy: a fresh trick is close, like making a shadow puppet or flipping a light on all by himself."
+          ],
+          [
+            "Money",
+            "Saving stars: a favorite little treasure gets stashed in a very secret spot for later."
+          ],
+          [
+            "Health",
+            "A solid nap and a bundled-up stroll in the winter air keep the day sunny inside and out."
+          ]
+        ],
+        "do": "Do say “choref!” at the window.",
+        "dont": "Flipping the light switch 47 times in a row."
+      }
+    ]
+  },
+  "recipe": null
+}

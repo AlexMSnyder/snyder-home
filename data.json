@@ -1,796 +1,128 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "sample": false,
   "dinner": {
-    "title": "Chipotle Chicken Tinga Tacos + Elote Corn Cheese + Miso Soup",
-    "meta": "Slow cooker · medium-smoky heat · taco bar for 7 · rice for Dad · his: plain chicken"
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
   },
-  "useFirst": [
-    {
-      "item": "Fresh chicken thighs",
-      "when": "Into the slow cooker by 1:00",
-      "hot": true
-    },
-    {
-      "item": "Cotija + corn",
-      "when": "Tonight"
-    }
-  ],
+  "useFirst": [],
   "today": [
     [
-      "1:00 PM",
-      "Slow cooker + cabbage pickle"
-    ],
-    [
-      "6:00 PM",
-      "Rice for Dad"
-    ],
-    [
-      "7:00 PM",
-      "Shred + sauce"
+      "All day",
+      "Monday"
     ],
     [
       "Sunset",
       "{sunset}"
-    ],
-    [
-      "7:30 PM",
-      "Dinner with Mom + Dad"
     ]
   ],
   "tomorrow": "Not planned yet",
-  "groceries": "In Reminders: chicken thighs, fire-roasted tomatoes, red onion, tortillas, avocados, crema, limes, cilantro, tofu, scallions (+ check chipotles, corn, cotija) · mozzarella · corn (3 cups)",
+  "groceries": "Plan the next meals before the next shop",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "sheleg",
-      "he": "שֶׁלֶג",
-      "en": "snow"
+      "translit": "choref",
+      "he": "חֹרֶף",
+      "en": "winter"
     },
     "lunch": "Leftovers first.",
     "admin": [
-      "1:00: slow cooker on (Low 6 hr) + cabbage pickle into the fridge.",
-      "Parents arrive after a 6.5-hr flight: miso soup ready to sip.",
-      "Chicken holds on Warm up to 2 hr if the flight runs late."
+      "Leftover taco-night chicken and rice: eat or freeze within 3–4 days.",
+      "Run the dishwasher and reset the counters after the big Sunday dinner.",
+      "Pick this week's dinners so the next shop is one trip."
     ],
-    "wisdom": "“I don't get the Sunday scaries. I send Monday a pre-read, a pre-meeting invite and a pre-apology, so by 9 AM the week has already been deprioritized.”",
-    "deploy": "Sign-off of the day: “Regards, pending stakeholder alignment on whether this email exists,”",
-    "activity": "<b>Activity:</b> tear white paper into little “snowflakes,” toss them up together and shout “sheleg!” as they float down, then race to scoop them into a bowl",
+    "wisdom": "“I don't do Mondays. I do a cross-functional re-onboarding of my own soul, with a parking lot for feelings and zero action items.”",
+    "deploy": "Sign-off of the day: “Respectfully, from the shortest day of the year and the longest thread of my career,”",
+    "activity": "<b>Activity:</b> first day of “choref” and the longest night: turn off the lights, make a flashlight “sun” on the ceiling, and watch it rise and set together",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "reflective",
-        "fun": "Sunday energy: inbox at zero, calendar unbooked, and not a single stakeholder in sight. Hold the line.",
-        "lucky": "Lucky: pearl white · 6 · mid-morning",
-        "reading": "A quiet, reflective Sunday helps you restore the balance you value most. The stars favor tidying loose ends at home and setting gentle intentions for the week, rather than rushing into anything new. Small kindnesses come back to you quickly today.",
-        "overview": "A quiet, reflective Sunday helps you restore the balance you value most. The stars favor tidying loose ends at home and setting gentle intentions for the week, rather than rushing into anything new. Small kindnesses come back to you quickly today.",
+        "energy": "composed",
+        "fun": "Monday after a full house: the only stakeholder alignment needed today is between you and the coffee.",
+        "lucky": "Lucky: soft rose · 7 · late morning",
+        "reading": "A fresh week opens with a calm, organizing energy that suits you well. The stars favor restoring order after a busy stretch and making fair, measured decisions rather than quick ones. Lean on your diplomacy, and save some energy for yourself.",
+        "overview": "A fresh week opens with a calm, organizing energy that suits you well. The stars favor restoring order after a busy stretch and making fair, measured decisions rather than quick ones. Lean on your diplomacy, and save some energy for yourself.",
         "sections": [
           [
             "Love",
-            "Warmth flows easily at home; an unhurried conversation or a shared walk strengthens the bond more than any grand gesture."
+            "Kindness and patience at home keep the mood light; a short, honest check-in with your partner goes a long way."
           ],
           [
             "Career",
-            "Ideas for the coming week arrive clearly. Note them down and save the action for Monday, when your diplomacy will land best."
+            "Collaborative work flows smoothly. A pending decision benefits from one more day of reflection before you commit."
           ],
           [
             "Money",
-            "A sensible day to review upcoming expenses and set a simple budget for the busy week ahead. Avoid impulse online buys."
+            "Hold off on non-essential purchases and review recent holiday spending; balance returns quickly with a little attention."
           ],
           [
             "Health",
-            "Rest and fresh air restore you. Keep screens away for a stretch and go to bed a little earlier tonight."
+            "Ease back into routine with water, a proper lunch and an earlier bedtime after a lively weekend."
           ]
         ],
-        "do": "Do set three calm priorities for the week.",
-        "dont": "Opening the work laptop “just to check.”"
+        "do": "Do set a realistic pace for the week.",
+        "dont": "Agreeing to everything just to keep the peace."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "steady",
-        "fun": "An unplanned dinner board on a Sunday: for a Virgo, that's not a gap, that's a project.",
-        "lucky": "Lucky: forest green · 4 · early afternoon",
-        "reading": "Your practical side shines today, making it a strong moment to organize the household and prepare for the week ahead. Steady effort pays off, but the stars caution against perfectionism. Finish what matters, then let yourself rest.",
-        "overview": "Your practical side shines today, making it a strong moment to organize the household and prepare for the week ahead. Steady effort pays off, but the stars caution against perfectionism. Finish what matters, then let yourself rest.",
+        "energy": "grounded",
+        "fun": "Post-weekend reset: a Virgo's love language is a clean counter and a cleared fridge shelf.",
+        "lucky": "Lucky: olive green · 5 · early afternoon",
+        "reading": "Practical focus is your strength today, and small, careful steps bring visible progress. The stars suggest finishing what was left half-done before starting anything new. Accept help when it's offered rather than carrying every detail alone.",
+        "overview": "Practical focus is your strength today, and small, careful steps bring visible progress. The stars suggest finishing what was left half-done before starting anything new. Accept help when it's offered rather than carrying every detail alone.",
         "sections": [
           [
             "Love",
-            "Patience and a light touch at home go further than solving every small problem; share the load and the laughs."
+            "Quiet acts of care speak loudly today; share chores and keep expectations gentle."
           ],
           [
             "Career",
-            "A clear plan for the week takes shape easily. Write it down, keep it simple, and trust it on Monday."
+            "Details you handle now save time later in the week. Communicate clearly and don't hesitate to delegate."
           ],
           [
             "Money",
-            "Good day to match plans to what's already in the house before spending. Small savings add up this week."
+            "A steady day for money: track small expenses and avoid buying replacements for things you already own."
           ],
           [
             "Health",
-            "Mind your posture and hydration. A short walk after lunch keeps energy even through the evening."
+            "Stretch, move a little and keep meals regular; tiredness from the weekend clears with rest."
           ]
         ],
-        "do": "Do plan the week's dinners in one sitting.",
-        "dont": "Redoing a task that was already good enough."
+        "do": "Do finish one lingering task before lunch.",
+        "dont": "Polishing work that is already done."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "inventive",
-        "fun": "Plans to discover that paper snow is, in fact, the best snow. Will demand an encore. Several.",
-        "lucky": "Lucky: sky blue · 3 · after nap",
-        "reading": "Aquarius brings an original, curious spark today, which means testing how everything works, including gravity, several times. Friendly vibes are strong too, so expect giggles, big hugs and a cozy family Sunday.",
-        "overview": "Aquarius brings an original, curious spark today, which means testing how everything works, including gravity, several times. Friendly vibes are strong too, so expect giggles, big hugs and a cozy family Sunday.",
+        "energy": "curious",
+        "fun": "Plans to personally investigate why it's dark so early. Findings to be shouted at the window.",
+        "lucky": "Lucky: electric blue · 2 · after nap",
+        "reading": "Aquarius curiosity is running high, so every light switch, shadow and door hinge is a research project today. Friendly stars bring warm cuddles and a cozy, slower Monday after a big family weekend.",
+        "overview": "Aquarius curiosity is running high, so every light switch, shadow and door hinge is a research project today. Friendly stars bring warm cuddles and a cozy, slower Monday after a big family weekend.",
         "sections": [
           [
             "Love",
-            "Social stars: lots of cuddles and silly faces with Abba and Daddy, plus a big wave for anyone at the window."
+            "Extra snuggles are in the forecast, plus lots of waves and giggles with Abba and Daddy."
           ],
           [
             "Career",
-            "Inventive streak: a new skill is in reach, like tossing something up and almost catching it."
+            "New-idea energy: a fresh trick is close, like making a shadow puppet or flipping a light on all by himself."
           ],
           [
             "Money",
-            "Saver energy: one favorite toy gets tucked away somewhere very secret, to be rediscovered at bedtime."
+            "Saving stars: a favorite little treasure gets stashed in a very secret spot for later."
           ],
           [
             "Health",
-            "A good nap and some time out in the crisp air keep the forecast bright. Bundle up first."
+            "A solid nap and a bundled-up stroll in the winter air keep the day sunny inside and out."
           ]
         ],
-        "do": "Do shout “sheleg!” when the paper snow falls.",
-        "dont": "Eating the snowflakes. They are paper."
+        "do": "Do say “choref!” at the window.",
+        "dont": "Flipping the light switch 47 times in a row."
       }
     ]
   },
-  "recipe": {
-    "title": "Chipotle Chicken Tinga Tacos + Elote Corn Cheese + Miso Soup",
-    "facts": [
-      [
-        "Slow cooker on",
-        "1:00"
-      ],
-      [
-        "Hands-on",
-        "~1 hr total"
-      ],
-      [
-        "Dinner",
-        "7:30"
-      ],
-      [
-        "Serves",
-        "7 + leftovers"
-      ],
-      [
-        "Heat",
-        "Medium, smoky"
-      ]
-    ],
-    "tags": [
-      "Slow cooker",
-      "Mexi-Asian",
-      "Guests"
-    ],
-    "kidTag": "plain shredded chicken in a soft tortilla, corn cheese + avocado on the side",
-    "parts": [
-      {
-        "id": "chicken",
-        "name": "Chicken tinga",
-        "prep": [
-          "**1:00:** load the slow cooker (10 min). **Low 6 hr.**",
-          "Holds on **Warm up to 2 hr** once sauced, so flight delays are fine."
-        ],
-        "together": [
-          "His scoop comes out **before** the chipotle goes in.",
-          "Extra chipotle sauce in a little bowl at the table."
-        ]
-      },
-      {
-        "id": "pickle",
-        "name": "Cabbage pickle",
-        "prep": [
-          "**1:00:** make it right after the chicken goes in. Fridge, lid on.",
-          "**Mid-afternoon:** shake or stir once so everything stays under the brine."
-        ],
-        "together": [
-          "Serve straight from the jar with tongs.",
-          "Leftovers keep about **1 week** in the fridge."
-        ]
-      },
-      {
-        "id": "corn",
-        "name": "Elote corn cheese",
-        "prep": [
-          "Cut the kernels off the **6 ears** any time this afternoon. Fridge until 6:45."
-        ],
-        "together": [
-          "Tajín, lime, cilantro, scallion greens on top.",
-          "Togarashi on the adults' side only."
-        ]
-      },
-      {
-        "id": "miso",
-        "name": "Miso soup",
-        "prep": [
-          "**6:15:** 4 dried shiitake in a bowl, **1 cup** hot water, small plate on top to keep them under."
-        ],
-        "together": [
-          "Ladle it first, as they arrive. Warm and hydrating after the flight.",
-          "Never boil after the miso goes in."
-        ]
-      },
-      {
-        "id": "rice",
-        "name": "Rice for Dad",
-        "prep": [
-          "**6:00:** start the Zojirushi."
-        ],
-        "together": [
-          "Dad: tinga over the rice, topped with corn cheese and pickle, like a burrito bowl."
-        ]
-      },
-      {
-        "id": "table",
-        "name": "Taco table",
-        "prep": [],
-        "together": [
-          "Taco bar: tinga, cabbage pickle, corn cheese, avocado, crema, cilantro, lime.",
-          "Elias: plain chicken in a soft tortilla, corn cheese + avocado on the side."
-        ]
-      }
-    ],
-    "shop": [
-      "**4.5 lb** boneless skinless chicken thighs · **1 can (14.5 oz)** fire-roasted diced tomatoes · **1** red onion · **30** corn tortillas · **3** avocados · sour cream or crema · **3** limes · cilantro · tofu · aburaage · enoki · scallions · **8 oz** shredded low-moisture mozzarella · **6** fresh ears of corn",
-      "Already home: green + red cabbage · chipotles in adobo · yellow onion · garlic · cotija · rice vinegar · honey · cumin · oregano · Kewpie · Tajín · dashi · white miso · dried shiitake · wakame or nori · rice"
-    ],
-    "prepAhead": [
-      "**1:00:** slow cooker (Chicken tab) + cabbage pickle (Pickle tab).",
-      "**6:00–6:45:** rice, shiitake soak, corn cheese mix, taco table.",
-      "Tap a tab above to work one part at a time."
-    ],
-    "prepNote": "1:00 and 6:00",
-    "bowlsNote": "Bowls are grouped by part. Tap a tab to see one part's bowls only.",
-    "bowls": [
-      {
-        "part": "chicken",
-        "tag": "S",
-        "name": "Slow cooker load",
-        "when": "1:00, slow cooker",
-        "items": [
-          "**1** yellow onion, sliced · **4** garlic cloves, smashed",
-          "**4.5 lb** chicken thighs, straight from the package, layered if needed (no more than ⅔ full)",
-          "**1 can** fire-roasted tomatoes with juice",
-          "**1½ tsp** cumin · **1½ tsp** dried oregano · **1½ tsp** salt",
-          "No chipotle yet. No extra liquid."
-        ]
-      },
-      {
-        "part": "chicken",
-        "tag": "C",
-        "name": "Chipotle sauce",
-        "when": "6:45, small bowl",
-        "items": [
-          "**2–3** chipotles in adobo, minced",
-          "**3 tbsp** adobo sauce · **1½ tbsp** honey",
-          "Extra adobo in a little bowl for the table"
-        ]
-      },
-      {
-        "part": "pickle",
-        "tag": "P",
-        "name": "Cabbage + onion",
-        "when": "1:00, big jar or container",
-        "items": [
-          "**2 cups** green cabbage, sliced thin",
-          "**1 cup** red cabbage, sliced thin",
-          "**1** red onion, sliced thin"
-        ]
-      },
-      {
-        "part": "pickle",
-        "tag": "B",
-        "name": "Brine",
-        "when": "1:00, measuring cup",
-        "items": [
-          "**¾ cup** rice vinegar · **½ cup** water",
-          "**1 tbsp** sugar · **1½ tsp** salt · **½ tsp** dried oregano",
-          "Stir until the sugar and salt dissolve",
-          "Squeeze of lime"
-        ]
-      },
-      {
-        "part": "corn",
-        "tag": "K",
-        "name": "Corn",
-        "when": "6:45, dry skillet",
-        "items": [
-          "**6** fresh ears: stand each in a big bowl, slice the kernels off, scrape the cob with the back of the knife (about 4 cups)"
-        ]
-      },
-      {
-        "part": "corn",
-        "tag": "M",
-        "name": "Corn cheese mix",
-        "when": "6:45, mixing bowl",
-        "items": [
-          "**4 tbsp** Kewpie · **1½ tsp** white miso · **1 tbsp** honey",
-          "**1½ tbsp** butter, melted, plus more for the pan",
-          "**4** scallions: whites in the mix, greens for the top",
-          "**1 cup** mozzarella (half the 8 oz bag) for the mix"
-        ]
-      },
-      {
-        "part": "corn",
-        "tag": "Z",
-        "name": "Topping",
-        "when": "6:50, on the pan",
-        "items": [
-          "**1 cup** mozzarella (the rest of the bag)",
-          "**½ cup** cotija, crumbled",
-          "9×13 pan or 12-inch cast iron, buttered"
-        ]
-      },
-      {
-        "part": "miso",
-        "tag": "D",
-        "name": "Dashi pot",
-        "when": "7:05, medium pot",
-        "items": [
-          "**7 cups** water + **3** dashi packets",
-          "**4** soaked shiitake, stems off, sliced thin + their soaking water (leave the grit)"
-        ]
-      },
-      {
-        "part": "miso",
-        "tag": "F",
-        "name": "Soup add-ins",
-        "when": "7:05, small bowls",
-        "items": [
-          "**1 block** tofu, ½-inch cubes · **2** aburaage pouches, sliced thin",
-          "**1 pack** enoki, base cut off, pulled apart",
-          "Wakame (soak 5 min, snip) or torn nori",
-          "**6 tbsp** white miso in a small bowl · scallions, sliced"
-        ]
-      },
-      {
-        "part": "rice",
-        "tag": "R",
-        "name": "Rice",
-        "when": "6:00, Zojirushi",
-        "items": [
-          "**1½ cups** rice, rinsed · water to the line",
-          "When done: juice of **½** lime + chopped cilantro"
-        ]
-      },
-      {
-        "part": "table",
-        "tag": "T",
-        "name": "Taco table",
-        "when": "6:45",
-        "items": [
-          "Cilantro, chopped · **3** avocados, sliced · lime wedges · sour cream",
-          "**30** corn tortillas + a clean towel"
-        ]
-      }
-    ],
-    "gamePlan": [
-      {
-        "part": "chicken",
-        "time": "1:00",
-        "lane": "pot",
-        "text": "Load slow cooker (S). **Low 6 hr.**",
-        "big": true
-      },
-      {
-        "part": "pickle",
-        "time": "1:10",
-        "text": "Cabbage pickle (P + B) into the fridge."
-      },
-      {
-        "part": "rice",
-        "time": "6:00",
-        "text": "Rice on for Dad (R)."
-      },
-      {
-        "part": "miso",
-        "time": "6:15",
-        "text": "Shiitake soaking."
-      },
-      {
-        "part": "corn",
-        "time": "6:45",
-        "lane": "stove",
-        "text": "Oven **400°F**. Toast corn in 2 batches, **4 min** each → mix → into the pan."
-      },
-      {
-        "part": "table",
-        "time": "6:45",
-        "text": "Fill the taco table (T). Chipotle sauce (C)."
-      },
-      {
-        "part": "chicken",
-        "time": "7:00",
-        "lane": "pot",
-        "text": "Chicken **OUT**, shred. His scoop **OUT**. Sauce in, chicken **BACK IN**. Warm."
-      },
-      {
-        "part": "corn",
-        "time": "7:05",
-        "lane": "oven",
-        "text": "Corn cheese in, **15–18 min**."
-      },
-      {
-        "part": "miso",
-        "time": "7:05",
-        "lane": "stove",
-        "text": "Miso soup, **12 min**."
-      },
-      {
-        "part": "table",
-        "time": "7:20",
-        "lane": "stove",
-        "text": "Warm tortillas, **30 sec** a side."
-      },
-      {
-        "time": "7:30",
-        "text": "Dinner.",
-        "big": true
-      }
-    ],
-    "cook": [
-      {
-        "part": "chicken",
-        "title": "Chicken tinga · load at 1:00",
-        "note": "No chipotle until 7:00, so Elias gets a mild scoop.",
-        "steps": [
-          [
-            "IN (slow cooker): **onion + garlic**, spread on the bottom.",
-            "",
-            "onion, garlic | chicken"
-          ],
-          [
-            "IN: **chicken thighs**, out of the package, laid flat on the onions.",
-            "",
-            "onion, chicken | tomatoes"
-          ],
-          [
-            "IN: **tomatoes with juice + cumin + oregano + salt** over the top. Don't stir.",
-            "",
-            "everything | chipotle sauce (7:00)"
-          ],
-          [
-            "Lid on. **Low, 6 hours.**",
-            "",
-            "tinga base | —"
-          ]
-        ]
-      },
-      {
-        "part": "chicken",
-        "title": "Chicken tinga · finish at 7:00",
-        "note": "",
-        "steps": [
-          [
-            "OUT → sheet pan: **chicken**. Shred with 2 forks. Any pieces resist? Back in 15–20 min.",
-            "",
-            "liquid | chicken, chipotle sauce"
-          ],
-          [
-            "OUT → Elias's bowl: **a scoop of plain chicken**.",
-            "",
-            "liquid | chicken, chipotle sauce"
-          ],
-          [
-            "IN (slow cooker liquid): **chipotle sauce (C)**. Stir.",
-            "",
-            "chipotle sauce | chicken"
-          ],
-          [
-            "BACK IN: **chicken**. Stir. Set to **Warm**. 15 min to soak it up, holds 2 hr. Taste for salt.",
-            "",
-            "tinga | —"
-          ]
-        ]
-      },
-      {
-        "part": "pickle",
-        "title": "Cabbage pickle · 1:00",
-        "note": "Make it right after the chicken goes in.",
-        "steps": [
-          [
-            "IN (jar): **cabbage + red onion (P)**.",
-            "",
-            "cabbage, onion | brine"
-          ],
-          [
-            "IN: **brine (B)**. Press everything down so it's under the liquid. Squeeze of lime.",
-            "",
-            "pickle | —"
-          ],
-          [
-            "Lid on. **Fridge.** Shake or stir once mid-afternoon.",
-            "",
-            "pickle | dinner"
-          ]
-        ]
-      },
-      {
-        "part": "corn",
-        "title": "Elote corn cheese · 6:45",
-        "note": "Oven at **400°F** first. Pan buttered.",
-        "steps": [
-          [
-            "IN (dry skillet, medium-high): **half the corn (K)**. **4 min**, toss once, until golden spots. OUT → mixing bowl. Repeat with the other half.",
-            "",
-            "corn | mix"
-          ],
-          [
-            "Mixing bowl: all the **corn**. Stir in the **mix (M)**.",
-            "",
-            "empty | pan"
-          ],
-          [
-            "IN (buttered pan): corn mix, spread flat. Top with **topping (Z)**.",
-            "",
-            "— | oven"
-          ],
-          [
-            "IN (oven, 400°F, at 7:05): **15–18 min**, until bubbly and browned in spots.",
-            "",
-            "corn cheese | finish"
-          ],
-          [
-            "OUT → table. Tajín, lime, cilantro, scallion greens. Togarashi on the adults' side.",
-            "",
-            "— | —"
-          ]
-        ]
-      },
-      {
-        "part": "miso",
-        "title": "Miso soup · 7:05",
-        "note": "Heat off before the miso goes in.",
-        "steps": [
-          [
-            "IN (pot): **dashi pot (D)**: water, dashi packets, shiitake + soaking water. Simmer **5 min**.",
-            "",
-            "dashi | add-ins"
-          ],
-          [
-            "OUT → trash: **dashi packets**.",
-            "",
-            "dashi + shiitake | add-ins"
-          ],
-          [
-            "IN: **tofu, aburaage, enoki**. Simmer **3 min**.",
-            "",
-            "soup | wakame, miso"
-          ],
-          [
-            "IN: **wakame** (or torn nori). **1 min.**",
-            "",
-            "soup | miso"
-          ],
-          [
-            "Heat off. Whisk **6 tbsp miso** into a ladle of broth, then stir it in. Scallions on top.",
-            "",
-            "miso soup | —"
-          ]
-        ]
-      },
-      {
-        "part": "rice",
-        "title": "Rice for Dad · 6:00",
-        "note": "",
-        "steps": [
-          [
-            "IN (Zojirushi): **1½ cups rice**, rinsed, water to the line. Start.",
-            "",
-            "rice | —"
-          ],
-          [
-            "When done: fluff in **½ lime** + cilantro. Keep Warm.",
-            "",
-            "rice | —"
-          ]
-        ]
-      },
-      {
-        "part": "table",
-        "title": "Tortillas · 7:20",
-        "note": "",
-        "steps": [
-          [
-            "IN (dry skillet, medium-high): tortillas, **30 sec** a side.",
-            "",
-            "tortillas | —"
-          ],
-          [
-            "OUT → stack in a clean towel to stay warm.",
-            "",
-            "— | —"
-          ]
-        ]
-      }
-    ],
-    "together": [
-      "Miso soup first, as they arrive.",
-      "Taco bar: tinga, cabbage pickle, corn cheese, avocado, crema, cilantro, lime, extra chipotle sauce.",
-      "Dad: tinga over the cilantro-lime rice, if he'd rather skip tortillas.",
-      "Elias: plain chicken in a soft tortilla, corn cheese + avocado on the side."
-    ],
-    "forTomorrow": [
-      "Leftover tinga: tacos, quesadillas or lunch bowls. Keeps 4 days.",
-      "Cabbage pickle keeps about 1 week."
-    ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain tinga chicken quesadilla + corn cheese. Daycare OK.",
-    "ingredientGroups": [
-      {
-        "part": "chicken",
-        "name": "Chicken tinga",
-        "items": [
-          "4.5 lb boneless chicken thighs",
-          "1 can (14.5 oz) fire-roasted diced tomatoes",
-          "1 yellow onion",
-          "4 garlic cloves",
-          "1½ tsp cumin",
-          "1½ tsp dried oregano",
-          "1½ tsp salt",
-          "2–3 chipotles + 3 tbsp adobo",
-          "1½ tbsp honey"
-        ]
-      },
-      {
-        "part": "pickle",
-        "name": "Cabbage pickle",
-        "items": [
-          "2 cups green cabbage",
-          "1 cup red cabbage",
-          "1 red onion",
-          "¾ cup rice vinegar",
-          "½ cup water",
-          "1 tbsp sugar",
-          "1½ tsp salt",
-          "½ tsp dried oregano",
-          "lime"
-        ]
-      },
-      {
-        "part": "corn",
-        "name": "Elote corn cheese",
-        "items": [
-          "6 fresh ears corn",
-          "4 tbsp Kewpie",
-          "1½ tsp white miso",
-          "1 tbsp honey",
-          "1½ tbsp butter + more for the pan",
-          "4 scallions",
-          "2 cups (8 oz) shredded mozzarella",
-          "½ cup cotija",
-          "Tajín, lime, cilantro, togarashi"
-        ]
-      },
-      {
-        "part": "miso",
-        "name": "Miso soup",
-        "items": [
-          "7 cups water",
-          "3 dashi packets",
-          "4 dried shiitake + 1 cup hot water",
-          "1 block tofu",
-          "2 aburaage pouches",
-          "1 pack enoki",
-          "wakame or nori",
-          "6 tbsp white miso",
-          "scallions"
-        ]
-      },
-      {
-        "part": "rice",
-        "name": "Rice for Dad",
-        "items": [
-          "1½ cups rice",
-          "½ lime",
-          "cilantro"
-        ]
-      },
-      {
-        "part": "table",
-        "name": "Taco table",
-        "items": [
-          "30 corn tortillas",
-          "3 avocados",
-          "sour cream or crema",
-          "cilantro",
-          "lime wedges"
-        ]
-      }
-    ],
-    "steps": [
-      {
-        "part": "chicken",
-        "text": "IN (slow cooker): onion + garlic, chicken flat, tomatoes + spices on top. Low 6 hr.",
-        "secs": 0,
-        "pan": "tinga base | chipotle (7:00)"
-      },
-      {
-        "part": "pickle",
-        "text": "IN (jar): cabbage + onion, then brine. Press under. Fridge.",
-        "secs": 0
-      },
-      {
-        "part": "rice",
-        "text": "6:00: rice on for Dad.",
-        "secs": 0
-      },
-      {
-        "part": "miso",
-        "text": "6:15: shiitake into hot water, plate on top.",
-        "secs": 0
-      },
-      {
-        "part": "corn",
-        "text": "Oven 400°F. IN (dry skillet): half the corn, toss once. OUT. Repeat.",
-        "secs": 240,
-        "pan": "corn | mix"
-      },
-      {
-        "part": "corn",
-        "text": "OUT → bowl, stir in the mix. Into the buttered pan, topping on.",
-        "secs": 0
-      },
-      {
-        "part": "chicken",
-        "text": "7:00: chicken OUT, shred. His scoop OUT. Chipotle sauce IN, chicken BACK IN. Warm.",
-        "secs": 0
-      },
-      {
-        "part": "corn",
-        "text": "7:05: corn cheese IN the oven.",
-        "secs": 960,
-        "pan": "corn cheese | finish"
-      },
-      {
-        "part": "miso",
-        "text": "7:05: dashi pot IN, simmer. Then packets OUT.",
-        "secs": 300,
-        "pan": "dashi | add-ins"
-      },
-      {
-        "part": "miso",
-        "text": "IN: tofu, aburaage, enoki.",
-        "secs": 180,
-        "pan": "soup | wakame, miso"
-      },
-      {
-        "part": "miso",
-        "text": "IN: wakame or nori.",
-        "secs": 60,
-        "pan": "soup | miso"
-      },
-      {
-        "part": "miso",
-        "text": "Heat off. Whisk in the miso. Scallions.",
-        "secs": 0
-      },
-      {
-        "part": "corn",
-        "text": "Corn cheese OUT. Tajín, lime, cilantro.",
-        "secs": 0
-      },
-      {
-        "part": "table",
-        "text": "7:20: tortillas, 30 sec a side, into a towel.",
-        "secs": 0
-      },
-      {
-        "text": "7:30: dinner. Miso soup first.",
-        "secs": 0
-      }
-    ]
-  }
+  "recipe": null
 }
