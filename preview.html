@@ -515,9 +515,13 @@ body.night .act.out{background:#4A2A14;color:#FFC690}body.night .act.back{backgr
           <span style="font-size:16px;font-weight:700;color:var(--muted)" id="stEnergy"></span>
         </div>
       </div>
-      <button class="pill" style="background:var(--chip)" data-close>Close</button>
+      <div class="row" style="gap:12px;align-items:center">
+        <div class="seg" id="stTabs" style="display:none;background:var(--chip)"><button data-st="today" class="sel">Today</button><button data-st="chart">My chart</button></div>
+        <button class="pill" style="background:var(--chip)" data-close>Close</button>
+      </div>
     </div>
-    <div style="display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px">
+    <div id="stChart" style="display:none;grid-template-columns:400px minmax(0,1fr);gap:22px;align-items:start"></div>
+    <div id="stToday" style="display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px">
       <div style="display:flex;flex-direction:column;gap:14px">
         <div style="font-size:20px;line-height:1.5" id="stOverview"></div>
         <div style="background:var(--dark);color:var(--dark-ink);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:6px">
@@ -753,14 +757,78 @@ function sky(date){
   var moonL = norm(L + 6.289*Math.sin(M*R) - 1.274*Math.sin((2*D-M)*R) + 0.658*Math.sin(2*D*R) + 0.214*Math.sin(2*M*R) - 0.186*Math.sin(g*R) - 0.114*Math.sin(2*F*R));
   var el = norm(moonL - sunL), lit = Math.round((1 - Math.cos(el*R)) / 2 * 100);
   var ph = el < 12 ? "New moon" : el < 84 ? "Waxing crescent" : el < 96 ? "First quarter" : el < 168 ? "Waxing gibbous" : el < 192 ? "Full moon" : el < 264 ? "Waning gibbous" : el < 276 ? "Last quarter" : el < 348 ? "Waning crescent" : "New moon";
-  return { sun: Math.floor(sunL/30), moon: Math.floor(moonL/30), phase: ph, lit: lit };
+  return { sun: Math.floor(sunL/30), moon: Math.floor(moonL/30), phase: ph, lit: lit, sunL: sunL, moonL: moonL };
 }
 function signIdx(name){ for (var i=0;i<12;i++) if (SIGNS[i].n.toLowerCase() === String(name).toLowerCase()) return i; return 0; }
-function readingFor(s, k){
-  var i = signIdx(s.sign), h = (k.moon - i + 12) % 12, r = s.ratings || {};
-  var base = HOUSES[h][2];
-  return { sign: SIGNS[i], house: h, ratings: [r.love||base[0], r.work||base[1], r.money||base[2], r.energy||base[3]] };
+/* Abba's natal chart (whole-sign houses from Aquarius rising). Ecliptic longitudes in degrees. */
+var NATAL = { who: "Abba", asc: 10, pts: [
+  ["Sun","☉",190.52,"who you are at your core"],["Moon","☽",62.84,"feelings, home and family"],
+  ["Mercury","☿",198.79,"how you think and talk"],["Venus","♀",164.29,"love, beauty and money"],
+  ["Mars","♂",165.01,"drive and energy"],["Jupiter","♃",307.12,"luck and growth"],
+  ["Saturn","♄",235.12,"work, structure, the long game"],["Uranus","♅",254.70,"change and invention"],
+  ["Neptune","♆",270.97,"dreams and intuition"],["Pluto","♇",213.72,"power and transformation"],
+  ["North Node","☊",39.39,"where you're growing"],["Chiron","⚷",74.57,"healing and teaching"],
+  ["Ascendant","AC",300.47,"how you come across"],["Midheaven","MC",234.49,"career and reputation"]]};
+var PT_METER = {Sun:[3],Moon:[0],Mercury:[1],Venus:[0,2],Mars:[3],Jupiter:[2],Saturn:[1],Midheaven:[1],Ascendant:[3]};
+var ASPECTS = [[0,"on","spotlights",1],[60,"sextile","gently supports",1],[90,"square","pushes on",-1],[120,"trine","flows with",1],[180,"opposite","pulls on",-1]];
+function fmtPos(l){ var si=Math.floor(l/30), d=l-si*30; return Math.floor(d)+"° "+SIGNS[si].n; }
+function ord(n){ return n+(n===1?"st":n===2?"nd":n===3?"rd":"th"); }
+function natalHouse(l){ return (Math.floor(l/30) - NATAL.asc + 12) % 12 + 1; }
+function transits(k){
+  var out=[];
+  [["Moon",k.moonL,6],["Sun",k.sunL,3]].forEach(function(t){
+    NATAL.pts.forEach(function(p){
+      if (p[0]==="North Node"||p[0]==="Chiron") return;
+      var d=Math.abs(((t[1]-p[2])%360+540)%360-180);
+      ASPECTS.forEach(function(a){ var orb=Math.abs(d-a[0]); if (orb<=t[2]) out.push({t:t[0],p:p,a:a,orb:orb}); });
+    });
+  });
+  return out.sort(function(x,y){ return x.orb-y.orb; });
 }
+function readingFor(s, k){
+  var i = signIdx(s.sign), h = (k.moon - i + 12) % 12, r = s.ratings || {}, tr = null;
+  if (s.who === NATAL.who) { h = natalHouse(k.moonL) - 1; tr = transits(k); }
+  var base = HOUSES[h][2].slice();
+  if (tr) tr.forEach(function(x){ (PT_METER[x.p[0]]||[]).forEach(function(m){ base[m]=Math.max(1,Math.min(5,base[m]+x.a[3])); }); });
+  var mt = (tr||[]).filter(function(x){ return x.t==="Moon"; });
+  return { sign: SIGNS[i], house: h, natal: !!tr, transits: tr || [], moonHit: mt[0], ratings: [r.love||base[0], r.work||base[1], r.money||base[2], r.energy||base[3]] };
+}
+function chartWheel(k){
+  var C=200,R1=180,R2=150,R3=118,svg='<svg viewBox="0 0 400 400" width="400" height="400" style="display:block">';
+  function xy(l,r){ var a=(180-(l-NATAL.pts[12][2]))*Math.PI/180; return [C+r*Math.cos(a), C-r*Math.sin(a)]; }
+  svg+='<circle cx="200" cy="200" r="'+R1+'" fill="var(--chip)"/><circle cx="200" cy="200" r="'+R2+'" fill="var(--card)" stroke="var(--line)"/><circle cx="200" cy="200" r="70" fill="var(--chip)"/>';
+  for (var si=0;si<12;si++){ var a=xy(si*30,R1), b=xy(si*30,70); svg+='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="var(--line)"/>';
+    var g=xy(si*30+15,(R1+R2)/2); svg+='<text x="'+g[0]+'" y="'+g[1]+'" font-size="18" text-anchor="middle" dominant-baseline="central" fill="var(--muted)">'+SIGNS[si].g+'︎</text>';
+    var hn=xy(si*30+15,82); svg+='<text x="'+hn[0]+'" y="'+hn[1]+'" font-size="11" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="var(--muted)">'+((si-NATAL.asc+12)%12+1)+'</text>'; }
+  var placed=[];
+  NATAL.pts.forEach(function(p){ var r=R3; placed.forEach(function(q){ if (Math.abs(((p[2]-q)%360+540)%360-180)>173) r-=20; }); placed.push(p[2]);
+    var c=xy(p[2],r), t=xy(p[2],R2); svg+='<line x1="'+t[0]+'" y1="'+t[1]+'" x2="'+xy(p[2],R2-8)[0]+'" y2="'+xy(p[2],R2-8)[1]+'" stroke="var(--ink)" stroke-width="2"/>';
+    svg+='<text x="'+c[0]+'" y="'+c[1]+'" font-size="'+(p[1].length>1?12:19)+'" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="var(--ink)">'+p[1]+'</text>'; });
+  [["☽",k.moonL],["☉",k.sunL]].forEach(function(t){ var c=xy(t[1],R1+2); svg+='<circle cx="'+c[0]+'" cy="'+c[1]+'" r="14" fill="var(--dark)"/><text x="'+c[0]+'" y="'+c[1]+'" font-size="16" text-anchor="middle" dominant-baseline="central" fill="var(--accent)">'+t[0]+'</text>'; });
+  return svg+'</svg>';
+}
+function renderChart(k){
+  var tr=transits(k), mh=natalHouse(k.moonL), sh=natalHouse(k.sunL);
+  var big=[["Sun","Libra · 9th house","Your core: fairness, beauty, big ideas."],["Moon","Gemini · 5th house","Your heart: curious, playful, kid-centered."],["Rising","Aquarius · 1st house","Your vibe: future-focused, original. Jupiter sits right on it."]];
+  var h='<div style="display:flex;flex-direction:column;gap:10px;align-items:center">'+chartWheel(k)+'<span style="font-size:13px;color:var(--muted);text-align:center">Inside: your birth chart. Dark circles: today\'s Moon and Sun.</span></div>';
+  h+='<div style="display:flex;flex-direction:column;gap:14px">';
+  h+='<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">'+big.map(function(b){ return '<div class="fact"><span>'+b[0]+'</span><span>'+b[1]+'</span><span style="font-size:13px;font-weight:600;color:var(--muted);margin-top:2px">'+b[2]+'</span></div>'; }).join("")+'</div>';
+  h+='<div style="background:var(--dark);color:var(--dark-ink);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px"><span class="label">Today on your chart</span>';
+  h+='<span style="font-size:17px;font-weight:800">Moon in '+SIGNS[k.moon].n+', your '+ord(mh)+' house · Sun in your '+ord(sh)+' house</span>';
+  h+='<span class="soft" style="font-size:15px;line-height:1.45">That lights up '+HOUSES[mh-1][1]+'</span>';
+  if (tr.length) h+=tr.slice(0,4).map(function(x){ return '<span style="font-size:15px;line-height:1.4">• Today\'s '+x.t+' '+(x.a[0]===0?'is on':'is '+x.a[1])+' your '+x.p[0]+(x.a[0]===0?'':'')+': it '+x.a[2]+' '+x.p[3]+'.</span>'; }).join("");
+  else h+='<span style="font-size:15px" class="soft">No close hits to your planets today. A steady day.</span>';
+  h+='</div>';
+  h+='<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px">'+NATAL.pts.map(function(p){ return '<div class="row" style="gap:10px;font-size:15px;align-items:center"><span style="width:26px;text-align:center;font-weight:800;font-size:'+(p[1].length>1?12:18)+'px">'+p[1]+'</span><span style="font-weight:800;min-width:92px">'+p[0]+'</span><span>'+fmtPos(p[2])+'</span><span style="margin-left:auto;color:var(--muted);font-weight:700">'+ord(natalHouse(p[2]))+'</span></div>'; }).join("")+'</div>';
+  h+='</div>';
+  $("stChart").innerHTML=h;
+}
+function stTab(which){
+  $("stToday").style.display = which==="chart" ? "none" : "grid";
+  $("stChart").style.display = which==="chart" ? "grid" : "none";
+  Array.prototype.forEach.call($("stTabs").children, function(b){ b.classList.toggle("sel", b.dataset.st===which); });
+}
+document.addEventListener("click", function(e){ var b=e.target.closest("[data-st]"); if (b) stTab(b.dataset.st); });
 function dots(n){ var o=""; for (var j=1;j<=5;j++) o += '<i'+(j<=n?' class="on"':'')+'></i>'; return o; }
 var RLAB = ["Love","Work","Money","Energy"];
 function renderStars(){
@@ -773,7 +841,7 @@ function renderStars(){
         '<span class="glyph">'+x.sign.g+'︎</span>'+
         '<span style="display:flex;flex-direction:column;gap:1px;flex-grow:1;min-width:0">'+
           '<span class="row" style="gap:8px"><span style="font-size:18px;font-weight:800">'+esc(s.who)+'</span><span style="font-size:12px;font-weight:800;background:var(--dark);color:var(--accent);border-radius:999px;padding:2px 8px">'+esc(s.energy)+'</span></span>'+
-          '<span style="font-size:13px;font-weight:700;color:var(--muted)">'+esc(x.sign.n)+' · '+x.sign.el+' · Moon in '+HOUSES[x.house][0]+'</span>'+
+          '<span style="font-size:13px;font-weight:700;color:var(--muted)">'+(x.natal ? 'Your chart · Moon in your '+ord(x.house+1)+' house'+(x.moonHit ? ' · '+(x.moonHit.a[0]===0?'on':x.moonHit.a[1])+' your '+x.moonHit.p[0] : '') : esc(x.sign.n)+' · '+x.sign.el+' · Moon in '+HOUSES[x.house][0])+'</span>'+
         '</span>'+
         '<span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C1F22" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>'+
       '</span>'+
@@ -789,8 +857,9 @@ function openStar(i){
   $("stTitle").textContent = x.sign.n + " · " + s.who;
   $("stEnergy").textContent = "Energy: " + s.energy;
   $("stOverview").textContent = s.reading || s.overview || s.fun;
-  $("stSkyHead").textContent = "Moon in " + SIGNS[k.moon].n + ", " + h[0] + " · " + k.phase + " (" + k.lit + "% lit)";
-  $("stSkyText").textContent = "For " + x.sign.n + " that means " + h[1] + " It's " + SIGNS[k.sun].n + " season" + (k.sun === signIdx(s.sign) ? ", so it's your season too." : ".");
+  $("stTabs").style.display = x.natal ? "flex" : "none"; stTab("today"); if (x.natal) renderChart(k);
+  $("stSkyHead").textContent = "Moon in " + SIGNS[k.moon].n + ", " + (x.natal ? "your " + ord(x.house+1) + " house (" + h[0].replace(/^your /,"") + ")" : h[0]) + " · " + k.phase + " (" + k.lit + "% lit)";
+  $("stSkyText").textContent = (x.natal ? "On your own chart (Aquarius rising) that means " : "For " + x.sign.n + " that means ") + h[1] + (x.moonHit ? " The Moon is " + (x.moonHit.a[0]===0 ? "on" : x.moonHit.a[1]) + " your " + x.moonHit.p[0] + " today." : "") + " It's " + SIGNS[k.sun].n + " season" + (k.sun === signIdx(s.sign) ? ", so it's your season too." : ".");
   $("stSections").innerHTML = s.sections.map(function(y){
     return '<div style="background:var(--chip);border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:4px"><span class="label">'+esc(y[0])+'</span><span style="font-size:16px;line-height:1.4">'+esc(y[1])+'</span></div>';
   }).join("");
