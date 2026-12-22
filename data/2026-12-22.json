@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-22",
+  "sample": false,
+  "dinner": {
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
+  },
+  "useFirst": [],
+  "today": [
+    [
+      "All day",
+      "Tuesday"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "shemesh",
+      "he": "שֶׁמֶשׁ",
+      "en": "sun"
+    },
+    "lunch": "Leftovers first.",
+    "admin": [
+      "Pick the rest of this week's dinners, Friday's Shabbat dinner included, so the next shop is one trip.",
+      "Check the fridge for anything that needs eating or freezing before the weekend.",
+      "Take a quick look at the calendar for the holiday week and note any closures."
+    ],
+    "wisdom": "“I don't have a hard stop. I have a soft boundary, a firm opinion and a recurring hold called ‘Strategic Ignoring’ that no one has the clearance to decline.”",
+    "deploy": "Sign-off of the day: “Yours in alignment, until the next all-hands realigns us,”",
+    "activity": "<b>Activity:</b> the days start getting longer now: find the “shemesh” out the window, then draw a giant yellow sun together with big crayon rays",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "steady",
+        "fun": "Day two of the week: the sun is staying up a little longer, and so is your patience. Barely.",
+        "lucky": "Lucky: lavender · 6 · mid-morning",
+        "reading": "Today rewards a calm, methodical approach over bold moves. Clear communication helps you settle a lingering question, and a balanced routine keeps your energy even. Trust your sense of fairness when others look to you for a decision.",
+        "overview": "Today rewards a calm, methodical approach over bold moves. Clear communication helps you settle a lingering question, and a balanced routine keeps your energy even. Trust your sense of fairness when others look to you for a decision.",
+        "sections": [
+          [
+            "Love",
+            "Warmth and small gestures matter more than big plans; listen closely and a misunderstanding clears up easily."
+          ],
+          [
+            "Career",
+            "Steady effort gets noticed. Put your ideas in writing and follow up on a pending item rather than waiting for it to resolve itself."
+          ],
+          [
+            "Money",
+            "A good day to review budgets and set aside a little for upcoming expenses; avoid impulse buys."
+          ],
+          [
+            "Health",
+            "Keep your pace sustainable: regular meals, fresh air and a screen-free half hour before bed."
+          ]
+        ],
+        "do": "Do follow up on one open thread before noon.",
+        "dont": "Reopening a decision that is already settled."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "focused",
+        "fun": "Virgo plus a fresh to-do list on a quiet Tuesday: this is basically a spa day.",
+        "lucky": "Lucky: forest green · 3 · early afternoon",
+        "reading": "Your eye for detail is an asset today, and organized work moves faster than expected. The stars favor planning ahead and tidying loose ends. Be gentle with yourself and others when things don't go exactly to plan.",
+        "overview": "Your eye for detail is an asset today, and organized work moves faster than expected. The stars favor planning ahead and tidying loose ends. Be gentle with yourself and others when things don't go exactly to plan.",
+        "sections": [
+          [
+            "Love",
+            "Patience and a little humor ease any tension at home; plan something small and cozy together."
+          ],
+          [
+            "Career",
+            "Careful planning pays off. Prioritize the two or three tasks that truly matter and let the rest wait."
+          ],
+          [
+            "Money",
+            "Steady and stable: compare before you buy and keep track of small recurring costs."
+          ],
+          [
+            "Health",
+            "Stretch your back and shoulders, drink water and step outside for daylight when you can."
+          ]
+        ],
+        "do": "Do make a short, realistic plan for the week.",
+        "dont": "Redoing work that was already good enough."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "bright",
+        "fun": "Has been informed the sun is coming back. Will be personally supervising this.",
+        "lucky": "Lucky: sunny yellow · 1 · after nap",
+        "reading": "Friendly, social stars and fresh ideas are in the Aquarius forecast, which in toddler terms means new discoveries and lots of happy noise. A cozy, connected day with his favorite people.",
+        "overview": "Friendly, social stars and fresh ideas are in the Aquarius forecast, which in toddler terms means new discoveries and lots of happy noise. A cozy, connected day with his favorite people.",
+        "sections": [
+          [
+            "Love",
+            "Big hugs and plenty of “again!” games with Abba and Daddy."
+          ],
+          [
+            "Career",
+            "Fresh-idea energy: a new word or a new trick might pop out today, like pointing to the sun and saying “shemesh.”"
+          ],
+          [
+            "Money",
+            "Saving stars: the best toy gets tucked away for a very important later."
+          ],
+          [
+            "Health",
+            "A good nap and a bundled-up look at the winter sunshine keep the mood sunny."
+          ]
+        ],
+        "do": "Do wave hello to the shemesh.",
+        "dont": "Testing whether crayons are a snack."
+      }
+    ]
+  },
+  "recipe": null
+}
