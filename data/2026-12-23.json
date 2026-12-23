@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-23",
+  "sample": false,
+  "dinner": {
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
+  },
+  "useFirst": [],
+  "today": [
+    [
+      "All day",
+      "Wednesday"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "kokhav",
+      "he": "כּוֹכָב",
+      "en": "star"
+    },
+    "lunch": "Leftovers first.",
+    "admin": [
+      "Settle Friday's Shabbat dinner today so it can be shopped for before the holiday rush.",
+      "Check store and daycare hours for the next few days; holiday schedules shift.",
+      "Run the dishwasher and take out recycling tonight so the long weekend starts clear."
+    ],
+    "wisdom": "“I don't take ‘quick questions.’ Submit a pre-read, secure stakeholder alignment and leave one hour of bandwidth at the altar of my calendar. The goddess replies async.”",
+    "deploy": "Sign-off of the day: “Warmly, with a read receipt and a calendar hold titled ‘Following Up (Spiritually),’”",
+    "activity": "<b>Activity:</b> draw a big “kokhav” together, tape it to the window, then find it again after dark (it comes early this week)",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "measured",
+        "fun": "Midweek before the holiday: everyone wants a ‘quick sync.’ You are allowed to schedule them for January.",
+        "lucky": "Lucky: soft blue · 7 · late morning",
+        "reading": "Venus-ruled Libra does best today by finishing rather than starting. A conversation you have been postponing goes more smoothly than expected if you lead with facts and keep your tone even. Guard your energy in the afternoon; you don't need to fix everyone else's deadline.",
+        "overview": "Venus-ruled Libra does best today by finishing rather than starting. A conversation you have been postponing goes more smoothly than expected if you lead with facts and keep your tone even. Guard your energy in the afternoon; you don't need to fix everyone else's deadline.",
+        "sections": [
+          [
+            "Love",
+            "Kindness lands well today; a small thoughtful gesture says more than a long talk."
+          ],
+          [
+            "Career",
+            "Wrap up open items before the holiday slowdown. A clear, written handoff will save you questions later."
+          ],
+          [
+            "Money",
+            "Hold off on large purchases; seasonal spending adds up quietly, so check the totals before you commit."
+          ],
+          [
+            "Health",
+            "Mild fatigue is likely by evening. Eat on time, take a short walk, and turn in a little early."
+          ]
+        ],
+        "do": "Do close one lingering task and say so in writing.",
+        "dont": "Taking on someone else's last-minute rush."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "grounded",
+        "fun": "Mercury says your list is excellent. Mercury also says you may stop adding to it now.",
+        "lucky": "Lucky: olive green · 5 · early evening",
+        "reading": "Mercury favors practical Virgo today: routine work gets done well, and your careful judgment earns quiet respect. A family matter benefits from patience rather than a quick solution. Leave a little room in the schedule; not every hour needs a task.",
+        "overview": "Mercury favors practical Virgo today: routine work gets done well, and your careful judgment earns quiet respect. A family matter benefits from patience rather than a quick solution. Leave a little room in the schedule; not every hour needs a task.",
+        "sections": [
+          [
+            "Love",
+            "Warm and steady. Share the load at home and say thanks out loud; it goes a long way."
+          ],
+          [
+            "Career",
+            "Good for reviewing, organizing and planning the week ahead. Avoid starting anything big right before the break."
+          ],
+          [
+            "Money",
+            "Stable finances; a sensible day to sort receipts or set a holiday spending limit."
+          ],
+          [
+            "Health",
+            "Watch for neck and shoulder tension. Stretch, hydrate and get some daylight before it's gone."
+          ]
+        ],
+        "do": "Do plan the next three days in one sitting.",
+        "dont": "Second-guessing a choice that already works."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "sparkly",
+        "fun": "Has learned it gets dark before dinner now and considers this a personal invitation to look for stars.",
+        "lucky": "Lucky: silver · 9 · right after nap",
+        "reading": "Aquarius has a friendly, curious, team-player kind of day in the stars, which in toddler terms means helping, exploring and a lot of pointing. Expect new ideas, big smiles and at least one very important discovery.",
+        "overview": "Aquarius has a friendly, curious, team-player kind of day in the stars, which in toddler terms means helping, exploring and a lot of pointing. Expect new ideas, big smiles and at least one very important discovery.",
+        "sections": [
+          [
+            "Love",
+            "Friendly stars: lots of cuddles and some proud helping with Abba and Daddy."
+          ],
+          [
+            "Career",
+            "Curiosity and teamwork are in focus, so today's big project is putting things in boxes and taking them right back out."
+          ],
+          [
+            "Money",
+            "Saving energy: the shiniest find of the day gets stashed somewhere safe for later."
+          ],
+          [
+            "Health",
+            "A solid nap and some fresh outside air keep the sparkle going until bedtime."
+          ]
+        ],
+        "do": "Do find a kokhav in the window.",
+        "dont": "Posting socks into the couch cushions."
+      }
+    ]
+  },
+  "recipe": null
+}
