@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-24",
+  "sample": false,
+  "dinner": {
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
+  },
+  "useFirst": [],
+  "today": [
+    [
+      "All day",
+      "Thursday"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "yare'ach",
+      "he": "יָרֵחַ",
+      "en": "moon"
+    },
+    "lunch": "Leftovers first.",
+    "admin": [
+      "Shabbat is tomorrow evening: pick the dinner today and shop this morning, before stores close early or get crowded.",
+      "Holiday hours are in effect tomorrow; check what's closed before planning errands.",
+      "Set out candlesticks and charge devices tonight so Friday afternoon stays calm."
+    ],
+    "wisdom": "“I don't attend all-hands. I am the all-hands. My OKRs are vibes, my roadmap is a vision board, and every reorg is just me rearranging the furniture of your destiny.”",
+    "deploy": "Sign-off of the day: “Holiday regards, now entering my out-of-office era, do not escalate,”",
+    "activity": "<b>Activity:</b> look out the window after dinner and find the “yare'ach”; then make a paper-plate moon and give it a goodnight wave",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "diplomatic",
+        "fun": "Pre-holiday inbox: twelve ‘just checking in’s. The stars approve one polite reply and a long, peaceful silence.",
+        "lucky": "Lucky: pearl white · 6 · mid-morning",
+        "reading": "Venus gives Libra a smooth, sociable day, best spent tying up loose ends rather than opening new ones. A balanced word from you settles a small disagreement. Pace yourself in the afternoon and protect some quiet time.",
+        "overview": "Venus gives Libra a smooth, sociable day, best spent tying up loose ends rather than opening new ones. A balanced word from you settles a small disagreement. Pace yourself in the afternoon and protect some quiet time.",
+        "sections": [
+          [
+            "Love",
+            "Warmth comes easily; plan something simple together and let it be enough."
+          ],
+          [
+            "Career",
+            "Finish what's on your desk and leave clear notes. New proposals can wait until after the break."
+          ],
+          [
+            "Money",
+            "A good day to review recurring charges and skip impulse buys dressed up as bargains."
+          ],
+          [
+            "Health",
+            "Energy dips later in the day. Keep meals regular, drink water and step outside for daylight."
+          ]
+        ],
+        "do": "Do send the one wrap-up message that closes the loop.",
+        "dont": "Answering every ping the minute it arrives."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "steady",
+        "fun": "Mercury notes you have alphabetized the spice rack. Mercury also notes Shabbat is tomorrow, not today.",
+        "lucky": "Lucky: forest green · 3 · afternoon",
+        "reading": "Practical Virgo is in a strong, organizing mood today, and small preparations pay off more than big plans. Someone at home appreciates your help more than they say. Let one thing be imperfect; the day still goes well.",
+        "overview": "Practical Virgo is in a strong, organizing mood today, and small preparations pay off more than big plans. Someone at home appreciates your help more than they say. Let one thing be imperfect; the day still goes well.",
+        "sections": [
+          [
+            "Love",
+            "Quiet support speaks loudly today. Offer help before it's asked for."
+          ],
+          [
+            "Career",
+            "Steady progress on routine work; a good day to tidy files and set up next week."
+          ],
+          [
+            "Money",
+            "Finances look stable. Stick to the list and you'll come out ahead."
+          ],
+          [
+            "Health",
+            "Mind your back when lifting and carrying. Stretch and get to bed on time."
+          ]
+        ],
+        "do": "Do knock out the Friday prep today.",
+        "dont": "Redoing a job that's already fine."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "curious",
+        "fun": "Has heard there's a moon tonight and intends to say hello to it personally, several times.",
+        "lucky": "Lucky: sky blue · 2 · after breakfast",
+        "reading": "Aquarius has an inventive, sociable day in the stars, with fresh ideas and friendly company. For a toddler that means new games, lots of waving at everyone and one surprising invention.",
+        "overview": "Aquarius has an inventive, sociable day in the stars, with fresh ideas and friendly company. For a toddler that means new games, lots of waving at everyone and one surprising invention.",
+        "sections": [
+          [
+            "Love",
+            "Friendly stars: extra hugs, and maybe a shy new hello to someone at the park."
+          ],
+          [
+            "Career",
+            "New ideas are favored, so today's big project is inventing a brand-new way to stack blocks."
+          ],
+          [
+            "Money",
+            "Being careful with resources: the favorite snack cup gets guarded very closely."
+          ],
+          [
+            "Health",
+            "Fresh air and a good long nap keep the inventor's energy going."
+          ]
+        ],
+        "do": "Do wave hello to the yare'ach.",
+        "dont": "Feeding crayons to the couch."
+      }
+    ]
+  },
+  "recipe": null
+}
