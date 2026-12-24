@@ -1414,9 +1414,9 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
   paint();
 })();
 
-/* ---------- Screen snow: Dec 19–21, 2026 (Alex asked for a couple of snowy days). ?snow=1 forces it on. ---------- */
+/* ---------- Screen snow: Dec 19–26, 2026 (extended through Christmas). ?snow=1 forces it on. ---------- */
 (function(){
-  var now = new Date(), on = /snow=1/.test(location.search) || (now >= new Date(2026, 11, 19) && now < new Date(2026, 11, 22));
+  var now = new Date(), on = /snow=1/.test(location.search) || (now >= new Date(2026, 11, 19) && now < new Date(2026, 11, 27));
   if (!on) return;
   var layer = document.createElement("div"); layer.className = "snowfall";
   for (var i = 0; i < 45; i++) {
@@ -1430,7 +1430,7 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
     layer.appendChild(f);
   }
   document.body.appendChild(layer);
-  setTimeout(function(){ layer.remove(); }, Math.max(0, new Date(2026, 11, 22) - now));
+  setTimeout(function(){ layer.remove(); }, Math.max(0, new Date(2026, 11, 27) - now));
 })();
 </script>
 </body>
