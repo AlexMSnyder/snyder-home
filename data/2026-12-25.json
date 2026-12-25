@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-25",
+  "sample": false,
+  "dinner": {
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
+  },
+  "useFirst": [],
+  "today": [
+    [
+      "All day",
+      "Friday"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "matanah",
+      "he": "מַתָּנָה",
+      "en": "gift"
+    },
+    "lunch": "Leftovers first.",
+    "admin": [
+      "Shabbat starts this evening: light candles before sunset and get anything you need done before then.",
+      "It's a holiday, so many stores and offices are closed today; check hours before heading out for anything.",
+      "Pick tomorrow's meals now so nobody is planning dinner on Saturday afternoon."
+    ],
+    "wisdom": "“I don't do year-end reviews. I submit a self-assessment so radiant HR needs sunglasses, rate my synergy ‘exceeds the cosmos’ and circle back never.”",
+    "deploy": "Sign-off of the day: “Season's greetings, unreachable until calendar Tetris resets in January,”",
+    "activity": "<b>Activity:</b> wrap a favorite toy in scrap paper and let him unwrap his “matanah”; then switch roles and let him wrap one for you",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "gracious",
+        "fun": "The stars report zero meetings today. Abba is advised not to schedule one just to feel something.",
+        "lucky": "Lucky: rose pink · 7 · late morning",
+        "reading": "Venus keeps Libra's day gentle and people-focused, with harmony coming from small, thoughtful gestures rather than grand plans. A calm, unhurried pace serves you best. Evening brings a welcome sense of rest and closure.",
+        "overview": "Venus keeps Libra's day gentle and people-focused, with harmony coming from small, thoughtful gestures rather than grand plans. A calm, unhurried pace serves you best. Evening brings a welcome sense of rest and closure.",
+        "sections": [
+          [
+            "Love",
+            "Shared time matters more than anything planned; a relaxed conversation brings you closer."
+          ],
+          [
+            "Career",
+            "Work stays quiet. Jot down one idea for the new year, then close the laptop."
+          ],
+          [
+            "Money",
+            "Avoid holiday-sale temptation; a purchase that feels urgent today won't tomorrow."
+          ],
+          [
+            "Health",
+            "Rest is the priority. Eat at regular times and get some fresh air before dark."
+          ]
+        ],
+        "do": "Do keep the day slow and sociable.",
+        "dont": "Opening the work inbox \"just to check.\""
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "grounded",
+        "fun": "Mercury confirms the house is ready for Shabbat. Mercury also confirms you checked it three times.",
+        "lucky": "Lucky: olive green · 5 · early afternoon",
+        "reading": "Virgo's careful planning pays off today, and the groundwork you've laid lets the evening unfold calmly. Practical help offered at home is noticed and appreciated. Ease up on details once the main things are done.",
+        "overview": "Virgo's careful planning pays off today, and the groundwork you've laid lets the evening unfold calmly. Practical help offered at home is noticed and appreciated. Ease up on details once the main things are done.",
+        "sections": [
+          [
+            "Love",
+            "Thoughtful, practical care shows love best today; small helpful acts land well."
+          ],
+          [
+            "Career",
+            "No need to push on work. Reflect on what went well this year and let it rest."
+          ],
+          [
+            "Money",
+            "Finances are steady; skip impulse spending and stick to what's already planned."
+          ],
+          [
+            "Health",
+            "Watch for tiredness from overdoing chores. Stretch, hydrate and wind down early."
+          ]
+        ],
+        "do": "Do finish the Shabbat prep before mid-afternoon.",
+        "dont": "Re-cleaning what's already clean."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "delighted",
+        "fun": "Has learned the word for gift and plans to apply it to every box, bag and empty paper towel tube in the house.",
+        "lucky": "Lucky: turquoise · 4 · after nap",
+        "reading": "Aquarius has a warm, playful day with surprises and good company in the stars. For a toddler that means unwrapping things, being the center of attention and discovering that the paper is the best part.",
+        "overview": "Aquarius has a warm, playful day with surprises and good company in the stars. For a toddler that means unwrapping things, being the center of attention and discovering that the paper is the best part.",
+        "sections": [
+          [
+            "Love",
+            "Friendly stars mean lots of cuddles and big smiles for everyone at home tonight."
+          ],
+          [
+            "Career",
+            "Surprises are favored, so today's big achievement is unwrapping something all by himself."
+          ],
+          [
+            "Money",
+            "A saving streak: one special toy gets tucked away to play with tomorrow."
+          ],
+          [
+            "Health",
+            "A good nap and a little time outside keep the excitement happy, not cranky."
+          ]
+        ],
+        "do": "Do say “matanah” for every gift.",
+        "dont": "Eating the wrapping paper."
+      }
+    ]
+  },
+  "recipe": null
+}
