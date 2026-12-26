@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-26",
+  "sample": false,
+  "dinner": {
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
+  },
+  "useFirst": [],
+  "today": [
+    [
+      "All day",
+      "Saturday"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "sefer",
+      "he": "סֵפֶר",
+      "en": "book"
+    },
+    "lunch": "Leftovers first.",
+    "admin": [
+      "Shabbat ends after sunset tonight; save errands and screens-heavy chores for after Havdalah.",
+      "Gather gift receipts, boxes and anything to return or exchange into one spot by the door.",
+      "Pick the next few dinners tonight so Sunday's shop is quick."
+    ],
+    "wisdom": "“I'm not ‘between the holidays.’ I'm in a fiscal liminal space where Slack can't find me, every email is ‘noted for Q1’ and my OKRs are hibernating.”",
+    "deploy": "Sign-off of the day: “Best, from the week that officially exists on no roadmap,”",
+    "activity": "<b>Activity:</b> build a cozy reading nook from pillows, let him pick a “sefer” and turn the pages himself while you read",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "restorative",
+        "fun": "Saturn says rest. Abba hears ‘rest’ and starts drafting a deck titled ‘Rest: A Strategic Framework.’",
+        "lucky": "Lucky: soft blue · 6 · mid-afternoon",
+        "reading": "Saturn's day asks Libra to slow down and restore balance after a busy stretch. Quiet time with loved ones brings more clarity than any plan. Let decisions wait until the new week.",
+        "overview": "Saturn's day asks Libra to slow down and restore balance after a busy stretch. Quiet time with loved ones brings more clarity than any plan. Let decisions wait until the new week.",
+        "sections": [
+          [
+            "Love",
+            "Gentle, unhurried time together strengthens bonds; listen more than you steer the conversation."
+          ],
+          [
+            "Career",
+            "Avoid work thoughts today. A pause now gives you sharper judgment when the year turns."
+          ],
+          [
+            "Money",
+            "Hold off on returns-and-replace shopping sprees; sort what you have before buying more."
+          ],
+          [
+            "Health",
+            "Sleep in if you can and take a short walk in daylight to reset your energy."
+          ]
+        ],
+        "do": "Do take the slow road through the day.",
+        "dont": "Making any big decision before Monday."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "settled",
+        "fun": "The stars detect an urge to reorganize the gift pile by category. The stars respect it and say: tomorrow.",
+        "lucky": "Lucky: forest green · 3 · late morning",
+        "reading": "Virgo benefits from a reflective, low-pressure day. Your practical mind wants to tidy up the past week, but the real gain comes from rest and simple family time. Evening brings a fresh sense of order.",
+        "overview": "Virgo benefits from a reflective, low-pressure day. Your practical mind wants to tidy up the past week, but the real gain comes from rest and simple family time. Evening brings a fresh sense of order.",
+        "sections": [
+          [
+            "Love",
+            "Warmth comes through presence, not productivity; sit down and enjoy the people around you."
+          ],
+          [
+            "Career",
+            "Let work stay parked. A quick note of next week's priorities is enough after sunset."
+          ],
+          [
+            "Money",
+            "A good day to review holiday spending calmly and note what to return."
+          ],
+          [
+            "Health",
+            "Ease physical strain from recent chores; stretch your back and keep water nearby."
+          ]
+        ],
+        "do": "Do one restful thing purely for yourself.",
+        "dont": "Turning a quiet day into a project list."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "curious",
+        "fun": "Has discovered that every book has a last page and is personally offended by it. Again!",
+        "lucky": "Lucky: sky blue · 2 · after nap",
+        "reading": "Aquarius has a calm, curious day with learning and closeness in the stars. For a toddler that means stacks of books, lots of laps to sit on and asking for the same story many times.",
+        "overview": "Aquarius has a calm, curious day with learning and closeness in the stars. For a toddler that means stacks of books, lots of laps to sit on and asking for the same story many times.",
+        "sections": [
+          [
+            "Love",
+            "Cozy stars mean extra lap time and plenty of snuggles while the grown-ups rest."
+          ],
+          [
+            "Career",
+            "Learning is favored, so today's big skill is turning book pages all by himself."
+          ],
+          [
+            "Money",
+            "Saving energy pays off: the newest toy gets tucked away for a fresh surprise later."
+          ],
+          [
+            "Health",
+            "A solid nap and a little fresh air keep the curiosity happy, not grumpy."
+          ]
+        ],
+        "do": "Do say “sefer” every time he brings a book.",
+        "dont": "Chewing the corners of the board books."
+      }
+    ]
+  },
+  "recipe": null
+}
