@@ -2,8 +2,8 @@
   "date": "2026-12-26",
   "sample": false,
   "dinner": {
-    "title": "Japanese Chicken Curry (Instant Pot)",
-    "meta": "Instant Pot · 3 cubes Golden Curry Mild · rice · his: octopus dogs"
+    "title": "Japanese Chicken Curry (Instant Pot slow cook)",
+    "meta": "Instant Pot slow cook (More, 3 hr) · 3 cubes Golden Curry · rice on timer · his: octopus dogs"
   },
   "useFirst": [
     {
@@ -18,12 +18,12 @@
   ],
   "today": [
     [
-      "4:45 PM",
-      "Rice on + mise"
+      "2:30 PM",
+      "Slow cook on"
     ],
     [
       "5:00 PM",
-      "Instant Pot"
+      "Potato check"
     ],
     [
       "5:30 PM",
@@ -147,11 +147,11 @@
     ]
   },
   "recipe": {
-    "title": "Japanese Chicken Curry (Instant Pot)",
+    "title": "Japanese Chicken Curry (Instant Pot slow cook)",
     "facts": [
       [
         "Start",
-        "4:45"
+        "2:30"
       ],
       [
         "Hands-on",
@@ -172,8 +172,8 @@
     ],
     "tags": [
       "Instant Pot",
-      "Japanese",
-      "Family favorite"
+      "Slow cook",
+      "Japanese"
     ],
     "kidTag": "rice + octopus dogs + soft potatoes and carrots, curry on the side",
     "parts": [
@@ -192,7 +192,7 @@
         "id": "rice",
         "name": "Rice",
         "prep": [
-          "**4:45:** start the Zojirushi."
+          "**2:30:** set the Zojirushi **timer** to finish at 5:45."
         ],
         "together": [
           "Leftover rice: tray, cool 15 min, fridge. Good for fried rice up to 3 days."
@@ -214,17 +214,17 @@
       "Check home: 1 onion · 2 Yukon potatoes · 1 big carrot · 1 head garlic · soy · 2 hot dogs · 3 curry cubes (pantry zip-lock) · honey (optional)"
     ],
     "prepAhead": [
-      "**4:45:** rice on. Chop the onion, potatoes, carrot. Peel 6 garlic cloves.",
-      "Cut the chicken into **1½-inch** pieces, salt lightly."
+      "**2:30:** chop the onion, potatoes, carrot. Peel 6 garlic cloves. Chicken in **1½-inch** pieces, lightly salted.",
+      "Rice: Zojirushi **timer** set for 5:45."
     ],
-    "prepNote": "4:45",
-    "bowlsNote": "Fill at 4:45. Five bowls, one pot.",
+    "prepNote": "2:30",
+    "bowlsNote": "Fill at 2:30. Five bowls, one pot.",
     "bowls": [
       {
         "part": "rice",
         "tag": "R",
         "name": "Rice",
-        "when": "4:45, Zojirushi",
+        "when": "2:30, Zojirushi timer for 5:45",
         "items": [
           "**2 cups** rice, rinsed · water to the line"
         ]
@@ -282,27 +282,33 @@
     "gamePlan": [
       {
         "part": "rice",
-        "time": "4:45",
-        "text": "Rice on (R). Fill bowls.",
+        "time": "2:30",
+        "text": "Fill bowls. Zojirushi **timer** for 5:45 (R).",
         "big": true
       },
       {
         "part": "curry",
-        "time": "5:00",
+        "time": "2:35",
         "lane": "pot",
         "text": "Sauté: onion **3 min** → chicken **3 min** → veg + water, scrape."
       },
       {
         "part": "curry",
-        "time": "5:08",
+        "time": "2:45",
         "lane": "pot",
-        "text": "Seal. High pressure **3 min**, natural release (~15 min)."
+        "text": "Lid on, valve **Venting**. **Slow Cook on More (High), 3 hr.**"
+      },
+      {
+        "part": "curry",
+        "time": "5:00",
+        "lane": "pot",
+        "text": "Check: potatoes fork-tender? Not yet → **Pressure 2 min**."
       },
       {
         "part": "curry",
         "time": "5:30",
         "lane": "pot",
-        "text": "Open. Sauté. Roux **IN**, stir **4 min** until glossy. Keep Warm."
+        "text": "Cancel → **Sauté**. Roux **IN**, stir **4 min** until glossy. Keep Warm."
       },
       {
         "part": "dogs",
@@ -319,8 +325,8 @@
     "cook": [
       {
         "part": "curry",
-        "title": "Curry · Instant Pot · 5:00",
-        "note": "Natural release is quiet and keeps the potatoes whole.",
+        "title": "Curry · Instant Pot slow cook · 2:35",
+        "note": "Instant Pot slow cook runs cooler than a slow cooker: always use **More**.",
         "steps": [
           [
             "Sauté on, **1 tbsp oil**. IN (Instant Pot): **onion (O)**. **3 min** until soft.",
@@ -333,17 +339,22 @@
             "onion, chicken | veg, roux"
           ],
           [
-            "IN: **veg + water (V)**. Scrape the bottom well (no burn warning).",
+            "IN: **veg + water (V)**. Scrape the bottom well.",
             "",
             "everything but roux | roux"
           ],
           [
-            "Seal. **High pressure 3 min**, then **natural release** (~15 min). Don't touch the valve.",
+            "Cancel. Lid on, valve to **Venting**. **Slow Cook, More (High), 3 hours.**",
             "",
             "curry base | roux"
           ],
           [
-            "Open. **Sauté on.** IN: **roux (X)**. Stir **4 min** until melted, thick and glossy. Still thin? Keep bubbling 2–3 min more.",
+            "**5:00 check:** potatoes fork-tender? If not: Cancel, seal, **Pressure 2 min**, quick release.",
+            "",
+            "curry base | roux"
+          ],
+          [
+            "**5:30:** Cancel → **Sauté**. IN: **roux (X)**. Stir **4 min** until melted, thick and glossy.",
             "",
             "curry | —"
           ],
@@ -356,11 +367,11 @@
       },
       {
         "part": "rice",
-        "title": "Rice · 4:45",
+        "title": "Rice · timer set at 2:30",
         "note": "",
         "steps": [
           [
-            "IN (Zojirushi): **2 cups rice**, rinsed, water to the line. Start.",
+            "IN (Zojirushi): **2 cups rice**, rinsed, water to the line. **Timer: ready at 5:45.**",
             "",
             "rice | —"
           ]
@@ -427,7 +438,7 @@
     "steps": [
       {
         "part": "rice",
-        "text": "4:45: rice on. Fill bowls.",
+        "text": "2:30: rice in the Zojirushi, timer for 5:45. Fill bowls.",
         "secs": 0
       },
       {
@@ -444,18 +455,23 @@
       },
       {
         "part": "curry",
-        "text": "IN: potatoes, carrot, garlic, 2 cups water. Scrape. Seal: High pressure 3 min.",
-        "secs": 180,
+        "text": "IN: potatoes, carrot, garlic, 2 cups water. Scrape. Cancel.",
+        "secs": 0,
         "pan": "curry base | roux"
       },
       {
         "part": "curry",
-        "text": "Natural release. Don't touch the valve.",
-        "secs": 900
+        "text": "Lid on, Venting. Slow Cook on More, 3 hr.",
+        "secs": 0
       },
       {
         "part": "curry",
-        "text": "Open. Sauté. IN: 3 roux cubes. Stir until glossy.",
+        "text": "5:00: potatoes fork-tender? If not, Pressure 2 min.",
+        "secs": 0
+      },
+      {
+        "part": "curry",
+        "text": "5:30: Sauté. IN: 3 roux cubes. Stir until glossy.",
         "secs": 240,
         "pan": "curry | —"
       },
