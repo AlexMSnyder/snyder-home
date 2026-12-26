@@ -2,22 +2,44 @@
   "date": "2026-12-26",
   "sample": false,
   "dinner": {
-    "title": "Not planned yet",
-    "meta": "Plan it in Snyder Hub and it shows up here."
+    "title": "Japanese Chicken Curry (Instant Pot)",
+    "meta": "Instant Pot · 3 cubes Golden Curry Mild · rice · his: octopus dogs"
   },
-  "useFirst": [],
+  "useFirst": [
+    {
+      "item": "Last 3 curry cubes",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Yukon potatoes",
+      "when": "Tonight"
+    }
+  ],
   "today": [
     [
-      "All day",
-      "Saturday"
+      "4:45 PM",
+      "Rice on + mise"
+    ],
+    [
+      "5:00 PM",
+      "Instant Pot"
+    ],
+    [
+      "5:30 PM",
+      "Roux in"
     ],
     [
       "Sunset",
       "{sunset}"
+    ],
+    [
+      "5:45 PM",
+      "Dinner"
     ]
   ],
   "tomorrow": "Not planned yet",
-  "groceries": "Plan the next meals before the next shop",
+  "groceries": "Need: rice (Japanese short-grain or Calrose) · chicken thighs, 1½ lb · check: onion, Yukons, carrot, garlic, hot dogs",
   "scenes": [],
   "daily": {
     "word": {
@@ -124,5 +146,333 @@
       }
     ]
   },
-  "recipe": null
+  "recipe": {
+    "title": "Japanese Chicken Curry (Instant Pot)",
+    "facts": [
+      [
+        "Start",
+        "4:45"
+      ],
+      [
+        "Hands-on",
+        "15 min"
+      ],
+      [
+        "Dinner",
+        "5:45"
+      ],
+      [
+        "Serves",
+        "3 + leftovers"
+      ],
+      [
+        "Heat",
+        "Mild"
+      ]
+    ],
+    "tags": [
+      "Instant Pot",
+      "Japanese",
+      "Family favorite"
+    ],
+    "kidTag": "rice + octopus dogs + soft potatoes and carrots, curry on the side",
+    "parts": [
+      {
+        "id": "curry",
+        "name": "Curry",
+        "prep": [
+          "Roux: **3 cubes** S&B Golden Curry Mild, from the zip-lock in the pantry."
+        ],
+        "together": [
+          "Rice on one side of the plate, curry beside it.",
+          "Thickens as it sits: splash of water to loosen."
+        ]
+      },
+      {
+        "id": "rice",
+        "name": "Rice",
+        "prep": [
+          "**4:45:** start the Zojirushi."
+        ],
+        "together": [
+          "Leftover rice: tray, cool 15 min, fridge. Good for fried rice up to 3 days."
+        ]
+      },
+      {
+        "id": "dogs",
+        "name": "Octopus dogs",
+        "prep": [
+          "Score now, fridge until 5:35."
+        ],
+        "together": [
+          "Onto Elias's plate, legs up."
+        ]
+      }
+    ],
+    "shop": [
+      "**Rice**, Japanese short-grain or Calrose (need 2 cups tonight) · **1½ lb** boneless skinless chicken thighs",
+      "Check home: 1 onion · 2 Yukon potatoes · 1 big carrot · 1 head garlic · soy · 2 hot dogs · 3 curry cubes (pantry zip-lock) · honey (optional)"
+    ],
+    "prepAhead": [
+      "**4:45:** rice on. Chop the onion, potatoes, carrot. Peel 6 garlic cloves.",
+      "Cut the chicken into **1½-inch** pieces, salt lightly."
+    ],
+    "prepNote": "4:45",
+    "bowlsNote": "Fill at 4:45. Five bowls, one pot.",
+    "bowls": [
+      {
+        "part": "rice",
+        "tag": "R",
+        "name": "Rice",
+        "when": "4:45, Zojirushi",
+        "items": [
+          "**2 cups** rice, rinsed · water to the line"
+        ]
+      },
+      {
+        "part": "curry",
+        "tag": "O",
+        "name": "Onion",
+        "when": "goes in 1st",
+        "items": [
+          "**1** onion, sliced"
+        ]
+      },
+      {
+        "part": "curry",
+        "tag": "C",
+        "name": "Chicken",
+        "when": "goes in 2nd",
+        "items": [
+          "**1½ lb** chicken thighs, 1½-inch pieces, lightly salted"
+        ]
+      },
+      {
+        "part": "curry",
+        "tag": "V",
+        "name": "Veg + water",
+        "when": "goes in 3rd",
+        "items": [
+          "**2** Yukon potatoes, big 1½-inch chunks",
+          "**1** big carrot, thick ¾-inch coins",
+          "**6** whole garlic cloves, peeled",
+          "**2 cups** water"
+        ]
+      },
+      {
+        "part": "curry",
+        "tag": "X",
+        "name": "Roux",
+        "when": "after pressure",
+        "items": [
+          "**3** S&B Golden Curry Mild cubes, broken up",
+          "**1 tsp** honey (optional, if Elias finds it spicy)"
+        ]
+      },
+      {
+        "part": "dogs",
+        "tag": "D",
+        "name": "Octopus dogs",
+        "when": "5:35, small pot",
+        "items": [
+          "**2** hot dogs, each cut in half crosswise, the bottom of each piece sliced into 6–8 legs"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "part": "rice",
+        "time": "4:45",
+        "text": "Rice on (R). Fill bowls.",
+        "big": true
+      },
+      {
+        "part": "curry",
+        "time": "5:00",
+        "lane": "pot",
+        "text": "Sauté: onion **3 min** → chicken **3 min** → veg + water, scrape."
+      },
+      {
+        "part": "curry",
+        "time": "5:08",
+        "lane": "pot",
+        "text": "Seal. High pressure **3 min**, natural release (~15 min)."
+      },
+      {
+        "part": "curry",
+        "time": "5:30",
+        "lane": "pot",
+        "text": "Open. Sauté. Roux **IN**, stir **4 min** until glossy. Keep Warm."
+      },
+      {
+        "part": "dogs",
+        "time": "5:35",
+        "lane": "stove",
+        "text": "Octopus dogs, simmer **3 min**."
+      },
+      {
+        "time": "5:45",
+        "text": "Dinner.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "part": "curry",
+        "title": "Curry · Instant Pot · 5:00",
+        "note": "Natural release is quiet and keeps the potatoes whole.",
+        "steps": [
+          [
+            "Sauté on, **1 tbsp oil**. IN (Instant Pot): **onion (O)**. **3 min** until soft.",
+            "",
+            "onion | chicken, veg, roux"
+          ],
+          [
+            "IN: **chicken (C)**. **3 min**, until no pink outside.",
+            "",
+            "onion, chicken | veg, roux"
+          ],
+          [
+            "IN: **veg + water (V)**. Scrape the bottom well (no burn warning).",
+            "",
+            "everything but roux | roux"
+          ],
+          [
+            "Seal. **High pressure 3 min**, then **natural release** (~15 min). Don't touch the valve.",
+            "",
+            "curry base | roux"
+          ],
+          [
+            "Open. **Sauté on.** IN: **roux (X)**. Stir **4 min** until melted, thick and glossy. Still thin? Keep bubbling 2–3 min more.",
+            "",
+            "curry | —"
+          ],
+          [
+            "Mash 2–3 garlic cloves against the side. **Keep Warm.**",
+            "",
+            "curry | dinner"
+          ]
+        ]
+      },
+      {
+        "part": "rice",
+        "title": "Rice · 4:45",
+        "note": "",
+        "steps": [
+          [
+            "IN (Zojirushi): **2 cups rice**, rinsed, water to the line. Start.",
+            "",
+            "rice | —"
+          ]
+        ]
+      },
+      {
+        "part": "dogs",
+        "title": "Octopus dogs · 5:35",
+        "note": "",
+        "steps": [
+          [
+            "IN (small pot of simmering water): **octopus dogs (D)**. **3 min** until the legs curl.",
+            "",
+            "dogs | —"
+          ],
+          [
+            "OUT → Elias's plate.",
+            "",
+            "— | —"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Rice on one side, curry beside it. Whole garlic cloves are soft little bites.",
+      "Elias: rice, octopus dogs, a few potatoes and carrots, a little curry on the side."
+    ],
+    "forTomorrow": [
+      "Leftover curry keeps 4 days and tastes better on day 2. Curry udon is an easy lunch.",
+      "Leftover rice: tray, cool, fridge."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> curry + rice in a thermos, or rice + octopus dogs. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "part": "curry",
+        "name": "Curry",
+        "items": [
+          "1½ lb boneless chicken thighs",
+          "1 onion",
+          "2 Yukon potatoes",
+          "1 big carrot",
+          "6 garlic cloves",
+          "2 cups water",
+          "3 S&B Golden Curry Mild cubes",
+          "1 tbsp oil",
+          "1 tsp honey (optional)"
+        ]
+      },
+      {
+        "part": "rice",
+        "name": "Rice",
+        "items": [
+          "2 cups Japanese short-grain or Calrose rice"
+        ]
+      },
+      {
+        "part": "dogs",
+        "name": "Octopus dogs",
+        "items": [
+          "2 hot dogs"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "part": "rice",
+        "text": "4:45: rice on. Fill bowls.",
+        "secs": 0
+      },
+      {
+        "part": "curry",
+        "text": "Sauté, oil. IN: onion.",
+        "secs": 180,
+        "pan": "onion | chicken"
+      },
+      {
+        "part": "curry",
+        "text": "IN: chicken.",
+        "secs": 180,
+        "pan": "onion, chicken | veg"
+      },
+      {
+        "part": "curry",
+        "text": "IN: potatoes, carrot, garlic, 2 cups water. Scrape. Seal: High pressure 3 min.",
+        "secs": 180,
+        "pan": "curry base | roux"
+      },
+      {
+        "part": "curry",
+        "text": "Natural release. Don't touch the valve.",
+        "secs": 900
+      },
+      {
+        "part": "curry",
+        "text": "Open. Sauté. IN: 3 roux cubes. Stir until glossy.",
+        "secs": 240,
+        "pan": "curry | —"
+      },
+      {
+        "part": "curry",
+        "text": "Mash a few garlic cloves. Keep Warm.",
+        "secs": 0
+      },
+      {
+        "part": "dogs",
+        "text": "IN: octopus dogs, simmering water.",
+        "secs": 180
+      },
+      {
+        "text": "Dinner: rice, curry, octopus dogs.",
+        "secs": 0
+      }
+    ]
+  }
 }
