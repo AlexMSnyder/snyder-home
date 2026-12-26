@@ -3,7 +3,7 @@
   "sample": false,
   "dinner": {
     "title": "Japanese Chicken Curry (Instant Pot slow cook)",
-    "meta": "Instant Pot slow cook (More, 3 hr) · 3 cubes Golden Curry · rice on timer · his: octopus dogs"
+    "meta": "Instant Pot slow cook (More, 3 hr) · 5 cubes Golden Curry · rice on timer · his: octopus dogs"
   },
   "useFirst": [
     {
@@ -163,7 +163,7 @@
       ],
       [
         "Serves",
-        "3 + leftovers"
+        "3 + lots of leftovers"
       ],
       [
         "Heat",
@@ -244,7 +244,7 @@
         "name": "Chicken",
         "when": "goes in 2nd",
         "items": [
-          "**1½ lb** chicken thighs, 1½-inch pieces, lightly salted"
+          "**2.76 lb** chicken thighs, 1½-inch pieces, lightly salted"
         ]
       },
       {
@@ -253,10 +253,10 @@
         "name": "Veg + water",
         "when": "goes in 3rd",
         "items": [
-          "**2** Yukon potatoes, big 1½-inch chunks",
-          "**1** big carrot, thick ¾-inch coins",
-          "**6** whole garlic cloves, peeled",
-          "**2 cups** water"
+          "**3–4** Yukon potatoes, big 1½-inch chunks",
+          "**1½** big carrots, thick ¾-inch coins",
+          "**8** whole garlic cloves, peeled",
+          "**3½ cups** water"
         ]
       },
       {
@@ -265,7 +265,7 @@
         "name": "Roux",
         "when": "after pressure",
         "items": [
-          "**3** S&B Golden Curry Mild cubes, broken up",
+          "**5** S&B Golden Curry Mild cubes, broken up (6th if still thin)",
           "**1 tsp** honey (optional, if Elias finds it spicy)"
         ]
       },
@@ -354,7 +354,7 @@
             "curry base | roux"
           ],
           [
-            "**5:30:** Cancel → **Sauté**. IN: **roux (X)**. Stir **4 min** until melted, thick and glossy.",
+            "**5:30:** Cancel → **Sauté**. IN: **roux (X)**, 5 cubes. Stir **4–5 min** until melted, thick and glossy. Still thin? 6th cube, or keep bubbling.",
             "",
             "curry | —"
           ],
@@ -409,13 +409,13 @@
         "part": "curry",
         "name": "Curry",
         "items": [
-          "1½ lb boneless chicken thighs",
+          "2.76 lb boneless chicken thighs",
           "1 onion",
-          "2 Yukon potatoes",
-          "1 big carrot",
-          "6 garlic cloves",
-          "2 cups water",
-          "3 S&B Golden Curry Mild cubes",
+          "3–4 Yukon potatoes",
+          "1½ big carrots",
+          "8 garlic cloves",
+          "3½ cups water",
+          "5–6 S&B Golden Curry Mild cubes",
           "1 tbsp oil",
           "1 tsp honey (optional)"
         ]
@@ -455,7 +455,7 @@
       },
       {
         "part": "curry",
-        "text": "IN: potatoes, carrot, garlic, 2 cups water. Scrape. Cancel.",
+        "text": "IN: potatoes, carrots, garlic, 3½ cups water. Scrape. Cancel.",
         "secs": 0,
         "pan": "curry base | roux"
       },
@@ -471,7 +471,7 @@
       },
       {
         "part": "curry",
-        "text": "5:30: Sauté. IN: 3 roux cubes. Stir until glossy.",
+        "text": "5:30: Sauté. IN: 5 roux cubes. Stir until glossy.",
         "secs": 240,
         "pan": "curry | —"
       },
