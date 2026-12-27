@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-27",
+  "sample": false,
+  "dinner": {
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
+  },
+  "useFirst": [],
+  "today": [
+    [
+      "All day",
+      "Sunday"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "me'il",
+      "he": "מְעִיל",
+      "en": "coat"
+    },
+    "lunch": "Leftovers first.",
+    "admin": [
+      "Pick a few dinners for the week ahead so the next grocery run is one quick trip.",
+      "Check return and exchange windows on holiday gifts; many close in early-to-mid January.",
+      "Do a quick fridge sweep: toss anything past its prime and move leftovers to the front."
+    ],
+    "wisdom": "“I don't make New Year's resolutions. I ship a Q1 vision deck with zero action items, book a kickoff for the kickoff and call the silence ‘momentum.’”",
+    "deploy": "Sign-off of the day: “Cordially, from a Sunday I have declared a no-sync zone by executive decree,”",
+    "activity": "<b>Activity:</b> lay his “me'il” on the floor upside down and show him the flip trick: arms in, flip it over his head, and he's dressed himself",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "clarifying",
+        "fun": "The Sun says reflect on the year. Abba reflects by color-coding the reflection into a 9-box grid.",
+        "lucky": "Lucky: rose gold · 6 · late afternoon",
+        "reading": "Sunday's solar energy helps Libra see clearly what deserves your time in the year ahead. A calm review of recent weeks brings a quiet decision into focus. Keep plans simple and let the day stay gentle.",
+        "overview": "Sunday's solar energy helps Libra see clearly what deserves your time in the year ahead. A calm review of recent weeks brings a quiet decision into focus. Keep plans simple and let the day stay gentle.",
+        "sections": [
+          [
+            "Love",
+            "Honest, easy conversation at home settles a small imbalance; say what you need without overexplaining."
+          ],
+          [
+            "Career",
+            "A short note of priorities for January is enough; resist the urge to answer messages before Monday."
+          ],
+          [
+            "Money",
+            "Favorable for sorting accounts and subscriptions; cancel one thing you no longer use."
+          ],
+          [
+            "Health",
+            "Morning sunlight and an unhurried walk lift your mood and steady your sleep."
+          ]
+        ],
+        "do": "Do write three priorities for January and stop there.",
+        "dont": "Opening work email to ‘just check.’"
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "grounded",
+        "fun": "Stars predict a strong urge to deep-clean the fridge. Stars also predict nobody will stop you.",
+        "lucky": "Lucky: olive green · 5 · mid-morning",
+        "reading": "Virgo's practical streak is well supported today, and small acts of order bring real peace of mind. Finishing one lingering household task clears space for rest. By evening you feel ready for the week.",
+        "overview": "Virgo's practical streak is well supported today, and small acts of order bring real peace of mind. Finishing one lingering household task clears space for rest. By evening you feel ready for the week.",
+        "sections": [
+          [
+            "Love",
+            "Shared chores turn into good teamwork; appreciation spoken out loud goes a long way."
+          ],
+          [
+            "Career",
+            "Planning favors you: a brief look at the coming week prevents a Monday scramble."
+          ],
+          [
+            "Money",
+            "Careful budgeting pays off; review recent spending before any new purchase."
+          ],
+          [
+            "Health",
+            "Mind your back and shoulders while lifting or tidying; stretch and drink plenty of water."
+          ]
+        ],
+        "do": "Do finish one nagging task, fully.",
+        "dont": "Turning every corner of the house into a project."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "inventive",
+        "fun": "Has learned coats have sleeves and will now test whether a coat can be worn upside down. Science!",
+        "lucky": "Lucky: sunny yellow · 3 · after nap",
+        "reading": "Aquarius gets a bright, independent day with fresh ideas in the stars. For a toddler that means trying to do things all by himself, starting with getting dressed and ending with lots of happy applause.",
+        "overview": "Aquarius gets a bright, independent day with fresh ideas in the stars. For a toddler that means trying to do things all by himself, starting with getting dressed and ending with lots of happy applause.",
+        "sections": [
+          [
+            "Love",
+            "Warm stars mean extra hugs and proud cheers every time he tries something new."
+          ],
+          [
+            "Career",
+            "Independence is favored, so today's big skill is putting on his own coat with the flip trick."
+          ],
+          [
+            "Money",
+            "Saving pays off: the best toy gets tucked away so it feels brand new tomorrow."
+          ],
+          [
+            "Health",
+            "Bundled-up outside time and a good long nap keep the inventor happy."
+          ]
+        ],
+        "do": "Do cheer “me'il!” when he gets an arm in.",
+        "dont": "Rushing the coat flip; let him try twice."
+      }
+    ]
+  },
+  "recipe": null
+}

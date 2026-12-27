@@ -1,494 +1,128 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "sample": false,
   "dinner": {
-    "title": "Japanese Chicken Curry (Instant Pot slow cook)",
-    "meta": "Instant Pot slow cook (More, 3 hr) · 5 cubes Golden Curry · rice on timer · his: octopus dogs"
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
   },
-  "useFirst": [
-    {
-      "item": "Last 3 curry cubes",
-      "when": "Tonight",
-      "hot": true
-    },
-    {
-      "item": "Yukon potatoes",
-      "when": "Tonight"
-    }
-  ],
+  "useFirst": [],
   "today": [
     [
-      "2:30 PM",
-      "Slow cook on"
-    ],
-    [
-      "5:00 PM",
-      "Potato check"
-    ],
-    [
-      "5:30 PM",
-      "Roux in"
+      "All day",
+      "Sunday"
     ],
     [
       "Sunset",
       "{sunset}"
-    ],
-    [
-      "5:45 PM",
-      "Dinner"
     ]
   ],
   "tomorrow": "Not planned yet",
-  "groceries": "Need: rice (Japanese short-grain or Calrose) · chicken thighs, 1½ lb · check: onion, Yukons, carrot, garlic, hot dogs",
+  "groceries": "Plan the next meals before the next shop",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "sefer",
-      "he": "סֵפֶר",
-      "en": "book"
+      "translit": "me'il",
+      "he": "מְעִיל",
+      "en": "coat"
     },
     "lunch": "Leftovers first.",
     "admin": [
-      "Shabbat ends after sunset tonight; save errands and screens-heavy chores for after Havdalah.",
-      "Gather gift receipts, boxes and anything to return or exchange into one spot by the door.",
-      "Pick the next few dinners tonight so Sunday's shop is quick."
+      "Pick a few dinners for the week ahead so the next grocery run is one quick trip.",
+      "Check return and exchange windows on holiday gifts; many close in early-to-mid January.",
+      "Do a quick fridge sweep: toss anything past its prime and move leftovers to the front."
     ],
-    "wisdom": "“I'm not ‘between the holidays.’ I'm in a fiscal liminal space where Slack can't find me, every email is ‘noted for Q1’ and my OKRs are hibernating.”",
-    "deploy": "Sign-off of the day: “Best, from the week that officially exists on no roadmap,”",
-    "activity": "<b>Activity:</b> build a cozy reading nook from pillows, let him pick a “sefer” and turn the pages himself while you read",
+    "wisdom": "“I don't make New Year's resolutions. I ship a Q1 vision deck with zero action items, book a kickoff for the kickoff and call the silence ‘momentum.’”",
+    "deploy": "Sign-off of the day: “Cordially, from a Sunday I have declared a no-sync zone by executive decree,”",
+    "activity": "<b>Activity:</b> lay his “me'il” on the floor upside down and show him the flip trick: arms in, flip it over his head, and he's dressed himself",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "restorative",
-        "fun": "Saturn says rest. Abba hears ‘rest’ and starts drafting a deck titled ‘Rest: A Strategic Framework.’",
-        "lucky": "Lucky: soft blue · 6 · mid-afternoon",
-        "reading": "Saturn's day asks Libra to slow down and restore balance after a busy stretch. Quiet time with loved ones brings more clarity than any plan. Let decisions wait until the new week.",
-        "overview": "Saturn's day asks Libra to slow down and restore balance after a busy stretch. Quiet time with loved ones brings more clarity than any plan. Let decisions wait until the new week.",
+        "energy": "clarifying",
+        "fun": "The Sun says reflect on the year. Abba reflects by color-coding the reflection into a 9-box grid.",
+        "lucky": "Lucky: rose gold · 6 · late afternoon",
+        "reading": "Sunday's solar energy helps Libra see clearly what deserves your time in the year ahead. A calm review of recent weeks brings a quiet decision into focus. Keep plans simple and let the day stay gentle.",
+        "overview": "Sunday's solar energy helps Libra see clearly what deserves your time in the year ahead. A calm review of recent weeks brings a quiet decision into focus. Keep plans simple and let the day stay gentle.",
         "sections": [
           [
             "Love",
-            "Gentle, unhurried time together strengthens bonds; listen more than you steer the conversation."
+            "Honest, easy conversation at home settles a small imbalance; say what you need without overexplaining."
           ],
           [
             "Career",
-            "Avoid work thoughts today. A pause now gives you sharper judgment when the year turns."
+            "A short note of priorities for January is enough; resist the urge to answer messages before Monday."
           ],
           [
             "Money",
-            "Hold off on returns-and-replace shopping sprees; sort what you have before buying more."
+            "Favorable for sorting accounts and subscriptions; cancel one thing you no longer use."
           ],
           [
             "Health",
-            "Sleep in if you can and take a short walk in daylight to reset your energy."
+            "Morning sunlight and an unhurried walk lift your mood and steady your sleep."
           ]
         ],
-        "do": "Do take the slow road through the day.",
-        "dont": "Making any big decision before Monday."
+        "do": "Do write three priorities for January and stop there.",
+        "dont": "Opening work email to ‘just check.’"
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "settled",
-        "fun": "The stars detect an urge to reorganize the gift pile by category. The stars respect it and say: tomorrow.",
-        "lucky": "Lucky: forest green · 3 · late morning",
-        "reading": "Virgo benefits from a reflective, low-pressure day. Your practical mind wants to tidy up the past week, but the real gain comes from rest and simple family time. Evening brings a fresh sense of order.",
-        "overview": "Virgo benefits from a reflective, low-pressure day. Your practical mind wants to tidy up the past week, but the real gain comes from rest and simple family time. Evening brings a fresh sense of order.",
+        "energy": "grounded",
+        "fun": "Stars predict a strong urge to deep-clean the fridge. Stars also predict nobody will stop you.",
+        "lucky": "Lucky: olive green · 5 · mid-morning",
+        "reading": "Virgo's practical streak is well supported today, and small acts of order bring real peace of mind. Finishing one lingering household task clears space for rest. By evening you feel ready for the week.",
+        "overview": "Virgo's practical streak is well supported today, and small acts of order bring real peace of mind. Finishing one lingering household task clears space for rest. By evening you feel ready for the week.",
         "sections": [
           [
             "Love",
-            "Warmth comes through presence, not productivity; sit down and enjoy the people around you."
+            "Shared chores turn into good teamwork; appreciation spoken out loud goes a long way."
           ],
           [
             "Career",
-            "Let work stay parked. A quick note of next week's priorities is enough after sunset."
+            "Planning favors you: a brief look at the coming week prevents a Monday scramble."
           ],
           [
             "Money",
-            "A good day to review holiday spending calmly and note what to return."
+            "Careful budgeting pays off; review recent spending before any new purchase."
           ],
           [
             "Health",
-            "Ease physical strain from recent chores; stretch your back and keep water nearby."
+            "Mind your back and shoulders while lifting or tidying; stretch and drink plenty of water."
           ]
         ],
-        "do": "Do one restful thing purely for yourself.",
-        "dont": "Turning a quiet day into a project list."
+        "do": "Do finish one nagging task, fully.",
+        "dont": "Turning every corner of the house into a project."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "curious",
-        "fun": "Has discovered that every book has a last page and is personally offended by it. Again!",
-        "lucky": "Lucky: sky blue · 2 · after nap",
-        "reading": "Aquarius has a calm, curious day with learning and closeness in the stars. For a toddler that means stacks of books, lots of laps to sit on and asking for the same story many times.",
-        "overview": "Aquarius has a calm, curious day with learning and closeness in the stars. For a toddler that means stacks of books, lots of laps to sit on and asking for the same story many times.",
+        "energy": "inventive",
+        "fun": "Has learned coats have sleeves and will now test whether a coat can be worn upside down. Science!",
+        "lucky": "Lucky: sunny yellow · 3 · after nap",
+        "reading": "Aquarius gets a bright, independent day with fresh ideas in the stars. For a toddler that means trying to do things all by himself, starting with getting dressed and ending with lots of happy applause.",
+        "overview": "Aquarius gets a bright, independent day with fresh ideas in the stars. For a toddler that means trying to do things all by himself, starting with getting dressed and ending with lots of happy applause.",
         "sections": [
           [
             "Love",
-            "Cozy stars mean extra lap time and plenty of snuggles while the grown-ups rest."
+            "Warm stars mean extra hugs and proud cheers every time he tries something new."
           ],
           [
             "Career",
-            "Learning is favored, so today's big skill is turning book pages all by himself."
+            "Independence is favored, so today's big skill is putting on his own coat with the flip trick."
           ],
           [
             "Money",
-            "Saving energy pays off: the newest toy gets tucked away for a fresh surprise later."
+            "Saving pays off: the best toy gets tucked away so it feels brand new tomorrow."
           ],
           [
             "Health",
-            "A solid nap and a little fresh air keep the curiosity happy, not grumpy."
+            "Bundled-up outside time and a good long nap keep the inventor happy."
           ]
         ],
-        "do": "Do say “sefer” every time he brings a book.",
-        "dont": "Chewing the corners of the board books."
+        "do": "Do cheer “me'il!” when he gets an arm in.",
+        "dont": "Rushing the coat flip; let him try twice."
       }
     ]
   },
-  "recipe": {
-    "title": "Japanese Chicken Curry (Instant Pot slow cook)",
-    "facts": [
-      [
-        "Start",
-        "2:30"
-      ],
-      [
-        "Hands-on",
-        "15 min"
-      ],
-      [
-        "Dinner",
-        "5:45"
-      ],
-      [
-        "Serves",
-        "3 + lots of leftovers"
-      ],
-      [
-        "Heat",
-        "Mild"
-      ]
-    ],
-    "tags": [
-      "Instant Pot",
-      "Slow cook",
-      "Japanese"
-    ],
-    "kidTag": "rice + octopus dogs + soft potatoes and carrots, curry on the side",
-    "parts": [
-      {
-        "id": "curry",
-        "name": "Curry",
-        "prep": [
-          "Roux: **3 cubes** S&B Golden Curry Mild, from the zip-lock in the pantry."
-        ],
-        "together": [
-          "Rice on one side of the plate, curry beside it.",
-          "Thickens as it sits: splash of water to loosen."
-        ]
-      },
-      {
-        "id": "rice",
-        "name": "Rice",
-        "prep": [
-          "**2:30:** set the Zojirushi **timer** to finish at 5:45."
-        ],
-        "together": [
-          "Leftover rice: tray, cool 15 min, fridge. Good for fried rice up to 3 days."
-        ]
-      },
-      {
-        "id": "dogs",
-        "name": "Octopus dogs",
-        "prep": [
-          "Score now, fridge until 5:35."
-        ],
-        "together": [
-          "Onto Elias's plate, legs up."
-        ]
-      }
-    ],
-    "shop": [
-      "**Rice**, Japanese short-grain or Calrose (need 2 cups tonight) · **1½ lb** boneless skinless chicken thighs",
-      "Check home: 1 onion · 2 Yukon potatoes · 1 big carrot · 1 head garlic · soy · 2 hot dogs · 3 curry cubes (pantry zip-lock) · honey (optional)"
-    ],
-    "prepAhead": [
-      "**2:30:** chop the onion, potatoes, carrot. Peel 6 garlic cloves. Chicken in **1½-inch** pieces, lightly salted.",
-      "Rice: Zojirushi **timer** set for 5:45."
-    ],
-    "prepNote": "2:30",
-    "bowlsNote": "Fill at 2:30. Five bowls, one pot.",
-    "bowls": [
-      {
-        "part": "rice",
-        "tag": "R",
-        "name": "Rice",
-        "when": "2:30, Zojirushi timer for 5:45",
-        "items": [
-          "**2 cups** rice, rinsed · water to the line"
-        ]
-      },
-      {
-        "part": "curry",
-        "tag": "O",
-        "name": "Onion",
-        "when": "goes in 1st",
-        "items": [
-          "**1** onion, sliced"
-        ]
-      },
-      {
-        "part": "curry",
-        "tag": "C",
-        "name": "Chicken",
-        "when": "goes in 2nd",
-        "items": [
-          "**2.76 lb** chicken thighs, 1½-inch pieces, lightly salted"
-        ]
-      },
-      {
-        "part": "curry",
-        "tag": "V",
-        "name": "Veg + water",
-        "when": "goes in 3rd",
-        "items": [
-          "**3–4** Yukon potatoes, big 1½-inch chunks",
-          "**1½** big carrots, thick ¾-inch coins",
-          "**8** whole garlic cloves, peeled",
-          "**3½ cups** water"
-        ]
-      },
-      {
-        "part": "curry",
-        "tag": "X",
-        "name": "Roux",
-        "when": "after pressure",
-        "items": [
-          "**5** S&B Golden Curry Mild cubes, broken up (6th if still thin)",
-          "**1 tsp** honey (optional, if Elias finds it spicy)"
-        ]
-      },
-      {
-        "part": "dogs",
-        "tag": "D",
-        "name": "Octopus dogs",
-        "when": "5:35, small pot",
-        "items": [
-          "**2** hot dogs, each cut in half crosswise, the bottom of each piece sliced into 6–8 legs"
-        ]
-      }
-    ],
-    "gamePlan": [
-      {
-        "part": "rice",
-        "time": "2:30",
-        "text": "Fill bowls. Zojirushi **timer** for 5:45 (R).",
-        "big": true
-      },
-      {
-        "part": "curry",
-        "time": "2:35",
-        "lane": "pot",
-        "text": "Sauté: onion **3 min** → chicken **3 min** → veg + water, scrape."
-      },
-      {
-        "part": "curry",
-        "time": "2:45",
-        "lane": "pot",
-        "text": "Lid on, valve **Venting**. **Slow Cook on More (High), 3 hr.**"
-      },
-      {
-        "part": "curry",
-        "time": "5:00",
-        "lane": "pot",
-        "text": "Check: potatoes fork-tender? Not yet → **Pressure 2 min**."
-      },
-      {
-        "part": "curry",
-        "time": "5:30",
-        "lane": "pot",
-        "text": "Cancel → **Sauté**. Roux **IN**, stir **4 min** until glossy. Keep Warm."
-      },
-      {
-        "part": "dogs",
-        "time": "5:35",
-        "lane": "stove",
-        "text": "Octopus dogs, simmer **3 min**."
-      },
-      {
-        "time": "5:45",
-        "text": "Dinner.",
-        "big": true
-      }
-    ],
-    "cook": [
-      {
-        "part": "curry",
-        "title": "Curry · Instant Pot slow cook · 2:35",
-        "note": "Instant Pot slow cook runs cooler than a slow cooker: always use **More**.",
-        "steps": [
-          [
-            "Sauté on, **1 tbsp oil**. IN (Instant Pot): **onion (O)**. **3 min** until soft.",
-            "",
-            "onion | chicken, veg, roux"
-          ],
-          [
-            "IN: **chicken (C)**. **3 min**, until no pink outside.",
-            "",
-            "onion, chicken | veg, roux"
-          ],
-          [
-            "IN: **veg + water (V)**. Scrape the bottom well.",
-            "",
-            "everything but roux | roux"
-          ],
-          [
-            "Cancel. Lid on, valve to **Venting**. **Slow Cook, More (High), 3 hours.**",
-            "",
-            "curry base | roux"
-          ],
-          [
-            "**5:00 check:** potatoes fork-tender? If not: Cancel, seal, **Pressure 2 min**, quick release.",
-            "",
-            "curry base | roux"
-          ],
-          [
-            "**5:30:** Cancel → **Sauté**. IN: **roux (X)**, 5 cubes. Stir **4–5 min** until melted, thick and glossy. Still thin? 6th cube, or keep bubbling.",
-            "",
-            "curry | —"
-          ],
-          [
-            "Mash 2–3 garlic cloves against the side. **Keep Warm.**",
-            "",
-            "curry | dinner"
-          ]
-        ]
-      },
-      {
-        "part": "rice",
-        "title": "Rice · timer set at 2:30",
-        "note": "",
-        "steps": [
-          [
-            "IN (Zojirushi): **2 cups rice**, rinsed, water to the line. **Timer: ready at 5:45.**",
-            "",
-            "rice | —"
-          ]
-        ]
-      },
-      {
-        "part": "dogs",
-        "title": "Octopus dogs · 5:35",
-        "note": "",
-        "steps": [
-          [
-            "IN (small pot of simmering water): **octopus dogs (D)**. **3 min** until the legs curl.",
-            "",
-            "dogs | —"
-          ],
-          [
-            "OUT → Elias's plate.",
-            "",
-            "— | —"
-          ]
-        ]
-      }
-    ],
-    "together": [
-      "Rice on one side, curry beside it. Whole garlic cloves are soft little bites.",
-      "Elias: rice, octopus dogs, a few potatoes and carrots, a little curry on the side."
-    ],
-    "forTomorrow": [
-      "Leftover curry keeps 4 days and tastes better on day 2. Curry udon is an easy lunch.",
-      "Leftover rice: tray, cool, fridge."
-    ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> curry + rice in a thermos, or rice + octopus dogs. Daycare OK.",
-    "ingredientGroups": [
-      {
-        "part": "curry",
-        "name": "Curry",
-        "items": [
-          "2.76 lb boneless chicken thighs",
-          "1 onion",
-          "3–4 Yukon potatoes",
-          "1½ big carrots",
-          "8 garlic cloves",
-          "3½ cups water",
-          "5–6 S&B Golden Curry Mild cubes",
-          "1 tbsp oil",
-          "1 tsp honey (optional)"
-        ]
-      },
-      {
-        "part": "rice",
-        "name": "Rice",
-        "items": [
-          "2 cups Japanese short-grain or Calrose rice"
-        ]
-      },
-      {
-        "part": "dogs",
-        "name": "Octopus dogs",
-        "items": [
-          "2 hot dogs"
-        ]
-      }
-    ],
-    "steps": [
-      {
-        "part": "rice",
-        "text": "2:30: rice in the Zojirushi, timer for 5:45. Fill bowls.",
-        "secs": 0
-      },
-      {
-        "part": "curry",
-        "text": "Sauté, oil. IN: onion.",
-        "secs": 180,
-        "pan": "onion | chicken"
-      },
-      {
-        "part": "curry",
-        "text": "IN: chicken.",
-        "secs": 180,
-        "pan": "onion, chicken | veg"
-      },
-      {
-        "part": "curry",
-        "text": "IN: potatoes, carrots, garlic, 3½ cups water. Scrape. Cancel.",
-        "secs": 0,
-        "pan": "curry base | roux"
-      },
-      {
-        "part": "curry",
-        "text": "Lid on, Venting. Slow Cook on More, 3 hr.",
-        "secs": 0
-      },
-      {
-        "part": "curry",
-        "text": "5:00: potatoes fork-tender? If not, Pressure 2 min.",
-        "secs": 0
-      },
-      {
-        "part": "curry",
-        "text": "5:30: Sauté. IN: 5 roux cubes. Stir until glossy.",
-        "secs": 240,
-        "pan": "curry | —"
-      },
-      {
-        "part": "curry",
-        "text": "Mash a few garlic cloves. Keep Warm.",
-        "secs": 0
-      },
-      {
-        "part": "dogs",
-        "text": "IN: octopus dogs, simmering water.",
-        "secs": 180
-      },
-      {
-        "text": "Dinner: rice, curry, octopus dogs.",
-        "secs": 0
-      }
-    ]
-  }
+  "recipe": null
 }
