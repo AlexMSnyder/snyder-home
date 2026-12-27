@@ -190,7 +190,7 @@ body.night .prep.done{background:#2B3318}
 .cruise .tick i{font-style:normal;font-size:10px;font-weight:800;letter-spacing:.12em;opacity:.8}
 .cruise .pop{position:absolute;font-size:24px;pointer-events:none;animation:popup 1.6s ease-out forwards}
 @keyframes popup{from{transform:translateY(0) scale(.6);opacity:1}to{transform:translateY(-70px) scale(1.2);opacity:0}}
-#atSea{position:fixed;inset:0;z-index:60;display:none;overflow:hidden;cursor:pointer}
+#atSea{position:fixed;inset:0;z-index:9999;display:none;overflow:hidden}
 #atSea.on{display:block}
 #atSea svg{width:100%;height:100%;display:block}
 #atSea .cap{position:absolute;left:0;right:0;top:34px;text-align:center;color:#fff;text-shadow:0 2px 8px rgba(0,40,90,.45)}
@@ -677,7 +677,7 @@ body.night .act.out{background:#4A2A14;color:#FFC690}body.night .act.back{backgr
 </svg>
 <video id="seaVid" muted loop playsinline preload="auto"></video>
 <div class="cap"><div class="where" id="seaWhere"></div><b id="seaTitle">Greetings from the high seas!</b><span id="seaSub"></span></div>
-<div class="hint">Tap anywhere for the dashboard</div>
+
 </div>
 
 <div class="toast" id="toast"></div>
@@ -1604,9 +1604,11 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
   var box=$("atSea"), snooze=0;
   var PREV=(location.search.match(/atsea=(\d{4})-(\d\d)-(\d\d)/)||null);
   function today(){ return PREV ? new Date(+PREV[1],+PREV[2]-1,+PREV[3],new Date().getHours()) : new Date(); }
-  function inTrip(now){ return /atsea=/.test(location.search) || (now >= CRUISE.board && now < CRUISE.off); }
+  /* While we're away (fly out Jan 14 through fly home Jan 23) this is the ONLY screen. */
+  function inTrip(now){ return /atsea=/.test(location.search) || (now >= CRUISE.fly && now < CRUISE.home); }
   /* Where we are each day (7-night sailing from San Pedro) */
   var ITIN={
+    0:{where:"✈️ Flying to LA · night in Long Beach", from:"Long Beach"},
     1:{where:"⚓ Day 1 · All aboard in Los Angeles", from:"Los Angeles"},
     2:{where:"🌊 Day 2 · Day at sea · cruising south", from:"the high seas"},
     3:{where:"🌴 Day 3 · Cabo San Lucas, Mexico", from:"Cabo San Lucas"},
@@ -1614,7 +1616,8 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
     5:{where:"🌴 Day 5 · Last day in Cabo San Lucas", from:"Cabo San Lucas"},
     6:{where:"🌊 Day 6 · Day at sea · cruising north", from:"the high seas"},
     7:{where:"🇲🇽 Day 7 · Ensenada, Mexico", from:"Ensenada"},
-    8:{where:"🏠 Day 8 · Off the ship at 7:30 AM in Los Angeles", from:"Los Angeles"}
+    8:{where:"🏠 Day 8 · Off the ship at 7:30 AM in Los Angeles", from:"Los Angeles"},
+    9:{where:"✈️ Flying home to Portland today!", from:"Los Angeles"}
   };
   /* Family waving video (made in Runway). Falls back to the cartoon if the file isn't there yet. */
   var vid=$("seaVid"); vid.src="img/atsea.mp4";
@@ -1626,15 +1629,15 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
     $("sk2").setAttribute("stop-color", night?"#2A4A7A":dusk?"#FFD9A0":"#CDEFFF");
     $("seaSun").setAttribute("fill", night?"#F4F1DE":"#FFE27A"); $("seaSun").setAttribute("cy", night?120:dusk?300:150);
     $("seaStars").setAttribute("opacity", night?1:0);
-    var day=Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-CRUISE.board)/864e5)+1; if (day<1||day>8) day=3;
+    var day=Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-CRUISE.board)/864e5)+1; if (day<0||day>9) day=2;
     var it=ITIN[day]||ITIN[2];
     $("seaWhere").textContent = it.where;
     $("seaTitle").textContent = (night ? "Goodnight from " : "Greetings from ") + it.from + "!";
     $("seaSub").textContent = "The Snyders on "+CRUISE.ship+" · home Saturday, Jan 23";
   }
-  function check(){ var now=today(); var show = inTrip(now) && Date.now()>snooze && currentView()==="home"; if (show) paint(); box.classList.toggle("on", show); if (show) { var pr=vid.play(); if (pr&&pr.catch) pr.catch(function(){}); } else vid.pause(); }
+  function check(){ var now=today(); var show = inTrip(now); if (show) paint(); box.classList.toggle("on", show); if (show) { var pr=vid.play(); if (pr&&pr.catch) pr.catch(function(){}); } else vid.pause(); }
   function currentView(){ var v=document.querySelector(".view.on, .view.active, [data-view].on"); return v ? (v.dataset.view||v.id||"home").replace(/^v/,"").toLowerCase() : "home"; }
-  box.addEventListener("click", function(){ snooze = Date.now() + 5*60*1000; box.classList.remove("on"); });
+
   setInterval(check, 15000); setTimeout(check, 400);
 })();
 </script>
