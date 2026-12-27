@@ -1607,14 +1607,14 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
   function inTrip(now){ return /atsea=/.test(location.search) || (now >= CRUISE.board && now < CRUISE.off); }
   /* Where we are each day (7-night sailing from San Pedro) */
   var ITIN={
-    1:{where:"⚓ All aboard · leaving San Pedro at 4 PM", from:"Los Angeles"},
-    2:{where:"🌊 Day at sea · cruising south to Mexico", from:"the high seas"},
-    3:{where:"🌴 Cabo San Lucas · arriving early afternoon", from:"Cabo San Lucas"},
-    4:{where:"🌴 Cabo San Lucas · full day in port", from:"Cabo San Lucas"},
-    5:{where:"🌴 Cabo San Lucas · sail away at 5 PM", from:"Cabo San Lucas"},
-    6:{where:"🌊 Day at sea · heading north to Ensenada", from:"the high seas"},
-    7:{where:"🇲🇽 Ensenada · port day in Baja", from:"Ensenada"},
-    8:{where:"🏠 Back in San Pedro this morning", from:"Los Angeles"}
+    1:{where:"⚓ Day 1 · All aboard in Los Angeles", from:"Los Angeles"},
+    2:{where:"🌊 Day 2 · Day at sea · cruising south", from:"the high seas"},
+    3:{where:"🌴 Day 3 · Cabo San Lucas, Mexico", from:"Cabo San Lucas"},
+    4:{where:"🌴 Day 4 · Cabo San Lucas, Mexico", from:"Cabo San Lucas"},
+    5:{where:"🌴 Day 5 · Last day in Cabo San Lucas", from:"Cabo San Lucas"},
+    6:{where:"🌊 Day 6 · Day at sea · cruising north", from:"the high seas"},
+    7:{where:"🇲🇽 Day 7 · Ensenada, Mexico", from:"Ensenada"},
+    8:{where:"🏠 Day 8 · Off the ship at 7:30 AM in Los Angeles", from:"Los Angeles"}
   };
   /* Family waving video (made in Runway). Falls back to the cartoon if the file isn't there yet. */
   var vid=$("seaVid"); vid.src="img/atsea.mp4";
@@ -1630,7 +1630,7 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
     var it=ITIN[day]||ITIN[2];
     $("seaWhere").textContent = it.where;
     $("seaTitle").textContent = (night ? "Goodnight from " : "Greetings from ") + it.from + "!";
-    $("seaSub").textContent = "The Snyders on "+CRUISE.ship+" · Day "+day+" of 8 · home Saturday, Jan 23";
+    $("seaSub").textContent = "The Snyders on "+CRUISE.ship+" · home Saturday, Jan 23";
   }
   function check(){ var now=today(); var show = inTrip(now) && Date.now()>snooze && currentView()==="home"; if (show) paint(); box.classList.toggle("on", show); if (show) { var pr=vid.play(); if (pr&&pr.catch) pr.catch(function(){}); } else vid.pause(); }
   function currentView(){ var v=document.querySelector(".view.on, .view.active, [data-view].on"); return v ? (v.dataset.view||v.id||"home").replace(/^v/,"").toLowerCase() : "home"; }
