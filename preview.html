@@ -196,6 +196,11 @@ body.night .prep.done{background:#2B3318}
 #atSea .cap{position:absolute;left:0;right:0;top:34px;text-align:center;color:#fff;text-shadow:0 2px 8px rgba(0,40,90,.45)}
 #atSea .cap b{display:block;font-family:'Playfair Display',serif;font-size:56px;font-weight:900;line-height:1}
 #atSea .cap span{font-size:22px;font-weight:800;opacity:.95}
+#atSea video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+#atSea.vid video{display:block}
+#atSea.vid .cap{top:auto;bottom:0;padding:70px 0 46px;background:linear-gradient(to top,rgba(0,30,70,.6),rgba(0,30,70,0))}
+#atSea.vid .hint{bottom:12px}
+#atSea .cap .where{display:inline-block;margin-bottom:12px;padding:8px 20px;border-radius:999px;background:rgba(255,255,255,.92);color:#0B4A7A;font-size:22px;font-weight:900;text-shadow:none;box-shadow:0 4px 14px rgba(0,40,90,.25)}
 #atSea .hint{position:absolute;bottom:18px;right:24px;font-size:15px;font-weight:700;color:rgba(255,255,255,.85)}
 .sea-bob{animation:seabob 3.2s ease-in-out infinite;transform-origin:590px 560px}
 @keyframes seabob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(-1deg)}}
@@ -670,7 +675,8 @@ body.night .act.out{background:#4A2A14;color:#FFC690}body.night .act.back{backgr
   <g class="sea-w1" opacity=".55"><path id="wv1" d="" fill="#3BA7E0"/></g>
   <g class="sea-w2" opacity=".6"><path id="wv2" d="" fill="#1C6FB5"/></g>
 </svg>
-<div class="cap"><b id="seaTitle">Greetings from the high seas!</b><span id="seaSub"></span></div>
+<video id="seaVid" muted loop playsinline preload="auto"></video>
+<div class="cap"><div class="where" id="seaWhere"></div><b id="seaTitle">Greetings from the high seas!</b><span id="seaSub"></span></div>
 <div class="hint">Tap anywhere for the dashboard</div>
 </div>
 
@@ -1596,18 +1602,37 @@ getJSON("data.json").catch(function(){ return null; }).then(function(main){
   $("seaWin1").innerHTML=w;
   var st=""; for (var n=0;n<70;n++) st+='<circle cx="'+(Math.random()*1180)+'" cy="'+(Math.random()*460)+'" r="'+(0.8+Math.random()*1.6)+'" fill="#fff"/>'; $("seaStars").innerHTML=st;
   var box=$("atSea"), snooze=0;
-  function inTrip(now){ return /atsea=1/.test(location.search) || (now >= CRUISE.board && now < CRUISE.off); }
+  var PREV=(location.search.match(/atsea=(\d{4})-(\d\d)-(\d\d)/)||null);
+  function today(){ return PREV ? new Date(+PREV[1],+PREV[2]-1,+PREV[3],new Date().getHours()) : new Date(); }
+  function inTrip(now){ return /atsea=/.test(location.search) || (now >= CRUISE.board && now < CRUISE.off); }
+  /* Where we are each day (7-night sailing from San Pedro) */
+  var ITIN={
+    1:{where:"⚓ All aboard · leaving San Pedro at 4 PM", from:"Los Angeles"},
+    2:{where:"🌊 Day at sea · cruising south to Mexico", from:"the high seas"},
+    3:{where:"🌴 Cabo San Lucas · arriving early afternoon", from:"Cabo San Lucas"},
+    4:{where:"🌴 Cabo San Lucas · full day in port", from:"Cabo San Lucas"},
+    5:{where:"🌴 Cabo San Lucas · sail away at 5 PM", from:"Cabo San Lucas"},
+    6:{where:"🌊 Day at sea · heading north to Ensenada", from:"the high seas"},
+    7:{where:"🇲🇽 Ensenada · port day in Baja", from:"Ensenada"},
+    8:{where:"🏠 Back in San Pedro this morning", from:"Los Angeles"}
+  };
+  /* Family waving video (made in Runway). Falls back to the cartoon if the file isn't there yet. */
+  var vid=$("seaVid"); vid.src="img/atsea.mp4";
+  vid.addEventListener("loadeddata", function(){ box.classList.add("vid"); });
+  vid.addEventListener("error", function(){ box.classList.remove("vid"); });
   function paint(){
-    var now=new Date(), h=now.getHours(), night=h>=18||h<6, dusk=h>=16&&h<18;
+    var now=today(), h=now.getHours(), night=h>=18||h<6, dusk=h>=16&&h<18;
     $("sk1").setAttribute("stop-color", night?"#0B1E3F":dusk?"#F59E6B":"#6EC6F5");
     $("sk2").setAttribute("stop-color", night?"#2A4A7A":dusk?"#FFD9A0":"#CDEFFF");
     $("seaSun").setAttribute("fill", night?"#F4F1DE":"#FFE27A"); $("seaSun").setAttribute("cy", night?120:dusk?300:150);
     $("seaStars").setAttribute("opacity", night?1:0);
     var day=Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-CRUISE.board)/864e5)+1; if (day<1||day>8) day=3;
-    $("seaTitle").textContent = night ? "Goodnight from the high seas!" : "Greetings from the high seas!";
+    var it=ITIN[day]||ITIN[2];
+    $("seaWhere").textContent = it.where;
+    $("seaTitle").textContent = (night ? "Goodnight from " : "Greetings from ") + it.from + "!";
     $("seaSub").textContent = "The Snyders on "+CRUISE.ship+" · Day "+day+" of 8 · home Saturday, Jan 23";
   }
-  function check(){ var now=new Date(); var show = inTrip(now) && Date.now()>snooze && currentView()==="home"; if (show) paint(); box.classList.toggle("on", show); }
+  function check(){ var now=today(); var show = inTrip(now) && Date.now()>snooze && currentView()==="home"; if (show) paint(); box.classList.toggle("on", show); if (show) { var pr=vid.play(); if (pr&&pr.catch) pr.catch(function(){}); } else vid.pause(); }
   function currentView(){ var v=document.querySelector(".view.on, .view.active, [data-view].on"); return v ? (v.dataset.view||v.id||"home").replace(/^v/,"").toLowerCase() : "home"; }
   box.addEventListener("click", function(){ snooze = Date.now() + 5*60*1000; box.classList.remove("on"); });
   setInterval(check, 15000); setTimeout(check, 400);
