@@ -2,8 +2,8 @@
   "date": "2026-12-27",
   "sample": false,
   "dinner": {
-    "title": "Crispy Korean BBQ Chicken + Elote Corn Ribs",
-    "meta": "Double-fried, flavored batter · BBQ-gochujang glaze · elote corn ribs · cucumbers · serves 4"
+    "title": "Crispy Korean BBQ Chicken + Elote Esquites",
+    "meta": "Double-fried, flavored batter · BBQ-gochujang glaze · esquites (elote in a cup) · cucumbers · serves 4"
   },
   "useFirst": [
     {
@@ -39,7 +39,7 @@
     ]
   ],
   "tomorrow": "Not planned yet",
-  "groceries": "Buy: 3 lb chicken thighs · BBQ sauce · potato starch · sparkling water · 4 ears corn · cotija · 2 limes · cilantro · 2 English cucumbers · frying oil if low",
+  "groceries": "Buy: 3 lb chicken thighs · BBQ sauce · potato starch · sparkling water · 2 bags frozen corn (12 oz) · cotija · 2 limes · cilantro · 2 English cucumbers · frying oil if low",
   "scenes": [],
   "daily": {
     "word": {
@@ -147,7 +147,7 @@
     ]
   },
   "recipe": {
-    "title": "Crispy Korean BBQ Chicken + Elote Corn Ribs",
+    "title": "Crispy Korean BBQ Chicken + Elote Esquites",
     "facts": [
       [
         "Start",
@@ -175,7 +175,7 @@
       "Mexi-Asian",
       "Fry night"
     ],
-    "kidTag": "plain fried chicken with plain BBQ sauce to dip, corn ribs with butter + a little cotija, cucumbers",
+    "kidTag": "plain fried chicken with plain BBQ sauce to dip, esquites with butter, cucumbers",
     "parts": [
       {
         "id": "chicken",
@@ -201,13 +201,13 @@
       },
       {
         "id": "corn",
-        "name": "Elote corn ribs",
+        "name": "Esquites (elote corn)",
         "prep": [
-          "**Microwave** the 4 ears **2 min** to soften the cobs, then quarter them lengthwise. Pat **very dry**."
+          "Frozen corn out to thaw by **5:00**, in a colander. Pat **very dry** before it hits the pan."
         ],
         "together": [
-          "Lime wedges on the side.",
-          "Elias: butter + a little cotija, no chili."
+          "Serve in little cups or one bowl, lime wedges on the side.",
+          "Elias: his scoop **before** the Tajín and gochugaru, with a little butter."
         ]
       },
       {
@@ -232,11 +232,11 @@
       }
     ],
     "shop": [
-      "**3 lb** boneless skinless chicken thighs · **1 bottle** BBQ sauce · **potato starch** (or cornstarch) · **1** can sparkling water · **4** ears corn · cotija (if out) · **2** limes · cilantro · **2** English cucumbers · frying oil, about 6 cups (if low)",
+      "**3 lb** boneless skinless chicken thighs · **1 bottle** BBQ sauce · **potato starch** (or cornstarch) · **1** can sparkling water · **2 bags (12 oz)** frozen corn · cotija (if out) · **2** limes · cilantro · **2** English cucumbers · frying oil, about 6 cups (if low)",
       "Check home: flour · baking powder · garlic powder · onion powder · smoked paprika · white pepper · salt · garlic · ginger · gochujang · honey · soy · rice vinegar · butter · Kewpie · sesame oil · Tajín or chili powder · gochugaru (optional)"
     ],
     "prepAhead": [
-      "**5:15:** season the chicken, heat the oil, cut the corn.",
+      "**5:15:** season the chicken, heat the oil. Corn thawing in a colander.",
       "Cabbage pickle is already in the fridge."
     ],
     "prepNote": "5:15",
@@ -300,21 +300,21 @@
       {
         "part": "corn",
         "tag": "K",
-        "name": "Corn ribs",
-        "when": "5:15, cutting board",
+        "name": "Corn",
+        "when": "5:00 thaw, 6:00 skillet",
         "items": [
-          "**4** ears corn, microwaved 2 min, quartered lengthwise (16 ribs)",
-          "Pat very dry with paper towels"
+          "**2 bags (12 oz each)** frozen corn, thawed in a colander, patted very dry (about 5 cups)",
+          "**1 tbsp** butter"
         ]
       },
       {
         "part": "corn",
         "tag": "E",
-        "name": "Elote finish",
-        "when": "small bowls",
+        "name": "Elote mix",
+        "when": "6:00, mixing bowl",
         "items": [
-          "**3 tbsp** Kewpie + juice of **½** lime, stirred",
-          "**½ cup** cotija, finely crumbled",
+          "**4 tbsp** Kewpie + juice of **1** lime",
+          "**⅔ cup** cotija, finely crumbled",
           "Tajín (or chili powder + lime zest + salt) · pinch of gochugaru",
           "Cilantro, chopped · lime wedges"
         ]
@@ -368,7 +368,7 @@
         "part": "corn",
         "time": "6:00",
         "lane": "stove",
-        "text": "Corn ribs, 2 batches, **3–4 min**, 350°F. **OUT** → rack. Elote finish (E)."
+        "text": "Esquites: char corn in a dry skillet, 2 batches, **4–5 min** each → **OUT** → toss with E."
       },
       {
         "part": "glaze",
@@ -423,28 +423,28 @@
       },
       {
         "part": "corn",
-        "title": "Elote corn ribs · 6:00",
-        "note": "Same oil, still at **350°F**. Corn must be patted dry or it spatters.",
+        "title": "Esquites · 6:00",
+        "note": "While the chicken rests on the rack. Biggest skillet, **medium-high**, no oil yet.",
         "steps": [
           [
-            "IN (oil): **half the corn ribs (K)**. **3–4 min**, until they curl and turn golden.",
+            "IN (dry skillet, medium-high): **half the corn (K)**. Leave **2 min**, toss, **4–5 min** total until charred spots.",
             "",
-            "corn ribs | batch 2"
+            "corn | batch 2"
           ],
           [
-            "OUT → rack. Repeat with the rest.",
+            "OUT → mixing bowl. Repeat with the rest of the corn.",
             "",
-            "— | elote finish"
+            "— | elote mix"
           ],
           [
-            "Brush hot ribs with **lime Kewpie**. Shower with **cotija**, dust with **Tajín + gochugaru**, top with **cilantro**.",
+            "Mixing bowl: stir in **butter**, then pull **Elias's scoop**.",
+            "",
+            "— | elote mix"
+          ],
+          [
+            "Toss the rest with the **elote mix (E)**: lime Kewpie, cotija, Tajín, gochugaru, cilantro.",
             "",
             "— | dinner"
-          ],
-          [
-            "Elias: pull 2–3 ribs before the finish. Butter + a little cotija.",
-            "",
-            "— | —"
           ]
         ]
       },
@@ -501,7 +501,7 @@
       }
     ],
     "together": [
-      "Platter: glazed chicken, elote corn ribs, cucumber salad, cabbage pickle from the jar.",
+      "Platter: glazed chicken, esquites, cucumber salad, cabbage pickle from the jar.",
       "Elias: plain chicken + plain BBQ sauce, buttered corn ribs, cucumbers.",
       "Crunch lasts about 15 min under sauce, so glaze at the table."
     ],
@@ -546,17 +546,17 @@
       },
       {
         "part": "corn",
-        "name": "Elote corn ribs",
+        "name": "Esquites",
         "items": [
-          "4 ears corn",
-          "3 tbsp Kewpie",
-          "½ lime",
-          "½ cup cotija",
+          "2 bags (12 oz each) frozen corn",
+          "1 tbsp butter",
+          "4 tbsp Kewpie",
+          "1 lime",
+          "⅔ cup cotija",
           "Tajín (or chili powder + lime zest + salt)",
           "pinch of gochugaru",
           "cilantro",
-          "lime wedges",
-          "butter (for Elias)"
+          "lime wedges"
         ]
       },
       {
@@ -587,8 +587,8 @@
       },
       {
         "part": "corn",
-        "text": "Microwave corn 2 min, quarter, pat dry.",
-        "secs": 120
+        "text": "Corn out of the freezer into a colander to thaw.",
+        "secs": 0
       },
       {
         "part": "cuke",
@@ -625,15 +625,20 @@
       },
       {
         "part": "corn",
-        "text": "Corn ribs, batch 1.",
-        "secs": 210,
+        "text": "Esquites: half the corn in a dry skillet, toss once.",
+        "secs": 270,
         "pan": "corn | batch 2"
       },
       {
         "part": "corn",
-        "text": "Corn ribs, batch 2. Elote finish.",
-        "secs": 210,
-        "pan": "corn | glaze"
+        "text": "Second batch of corn.",
+        "secs": 270,
+        "pan": "corn | elote mix"
+      },
+      {
+        "part": "corn",
+        "text": "Butter in, pull his scoop, toss the rest with the elote mix.",
+        "secs": 0
       },
       {
         "part": "glaze",
