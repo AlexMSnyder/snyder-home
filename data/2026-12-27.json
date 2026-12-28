@@ -2,22 +2,44 @@
   "date": "2026-12-27",
   "sample": false,
   "dinner": {
-    "title": "Not planned yet",
-    "meta": "Plan it in Snyder Hub and it shows up here."
+    "title": "Crispy Korean BBQ Chicken + Elote Corn Ribs",
+    "meta": "Double-fried, flavored batter · BBQ-gochujang glaze · elote corn ribs · cucumbers · serves 4"
   },
-  "useFirst": [],
+  "useFirst": [
+    {
+      "item": "Cabbage-jalapeño pickle",
+      "when": "Tonight",
+      "hot": true
+    },
+    {
+      "item": "Frying oil",
+      "when": "Strain + save after"
+    }
+  ],
   "today": [
     [
-      "All day",
-      "Sunday"
+      "4:15 PM",
+      "Grocery run"
+    ],
+    [
+      "5:15 PM",
+      "Season + oil on"
+    ],
+    [
+      "5:35 PM",
+      "First fry"
     ],
     [
       "Sunset",
       "{sunset}"
+    ],
+    [
+      "6:30 PM",
+      "Dinner"
     ]
   ],
   "tomorrow": "Not planned yet",
-  "groceries": "Plan the next meals before the next shop",
+  "groceries": "Buy: 3 lb chicken thighs · BBQ sauce · potato starch · sparkling water · 4 ears corn · cotija · 2 limes · cilantro · 2 English cucumbers · frying oil if low",
   "scenes": [],
   "daily": {
     "word": {
@@ -124,5 +146,516 @@
       }
     ]
   },
-  "recipe": null
+  "recipe": {
+    "title": "Crispy Korean BBQ Chicken + Elote Corn Ribs",
+    "facts": [
+      [
+        "Start",
+        "5:15"
+      ],
+      [
+        "Hands-on",
+        "70 min"
+      ],
+      [
+        "Dinner",
+        "6:30"
+      ],
+      [
+        "Serves",
+        "4"
+      ],
+      [
+        "Heat",
+        "Medium (glaze)"
+      ]
+    ],
+    "tags": [
+      "Korean",
+      "Mexi-Asian",
+      "Fry night"
+    ],
+    "kidTag": "plain fried chicken with plain BBQ sauce to dip, corn ribs with butter + a little cotija, cucumbers",
+    "parts": [
+      {
+        "id": "chicken",
+        "name": "Chicken",
+        "prep": [
+          "Chicken pieces seasoned and resting by **5:15**.",
+          "Rack over a sheet pan ready for draining. Oil in a heavy pot, **2 inches deep**."
+        ],
+        "together": [
+          "Second fry right before dinner so it's at peak crunch.",
+          "Pull Elias's plain pieces **before** anything gets glazed."
+        ]
+      },
+      {
+        "id": "glaze",
+        "name": "BBQ-gochujang glaze",
+        "prep": [
+          "Measure everything into a small pot by 5:30. Heat it only at 6:15."
+        ],
+        "together": [
+          "Toss right before eating, or serve on the side for dipping to keep max crunch."
+        ]
+      },
+      {
+        "id": "corn",
+        "name": "Elote corn ribs",
+        "prep": [
+          "**Microwave** the 4 ears **2 min** to soften the cobs, then quarter them lengthwise. Pat **very dry**."
+        ],
+        "together": [
+          "Lime wedges on the side.",
+          "Elias: butter + a little cotija, no chili."
+        ]
+      },
+      {
+        "id": "cuke",
+        "name": "Cucumber salad",
+        "prep": [
+          "Make any time after 5:00. Fridge until dinner."
+        ],
+        "together": [
+          "Cold and crunchy next to the hot chicken."
+        ]
+      },
+      {
+        "id": "pickle",
+        "name": "Cabbage pickle",
+        "prep": [
+          "Already made: the jar in the fridge."
+        ],
+        "together": [
+          "Serve from the jar with tongs. Does the job of Korean pickled radish."
+        ]
+      }
+    ],
+    "shop": [
+      "**3 lb** boneless skinless chicken thighs · **1 bottle** BBQ sauce · **potato starch** (or cornstarch) · **1** can sparkling water · **4** ears corn · cotija (if out) · **2** limes · cilantro · **2** English cucumbers · frying oil, about 6 cups (if low)",
+      "Check home: flour · baking powder · garlic powder · onion powder · smoked paprika · white pepper · salt · garlic · ginger · gochujang · honey · soy · rice vinegar · butter · Kewpie · sesame oil · Tajín or chili powder · gochugaru (optional)"
+    ],
+    "prepAhead": [
+      "**5:15:** season the chicken, heat the oil, cut the corn.",
+      "Cabbage pickle is already in the fridge."
+    ],
+    "prepNote": "5:15",
+    "bowlsNote": "Bowls grouped by part. Tap a tab to see one part only.",
+    "bowls": [
+      {
+        "part": "chicken",
+        "tag": "C",
+        "name": "Chicken",
+        "when": "5:15, mixing bowl",
+        "items": [
+          "**3 lb** boneless thighs, out of the package, cut into 2-inch pieces",
+          "**1 tsp** salt · **½ tsp** black pepper",
+          "**2** garlic cloves, grated · **1 tsp** ginger, grated",
+          "Toss, rest 20 min while the oil heats"
+        ]
+      },
+      {
+        "part": "chicken",
+        "tag": "D",
+        "name": "Dry batter mix",
+        "when": "5:20, big bowl",
+        "items": [
+          "**¾ cup** potato starch · **¼ cup** flour · **1 tsp** baking powder",
+          "**1 tsp** garlic powder · **1 tsp** onion powder · **1 tsp** smoked paprika",
+          "**½ tsp** white pepper · **½ tsp** salt"
+        ]
+      },
+      {
+        "part": "chicken",
+        "tag": "W",
+        "name": "Ice-cold sparkling water",
+        "when": "5:30, right before dipping",
+        "items": [
+          "**¾ cup** sparkling water, straight from the fridge",
+          "Stir into D until thin like crêpe batter. A few lumps are fine."
+        ]
+      },
+      {
+        "part": "chicken",
+        "tag": "O",
+        "name": "Oil",
+        "when": "5:15, heavy pot",
+        "items": [
+          "About **6 cups** neutral oil, **2 inches** deep",
+          "Thermometer clipped on. Target **350°F**."
+        ]
+      },
+      {
+        "part": "glaze",
+        "tag": "G",
+        "name": "Glaze",
+        "when": "small pot",
+        "items": [
+          "**½ cup** BBQ sauce · **2 tbsp** gochujang · **2 tbsp** honey",
+          "**1 tbsp** soy · **2** garlic cloves, grated · **1 tsp** rice vinegar",
+          "**1 tbsp** butter",
+          "Set aside **¼ cup** plain BBQ sauce for Elias before mixing"
+        ]
+      },
+      {
+        "part": "corn",
+        "tag": "K",
+        "name": "Corn ribs",
+        "when": "5:15, cutting board",
+        "items": [
+          "**4** ears corn, microwaved 2 min, quartered lengthwise (16 ribs)",
+          "Pat very dry with paper towels"
+        ]
+      },
+      {
+        "part": "corn",
+        "tag": "E",
+        "name": "Elote finish",
+        "when": "small bowls",
+        "items": [
+          "**3 tbsp** Kewpie + juice of **½** lime, stirred",
+          "**½ cup** cotija, finely crumbled",
+          "Tajín (or chili powder + lime zest + salt) · pinch of gochugaru",
+          "Cilantro, chopped · lime wedges"
+        ]
+      },
+      {
+        "part": "cuke",
+        "tag": "S",
+        "name": "Cucumber salad",
+        "when": "any time after 5:00, bowl",
+        "items": [
+          "**2** English cucumbers, smashed with the flat of a knife, cut into bite-size chunks",
+          "**½ tsp** salt, sit 10 min, drain",
+          "**1 tbsp** rice vinegar · **1 tsp** sesame oil · **1** garlic clove, grated · **½ tsp** sugar"
+        ]
+      },
+      {
+        "part": "pickle",
+        "tag": "P",
+        "name": "Cabbage pickle",
+        "when": "from the fridge",
+        "items": [
+          "The cabbage-jalapeño jar"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "part": "chicken",
+        "time": "5:15",
+        "lane": "stove",
+        "text": "Season chicken (C). Oil on to **350°F** (O). Cut corn (K).",
+        "big": true
+      },
+      {
+        "part": "cuke",
+        "time": "5:20",
+        "text": "Cucumber salad (S) into the fridge."
+      },
+      {
+        "part": "chicken",
+        "time": "5:30",
+        "text": "Batter: D + ice-cold W."
+      },
+      {
+        "part": "chicken",
+        "time": "5:35",
+        "lane": "stove",
+        "text": "**First fry**, 3 batches, **5–6 min** each, 350°F. **OUT** → rack."
+      },
+      {
+        "part": "corn",
+        "time": "6:00",
+        "lane": "stove",
+        "text": "Corn ribs, 2 batches, **3–4 min**, 350°F. **OUT** → rack. Elote finish (E)."
+      },
+      {
+        "part": "glaze",
+        "time": "6:10",
+        "lane": "stove",
+        "text": "Glaze (G) on low, **3 min**. Oil up to **375°F**."
+      },
+      {
+        "part": "chicken",
+        "time": "6:15",
+        "lane": "stove",
+        "text": "**Second fry**, **1–2 min**, 375°F. His plain pieces **OUT** first."
+      },
+      {
+        "time": "6:30",
+        "text": "Toss or dip. Dinner.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "part": "chicken",
+        "title": "Chicken · first fry 5:35",
+        "note": "Oil at **350°F**. Fry in 3 batches so the oil stays hot.",
+        "steps": [
+          [
+            "Stir the **ice-cold sparkling water (W)** into the **dry mix (D)**. Thin, a little lumpy.",
+            "",
+            "— | chicken"
+          ],
+          [
+            "Dip **⅓ of the chicken (C)** in the batter, let the extra drip off.",
+            "",
+            "— | oil"
+          ],
+          [
+            "IN (oil, 350°F): **battered chicken**, one piece at a time. **5–6 min**, turning once, until pale gold.",
+            "",
+            "batch 1 | batches 2, 3"
+          ],
+          [
+            "OUT → rack: **batch 1**. Let the oil come back to 350°F. Repeat for batches 2 and 3.",
+            "",
+            "— | corn ribs"
+          ],
+          [
+            "**Rest** on the rack at least 10 min (holds up to 1 hr).",
+            "",
+            "— | second fry"
+          ]
+        ]
+      },
+      {
+        "part": "corn",
+        "title": "Elote corn ribs · 6:00",
+        "note": "Same oil, still at **350°F**. Corn must be patted dry or it spatters.",
+        "steps": [
+          [
+            "IN (oil): **half the corn ribs (K)**. **3–4 min**, until they curl and turn golden.",
+            "",
+            "corn ribs | batch 2"
+          ],
+          [
+            "OUT → rack. Repeat with the rest.",
+            "",
+            "— | elote finish"
+          ],
+          [
+            "Brush hot ribs with **lime Kewpie**. Shower with **cotija**, dust with **Tajín + gochugaru**, top with **cilantro**.",
+            "",
+            "— | dinner"
+          ],
+          [
+            "Elias: pull 2–3 ribs before the finish. Butter + a little cotija.",
+            "",
+            "— | —"
+          ]
+        ]
+      },
+      {
+        "part": "glaze",
+        "title": "Glaze · 6:10",
+        "note": "Take out ¼ cup plain BBQ sauce for Elias first.",
+        "steps": [
+          [
+            "IN (small pot, low): **glaze (G)**. Stir **3 min** until glossy and bubbling at the edges. Heat off.",
+            "",
+            "glaze | chicken"
+          ]
+        ]
+      },
+      {
+        "part": "chicken",
+        "title": "Chicken · second fry 6:15",
+        "note": "Oil up to **375°F**. This is the crunch.",
+        "steps": [
+          [
+            "IN (oil, 375°F): **rested chicken**, in 2 batches. **1–2 min**, until deep golden and crackly.",
+            "",
+            "chicken | glaze"
+          ],
+          [
+            "OUT → rack. **OUT → Elias's plate:** his plain pieces first.",
+            "",
+            "— | glaze"
+          ],
+          [
+            "Toss the rest in the **glaze**, or serve the glaze on the side for dipping. Eat right away.",
+            "",
+            "— | —"
+          ]
+        ]
+      },
+      {
+        "part": "cuke",
+        "title": "Cucumber salad · 5:20",
+        "note": "",
+        "steps": [
+          [
+            "Smash **cucumbers**, cut into chunks, toss with **½ tsp salt**. **10 min**, then drain.",
+            "",
+            "— | dressing"
+          ],
+          [
+            "Toss with **rice vinegar, sesame oil, garlic, sugar**. Fridge until dinner.",
+            "",
+            "— | —"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Platter: glazed chicken, elote corn ribs, cucumber salad, cabbage pickle from the jar.",
+      "Elias: plain chicken + plain BBQ sauce, buttered corn ribs, cucumbers.",
+      "Crunch lasts about 15 min under sauce, so glaze at the table."
+    ],
+    "forTomorrow": [
+      "Leftover chicken: reheat at 400°F (oven or air fryer) for 6–8 min to re-crisp. Never microwave.",
+      "Let the frying oil cool overnight, strain it, and save it for one more fry."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain chicken pieces + cucumbers. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "part": "chicken",
+        "name": "Chicken + batter",
+        "items": [
+          "3 lb boneless chicken thighs",
+          "1 tsp salt + ½ tsp pepper",
+          "2 garlic cloves",
+          "1 tsp ginger",
+          "¾ cup potato starch",
+          "¼ cup flour",
+          "1 tsp baking powder",
+          "1 tsp garlic powder",
+          "1 tsp onion powder",
+          "1 tsp smoked paprika",
+          "½ tsp white pepper",
+          "½ tsp salt",
+          "¾ cup ice-cold sparkling water",
+          "about 6 cups frying oil"
+        ]
+      },
+      {
+        "part": "glaze",
+        "name": "BBQ-gochujang glaze",
+        "items": [
+          "½ cup BBQ sauce (+ ¼ cup plain for Elias)",
+          "2 tbsp gochujang",
+          "2 tbsp honey",
+          "1 tbsp soy",
+          "2 garlic cloves",
+          "1 tsp rice vinegar",
+          "1 tbsp butter"
+        ]
+      },
+      {
+        "part": "corn",
+        "name": "Elote corn ribs",
+        "items": [
+          "4 ears corn",
+          "3 tbsp Kewpie",
+          "½ lime",
+          "½ cup cotija",
+          "Tajín (or chili powder + lime zest + salt)",
+          "pinch of gochugaru",
+          "cilantro",
+          "lime wedges",
+          "butter (for Elias)"
+        ]
+      },
+      {
+        "part": "cuke",
+        "name": "Cucumber salad",
+        "items": [
+          "2 English cucumbers",
+          "½ tsp salt",
+          "1 tbsp rice vinegar",
+          "1 tsp sesame oil",
+          "1 garlic clove",
+          "½ tsp sugar"
+        ]
+      },
+      {
+        "part": "pickle",
+        "name": "Cabbage pickle",
+        "items": [
+          "the jar in the fridge"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "part": "chicken",
+        "text": "Season the chicken. Oil on to 350°F.",
+        "secs": 1200
+      },
+      {
+        "part": "corn",
+        "text": "Microwave corn 2 min, quarter, pat dry.",
+        "secs": 120
+      },
+      {
+        "part": "cuke",
+        "text": "Smash + salt the cucumbers.",
+        "secs": 600
+      },
+      {
+        "part": "cuke",
+        "text": "Drain, dress, fridge.",
+        "secs": 0
+      },
+      {
+        "part": "chicken",
+        "text": "Batter: dry mix + ice-cold sparkling water.",
+        "secs": 0
+      },
+      {
+        "part": "chicken",
+        "text": "First fry, batch 1, 350°F.",
+        "secs": 330,
+        "pan": "batch 1 | batches 2, 3"
+      },
+      {
+        "part": "chicken",
+        "text": "First fry, batch 2.",
+        "secs": 330,
+        "pan": "batch 2 | batch 3"
+      },
+      {
+        "part": "chicken",
+        "text": "First fry, batch 3. Everything rests on the rack.",
+        "secs": 330,
+        "pan": "batch 3 | corn"
+      },
+      {
+        "part": "corn",
+        "text": "Corn ribs, batch 1.",
+        "secs": 210,
+        "pan": "corn | batch 2"
+      },
+      {
+        "part": "corn",
+        "text": "Corn ribs, batch 2. Elote finish.",
+        "secs": 210,
+        "pan": "corn | glaze"
+      },
+      {
+        "part": "glaze",
+        "text": "Glaze on low. Oil up to 375°F.",
+        "secs": 180
+      },
+      {
+        "part": "chicken",
+        "text": "Second fry, batch 1, 375°F.",
+        "secs": 90,
+        "pan": "chicken | batch 2"
+      },
+      {
+        "part": "chicken",
+        "text": "Second fry, batch 2. His plain pieces OUT first.",
+        "secs": 90,
+        "pan": "chicken | glaze"
+      },
+      {
+        "text": "Toss or dip. Dinner.",
+        "secs": 0
+      }
+    ]
+  }
 }
