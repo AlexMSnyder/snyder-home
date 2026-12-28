@@ -1,666 +1,128 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "sample": false,
   "dinner": {
-    "title": "Crispy Korean BBQ Chicken + Elote Esquites",
-    "meta": "Double-fried, flavored batter · BBQ-gochujang glaze · esquites (elote in a cup) · cucumbers · serves 4"
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
   },
-  "useFirst": [
-    {
-      "item": "Cabbage-jalapeño pickle",
-      "when": "Tonight",
-      "hot": true
-    },
-    {
-      "item": "Frying oil",
-      "when": "Strain + save after"
-    }
-  ],
+  "useFirst": [],
   "today": [
     [
-      "4:15 PM",
-      "Grocery run"
-    ],
-    [
-      "5:15 PM",
-      "Season + oil on"
-    ],
-    [
-      "5:35 PM",
-      "First fry"
+      "All day",
+      "Monday"
     ],
     [
       "Sunset",
       "{sunset}"
-    ],
-    [
-      "6:30 PM",
-      "Dinner"
     ]
   ],
   "tomorrow": "Not planned yet",
-  "groceries": "Buy: 3 lb chicken thighs · BBQ sauce · potato starch · sparkling water · 2 bags frozen corn (12 oz) · cotija · 2 limes · cilantro · 2 English cucumbers · frying oil if low",
+  "groceries": "Plan the next meals before the next shop",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "me'il",
-      "he": "מְעִיל",
-      "en": "coat"
+      "translit": "kfafot",
+      "he": "כְּפָפוֹת",
+      "en": "gloves"
     },
     "lunch": "Leftovers first.",
     "admin": [
-      "Pick a few dinners for the week ahead so the next grocery run is one quick trip.",
-      "Check return and exchange windows on holiday gifts; many close in early-to-mid January.",
-      "Do a quick fridge sweep: toss anything past its prime and move leftovers to the front."
+      "Use the quiet week to pick dinners through New Year's so there's one grocery run, not three.",
+      "Set aside any gifts to return or exchange with their receipts in one bag by the door.",
+      "Take down or pack any holiday decor you're done with before the new year rush."
     ],
-    "wisdom": "“I don't make New Year's resolutions. I ship a Q1 vision deck with zero action items, book a kickoff for the kickoff and call the silence ‘momentum.’”",
-    "deploy": "Sign-off of the day: “Cordially, from a Sunday I have declared a no-sync zone by executive decree,”",
-    "activity": "<b>Activity:</b> lay his “me'il” on the floor upside down and show him the flip trick: arms in, flip it over his head, and he's dressed himself",
+    "wisdom": "“I'm not offline this week. I'm drafting a LinkedIn post titled ‘What My Out-of-Office Taught Me About Leadership,’ and it will have nine line breaks and zero insights.”",
+    "deploy": "Sign-off of the day: “Best, from inside a holiday-week reply-all I have chosen to witness but not join,”",
+    "activity": "<b>Activity:</b> put a small toy inside one of your “kfafot” and let him wiggle his hand in to rescue it, then swap and hide it in the other glove",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "clarifying",
-        "fun": "The Sun says reflect on the year. Abba reflects by color-coding the reflection into a 9-box grid.",
-        "lucky": "Lucky: rose gold · 6 · late afternoon",
-        "reading": "Sunday's solar energy helps Libra see clearly what deserves your time in the year ahead. A calm review of recent weeks brings a quiet decision into focus. Keep plans simple and let the day stay gentle.",
-        "overview": "Sunday's solar energy helps Libra see clearly what deserves your time in the year ahead. A calm review of recent weeks brings a quiet decision into focus. Keep plans simple and let the day stay gentle.",
+        "energy": "steady",
+        "fun": "Monday of the quietest week of the year. Abba will still find a way to schedule a pre-sync.",
+        "lucky": "Lucky: soft blue · 7 · early afternoon",
+        "reading": "A calm, practical Monday for Libra: the slower pace makes it easier to weigh what really matters before the new year. One balanced decision made today saves effort later. Trust your sense of fairness and don't rush to please everyone.",
+        "overview": "A calm, practical Monday for Libra: the slower pace makes it easier to weigh what really matters before the new year. One balanced decision made today saves effort later. Trust your sense of fairness and don't rush to please everyone.",
         "sections": [
           [
             "Love",
-            "Honest, easy conversation at home settles a small imbalance; say what you need without overexplaining."
+            "Warmth comes through small gestures; a relaxed evening together restores harmony better than big plans."
           ],
           [
             "Career",
-            "A short note of priorities for January is enough; resist the urge to answer messages before Monday."
+            "Light workloads favor tidying loose ends and setting one clear goal for January rather than starting something new."
           ],
           [
             "Money",
-            "Favorable for sorting accounts and subscriptions; cancel one thing you no longer use."
+            "Hold off on impulse sales shopping; a short review of upcoming bills brings peace of mind."
           ],
           [
             "Health",
-            "Morning sunlight and an unhurried walk lift your mood and steady your sleep."
+            "Gentle movement and early nights help you recover from holiday busyness; keep caffeine moderate."
           ]
         ],
-        "do": "Do write three priorities for January and stop there.",
-        "dont": "Opening work email to ‘just check.’"
+        "do": "Do close one open loop before lunch.",
+        "dont": "Saying yes to every request just to keep the peace."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "grounded",
-        "fun": "Stars predict a strong urge to deep-clean the fridge. Stars also predict nobody will stop you.",
-        "lucky": "Lucky: olive green · 5 · mid-morning",
-        "reading": "Virgo's practical streak is well supported today, and small acts of order bring real peace of mind. Finishing one lingering household task clears space for rest. By evening you feel ready for the week.",
-        "overview": "Virgo's practical streak is well supported today, and small acts of order bring real peace of mind. Finishing one lingering household task clears space for rest. By evening you feel ready for the week.",
+        "energy": "methodical",
+        "fun": "Stars detect a rising urge to label the leftover containers. Stars approve the label maker.",
+        "lucky": "Lucky: forest green · 4 · mid-morning",
+        "reading": "Virgo's careful planning pays off today as the holiday rush gives way to a steadier rhythm. Sorting priorities for the days ahead brings a satisfying sense of control. Leave room for rest so the week doesn't fill up by itself.",
+        "overview": "Virgo's careful planning pays off today as the holiday rush gives way to a steadier rhythm. Sorting priorities for the days ahead brings a satisfying sense of control. Leave room for rest so the week doesn't fill up by itself.",
         "sections": [
           [
             "Love",
-            "Shared chores turn into good teamwork; appreciation spoken out loud goes a long way."
+            "Patience at home is rewarded; listen fully before offering a fix."
           ],
           [
             "Career",
-            "Planning favors you: a brief look at the coming week prevents a Monday scramble."
+            "A good day for organizing files or plans so the new year starts clean; avoid overcommitting to colleagues."
           ],
           [
             "Money",
-            "Careful budgeting pays off; review recent spending before any new purchase."
+            "Steady habits help: track spending from the holidays and skip big purchases for now."
           ],
           [
             "Health",
-            "Mind your back and shoulders while lifting or tidying; stretch and drink plenty of water."
+            "Watch for tension in your neck and shoulders; stretch, hydrate and get some daylight."
           ]
         ],
-        "do": "Do finish one nagging task, fully.",
-        "dont": "Turning every corner of the house into a project."
+        "do": "Do write a short plan for the rest of the week.",
+        "dont": "Reorganizing something that already works."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "inventive",
-        "fun": "Has learned coats have sleeves and will now test whether a coat can be worn upside down. Science!",
-        "lucky": "Lucky: sunny yellow · 3 · after nap",
-        "reading": "Aquarius gets a bright, independent day with fresh ideas in the stars. For a toddler that means trying to do things all by himself, starting with getting dressed and ending with lots of happy applause.",
-        "overview": "Aquarius gets a bright, independent day with fresh ideas in the stars. For a toddler that means trying to do things all by himself, starting with getting dressed and ending with lots of happy applause.",
+        "energy": "curious",
+        "fun": "Has discovered gloves have five little tunnels and will be investigating each one personally.",
+        "lucky": "Lucky: bright orange · 2 · after nap",
+        "reading": "Aquarius gets an inventive, friendly Monday with fresh ideas in the air. For a toddler that means new discoveries in familiar places, lots of hugs, and at least one brilliant plan involving a cardboard box.",
+        "overview": "Aquarius gets an inventive, friendly Monday with fresh ideas in the air. For a toddler that means new discoveries in familiar places, lots of hugs, and at least one brilliant plan involving a cardboard box.",
         "sections": [
           [
             "Love",
-            "Warm stars mean extra hugs and proud cheers every time he tries something new."
+            "Friendly energy all day: extra cuddles and giggles with Abba and Daddy."
           ],
           [
             "Career",
-            "Independence is favored, so today's big skill is putting on his own coat with the flip trick."
+            "New ideas are favored, so a new trick at the playground or a new way to stack blocks may click today."
           ],
           [
             "Money",
-            "Saving pays off: the best toy gets tucked away so it feels brand new tomorrow."
+            "Saving is wise: stash the very best toy behind the couch for later."
           ],
           [
             "Health",
-            "Bundled-up outside time and a good long nap keep the inventor happy."
+            "Fresh air and a good nap keep the inventor's batteries charged."
           ]
         ],
-        "do": "Do cheer “me'il!” when he gets an arm in.",
-        "dont": "Rushing the coat flip; let him try twice."
+        "do": "Do explore one new corner of the house.",
+        "dont": "Skipping the nap to finish the experiment."
       }
     ]
   },
-  "recipe": {
-    "title": "Crispy Korean BBQ Chicken + Elote Esquites",
-    "facts": [
-      [
-        "Start",
-        "5:15"
-      ],
-      [
-        "Hands-on",
-        "70 min"
-      ],
-      [
-        "Dinner",
-        "6:30"
-      ],
-      [
-        "Serves",
-        "4"
-      ],
-      [
-        "Heat",
-        "Medium (glaze)"
-      ]
-    ],
-    "tags": [
-      "Korean",
-      "Mexi-Asian",
-      "Fry night"
-    ],
-    "kidTag": "plain fried chicken with plain BBQ sauce to dip, esquites with butter, cucumbers",
-    "parts": [
-      {
-        "id": "chicken",
-        "name": "Chicken",
-        "prep": [
-          "Chicken pieces seasoned and resting by **5:15**.",
-          "Rack over a sheet pan ready for draining. Oil in a heavy pot, **2 inches deep**."
-        ],
-        "together": [
-          "Second fry right before dinner so it's at peak crunch.",
-          "Pull Elias's plain pieces **before** anything gets glazed."
-        ]
-      },
-      {
-        "id": "glaze",
-        "name": "BBQ-gochujang glaze",
-        "prep": [
-          "Measure everything into a small pot by 5:30. Heat it only at 6:15."
-        ],
-        "together": [
-          "Toss right before eating, or serve on the side for dipping to keep max crunch."
-        ]
-      },
-      {
-        "id": "corn",
-        "name": "Esquites (elote corn)",
-        "prep": [
-          "Frozen corn out to thaw by **5:00**, in a colander. Pat **very dry** before it hits the pan."
-        ],
-        "together": [
-          "Serve in little cups or one bowl, lime wedges on the side.",
-          "Elias: his scoop **before** the Tajín and gochugaru, with a little butter."
-        ]
-      },
-      {
-        "id": "cuke",
-        "name": "Cucumber salad",
-        "prep": [
-          "Make any time after 5:00. Fridge until dinner."
-        ],
-        "together": [
-          "Cold and crunchy next to the hot chicken."
-        ]
-      },
-      {
-        "id": "pickle",
-        "name": "Cabbage pickle",
-        "prep": [
-          "Already made: the jar in the fridge."
-        ],
-        "together": [
-          "Serve from the jar with tongs. Does the job of Korean pickled radish."
-        ]
-      }
-    ],
-    "shop": [
-      "**3 lb** boneless skinless chicken thighs · **1 bottle** BBQ sauce · **potato starch** (or cornstarch) · **1** can sparkling water · **2 bags (12 oz)** frozen corn · cotija (if out) · **2** limes · cilantro · **2** English cucumbers · frying oil, about 6 cups (if low)",
-      "Check home: flour · baking powder · garlic powder · onion powder · smoked paprika · white pepper · salt · garlic · ginger · gochujang · honey · soy · rice vinegar · butter · Kewpie · sesame oil · Tajín or chili powder · gochugaru (optional)"
-    ],
-    "prepAhead": [
-      "**5:15:** season the chicken, heat the oil. Corn thawing in a colander.",
-      "Cabbage pickle is already in the fridge."
-    ],
-    "prepNote": "5:15",
-    "bowlsNote": "Bowls grouped by part. Tap a tab to see one part only.",
-    "bowls": [
-      {
-        "part": "chicken",
-        "tag": "C",
-        "name": "Chicken",
-        "when": "5:15, mixing bowl",
-        "items": [
-          "**3 lb** boneless thighs, out of the package, cut into 2-inch pieces",
-          "**1 tsp** salt · **½ tsp** black pepper",
-          "**2** garlic cloves, grated · **1 tsp** ginger, grated",
-          "Toss, rest 20 min while the oil heats"
-        ]
-      },
-      {
-        "part": "chicken",
-        "tag": "D",
-        "name": "Dry batter mix",
-        "when": "5:20, big bowl",
-        "items": [
-          "**¾ cup** potato starch · **¼ cup** flour · **1 tsp** baking powder",
-          "**1 tsp** garlic powder · **1 tsp** onion powder · **1 tsp** smoked paprika",
-          "**½ tsp** white pepper · **½ tsp** salt"
-        ]
-      },
-      {
-        "part": "chicken",
-        "tag": "W",
-        "name": "Ice-cold sparkling water",
-        "when": "5:30, right before dipping",
-        "items": [
-          "**¾ cup** sparkling water, straight from the fridge",
-          "Stir into D until thin like crêpe batter. A few lumps are fine."
-        ]
-      },
-      {
-        "part": "chicken",
-        "tag": "O",
-        "name": "Oil",
-        "when": "5:15, heavy pot",
-        "items": [
-          "About **6 cups** neutral oil, **2 inches** deep",
-          "Thermometer clipped on. Target **350°F**."
-        ]
-      },
-      {
-        "part": "glaze",
-        "tag": "G",
-        "name": "Glaze",
-        "when": "small pot",
-        "items": [
-          "**½ cup** BBQ sauce · **2 tbsp** gochujang · **2 tbsp** honey",
-          "**1 tbsp** soy · **2** garlic cloves, grated · **1 tsp** rice vinegar",
-          "**1 tbsp** butter",
-          "Set aside **¼ cup** plain BBQ sauce for Elias before mixing"
-        ]
-      },
-      {
-        "part": "corn",
-        "tag": "K",
-        "name": "Corn",
-        "when": "5:00 thaw, 6:00 skillet",
-        "items": [
-          "**2 bags (12 oz each)** frozen corn, thawed in a colander, patted very dry (about 5 cups)",
-          "**1 tbsp** butter"
-        ]
-      },
-      {
-        "part": "corn",
-        "tag": "E",
-        "name": "Elote mix",
-        "when": "6:00, mixing bowl",
-        "items": [
-          "**4 tbsp** Kewpie + juice of **1** lime",
-          "**⅔ cup** cotija, finely crumbled",
-          "Tajín (or chili powder + lime zest + salt) · pinch of gochugaru",
-          "Cilantro, chopped · lime wedges"
-        ]
-      },
-      {
-        "part": "cuke",
-        "tag": "S",
-        "name": "Cucumber salad",
-        "when": "any time after 5:00, bowl",
-        "items": [
-          "**2** English cucumbers, smashed with the flat of a knife, cut into bite-size chunks",
-          "**½ tsp** salt, sit 10 min, drain",
-          "**1 tbsp** rice vinegar · **1 tsp** sesame oil · **1** garlic clove, grated · **½ tsp** sugar"
-        ]
-      },
-      {
-        "part": "pickle",
-        "tag": "P",
-        "name": "Cabbage pickle",
-        "when": "from the fridge",
-        "items": [
-          "The cabbage-jalapeño jar"
-        ]
-      }
-    ],
-    "gamePlan": [
-      {
-        "part": "chicken",
-        "time": "5:15",
-        "lane": "stove",
-        "text": "Season chicken (C). Oil on to **350°F** (O). Cut corn (K).",
-        "big": true
-      },
-      {
-        "part": "cuke",
-        "time": "5:20",
-        "text": "Cucumber salad (S) into the fridge."
-      },
-      {
-        "part": "chicken",
-        "time": "5:30",
-        "text": "Batter: D + ice-cold W."
-      },
-      {
-        "part": "chicken",
-        "time": "5:35",
-        "lane": "stove",
-        "text": "**First fry**, 3 batches, **5–6 min** each, 350°F. **OUT** → rack."
-      },
-      {
-        "part": "corn",
-        "time": "6:00",
-        "lane": "stove",
-        "text": "Esquites: char corn in a dry skillet, 2 batches, **4–5 min** each → **OUT** → toss with E."
-      },
-      {
-        "part": "glaze",
-        "time": "6:10",
-        "lane": "stove",
-        "text": "Glaze (G) on low, **3 min**. Oil up to **375°F**."
-      },
-      {
-        "part": "chicken",
-        "time": "6:15",
-        "lane": "stove",
-        "text": "**Second fry**, **1–2 min**, 375°F. His plain pieces **OUT** first."
-      },
-      {
-        "time": "6:30",
-        "text": "Toss or dip. Dinner.",
-        "big": true
-      }
-    ],
-    "cook": [
-      {
-        "part": "chicken",
-        "title": "Chicken · first fry 5:35",
-        "note": "Oil at **350°F**. Fry in 3 batches so the oil stays hot.",
-        "steps": [
-          [
-            "Stir the **ice-cold sparkling water (W)** into the **dry mix (D)**. Thin, a little lumpy.",
-            "",
-            "— | chicken"
-          ],
-          [
-            "Dip **⅓ of the chicken (C)** in the batter, let the extra drip off.",
-            "",
-            "— | oil"
-          ],
-          [
-            "IN (oil, 350°F): **battered chicken**, one piece at a time. **5–6 min**, turning once, until pale gold.",
-            "",
-            "batch 1 | batches 2, 3"
-          ],
-          [
-            "OUT → rack: **batch 1**. Let the oil come back to 350°F. Repeat for batches 2 and 3.",
-            "",
-            "— | esquites"
-          ],
-          [
-            "**Rest** on the rack at least 10 min (holds up to 1 hr).",
-            "",
-            "— | second fry"
-          ]
-        ]
-      },
-      {
-        "part": "corn",
-        "title": "Esquites · 6:00",
-        "note": "While the chicken rests on the rack. Biggest skillet, **medium-high**, no oil yet.",
-        "steps": [
-          [
-            "IN (dry skillet, medium-high): **half the corn (K)**. Leave **2 min**, toss, **4–5 min** total until charred spots.",
-            "",
-            "corn | batch 2"
-          ],
-          [
-            "OUT → mixing bowl. Repeat with the rest of the corn.",
-            "",
-            "— | elote mix"
-          ],
-          [
-            "Mixing bowl: stir in **butter**, then pull **Elias's scoop**.",
-            "",
-            "— | elote mix"
-          ],
-          [
-            "Toss the rest with the **elote mix (E)**: lime Kewpie, cotija, Tajín, gochugaru, cilantro.",
-            "",
-            "— | dinner"
-          ]
-        ]
-      },
-      {
-        "part": "glaze",
-        "title": "Glaze · 6:10",
-        "note": "Take out ¼ cup plain BBQ sauce for Elias first.",
-        "steps": [
-          [
-            "IN (small pot, low): **glaze (G)**. Stir **3 min** until glossy and bubbling at the edges. Heat off.",
-            "",
-            "glaze | chicken"
-          ]
-        ]
-      },
-      {
-        "part": "chicken",
-        "title": "Chicken · second fry 6:15",
-        "note": "Oil up to **375°F**. This is the crunch.",
-        "steps": [
-          [
-            "IN (oil, 375°F): **rested chicken**, in 2 batches. **1–2 min**, until deep golden and crackly.",
-            "",
-            "chicken | glaze"
-          ],
-          [
-            "OUT → rack. **OUT → Elias's plate:** his plain pieces first.",
-            "",
-            "— | glaze"
-          ],
-          [
-            "Toss the rest in the **glaze**, or serve the glaze on the side for dipping. Eat right away.",
-            "",
-            "— | —"
-          ]
-        ]
-      },
-      {
-        "part": "cuke",
-        "title": "Cucumber salad · 5:20",
-        "note": "",
-        "steps": [
-          [
-            "Smash **cucumbers**, cut into chunks, toss with **½ tsp salt**. **10 min**, then drain.",
-            "",
-            "— | dressing"
-          ],
-          [
-            "Toss with **rice vinegar, sesame oil, garlic, sugar**. Fridge until dinner.",
-            "",
-            "— | —"
-          ]
-        ]
-      }
-    ],
-    "together": [
-      "Platter: glazed chicken, esquites, cucumber salad, cabbage pickle from the jar.",
-      "Elias: plain chicken + plain BBQ sauce, esquites with butter, cucumbers.",
-      "Crunch lasts about 15 min under sauce, so glaze at the table."
-    ],
-    "forTomorrow": [
-      "Leftover chicken: reheat at 400°F (oven or air fryer) for 6–8 min to re-crisp. Never microwave.",
-      "Let the frying oil cool overnight, strain it, and save it for one more fry."
-    ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain chicken pieces + cucumbers. Daycare OK.",
-    "ingredientGroups": [
-      {
-        "part": "chicken",
-        "name": "Chicken + batter",
-        "items": [
-          "3 lb boneless chicken thighs",
-          "1 tsp salt + ½ tsp pepper",
-          "2 garlic cloves",
-          "1 tsp ginger",
-          "¾ cup potato starch",
-          "¼ cup flour",
-          "1 tsp baking powder",
-          "1 tsp garlic powder",
-          "1 tsp onion powder",
-          "1 tsp smoked paprika",
-          "½ tsp white pepper",
-          "½ tsp salt",
-          "¾ cup ice-cold sparkling water",
-          "about 6 cups frying oil"
-        ]
-      },
-      {
-        "part": "glaze",
-        "name": "BBQ-gochujang glaze",
-        "items": [
-          "½ cup BBQ sauce (+ ¼ cup plain for Elias)",
-          "2 tbsp gochujang",
-          "2 tbsp honey",
-          "1 tbsp soy",
-          "2 garlic cloves",
-          "1 tsp rice vinegar",
-          "1 tbsp butter"
-        ]
-      },
-      {
-        "part": "corn",
-        "name": "Esquites",
-        "items": [
-          "2 bags (12 oz each) frozen corn",
-          "1 tbsp butter",
-          "4 tbsp Kewpie",
-          "1 lime",
-          "⅔ cup cotija",
-          "Tajín (or chili powder + lime zest + salt)",
-          "pinch of gochugaru",
-          "cilantro",
-          "lime wedges"
-        ]
-      },
-      {
-        "part": "cuke",
-        "name": "Cucumber salad",
-        "items": [
-          "2 English cucumbers",
-          "½ tsp salt",
-          "1 tbsp rice vinegar",
-          "1 tsp sesame oil",
-          "1 garlic clove",
-          "½ tsp sugar"
-        ]
-      },
-      {
-        "part": "pickle",
-        "name": "Cabbage pickle",
-        "items": [
-          "the jar in the fridge"
-        ]
-      }
-    ],
-    "steps": [
-      {
-        "part": "chicken",
-        "text": "Season the chicken. Oil on to 350°F.",
-        "secs": 1200
-      },
-      {
-        "part": "corn",
-        "text": "Corn out of the freezer into a colander to thaw.",
-        "secs": 0
-      },
-      {
-        "part": "cuke",
-        "text": "Smash + salt the cucumbers.",
-        "secs": 600
-      },
-      {
-        "part": "cuke",
-        "text": "Drain, dress, fridge.",
-        "secs": 0
-      },
-      {
-        "part": "chicken",
-        "text": "Batter: dry mix + ice-cold sparkling water.",
-        "secs": 0
-      },
-      {
-        "part": "chicken",
-        "text": "First fry, batch 1, 350°F.",
-        "secs": 330,
-        "pan": "batch 1 | batches 2, 3"
-      },
-      {
-        "part": "chicken",
-        "text": "First fry, batch 2.",
-        "secs": 330,
-        "pan": "batch 2 | batch 3"
-      },
-      {
-        "part": "chicken",
-        "text": "First fry, batch 3. Everything rests on the rack.",
-        "secs": 330,
-        "pan": "batch 3 | corn"
-      },
-      {
-        "part": "corn",
-        "text": "Esquites: half the corn in a dry skillet, toss once.",
-        "secs": 270,
-        "pan": "corn | batch 2"
-      },
-      {
-        "part": "corn",
-        "text": "Second batch of corn.",
-        "secs": 270,
-        "pan": "corn | elote mix"
-      },
-      {
-        "part": "corn",
-        "text": "Butter in, pull his scoop, toss the rest with the elote mix.",
-        "secs": 0
-      },
-      {
-        "part": "glaze",
-        "text": "Glaze on low. Oil up to 375°F.",
-        "secs": 180
-      },
-      {
-        "part": "chicken",
-        "text": "Second fry, batch 1, 375°F.",
-        "secs": 90,
-        "pan": "chicken | batch 2"
-      },
-      {
-        "part": "chicken",
-        "text": "Second fry, batch 2. His plain pieces OUT first.",
-        "secs": 90,
-        "pan": "chicken | glaze"
-      },
-      {
-        "text": "Toss or dip. Dinner.",
-        "secs": 0
-      }
-    ]
-  }
+  "recipe": null
 }

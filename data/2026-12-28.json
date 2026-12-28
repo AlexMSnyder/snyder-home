@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-28",
+  "sample": false,
+  "dinner": {
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
+  },
+  "useFirst": [],
+  "today": [
+    [
+      "All day",
+      "Monday"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "kfafot",
+      "he": "כְּפָפוֹת",
+      "en": "gloves"
+    },
+    "lunch": "Leftovers first.",
+    "admin": [
+      "Use the quiet week to pick dinners through New Year's so there's one grocery run, not three.",
+      "Set aside any gifts to return or exchange with their receipts in one bag by the door.",
+      "Take down or pack any holiday decor you're done with before the new year rush."
+    ],
+    "wisdom": "“I'm not offline this week. I'm drafting a LinkedIn post titled ‘What My Out-of-Office Taught Me About Leadership,’ and it will have nine line breaks and zero insights.”",
+    "deploy": "Sign-off of the day: “Best, from inside a holiday-week reply-all I have chosen to witness but not join,”",
+    "activity": "<b>Activity:</b> put a small toy inside one of your “kfafot” and let him wiggle his hand in to rescue it, then swap and hide it in the other glove",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "steady",
+        "fun": "Monday of the quietest week of the year. Abba will still find a way to schedule a pre-sync.",
+        "lucky": "Lucky: soft blue · 7 · early afternoon",
+        "reading": "A calm, practical Monday for Libra: the slower pace makes it easier to weigh what really matters before the new year. One balanced decision made today saves effort later. Trust your sense of fairness and don't rush to please everyone.",
+        "overview": "A calm, practical Monday for Libra: the slower pace makes it easier to weigh what really matters before the new year. One balanced decision made today saves effort later. Trust your sense of fairness and don't rush to please everyone.",
+        "sections": [
+          [
+            "Love",
+            "Warmth comes through small gestures; a relaxed evening together restores harmony better than big plans."
+          ],
+          [
+            "Career",
+            "Light workloads favor tidying loose ends and setting one clear goal for January rather than starting something new."
+          ],
+          [
+            "Money",
+            "Hold off on impulse sales shopping; a short review of upcoming bills brings peace of mind."
+          ],
+          [
+            "Health",
+            "Gentle movement and early nights help you recover from holiday busyness; keep caffeine moderate."
+          ]
+        ],
+        "do": "Do close one open loop before lunch.",
+        "dont": "Saying yes to every request just to keep the peace."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "methodical",
+        "fun": "Stars detect a rising urge to label the leftover containers. Stars approve the label maker.",
+        "lucky": "Lucky: forest green · 4 · mid-morning",
+        "reading": "Virgo's careful planning pays off today as the holiday rush gives way to a steadier rhythm. Sorting priorities for the days ahead brings a satisfying sense of control. Leave room for rest so the week doesn't fill up by itself.",
+        "overview": "Virgo's careful planning pays off today as the holiday rush gives way to a steadier rhythm. Sorting priorities for the days ahead brings a satisfying sense of control. Leave room for rest so the week doesn't fill up by itself.",
+        "sections": [
+          [
+            "Love",
+            "Patience at home is rewarded; listen fully before offering a fix."
+          ],
+          [
+            "Career",
+            "A good day for organizing files or plans so the new year starts clean; avoid overcommitting to colleagues."
+          ],
+          [
+            "Money",
+            "Steady habits help: track spending from the holidays and skip big purchases for now."
+          ],
+          [
+            "Health",
+            "Watch for tension in your neck and shoulders; stretch, hydrate and get some daylight."
+          ]
+        ],
+        "do": "Do write a short plan for the rest of the week.",
+        "dont": "Reorganizing something that already works."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "curious",
+        "fun": "Has discovered gloves have five little tunnels and will be investigating each one personally.",
+        "lucky": "Lucky: bright orange · 2 · after nap",
+        "reading": "Aquarius gets an inventive, friendly Monday with fresh ideas in the air. For a toddler that means new discoveries in familiar places, lots of hugs, and at least one brilliant plan involving a cardboard box.",
+        "overview": "Aquarius gets an inventive, friendly Monday with fresh ideas in the air. For a toddler that means new discoveries in familiar places, lots of hugs, and at least one brilliant plan involving a cardboard box.",
+        "sections": [
+          [
+            "Love",
+            "Friendly energy all day: extra cuddles and giggles with Abba and Daddy."
+          ],
+          [
+            "Career",
+            "New ideas are favored, so a new trick at the playground or a new way to stack blocks may click today."
+          ],
+          [
+            "Money",
+            "Saving is wise: stash the very best toy behind the couch for later."
+          ],
+          [
+            "Health",
+            "Fresh air and a good nap keep the inventor's batteries charged."
+          ]
+        ],
+        "do": "Do explore one new corner of the house.",
+        "dont": "Skipping the nap to finish the experiment."
+      }
+    ]
+  },
+  "recipe": null
+}
