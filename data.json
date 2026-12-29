@@ -2,22 +2,44 @@
   "date": "2026-12-29",
   "sample": false,
   "dinner": {
-    "title": "Not planned yet",
-    "meta": "Plan it in Snyder Hub and it shows up here."
+    "title": "Instant Pot Teriyaki Chicken + Garlic Noodles",
+    "meta": "Instant Pot, 8 min · double batch (half for Wednesday's tacos) · his: plain chicken + buttered noodles"
   },
-  "useFirst": [],
+  "useFirst": [
+    {
+      "item": "Chicken thighs",
+      "when": "Tonight (half saved for Wed)",
+      "hot": true
+    },
+    {
+      "item": "Cucumbers",
+      "when": "Tonight"
+    }
+  ],
   "today": [
     [
-      "All day",
-      "Tuesday"
+      "5:00 PM",
+      "Mise en place"
+    ],
+    [
+      "5:10 PM",
+      "Instant Pot"
+    ],
+    [
+      "5:30 PM",
+      "Noodles + glaze"
     ],
     [
       "Sunset",
       "{sunset}"
+    ],
+    [
+      "5:45 PM",
+      "Dinner"
     ]
   ],
-  "tomorrow": "Not planned yet",
-  "groceries": "Plan the next meals before the next shop",
+  "tomorrow": "Teriyaki chicken tacos",
+  "groceries": "Tue–Thu list in Reminders: chicken thighs, lo mein, cucumbers, cilantro, limes, cheese, hot pot meat, shrimp, meatballs, napa, bok choy, enoki, shiitake, daikon, udon, stock, sesame paste, miso, garlic, ginger, scallions",
   "scenes": [],
   "daily": {
     "word": {
@@ -25,11 +47,10 @@
       "he": "צָעִיף",
       "en": "scarf"
     },
-    "lunch": "Leftovers first.",
+    "lunch": "<b>Little guy:</b> leftover fried chicken pieces + cucumbers. <b>Daycare: OK.</b>",
     "admin": [
-      "Pick dinners for the rest of the week, New Year's Eve included, so it all fits in one grocery run.",
-      "Check New Year's Day hours for daycare, stores and the pharmacy and plan around any closures.",
-      "Clear out holiday leftovers and treats that are past their best before the fridge restocks."
+      "Save half the teriyaki chicken for Wednesday's tacos.",
+      "Hot pot arrives tomorrow."
     ],
     "wisdom": "“I don't have opinions. I have a thirty-slide stakeholder alignment deck, and slide two is just the word ‘Thoughts?’ in 96-point font.”",
     "deploy": "Sign-off of the day: “Respectfully yours, per the invite titled ‘quick chat’ with no agenda and forty attendees,”",
@@ -124,5 +145,386 @@
       }
     ]
   },
-  "recipe": null
+  "recipe": {
+    "title": "Instant Pot Teriyaki Chicken + Garlic Noodles",
+    "facts": [
+      [
+        "Start",
+        "5:00"
+      ],
+      [
+        "Hands-on",
+        "30 min"
+      ],
+      [
+        "Dinner",
+        "5:45"
+      ],
+      [
+        "Serves",
+        "3 + Wed tacos"
+      ],
+      [
+        "Daycare",
+        "OK"
+      ]
+    ],
+    "tags": [
+      "Instant Pot",
+      "Japanese-ish",
+      "Makes Wednesday"
+    ],
+    "kidTag": "plain sliced chicken (before the glaze) + buttered noodles + cucumber sticks",
+    "parts": [
+      {
+        "id": "chicken",
+        "name": "Teriyaki chicken",
+        "prep": [
+          "Optional, morning: whisk the sauce (bowl S) and refrigerate it."
+        ],
+        "together": [
+          "Pull Elias's slices **before** they go in the glaze.",
+          "**HOLD** half the chicken for Wednesday."
+        ]
+      },
+      {
+        "id": "noodles",
+        "name": "Garlic noodles",
+        "prep": [
+          "Big pot of salted water on at **5:15**."
+        ],
+        "together": [
+          "Twirl into bowls, chicken on top."
+        ]
+      },
+      {
+        "id": "cuke",
+        "name": "Smashed cucumbers",
+        "prep": [
+          "Make any time after 4:30. Fridge until dinner."
+        ],
+        "together": [
+          "Cold, crunchy side. Elias gets plain cucumber sticks."
+        ]
+      }
+    ],
+    "shop": [
+      "**3 lb** boneless skinless chicken thighs · **12 oz** lo mein noodles (or spaghetti) · **2** English cucumbers · ginger · garlic · scallions",
+      "Check home: soy · honey · mirin (or rice vinegar + sugar) · cornstarch · butter · rice vinegar · sesame oil · sugar · parmesan (optional)"
+    ],
+    "prepAhead": [
+      "**5:00:** fill the bowls. Water on for noodles at 5:15."
+    ],
+    "prepNote": "5:00",
+    "bowlsNote": "Fill at 5:00. Grouped by part.",
+    "bowls": [
+      {
+        "part": "chicken",
+        "tag": "S",
+        "name": "Teriyaki sauce",
+        "when": "5:00, straight into the Instant Pot",
+        "items": [
+          "**½ cup** soy · **¼ cup** honey (or brown sugar)",
+          "**¼ cup** mirin (or 2 tbsp rice vinegar + 1 tbsp sugar) · **¼ cup** water",
+          "**3** garlic cloves, grated · **1 tbsp** ginger, grated"
+        ]
+      },
+      {
+        "part": "chicken",
+        "tag": "C",
+        "name": "Chicken",
+        "when": "goes in on the sauce",
+        "items": [
+          "**3 lb** boneless thighs, whole, straight from the package"
+        ]
+      },
+      {
+        "part": "chicken",
+        "tag": "T",
+        "name": "Thickener",
+        "when": "after pressure",
+        "items": [
+          "**1 tbsp** cornstarch + **2 tbsp** cold water, stirred"
+        ]
+      },
+      {
+        "part": "noodles",
+        "tag": "N",
+        "name": "Noodles",
+        "when": "5:20, pot of boiling salted water",
+        "items": [
+          "**12 oz** lo mein noodles (or spaghetti)",
+          "Save **½ cup** cooking water before draining"
+        ]
+      },
+      {
+        "part": "noodles",
+        "tag": "G",
+        "name": "Garlic butter",
+        "when": "5:30, skillet",
+        "items": [
+          "**3 tbsp** butter · **6** garlic cloves, minced",
+          "**2 tbsp** soy · **1 tsp** sugar · **3** scallions, sliced",
+          "**¼ cup** grated parmesan (optional, SF-style)"
+        ]
+      },
+      {
+        "part": "cuke",
+        "tag": "K",
+        "name": "Smashed cucumbers",
+        "when": "4:30–5:00, bowl",
+        "items": [
+          "**2** English cucumbers, smashed with the flat of a knife, bite-size chunks",
+          "**½ tsp** salt, 10 min, drain",
+          "**1 tbsp** rice vinegar · **1 tsp** sesame oil · **1** garlic clove, grated · **½ tsp** sugar"
+        ]
+      }
+    ],
+    "gamePlan": [
+      {
+        "part": "cuke",
+        "time": "4:45",
+        "text": "Smashed cucumbers (K) into the fridge."
+      },
+      {
+        "part": "chicken",
+        "time": "5:00",
+        "text": "Fill bowls. Sauce (S) into the Instant Pot.",
+        "big": true
+      },
+      {
+        "part": "chicken",
+        "time": "5:05",
+        "lane": "pot",
+        "text": "**IN** chicken (C). Seal. High pressure **8 min**, natural release **5 min**."
+      },
+      {
+        "part": "noodles",
+        "time": "5:15",
+        "lane": "stove",
+        "text": "Noodle water on to boil."
+      },
+      {
+        "part": "noodles",
+        "time": "5:20",
+        "lane": "stove",
+        "text": "Noodles (N) in, per the package. Save ½ cup water. Drain."
+      },
+      {
+        "part": "chicken",
+        "time": "5:30",
+        "lane": "pot",
+        "text": "Chicken **OUT**. Sauté + thickener (T), **2–3 min**. Slice + toss."
+      },
+      {
+        "part": "noodles",
+        "time": "5:35",
+        "lane": "stove",
+        "text": "Garlic butter (G) **2 min** → noodles **BACK IN**, toss."
+      },
+      {
+        "time": "5:45",
+        "text": "Dinner.",
+        "big": true
+      }
+    ],
+    "cook": [
+      {
+        "part": "chicken",
+        "title": "Teriyaki chicken · Instant Pot · 5:05",
+        "note": "Small liquid on purpose so the glaze gets sticky, not soupy.",
+        "steps": [
+          [
+            "IN (Instant Pot): **sauce (S)**, then **chicken (C)**. Turn the thighs to coat.",
+            "",
+            "chicken in sauce | thickener"
+          ],
+          [
+            "Seal. **High pressure 8 min**, then **natural release 5 min**, then vent the rest.",
+            "",
+            "chicken in sauce | thickener"
+          ],
+          [
+            "OUT → cutting board: **chicken**.",
+            "",
+            "sauce | chicken, thickener"
+          ],
+          [
+            "Sauté on. IN: **thickener (T)**. Bubble **2–3 min** until sticky and glossy. Heat off.",
+            "",
+            "teriyaki glaze | chicken"
+          ],
+          [
+            "Slice the chicken. OUT → Elias's plate: **a few plain slices**.",
+            "",
+            "glaze | chicken"
+          ],
+          [
+            "BACK IN: **the rest of the chicken**. Toss in the glaze.",
+            "",
+            "teriyaki chicken | —"
+          ],
+          [
+            "HOLD → container: **half the chicken + some glaze**, fridge for Wednesday's tacos.",
+            "",
+            "— | —"
+          ]
+        ]
+      },
+      {
+        "part": "noodles",
+        "title": "Garlic noodles · 5:20",
+        "note": "",
+        "steps": [
+          [
+            "IN (pot of boiling salted water): **noodles (N)**, per the package (lo mein about 3 min).",
+            "",
+            "noodles | garlic butter"
+          ],
+          [
+            "Save **½ cup** noodle water. Drain.",
+            "",
+            "— | garlic butter"
+          ],
+          [
+            "IN (skillet, medium): **butter + garlic (G)**. **1–2 min**, until fragrant, not brown.",
+            "",
+            "garlic butter | noodles"
+          ],
+          [
+            "OUT → Elias's bowl: **a scoop of plain buttered noodles** (toss with a little butter first).",
+            "",
+            "— | —"
+          ],
+          [
+            "BACK IN: **noodles**, + **soy, sugar, scallions**, splash of noodle water. Toss **1 min**. Parmesan if using.",
+            "",
+            "garlic noodles | —"
+          ]
+        ]
+      },
+      {
+        "part": "cuke",
+        "title": "Smashed cucumbers · 4:45",
+        "note": "",
+        "steps": [
+          [
+            "Smash the **cucumbers**, cut into chunks, toss with **½ tsp salt**. **10 min**, then drain.",
+            "",
+            "— | dressing"
+          ],
+          [
+            "Toss with **rice vinegar, sesame oil, garlic, sugar**. Fridge.",
+            "",
+            "— | —"
+          ]
+        ]
+      }
+    ],
+    "together": [
+      "Bowls: garlic noodles, sliced teriyaki chicken, scallions, cucumbers on the side.",
+      "Elias: plain chicken slices, buttered noodles, cucumber sticks."
+    ],
+    "forTomorrow": [
+      "**Half the chicken** is in the fridge for Wednesday's tacos.",
+      "Hot pot arrives tomorrow: unbox and wash the pot."
+    ],
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain chicken + buttered noodles. Daycare OK.",
+    "ingredientGroups": [
+      {
+        "part": "chicken",
+        "name": "Teriyaki chicken",
+        "items": [
+          "3 lb boneless chicken thighs",
+          "½ cup soy",
+          "¼ cup honey or brown sugar",
+          "¼ cup mirin (or 2 tbsp rice vinegar + 1 tbsp sugar)",
+          "¼ cup water",
+          "3 garlic cloves",
+          "1 tbsp ginger",
+          "1 tbsp cornstarch + 2 tbsp water"
+        ]
+      },
+      {
+        "part": "noodles",
+        "name": "Garlic noodles",
+        "items": [
+          "12 oz lo mein noodles or spaghetti",
+          "3 tbsp butter",
+          "6 garlic cloves",
+          "2 tbsp soy",
+          "1 tsp sugar",
+          "3 scallions",
+          "¼ cup parmesan (optional)"
+        ]
+      },
+      {
+        "part": "cuke",
+        "name": "Smashed cucumbers",
+        "items": [
+          "2 English cucumbers",
+          "½ tsp salt",
+          "1 tbsp rice vinegar",
+          "1 tsp sesame oil",
+          "1 garlic clove",
+          "½ tsp sugar"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "part": "cuke",
+        "text": "Smash + salt the cucumbers.",
+        "secs": 600
+      },
+      {
+        "part": "cuke",
+        "text": "Drain, dress, fridge.",
+        "secs": 0
+      },
+      {
+        "part": "chicken",
+        "text": "IN: sauce, then chicken. Seal: High pressure.",
+        "secs": 480,
+        "pan": "chicken in sauce | thickener"
+      },
+      {
+        "part": "chicken",
+        "text": "Natural release.",
+        "secs": 300
+      },
+      {
+        "part": "noodles",
+        "text": "Noodles into boiling water. Save ½ cup water, drain.",
+        "secs": 180
+      },
+      {
+        "part": "chicken",
+        "text": "Chicken OUT. Sauté + thickener until sticky.",
+        "secs": 150,
+        "pan": "glaze | chicken"
+      },
+      {
+        "part": "chicken",
+        "text": "Slice. His plain slices OUT. Rest BACK IN, toss. HOLD half for Wednesday.",
+        "secs": 0
+      },
+      {
+        "part": "noodles",
+        "text": "Garlic butter in the skillet.",
+        "secs": 90,
+        "pan": "garlic butter | noodles"
+      },
+      {
+        "part": "noodles",
+        "text": "His buttered scoop OUT. Noodles BACK IN + soy, sugar, scallions.",
+        "secs": 60,
+        "pan": "garlic noodles | —"
+      },
+      {
+        "text": "Dinner.",
+        "secs": 0
+      }
+    ]
+  }
 }
