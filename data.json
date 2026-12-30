@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "sample": false,
   "dinner": {
-    "title": "Instant Pot Teriyaki Chicken + Garlic Noodles",
-    "meta": "Instant Pot, 8 min · double batch (half for Wednesday's tacos) · his: plain chicken + buttered noodles"
+    "title": "Teriyaki Chicken Tacos",
+    "meta": "20 min · Tuesday's chicken · corn tortillas + cabbage pickle on hand · his: quesadilla"
   },
   "useFirst": [
     {
-      "item": "Chicken thighs",
-      "when": "Tonight (half saved for Wed)",
+      "item": "Tuesday's teriyaki chicken",
+      "when": "Tonight",
       "hot": true
     },
     {
-      "item": "Cucumbers",
+      "item": "Cabbage-jalapeño pickle",
       "when": "Tonight"
     }
   ],
   "today": [
     [
-      "5:00 PM",
+      "Morning",
+      "Hot pot arrives"
+    ],
+    [
+      "5:15 PM",
       "Mise en place"
     ],
     [
-      "5:10 PM",
-      "Instant Pot"
-    ],
-    [
-      "5:30 PM",
-      "Noodles + glaze"
+      "5:25 PM",
+      "Skillet on"
     ],
     [
       "Sunset",
@@ -38,123 +38,123 @@
       "Dinner"
     ]
   ],
-  "tomorrow": "Teriyaki chicken tacos",
+  "tomorrow": "NYE hot pot night",
   "groceries": "Tue–Thu list: chicken thighs, lo mein, cucumbers, cilantro, limes, cheese, hot pot meat, shrimp, meatballs, napa, bok choy, enoki, shiitake, daikon, udon, stock, sesame paste, miso, garlic, ginger, scallions",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "tza'if",
-      "he": "צָעִיף",
-      "en": "scarf"
+      "translit": "sir",
+      "he": "סִיר",
+      "en": "pot"
     },
-    "lunch": "<b>Little guy:</b> leftover fried chicken pieces + cucumbers. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> plain chicken + buttered noodles. <b>Daycare: OK.</b>",
     "admin": [
-      "Save half the teriyaki chicken for Wednesday's tacos.",
-      "Hot pot arrives tomorrow."
+      "Hot pot arrives today: unbox, wash the pot, test that the cord reaches the table.",
+      "Thursday: shop the hot pot list (Asian market for sliced meat)."
     ],
-    "wisdom": "“I don't have opinions. I have a thirty-slide stakeholder alignment deck, and slide two is just the word ‘Thoughts?’ in 96-point font.”",
-    "deploy": "Sign-off of the day: “Respectfully yours, per the invite titled ‘quick chat’ with no agenda and forty attendees,”",
-    "activity": "<b>Activity:</b> stuff a soft “tza'if” into an empty tissue box and let him pull it out slowly, saying “tza'if!” when the end pops free",
+    "wisdom": "“I don't miss deadlines. I reclassify them as ‘aspirational milestones,’ invite them to a retro about their feelings and thank them for their bandwidth.”",
+    "deploy": "Sign-off of the day: “Onward and upward, the moment someone finds the edit-access link,”",
+    "activity": "<b>Activity:</b> turn a pot (“sir!”) upside down and drum on it with a wooden spoon, then pop the lid on for a “shh” turn and take it off for a loud one",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "clear-headed",
-        "fun": "Tuesday of the in-between week. Abba will still find someone to align with, even if it's the toaster.",
-        "lucky": "Lucky: lavender · 6 · late morning",
-        "reading": "Libra's diplomatic gifts come in handy today as a small misunderstanding is easy to smooth over with a calm word. The quieter week rewards clear thinking about what you want next year. Choose one priority and let the rest wait.",
-        "overview": "Libra's diplomatic gifts come in handy today as a small misunderstanding is easy to smooth over with a calm word. The quieter week rewards clear thinking about what you want next year. Choose one priority and let the rest wait.",
+        "energy": "decisive",
+        "fun": "The new hot pot arrives today. Abba will chair its onboarding and assign it a mentor.",
+        "lucky": "Lucky: rose pink · 7 · mid-morning",
+        "reading": "A practical Wednesday for Libra: loose ends from the year are easy to tie off if you name them plainly. Someone close may want your opinion, and a direct, kind answer serves them better than a perfectly balanced one. Keep plans simple and leave room for rest.",
+        "overview": "A practical Wednesday for Libra: loose ends from the year are easy to tie off if you name them plainly. Someone close may want your opinion, and a direct, kind answer serves them better than a perfectly balanced one. Keep plans simple and leave room for rest.",
         "sections": [
           [
             "Love",
-            "Honest, gentle conversation brings you closer; a shared plan for the new year feels good to make together."
+            "Speak up about what you'd like for the new year; a partner is more receptive than you expect."
           ],
           [
             "Career",
-            "A useful day to review the year's wins and note what to drop in January; avoid volunteering for extra work just to be nice."
+            "Clear one lingering item before the calendar turns, and resist starting anything big until January."
           ],
           [
             "Money",
-            "Steady and sensible: settle a pending payment or receipt rather than chasing post-holiday deals."
+            "Hold off on impulse purchases; a quick look at December spending brings useful clarity."
           ],
           [
             "Health",
-            "Balance rest with a brisk walk; drink more water and keep late-night screens short."
+            "Steady routines help: regular meals, fresh air and an earlier night keep energy even."
           ]
         ],
-        "do": "Do write down one goal for January.",
-        "dont": "Smoothing things over by agreeing to something you don't want."
+        "do": "Do give one clear answer instead of three maybes.",
+        "dont": "Weighing a small decision until it becomes a big one."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "grounded",
-        "fun": "Stars sense a quiet urge to inventory the pantry. Stars suggest a clipboard for maximum joy.",
-        "lucky": "Lucky: olive green · 3 · early afternoon",
-        "reading": "Virgo finds a calm, productive rhythm today, and attention to detail helps settle a lingering task. Practical help you give at home is noticed and appreciated. Don't let perfectionism turn a restful week into a project.",
-        "overview": "Virgo finds a calm, productive rhythm today, and attention to detail helps settle a lingering task. Practical help you give at home is noticed and appreciated. Don't let perfectionism turn a restful week into a project.",
+        "energy": "steady",
+        "fun": "Unboxing day. Daddy will read the hot pot manual cover to cover, including the warranty card.",
+        "lucky": "Lucky: forest green · 5 · early evening",
+        "reading": "Virgo's patience is an asset today as small household tasks fall neatly into place. A thoughtful gesture at home lands well and eases any end-of-year tension. Let good enough be good enough so there's energy left for the people you love.",
+        "overview": "Virgo's patience is an asset today as small household tasks fall neatly into place. A thoughtful gesture at home lands well and eases any end-of-year tension. Let good enough be good enough so there's energy left for the people you love.",
         "sections": [
           [
             "Love",
-            "Small acts of care speak loudly; a relaxed moment together matters more than getting every chore done."
+            "Warmth comes from presence more than plans; sit down together for an unhurried meal."
           ],
           [
             "Career",
-            "Good for planning and organizing ahead of the new year; a thoughtful idea may be well received when work resumes."
+            "Jot down ideas for the year ahead now, while your mind is clear; share them when work picks up."
           ],
           [
             "Money",
-            "Review subscriptions and recurring costs; trimming one unused expense is a quiet win."
+            "A sensible day to check bills and set aside something for upcoming expenses."
           ],
           [
             "Health",
-            "Ease digestive strain with simple meals and regular timing; a short stretch break helps your back."
+            "Mind your shoulders and neck; a short stretch and a walk outdoors help."
           ]
         ],
-        "do": "Do finish one small task completely.",
-        "dont": "Redoing work that was already good enough."
+        "do": "Do finish the task in front of you before starting another.",
+        "dont": "Turning a quiet evening into a to-do list."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "sociable",
-        "fun": "Has learned scarves are actually capes and will be flying through the living room at intervals.",
-        "lucky": "Lucky: sky blue · 1 · after nap",
-        "reading": "Aquarius enjoys a friendly, imaginative Tuesday with good energy for connecting with others. For a toddler that means big hugs, new games invented on the spot, and a strong belief that every soft thing is a costume.",
-        "overview": "Aquarius enjoys a friendly, imaginative Tuesday with good energy for connecting with others. For a toddler that means big hugs, new games invented on the spot, and a strong belief that every soft thing is a costume.",
+        "energy": "curious",
+        "fun": "A brand-new pot is coming. He is fairly sure it is a drum and would like to begin rehearsals.",
+        "lucky": "Lucky: bright orange · 2 · after nap",
+        "reading": "Aquarius is inventive and full of ideas today, with a pull toward new things and new friends. For a toddler, that means discovering that boxes, lids and spoons are all instruments, and wanting to share each discovery with a grown-up right away.",
+        "overview": "Aquarius is inventive and full of ideas today, with a pull toward new things and new friends. For a toddler, that means discovering that boxes, lids and spoons are all instruments, and wanting to share each discovery with a grown-up right away.",
         "sections": [
           [
             "Love",
-            "Warm, social vibes: lots of snuggles and a giggle or two shared with Abba and Daddy."
+            "Sharing is in the stars: hand Abba and Daddy a toy (and then take it back, lovingly)."
           ],
           [
             "Career",
-            "Teamwork is favored, so building a tower together or a new game with a grown-up goes especially well."
+            "New tools bring new skills: today's breakthrough may be putting a lid on and taking it off, forty times."
           ],
           [
             "Money",
-            "Patience pays off: save the best snack or toy for after nap and enjoy it even more."
+            "Saving pays off: tuck the favorite truck under the couch for later and rediscover it with joy."
           ],
           [
             "Health",
-            "Bundle up for fresh air, then a cozy nap to recharge those big ideas."
+            "Fresh air, a good nap and lots of water keep the big ideas flowing."
           ]
         ],
-        "do": "Do invent one new game with a grown-up.",
-        "dont": "Taking off the warm hat the moment you step outside."
+        "do": "Do show a grown-up your newest trick.",
+        "dont": "Wiggling out of the coat right before going outside."
       }
     ]
   },
   "recipe": {
-    "title": "Instant Pot Teriyaki Chicken + Garlic Noodles",
+    "title": "Teriyaki Chicken Tacos",
     "facts": [
       [
         "Start",
-        "5:00"
+        "5:15"
       ],
       [
         "Hands-on",
-        "30 min"
+        "20 min"
       ],
       [
         "Dinner",
@@ -162,7 +162,7 @@
       ],
       [
         "Serves",
-        "3 + Wed tacos"
+        "3"
       ],
       [
         "Daycare",
@@ -170,157 +170,114 @@
       ]
     ],
     "tags": [
-      "Instant Pot",
-      "Japanese-ish",
-      "Makes Wednesday"
+      "Mexi-Asian",
+      "Leftover night",
+      "One skillet"
     ],
-    "kidTag": "plain sliced chicken (before the glaze) + buttered noodles + cucumber sticks",
+    "kidTag": "chicken + cheese quesadilla, cucumber or avocado on the side",
     "parts": [
       {
         "id": "chicken",
-        "name": "Teriyaki chicken",
+        "name": "Chicken",
         "prep": [
-          "Optional, morning: whisk the sauce (bowl S) and refrigerate it."
+          "Chop Tuesday's chicken into small pieces. Keep the extra glaze."
         ],
         "together": [
-          "Pull Elias's slices **before** they go in the glaze.",
-          "**HOLD** half the chicken for Wednesday."
+          "Crispy edges are the goal: don't stir too much."
         ]
       },
       {
-        "id": "noodles",
-        "name": "Garlic noodles",
+        "id": "tacos",
+        "name": "Taco table",
         "prep": [
-          "Big pot of salted water on at **5:15**."
+          "Cabbage pickle out of the fridge."
         ],
         "together": [
-          "Twirl into bowls, chicken on top."
+          "Build your own at the table."
         ]
       },
       {
-        "id": "cuke",
-        "name": "Smashed cucumbers",
-        "prep": [
-          "Make any time after 4:30. Fridge until dinner."
-        ],
+        "id": "kid",
+        "name": "Elias's quesadilla",
+        "prep": [],
         "together": [
-          "Cold, crunchy side. Elias gets plain cucumber sticks."
+          "Cut into small wedges."
         ]
       }
     ],
     "shop": [
-      "**3 lb** boneless skinless chicken thighs · **About ⅓ bag** Shanghai Yangchun noodles (fresh), shake the nests loose · **2** English cucumbers · ginger · garlic · scallions",
-      "Check home: soy · honey · mirin (or rice vinegar + sugar) · cornstarch · butter · rice vinegar · sesame oil · sugar · parmesan (optional)"
+      "cilantro · **2** limes · shredded Mexican-blend cheese (or mozzarella) · **1** avocado (optional)",
+      "Already home: Tuesday's teriyaki chicken · **12** corn tortillas · cabbage-jalapeño pickle · Kewpie · sriracha (check) · scallions · sesame seeds (optional)"
     ],
     "prepAhead": [
-      "**5:00:** fill the bowls. Water on for noodles at 5:15."
+      "Nothing. Tuesday made the chicken."
     ],
-    "prepNote": "5:00",
-    "bowlsNote": "Fill at 5:00. Grouped by part.",
+    "prepNote": "Tuesday did it",
+    "bowlsNote": "Fill at 5:15.",
     "bowls": [
-      {
-        "part": "chicken",
-        "tag": "S",
-        "name": "Teriyaki sauce",
-        "when": "5:00, straight into the Instant Pot",
-        "items": [
-          "**½ cup** soy · **¼ cup** honey (or brown sugar)",
-          "**¼ cup** mirin (or 2 tbsp rice vinegar + 1 tbsp sugar) · **¼ cup** water",
-          "**3** garlic cloves, grated · **1 tbsp** ginger, grated"
-        ]
-      },
       {
         "part": "chicken",
         "tag": "C",
         "name": "Chicken",
-        "when": "goes in on the sauce",
+        "when": "skillet 1st",
         "items": [
-          "**3 lb** boneless thighs, whole, straight from the package"
+          "**All** of Tuesday's saved chicken, chopped small, + its glaze"
         ]
       },
       {
-        "part": "chicken",
+        "part": "tacos",
+        "tag": "M",
+        "name": "Kewpie-sriracha",
+        "when": "small bowl",
+        "items": [
+          "**¼ cup** Kewpie + **1–2 tsp** sriracha + squeeze of lime"
+        ]
+      },
+      {
+        "part": "tacos",
         "tag": "T",
-        "name": "Thickener",
-        "when": "after pressure",
+        "name": "Taco table",
+        "when": "5:15",
         "items": [
-          "**1 tbsp** cornstarch + **2 tbsp** cold water, stirred"
+          "**12** corn tortillas + a clean towel",
+          "Cabbage-jalapeño pickle (the jar)",
+          "Cilantro, chopped · **3** scallions, sliced · lime wedges",
+          "Avocado, sliced (optional) · sesame seeds"
         ]
       },
       {
-        "part": "noodles",
-        "tag": "N",
-        "name": "Noodles",
-        "when": "5:20, pot of boiling salted water",
+        "part": "kid",
+        "tag": "Q",
+        "name": "Quesadilla",
+        "when": "skillet last",
         "items": [
-          "**About ⅓ bag** Shanghai Yangchun noodles (fresh), shake the nests loose",
-          "Save **½ cup** cooking water before draining"
-        ]
-      },
-      {
-        "part": "noodles",
-        "tag": "G",
-        "name": "Garlic butter",
-        "when": "5:30, skillet",
-        "items": [
-          "**3 tbsp** butter · **6** garlic cloves, minced",
-          "**2 tbsp** soy · **1 tsp** sugar · **3** scallions, sliced",
-          "**¼ cup** grated parmesan (optional, SF-style)"
-        ]
-      },
-      {
-        "part": "cuke",
-        "tag": "K",
-        "name": "Smashed cucumbers",
-        "when": "4:30–5:00, bowl",
-        "items": [
-          "**2** English cucumbers, smashed with the flat of a knife, bite-size chunks",
-          "**½ tsp** salt, 10 min, drain",
-          "**1 tbsp** rice vinegar · **1 tsp** sesame oil · **1** garlic clove, grated · **½ tsp** sugar"
+          "**2** corn tortillas · **¼ cup** shredded cheese · a few pieces of chicken"
         ]
       }
     ],
     "gamePlan": [
       {
-        "part": "cuke",
-        "time": "4:45",
-        "text": "Smashed cucumbers (K) into the fridge."
-      },
-      {
-        "part": "chicken",
-        "time": "5:00",
-        "text": "Fill bowls. Sauce (S) into the Instant Pot.",
+        "time": "5:15",
+        "text": "Fill bowls M, T. Chop chicken (C).",
         "big": true
       },
       {
         "part": "chicken",
-        "time": "5:05",
-        "lane": "pot",
-        "text": "**IN** chicken (C). Seal. High pressure **8 min**, natural release **5 min**."
-      },
-      {
-        "part": "noodles",
-        "time": "5:15",
+        "time": "5:25",
         "lane": "stove",
-        "text": "Noodle water on to boil."
+        "text": "Chicken crisp **4–5 min** → **OUT**."
       },
       {
-        "part": "noodles",
-        "time": "5:20",
+        "part": "tacos",
+        "time": "5:32",
         "lane": "stove",
-        "text": "Noodles (N) in, per the package. Save ½ cup water. Drain."
+        "text": "Warm tortillas **30 sec** a side → towel."
       },
       {
-        "part": "chicken",
-        "time": "5:30",
-        "lane": "pot",
-        "text": "Chicken **OUT**. Sauté + thickener (T), **2–3 min**. Slice + toss."
-      },
-      {
-        "part": "noodles",
-        "time": "5:35",
+        "part": "kid",
+        "time": "5:38",
         "lane": "stove",
-        "text": "Garlic butter (G) **2 min** → noodles **BACK IN**, toss."
+        "text": "His quesadilla **2 min** a side."
       },
       {
         "time": "5:45",
@@ -331,90 +288,55 @@
     "cook": [
       {
         "part": "chicken",
-        "title": "Teriyaki chicken · Instant Pot · 5:05",
-        "note": "Small liquid on purpose so the glaze gets sticky, not soupy.",
+        "title": "Crispy teriyaki chicken · 5:25",
+        "note": "",
         "steps": [
           [
-            "IN (Instant Pot): **sauce (S)**, then **chicken (C)**. Turn the thighs to coat.",
+            "IN (skillet, medium-high, 1 tsp oil): **chopped chicken (C)**. Press flat, leave **2 min**, toss, **4–5 min** total until the edges crisp.",
             "",
-            "chicken in sauce | thickener"
+            "chicken | tortillas"
           ],
           [
-            "Seal. **High pressure 8 min**, then **natural release 5 min**, then vent the rest.",
+            "IN: **a spoonful of the saved glaze**. Toss **30 sec** until sticky.",
             "",
-            "chicken in sauce | thickener"
+            "teriyaki chicken | tortillas"
           ],
           [
-            "OUT → cutting board: **chicken**.",
+            "OUT → bowl: **chicken**. Wipe the skillet.",
             "",
-            "sauce | chicken, thickener"
-          ],
-          [
-            "Sauté on. IN: **thickener (T)**. Bubble **2–3 min** until sticky and glossy. Heat off.",
-            "",
-            "teriyaki glaze | chicken"
-          ],
-          [
-            "Slice the chicken. OUT → Elias's plate: **a few plain slices**.",
-            "",
-            "glaze | chicken"
-          ],
-          [
-            "BACK IN: **the rest of the chicken**. Toss in the glaze.",
-            "",
-            "teriyaki chicken | —"
-          ],
-          [
-            "HOLD → container: **half the chicken + some glaze**, fridge for Wednesday's tacos.",
-            "",
-            "— | —"
+            "— | tortillas"
           ]
         ]
       },
       {
-        "part": "noodles",
-        "title": "Garlic noodles · 5:20",
+        "part": "tacos",
+        "title": "Tortillas · 5:32",
         "note": "",
         "steps": [
           [
-            "IN (pot of boiling salted water): **Yangchun noodles (N)**, stirring to separate, **2–3 min** until just tender.",
+            "IN (dry skillet, medium-high): **tortillas**, **30 sec** a side.",
             "",
-            "noodles | garlic butter"
+            "tortillas | quesadilla"
           ],
           [
-            "Save **½ cup** noodle water. Drain.",
+            "OUT → stack in a clean towel.",
             "",
-            "— | garlic butter"
-          ],
-          [
-            "IN (skillet, medium): **butter + garlic (G)**. **1–2 min**, until fragrant, not brown.",
-            "",
-            "garlic butter | noodles"
-          ],
-          [
-            "OUT → Elias's bowl: **a scoop of plain buttered noodles** (toss with a little butter first).",
-            "",
-            "— | —"
-          ],
-          [
-            "BACK IN: **noodles**, + **soy, sugar, scallions**, splash of noodle water. Toss **1 min**. Parmesan if using.",
-            "",
-            "garlic noodles | —"
+            "— | quesadilla"
           ]
         ]
       },
       {
-        "part": "cuke",
-        "title": "Smashed cucumbers · 4:45",
+        "part": "kid",
+        "title": "Elias's quesadilla · 5:38",
         "note": "",
         "steps": [
           [
-            "Smash the **cucumbers**, cut into chunks, toss with **½ tsp salt**. **10 min**, then drain.",
+            "IN (skillet, medium): **1 tortilla**, cheese + a little chicken, **1 tortilla** on top. **2 min**, flip, **2 min**.",
             "",
-            "— | dressing"
+            "quesadilla | —"
           ],
           [
-            "Toss with **rice vinegar, sesame oil, garlic, sugar**. Fridge.",
+            "OUT → his plate. Cut into small wedges.",
             "",
             "— | —"
           ]
@@ -422,104 +344,78 @@
       }
     ],
     "together": [
-      "Bowls: garlic noodles, sliced teriyaki chicken, scallions, cucumbers on the side.",
-      "Elias: plain chicken slices, buttered noodles, cucumber sticks."
+      "Tacos: chicken, cabbage pickle, Kewpie-sriracha, cilantro, scallions, lime.",
+      "Elias: quesadilla wedges, avocado or cucumber."
     ],
     "forTomorrow": [
-      "**Half the chicken** is in the fridge for Wednesday's tacos.",
-      "Hot pot arrives tomorrow: unbox and wash the pot."
+      "NYE hot pot: shop the list (sliced hot pot meat from the Asian market freezer).",
+      "Make sure the hot pot cord reaches the table."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> plain chicken + buttered noodles. Daycare OK.",
+    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> quesadilla wedges + cucumber. Daycare OK.",
     "ingredientGroups": [
       {
         "part": "chicken",
-        "name": "Teriyaki chicken",
+        "name": "Chicken",
         "items": [
-          "3 lb boneless chicken thighs",
-          "½ cup soy",
-          "¼ cup honey or brown sugar",
-          "¼ cup mirin (or 2 tbsp rice vinegar + 1 tbsp sugar)",
-          "¼ cup water",
-          "3 garlic cloves",
-          "1 tbsp ginger",
-          "1 tbsp cornstarch + 2 tbsp water"
+          "Tuesday's teriyaki chicken + glaze",
+          "1 tsp oil"
         ]
       },
       {
-        "part": "noodles",
-        "name": "Garlic noodles",
+        "part": "tacos",
+        "name": "Taco table",
         "items": [
-          "⅓ bag Shanghai Yangchun noodles",
-          "3 tbsp butter",
-          "6 garlic cloves",
-          "2 tbsp soy",
-          "1 tsp sugar",
+          "12 corn tortillas",
+          "cabbage-jalapeño pickle",
+          "¼ cup Kewpie",
+          "1–2 tsp sriracha",
+          "2 limes",
+          "cilantro",
           "3 scallions",
-          "¼ cup parmesan (optional)"
+          "1 avocado (optional)",
+          "sesame seeds (optional)"
         ]
       },
       {
-        "part": "cuke",
-        "name": "Smashed cucumbers",
+        "part": "kid",
+        "name": "Quesadilla",
         "items": [
-          "2 English cucumbers",
-          "½ tsp salt",
-          "1 tbsp rice vinegar",
-          "1 tsp sesame oil",
-          "1 garlic clove",
-          "½ tsp sugar"
+          "2 corn tortillas",
+          "¼ cup shredded cheese",
+          "a little chicken"
         ]
       }
     ],
     "steps": [
       {
-        "part": "cuke",
-        "text": "Smash + salt the cucumbers.",
-        "secs": 600
-      },
-      {
-        "part": "cuke",
-        "text": "Drain, dress, fridge.",
+        "text": "Fill bowls. Chop the chicken.",
         "secs": 0
       },
       {
         "part": "chicken",
-        "text": "IN: sauce, then chicken. Seal: High pressure.",
-        "secs": 480,
-        "pan": "chicken in sauce | thickener"
+        "text": "IN: chicken, press flat, crisp.",
+        "secs": 270,
+        "pan": "chicken | glaze"
       },
       {
         "part": "chicken",
-        "text": "Natural release.",
-        "secs": 300
+        "text": "IN: spoonful of glaze, toss. OUT.",
+        "secs": 30
       },
       {
-        "part": "noodles",
-        "text": "Noodles into boiling water. Save ½ cup water, drain.",
-        "secs": 180
-      },
-      {
-        "part": "chicken",
-        "text": "Chicken OUT. Sauté + thickener until sticky.",
-        "secs": 150,
-        "pan": "glaze | chicken"
-      },
-      {
-        "part": "chicken",
-        "text": "Slice. His plain slices OUT. Rest BACK IN, toss. HOLD half for Wednesday.",
+        "part": "tacos",
+        "text": "Warm tortillas, 30 sec a side, into a towel.",
         "secs": 0
       },
       {
-        "part": "noodles",
-        "text": "Garlic butter in the skillet.",
-        "secs": 90,
-        "pan": "garlic butter | noodles"
+        "part": "kid",
+        "text": "His quesadilla, side 1.",
+        "secs": 120
       },
       {
-        "part": "noodles",
-        "text": "His buttered scoop OUT. Noodles BACK IN + soy, sugar, scallions.",
-        "secs": 60,
-        "pan": "garlic noodles | —"
+        "part": "kid",
+        "text": "Flip.",
+        "secs": 120
       },
       {
         "text": "Dinner.",
