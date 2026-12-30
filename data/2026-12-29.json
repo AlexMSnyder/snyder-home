@@ -209,7 +209,7 @@
       }
     ],
     "shop": [
-      "**3 lb** boneless skinless chicken thighs · **12 oz** lo mein noodles (or spaghetti) · **2** English cucumbers · ginger · garlic · scallions",
+      "**3 lb** boneless skinless chicken thighs · **About ⅓ bag** Shanghai Yangchun noodles (fresh), shake the nests loose · **2** English cucumbers · ginger · garlic · scallions",
       "Check home: soy · honey · mirin (or rice vinegar + sugar) · cornstarch · butter · rice vinegar · sesame oil · sugar · parmesan (optional)"
     ],
     "prepAhead": [
@@ -253,7 +253,7 @@
         "name": "Noodles",
         "when": "5:20, pot of boiling salted water",
         "items": [
-          "**12 oz** lo mein noodles (or spaghetti)",
+          "**About ⅓ bag** Shanghai Yangchun noodles (fresh), shake the nests loose",
           "Save **½ cup** cooking water before draining"
         ]
       },
@@ -377,7 +377,7 @@
         "note": "",
         "steps": [
           [
-            "IN (pot of boiling salted water): **noodles (N)**, per the package (lo mein about 3 min).",
+            "IN (pot of boiling salted water): **Yangchun noodles (N)**, stirring to separate, **2–3 min** until just tender.",
             "",
             "noodles | garlic butter"
           ],
@@ -449,7 +449,7 @@
         "part": "noodles",
         "name": "Garlic noodles",
         "items": [
-          "12 oz lo mein noodles or spaghetti",
+          "⅓ bag Shanghai Yangchun noodles",
           "3 tbsp butter",
           "6 garlic cloves",
           "2 tbsp soy",

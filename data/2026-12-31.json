@@ -226,7 +226,7 @@
       }
     ],
     "shop": [
-      "**1–1½ lb** thin-sliced hot pot beef or pork (Asian market freezer) · **½ lb** shrimp, peeled · fish balls (optional) · **1 bag** frozen mini meatballs (or ¼ lb ground pork) · **1** small napa cabbage · **4** baby bok choy · **1 pack** enoki · **6 oz** fresh shiitake · **1** small daikon · **2–3 packs** frozen udon · **32 oz** chicken stock · **sesame paste** (or tahini) · **white miso** · **2 heads** garlic · ginger · scallions",
+      "**1–1½ lb** thin-sliced hot pot beef or pork (Asian market freezer) · **½ lb** shrimp, peeled · fish balls (optional) · **1 bag** frozen mini meatballs (or ¼ lb ground pork) · **1** small napa cabbage · **4** baby bok choy · **1 pack** enoki · **6 oz** fresh shiitake · **1** small daikon · **32 oz** chicken stock · **sesame paste** (or tahini) · **white miso** · **2 heads** garlic · ginger · scallions",
       "Already home: doubanjiang · Sichuan lantern chilies · Shaoxing · dashi packets (need 2) · dried shiitake · soy · black vinegar · chili oil or chili crisp · sugar · honey · hot dogs (freezer)"
     ],
     "prepAhead": [
@@ -295,7 +295,7 @@
         "name": "Noodles",
         "when": "the end",
         "items": [
-          "**2–3 packs** frozen udon (no thawing needed)"
+          "**1 bag** bánh canh (Vietnamese rice udon), loosened by hand · **2–3** cakes 麦心面 wheat noodles"
         ]
       },
       {
@@ -364,7 +364,7 @@
         "part": "finish",
         "time": "7:00",
         "lane": "pot",
-        "text": "Udon in, **2–3 min**."
+        "text": "Bánh canh + noodle cakes in, **3–4 min**."
       }
     ],
     "cook": [
@@ -445,7 +445,7 @@
         "note": "",
         "steps": [
           [
-            "IN (either side): **udon**, **2–3 min**. Ladle into bowls with broth.",
+            "IN (either side): **bánh canh**, **3–4 min** until chewy · **noodle cakes**, **3 min**, break them up as they soften. Ladle into bowls with broth.",
             "",
             "noodles | —"
           ],
@@ -455,7 +455,7 @@
             "— | —"
           ],
           [
-            "**Jan 1:** heat the broth, add noodles + any leftover veg. Instant soup.",
+            "**Jan 1:** heat the broth, add the rest of the 麦心面 noodle cakes (3 min) + any leftover veg. Instant soup.",
             "",
             "— | —"
           ]
@@ -467,7 +467,7 @@
       "Elias: mild side only. Cool everything in his bowl before he eats. Seat him away from the cord."
     ],
     "forTomorrow": [
-      "**New Year's Day:** leftover broth + udon + any veg = noodle soup in 10 min.",
+      "**New Year's Day:** leftover broth + noodle cakes + any veg = noodle soup in 10 min.",
       "Wash the hot pot by hand (nonstick)."
     ],
     "lunchbox": "",
@@ -531,7 +531,7 @@
         "part": "finish",
         "name": "Noodles",
         "items": [
-          "2–3 packs frozen udon"
+          "1 bag bánh canh (rice udon)", "2–3 cakes 麦心面 wheat noodles"
         ]
       }
     ],
@@ -567,7 +567,7 @@
       },
       {
         "part": "finish",
-        "text": "Udon in at the end.",
+        "text": "Bánh canh + noodle cakes in at the end.",
         "secs": 150
       },
       {
