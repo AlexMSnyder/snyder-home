@@ -1,342 +1,461 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sample": false,
   "dinner": {
-    "title": "Teriyaki Chicken Tacos",
-    "meta": "20 min · Tuesday's chicken · corn tortillas + cabbage pickle on hand · his: quesadilla"
+    "title": "New Year's Eve Hot Pot",
+    "meta": "First hot pot night · spicy side + mild dashi side · his: hot dog coins + meatballs · leftover broth for New Year's Day"
   },
   "useFirst": [
     {
-      "item": "Tuesday's teriyaki chicken",
-      "when": "Tonight",
-      "hot": true
+      "item": "Hot dogs (freezer)",
+      "when": "Tonight"
     },
     {
-      "item": "Cabbage-jalapeño pickle",
+      "item": "Dried shiitake + lantern chilies",
       "when": "Tonight"
     }
   ],
   "today": [
     [
-      "Morning",
-      "Hot pot arrives"
+      "Afternoon",
+      "Asian market run"
     ],
     [
-      "5:15 PM",
-      "Mise en place"
+      "4:30 PM",
+      "Prep platters"
     ],
     [
-      "5:25 PM",
-      "Skillet on"
+      "5:30 PM",
+      "Broths on"
     ],
     [
       "Sunset",
       "{sunset}"
     ],
     [
-      "5:45 PM",
-      "Dinner"
+      "6:00 PM",
+      "Hot pot"
     ]
   ],
-  "tomorrow": "NYE hot pot night",
+  "tomorrow": "New Year's Day noodle soup (leftover broth)",
   "groceries": "Tue–Thu list: chicken thighs, lo mein, cucumbers, cilantro, limes, cheese, hot pot meat, shrimp, meatballs, napa, bok choy, enoki, shiitake, daikon, udon, stock, sesame paste, miso, garlic, ginger, scallions",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "sir",
-      "he": "סִיר",
-      "en": "pot"
+      "translit": "kaf",
+      "he": "כַּף",
+      "en": "spoon"
     },
-    "lunch": "<b>Little guy:</b> plain chicken + buttered noodles. <b>Daycare: OK.</b>",
+    "lunch": "<b>Little guy:</b> quesadilla wedges + cucumber. <b>Daycare: OK.</b>",
     "admin": [
-      "Hot pot arrives today: unbox, wash the pot, test that the cord reaches the table.",
-      "Thursday: shop the hot pot list (Asian market for sliced meat)."
+      "Asian market: thin-sliced hot pot meat (freezer), udon, sesame paste.",
+      "After dinner: strain the broth, fridge it for New Year's Day noodle soup."
     ],
-    "wisdom": "“I don't miss deadlines. I reclassify them as ‘aspirational milestones,’ invite them to a retro about their feelings and thank them for their bandwidth.”",
-    "deploy": "Sign-off of the day: “Onward and upward, the moment someone finds the edit-access link,”",
-    "activity": "<b>Activity:</b> turn a pot (“sir!”) upside down and drum on it with a wooden spoon, then pop the lid on for a “shh” turn and take it off for a loud one",
+    "wisdom": "“I don't set New Year's goals. I pre-socialize a stretch OKR, schedule a kickoff for the kickoff, and declare January a listening tour.”",
+    "deploy": "Sign-off of the day: “Happy New Year, and please route all 2027 urgencies through my 2026 out-of-office,”",
+    "activity": "<b>Activity:</b> two bowls and a big “kaf”: scoop pom-poms or blocks from one bowl to the other, counting each trip, then switch who holds the spoon",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "decisive",
-        "fun": "The new hot pot arrives today. Abba will chair its onboarding and assign it a mentor.",
-        "lucky": "Lucky: rose pink · 7 · mid-morning",
-        "reading": "A practical Wednesday for Libra: loose ends from the year are easy to tie off if you name them plainly. Someone close may want your opinion, and a direct, kind answer serves them better than a perfectly balanced one. Keep plans simple and leave room for rest.",
-        "overview": "A practical Wednesday for Libra: loose ends from the year are easy to tie off if you name them plainly. Someone close may want your opinion, and a direct, kind answer serves them better than a perfectly balanced one. Keep plans simple and leave room for rest.",
+        "energy": "reflective",
+        "fun": "Abba will moderate the hot pot like a cross-functional summit: spicy side, mild side, everyone feels heard.",
+        "lucky": "Lucky: rose pink · 7 · early evening",
+        "reading": "Libra closes the year in a thoughtful mood, weighing what worked and what simply took up space. A calm, honest exchange clears the air on something left unsaid. Let the evening be about people, not plans.",
+        "overview": "Libra closes the year in a thoughtful mood, weighing what worked and what simply took up space. A calm, honest exchange clears the air on something left unsaid. Let the evening be about people, not plans.",
         "sections": [
           [
             "Love",
-            "Speak up about what you'd like for the new year; a partner is more receptive than you expect."
+            "Warmth flows easily tonight; a sincere word of thanks to your partner lands deeper than any grand gesture."
           ],
           [
             "Career",
-            "Clear one lingering item before the calendar turns, and resist starting anything big until January."
+            "Resist the urge to draft next year's roadmap now; jot two lessons from this year and leave the rest for January."
           ],
           [
             "Money",
-            "Hold off on impulse purchases; a quick look at December spending brings useful clarity."
+            "Hold off on impulse buys for the celebration; what you already have is enough to make the night feel special."
           ],
           [
             "Health",
-            "Steady routines help: regular meals, fresh air and an earlier night keep energy even."
+            "Pace yourself through a busy afternoon and evening; warm food and a short rest before dinner keep your energy even."
           ]
         ],
-        "do": "Do give one clear answer instead of three maybes.",
-        "dont": "Weighing a small decision until it becomes a big one."
+        "do": "Do share one thing you're grateful for out loud.",
+        "dont": "Turning a relaxed evening into a year-end review."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
         "energy": "steady",
-        "fun": "Unboxing day. Daddy will read the hot pot manual cover to cover, including the warranty card.",
-        "lucky": "Lucky: forest green · 5 · early evening",
-        "reading": "Virgo's patience is an asset today as small household tasks fall neatly into place. A thoughtful gesture at home lands well and eases any end-of-year tension. Let good enough be good enough so there's energy left for the people you love.",
-        "overview": "Virgo's patience is an asset today as small household tasks fall neatly into place. A thoughtful gesture at home lands well and eases any end-of-year tension. Let good enough be good enough so there's energy left for the people you love.",
+        "fun": "The market run will be executed with a list, a route and zero detours. Mostly zero.",
+        "lucky": "Lucky: forest green · 5 · mid-afternoon",
+        "reading": "Virgo's practical streak makes the day run smoothly, and careful preparation pays off by evening. Someone at home leans on your calm. Once the work is done, give yourself permission to stop fixing and simply enjoy.",
+        "overview": "Virgo's practical streak makes the day run smoothly, and careful preparation pays off by evening. Someone at home leans on your calm. Once the work is done, give yourself permission to stop fixing and simply enjoy.",
         "sections": [
           [
             "Love",
-            "Warmth comes from presence more than plans; sit down together for an unhurried meal."
+            "Your quiet help speaks for you; let a loved one return the care instead of handling everything alone."
           ],
           [
             "Career",
-            "Jot down ideas for the year ahead now, while your mind is clear; share them when work picks up."
+            "A good day to tidy loose ends, but leave bigger decisions until you're back at work with fresh eyes."
           ],
           [
             "Money",
-            "A sensible day to check bills and set aside something for upcoming expenses."
+            "Spending is in check if you stick to the list; double-check one bill or receipt before the year closes."
           ],
           [
             "Health",
-            "Mind your shoulders and neck; a short stretch and a walk outdoors help."
+            "Keep meals simple and on time and stretch your back after the afternoon errands; sleep matters more than staying up."
           ]
         ],
-        "do": "Do finish the task in front of you before starting another.",
-        "dont": "Turning a quiet evening into a to-do list."
+        "do": "Do finish the prep early and then sit down.",
+        "dont": "Rechecking a task that's already done."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
         "energy": "curious",
-        "fun": "A brand-new pot is coming. He is fairly sure it is a drum and would like to begin rehearsals.",
-        "lucky": "Lucky: bright orange · 2 · after nap",
-        "reading": "Aquarius is inventive and full of ideas today, with a pull toward new things and new friends. For a toddler, that means discovering that boxes, lids and spoons are all instruments, and wanting to share each discovery with a grown-up right away.",
-        "overview": "Aquarius is inventive and full of ideas today, with a pull toward new things and new friends. For a toddler, that means discovering that boxes, lids and spoons are all instruments, and wanting to share each discovery with a grown-up right away.",
+        "fun": "Will taste the mild side, declare himself head chef and request hot dog coins as a salary.",
+        "lucky": "Lucky: sky blue · 3 · after nap",
+        "reading": "Aquarius rounds off the year feeling bright and inquisitive, with a pull toward new experiences and good company. For a toddler that means wide eyes at a bubbling pot, lots of questions and a firm opinion on which spoon is his.",
+        "overview": "Aquarius rounds off the year feeling bright and inquisitive, with a pull toward new experiences and good company. For a toddler that means wide eyes at a bubbling pot, lots of questions and a firm opinion on which spoon is his.",
         "sections": [
           [
             "Love",
-            "Sharing is in the stars: hand Abba and Daddy a toy (and then take it back, lovingly)."
+            "Social stars shine: extra hugs for Abba and Daddy and a proud grin every time someone notices him."
           ],
           [
             "Career",
-            "New tools bring new skills: today's breakthrough may be putting a lid on and taking it off, forty times."
+            "New experiences are favored, so trying a brand-new kind of dinner at the big table is today's big promotion."
           ],
           [
             "Money",
-            "Saving pays off: tuck the favorite truck under the couch for later and rediscover it with joy."
+            "Save, don't spend: tuck one favorite toy away for the morning so New Year's Day starts with a treasure."
           ],
           [
             "Health",
-            "Fresh air, a good nap and lots of water keep the big ideas flowing."
+            "Outside time after the market run, a solid nap, and cool bites in his bowl keep the evening happy."
           ]
         ],
-        "do": "Do show a grown-up your newest trick.",
-        "dont": "Wiggling out of the coat right before going outside."
+        "do": "Do help set out the spoons for dinner.",
+        "dont": "Reaching toward the hot pot. Big folks only."
       }
     ]
   },
   "recipe": {
-    "title": "Teriyaki Chicken Tacos",
+    "title": "New Year's Eve Hot Pot",
     "facts": [
       [
-        "Start",
-        "5:15"
+        "Prep",
+        "4:30"
       ],
       [
         "Hands-on",
-        "20 min"
+        "60 min"
       ],
       [
         "Dinner",
-        "5:45"
+        "6:00"
       ],
       [
         "Serves",
-        "3"
+        "3 + broth for Jan 1"
       ],
       [
-        "Daycare",
-        "OK"
+        "Spice",
+        "Spicy + mild sides"
       ]
     ],
     "tags": [
-      "Mexi-Asian",
-      "Leftover night",
-      "One skillet"
+      "Hot pot",
+      "NYE",
+      "Interactive"
     ],
-    "kidTag": "chicken + cheese quesadilla, cucumber or avocado on the side",
+    "kidTag": "mild side only: hot dog coins, mini meatballs, corn, noodles. Cooled in his bowl first. Seat him away from the cord.",
     "parts": [
       {
-        "id": "chicken",
-        "name": "Chicken",
+        "id": "spicy",
+        "name": "Spicy broth",
         "prep": [
-          "Chop Tuesday's chicken into small pieces. Keep the extra glaze."
+          "Measure everything into a bowl by 5:15."
         ],
         "together": [
-          "Crispy edges are the goal: don't stir too much."
+          "Adults' side. Fish out the chilies as you go if it gets too hot."
         ]
       },
       {
-        "id": "tacos",
-        "name": "Taco table",
+        "id": "mild",
+        "name": "Mild broth",
         "prep": [
-          "Cabbage pickle out of the fridge."
+          "**4:30:** shiitake into the cold water so they soak while you prep."
         ],
         "together": [
-          "Build your own at the table."
+          "Elias's side. Miso goes in at the end, heat on low."
         ]
       },
       {
-        "id": "kid",
-        "name": "Elias's quesadilla",
+        "id": "platters",
+        "name": "Platters",
+        "prep": [
+          "Keep raw meat and seafood on their own plates with their own tongs."
+        ],
+        "together": [
+          "Thin meat 10–30 sec · veg 1–3 min · meatballs and hot dogs about 5 min."
+        ]
+      },
+      {
+        "id": "sauces",
+        "name": "Dipping sauces",
+        "prep": [
+          "Set out bowls and let everyone mix their own."
+        ],
+        "together": [
+          "Elias: plain soy + a little honey."
+        ]
+      },
+      {
+        "id": "finish",
+        "name": "Noodles + Jan 1",
         "prep": [],
         "together": [
-          "Cut into small wedges."
+          "Noodles last, when the broth is richest.",
+          "Strain the leftover broth and fridge it for New Year's Day noodle soup."
         ]
       }
     ],
     "shop": [
-      "cilantro · **2** limes · shredded Mexican-blend cheese (or mozzarella) · **1** avocado (optional)",
-      "Already home: Tuesday's teriyaki chicken · **12** corn tortillas · cabbage-jalapeño pickle · Kewpie · sriracha (check) · scallions · sesame seeds (optional)"
+      "**1–1½ lb** thin-sliced hot pot beef or pork (Asian market freezer) · **½ lb** shrimp, peeled · fish balls (optional) · **1 bag** frozen mini meatballs (or ¼ lb ground pork) · **1** small napa cabbage · **4** baby bok choy · **1 pack** enoki · **6 oz** fresh shiitake · **1** small daikon · **32 oz** chicken stock · **sesame paste** (or tahini) · **white miso** · **2 heads** garlic · ginger · scallions",
+      "Already home: doubanjiang · Sichuan lantern chilies · Shaoxing · dashi packets (need 2) · dried shiitake · soy · black vinegar · chili oil or chili crisp · sugar · honey · hot dogs (freezer)"
     ],
     "prepAhead": [
-      "Nothing. Tuesday made the chicken."
+      "**4:30:** mild broth shiitake soaking. Wash and cut all the veg. Plate the platters, back in the fridge.",
+      "**5:15:** set the table: hot pot in the middle, cord taped down, strainers, ladles, separate tongs for raw meat."
     ],
-    "prepNote": "Tuesday did it",
-    "bowlsNote": "Fill at 5:15.",
+    "prepNote": "4:30",
+    "bowlsNote": "Grouped by part. Tap a tab to see one part.",
     "bowls": [
       {
-        "part": "chicken",
-        "tag": "C",
-        "name": "Chicken",
-        "when": "skillet 1st",
+        "part": "spicy",
+        "tag": "S",
+        "name": "Spicy broth",
+        "when": "5:30, spicy side of the pot",
         "items": [
-          "**All** of Tuesday's saved chicken, chopped small, + its glaze"
+          "**4 cups** chicken stock",
+          "**2 tbsp** doubanjiang · **6–8** Sichuan lantern chilies, snipped in half",
+          "**4** garlic cloves, smashed · **4** ginger slices · **1 tbsp** Shaoxing"
         ]
       },
       {
-        "part": "tacos",
+        "part": "mild",
         "tag": "M",
-        "name": "Kewpie-sriracha",
+        "name": "Mild broth",
+        "when": "5:30, mild side of the pot",
+        "items": [
+          "**4 cups** water + **2** dashi packets",
+          "**4** dried shiitake (soaked in that water since 4:30) · **3** ginger slices · **1 tbsp** soy",
+          "**1 tbsp** white miso, whisked in at the end"
+        ]
+      },
+      {
+        "part": "platters",
+        "tag": "P",
+        "name": "Meat + seafood",
+        "when": "platter, fridge until 6:00",
+        "items": [
+          "**1–1½ lb** thin-sliced beef or pork, still partly frozen is fine",
+          "**½ lb** shrimp · fish balls (optional)"
+        ]
+      },
+      {
+        "part": "platters",
+        "tag": "E",
+        "name": "Elias's plate",
+        "when": "small plate",
+        "items": [
+          "**3** hot dogs (from frozen is fine), sliced into coins",
+          "**10–12** mini meatballs"
+        ]
+      },
+      {
+        "part": "platters",
+        "tag": "V",
+        "name": "Veg",
+        "when": "platter",
+        "items": [
+          "**½** napa cabbage, in 2-inch pieces · **4** baby bok choy, halved",
+          "**1 pack** enoki, base cut off, pulled apart · **6 oz** fresh shiitake, stems off",
+          "**1** small daikon, peeled, sliced thin · scallions, cut in 2-inch lengths"
+        ]
+      },
+      {
+        "part": "finish",
+        "tag": "N",
+        "name": "Noodles",
+        "when": "the end",
+        "items": [
+          "**1 bag** bánh canh (Vietnamese rice udon), loosened by hand · **2–3** cakes 麦心面 wheat noodles"
+        ]
+      },
+      {
+        "part": "sauces",
+        "tag": "D",
+        "name": "Soy-garlic sauce",
+        "when": "small bowls",
+        "items": [
+          "per person: **2 tbsp** soy · **1 tsp** black vinegar · **1** garlic clove, minced · scallions · chili oil to taste"
+        ]
+      },
+      {
+        "part": "sauces",
+        "tag": "Z",
+        "name": "Sesame sauce",
+        "when": "small bowls",
+        "items": [
+          "**3 tbsp** sesame paste · **1 tbsp** soy · **1 tsp** sugar · **2–3 tbsp** hot water, stirred smooth"
+        ]
+      },
+      {
+        "part": "sauces",
+        "tag": "K",
+        "name": "Elias's dip",
         "when": "small bowl",
         "items": [
-          "**¼ cup** Kewpie + **1–2 tsp** sriracha + squeeze of lime"
-        ]
-      },
-      {
-        "part": "tacos",
-        "tag": "T",
-        "name": "Taco table",
-        "when": "5:15",
-        "items": [
-          "**12** corn tortillas + a clean towel",
-          "Cabbage-jalapeño pickle (the jar)",
-          "Cilantro, chopped · **3** scallions, sliced · lime wedges",
-          "Avocado, sliced (optional) · sesame seeds"
-        ]
-      },
-      {
-        "part": "kid",
-        "tag": "Q",
-        "name": "Quesadilla",
-        "when": "skillet last",
-        "items": [
-          "**2** corn tortillas · **¼ cup** shredded cheese · a few pieces of chicken"
+          "**1 tbsp** soy + **½ tsp** honey"
         ]
       }
     ],
     "gamePlan": [
       {
+        "part": "mild",
+        "time": "4:30",
+        "text": "Shiitake soaking in the mild-side water (M). Wash + cut veg.",
+        "big": true
+      },
+      {
+        "part": "platters",
+        "time": "4:45",
+        "text": "Plate meat (P), Elias's plate (E), veg (V). Back in the fridge."
+      },
+      {
+        "part": "sauces",
         "time": "5:15",
-        "text": "Fill bowls M, T. Chop chicken (C).",
+        "text": "Set the table. Sauce bowls (D, Z, K)."
+      },
+      {
+        "part": "spicy",
+        "time": "5:30",
+        "lane": "pot",
+        "text": "Spicy side (S) + mild side (M) into the hot pot. Bring to a simmer, **15 min**."
+      },
+      {
+        "part": "mild",
+        "time": "5:50",
+        "lane": "pot",
+        "text": "Dashi packets **OUT** of the mild side. Miso in. Heat to a steady simmer."
+      },
+      {
+        "time": "6:00",
+        "text": "Hot pot. Dunk and cook.",
         "big": true
       },
       {
-        "part": "chicken",
-        "time": "5:25",
-        "lane": "stove",
-        "text": "Chicken crisp **4–5 min** → **OUT**."
-      },
-      {
-        "part": "tacos",
-        "time": "5:32",
-        "lane": "stove",
-        "text": "Warm tortillas **30 sec** a side → towel."
-      },
-      {
-        "part": "kid",
-        "time": "5:38",
-        "lane": "stove",
-        "text": "His quesadilla **2 min** a side."
-      },
-      {
-        "time": "5:45",
-        "text": "Dinner.",
-        "big": true
+        "part": "finish",
+        "time": "7:00",
+        "lane": "pot",
+        "text": "Bánh canh + noodle cakes in, **3–4 min**."
       }
     ],
     "cook": [
       {
-        "part": "chicken",
-        "title": "Crispy teriyaki chicken · 5:25",
-        "note": "",
+        "part": "spicy",
+        "title": "Spicy broth · 5:30",
+        "note": "Pour carefully: the divider keeps the sides apart.",
         "steps": [
           [
-            "IN (skillet, medium-high, 1 tsp oil): **chopped chicken (C)**. Press flat, leave **2 min**, toss, **4–5 min** total until the edges crisp.",
+            "IN (spicy side): **stock, doubanjiang, chilies, garlic, ginger, Shaoxing (S)**. Stir to dissolve the doubanjiang.",
             "",
-            "chicken | tortillas"
+            "spicy broth | —"
           ],
           [
-            "IN: **a spoonful of the saved glaze**. Toss **30 sec** until sticky.",
+            "Simmer **15 min** before anything goes in.",
             "",
-            "teriyaki chicken | tortillas"
-          ],
-          [
-            "OUT → bowl: **chicken**. Wipe the skillet.",
-            "",
-            "— | tortillas"
+            "spicy broth | dunking"
           ]
         ]
       },
       {
-        "part": "tacos",
-        "title": "Tortillas · 5:32",
+        "part": "mild",
+        "title": "Mild broth · 5:30",
         "note": "",
         "steps": [
           [
-            "IN (dry skillet, medium-high): **tortillas**, **30 sec** a side.",
+            "IN (mild side): **soaked shiitake + their water, dashi packets, ginger, soy (M)**.",
             "",
-            "tortillas | quesadilla"
+            "mild broth | —"
           ],
           [
-            "OUT → stack in a clean towel.",
+            "Simmer **15 min**. OUT → trash: **dashi packets**.",
             "",
-            "— | quesadilla"
+            "mild broth | miso"
+          ],
+          [
+            "Whisk **1 tbsp miso** into a ladle of broth, stir it in.",
+            "",
+            "mild broth | dunking"
           ]
         ]
       },
       {
-        "part": "kid",
-        "title": "Elias's quesadilla · 5:38",
+        "part": "platters",
+        "title": "Dunk and cook · 6:00",
+        "note": "Raw-meat tongs for raw meat only. Eat with chopsticks or forks.",
+        "steps": [
+          [
+            "**Thin meat:** swish **10–30 sec**, until no longer pink.",
+            "",
+            "— | —"
+          ],
+          [
+            "**Shrimp:** **2–3 min**, until pink and curled. **Fish balls:** until they float, about 3 min.",
+            "",
+            "— | —"
+          ],
+          [
+            "**Elias's hot dogs + meatballs (mild side):** **5 min**, until hot through. Scoop with a strainer, cool in his bowl.",
+            "",
+            "— | —"
+          ],
+          [
+            "**Veg:** napa, bok choy, daikon **2–3 min** · mushrooms **1–2 min** · enoki **1 min**.",
+            "",
+            "— | —"
+          ],
+          [
+            "Top up with hot water or stock as the broth cooks down.",
+            "",
+            "— | —"
+          ]
+        ]
+      },
+      {
+        "part": "finish",
+        "title": "Noodles + New Year's Day · 7:00",
         "note": "",
         "steps": [
           [
-            "IN (skillet, medium): **1 tortilla**, cheese + a little chicken, **1 tortilla** on top. **2 min**, flip, **2 min**.",
+            "IN (either side): **bánh canh**, **3–4 min** until chewy · **noodle cakes**, **3 min**, break them up as they soften. Ladle into bowls with broth.",
             "",
-            "quesadilla | —"
+            "noodles | —"
           ],
           [
-            "OUT → his plate. Cut into small wedges.",
+            "After dinner: strain each broth into a container. Cool, then fridge.",
+            "",
+            "— | —"
+          ],
+          [
+            "**Jan 1:** heat the broth, add the rest of the 麦心面 noodle cakes (3 min) + any leftover veg. Instant soup.",
             "",
             "— | —"
           ]
@@ -344,81 +463,117 @@
       }
     ],
     "together": [
-      "Tacos: chicken, cabbage pickle, Kewpie-sriracha, cilantro, scallions, lime.",
-      "Elias: quesadilla wedges, avocado or cucumber."
+      "Hot pot in the middle, platters around it, sauces at each seat.",
+      "Elias: mild side only. Cool everything in his bowl before he eats. Seat him away from the cord."
     ],
     "forTomorrow": [
-      "NYE hot pot: shop the list (sliced hot pot meat from the Asian market freezer).",
-      "Make sure the hot pot cord reaches the table."
+      "**New Year's Day:** leftover broth + noodle cakes + any veg = noodle soup in 10 min.",
+      "Wash the hot pot by hand (nonstick)."
     ],
-    "lunchbox": "<b style='color:var(--accent)'>Lunchbox:</b> quesadilla wedges + cucumber. Daycare OK.",
+    "lunchbox": "",
     "ingredientGroups": [
       {
-        "part": "chicken",
-        "name": "Chicken",
+        "part": "spicy",
+        "name": "Spicy broth",
         "items": [
-          "Tuesday's teriyaki chicken + glaze",
-          "1 tsp oil"
+          "4 cups chicken stock",
+          "2 tbsp doubanjiang",
+          "6–8 Sichuan lantern chilies",
+          "4 garlic cloves",
+          "4 ginger slices",
+          "1 tbsp Shaoxing"
         ]
       },
       {
-        "part": "tacos",
-        "name": "Taco table",
+        "part": "mild",
+        "name": "Mild broth",
         "items": [
-          "12 corn tortillas",
-          "cabbage-jalapeño pickle",
-          "¼ cup Kewpie",
-          "1–2 tsp sriracha",
-          "2 limes",
-          "cilantro",
-          "3 scallions",
-          "1 avocado (optional)",
-          "sesame seeds (optional)"
+          "4 cups water",
+          "2 dashi packets",
+          "4 dried shiitake",
+          "3 ginger slices",
+          "1 tbsp soy",
+          "1 tbsp white miso"
         ]
       },
       {
-        "part": "kid",
-        "name": "Quesadilla",
+        "part": "platters",
+        "name": "Platters",
         "items": [
-          "2 corn tortillas",
-          "¼ cup shredded cheese",
-          "a little chicken"
+          "1–1½ lb thin-sliced beef or pork",
+          "½ lb shrimp",
+          "fish balls (optional)",
+          "3 hot dogs",
+          "10–12 mini meatballs",
+          "½ napa cabbage",
+          "4 baby bok choy",
+          "1 pack enoki",
+          "6 oz fresh shiitake",
+          "1 small daikon",
+          "scallions"
+        ]
+      },
+      {
+        "part": "sauces",
+        "name": "Dipping sauces",
+        "items": [
+          "soy",
+          "black vinegar",
+          "garlic",
+          "scallions",
+          "chili oil",
+          "3 tbsp sesame paste",
+          "sugar",
+          "honey"
+        ]
+      },
+      {
+        "part": "finish",
+        "name": "Noodles",
+        "items": [
+          "1 bag bánh canh (rice udon)",
+          "2–3 cakes 麦心面 wheat noodles"
         ]
       }
     ],
     "steps": [
       {
-        "text": "Fill bowls. Chop the chicken.",
+        "part": "mild",
+        "text": "4:30: shiitake into the mild-side water. Wash and cut the veg.",
         "secs": 0
       },
       {
-        "part": "chicken",
-        "text": "IN: chicken, press flat, crisp.",
-        "secs": 270,
-        "pan": "chicken | glaze"
-      },
-      {
-        "part": "chicken",
-        "text": "IN: spoonful of glaze, toss. OUT.",
-        "secs": 30
-      },
-      {
-        "part": "tacos",
-        "text": "Warm tortillas, 30 sec a side, into a towel.",
+        "part": "platters",
+        "text": "Plate meat, Elias's plate, veg. Fridge.",
         "secs": 0
       },
       {
-        "part": "kid",
-        "text": "His quesadilla, side 1.",
-        "secs": 120
+        "part": "sauces",
+        "text": "5:15: set the table, sauce bowls out.",
+        "secs": 0
       },
       {
-        "part": "kid",
-        "text": "Flip.",
-        "secs": 120
+        "part": "spicy",
+        "text": "5:30: both broths into the pot. Simmer.",
+        "secs": 900
       },
       {
-        "text": "Dinner.",
+        "part": "mild",
+        "text": "Dashi packets OUT. Miso into the mild side.",
+        "secs": 0
+      },
+      {
+        "text": "6:00: hot pot. Dunk and cook.",
+        "secs": 0
+      },
+      {
+        "part": "finish",
+        "text": "Bánh canh + noodle cakes in at the end.",
+        "secs": 150
+      },
+      {
+        "part": "finish",
+        "text": "Strain the broth for New Year's Day.",
         "secs": 0
       }
     ]
