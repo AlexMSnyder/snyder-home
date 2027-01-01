@@ -226,7 +226,7 @@
       }
     ],
     "shop": [
-      "**1–1½ lb** thin-sliced hot pot beef or pork (Asian market freezer) · **½ lb** shrimp, peeled · fish balls (optional) · **1 bag** frozen mini meatballs (or ¼ lb ground pork) · **1** small napa cabbage · **4** baby bok choy · **1 pack** enoki · **6 oz** fresh shiitake · **1** small daikon · **32 oz** chicken stock · **sesame paste** (or tahini) · **white miso** · **2 heads** garlic · ginger · scallions",
+      "**1–1½ lb** thin-sliced hot pot beef or pork (Asian market freezer) · **½ lb** shrimp, peeled · fish balls (optional) · **1 bag** frozen mini meatballs (or ¼ lb ground pork) · **1** small napa cabbage · **4** baby bok choy · **1 pack** enoki · **6 oz** fresh shiitake · **1** small daikon · **48 oz** chicken stock · **sesame paste** (or tahini) · **white miso** · **2 heads** garlic · ginger · scallions",
       "Already home: doubanjiang · Sichuan lantern chilies · Shaoxing · dashi packets (need 2) · dried shiitake · soy · black vinegar · chili oil or chili crisp · sugar · honey · hot dogs (freezer)"
     ],
     "prepAhead": [
@@ -242,9 +242,9 @@
         "name": "Spicy broth",
         "when": "5:30, spicy side of the pot",
         "items": [
-          "**4 cups** chicken stock",
-          "**2 tbsp** doubanjiang · **6–8** Sichuan lantern chilies, snipped in half",
-          "**4** garlic cloves, smashed · **4** ginger slices · **1 tbsp** Shaoxing"
+          "**6 cups** chicken stock",
+          "**3 tbsp** doubanjiang · **9–12** Sichuan lantern chilies, snipped in half",
+          "**6** garlic cloves, smashed · **6** ginger slices · **1½ tbsp** Shaoxing"
         ]
       },
       {
@@ -253,9 +253,9 @@
         "name": "Mild broth",
         "when": "5:30, mild side of the pot",
         "items": [
-          "**4 cups** water + **2** dashi packets",
-          "**4** dried shiitake (soaked in that water since 4:30) · **3** ginger slices · **1 tbsp** soy",
-          "**1 tbsp** white miso, whisked in at the end"
+          "**6 cups** water + **3** dashi packets",
+          "**6** dried shiitake (soaked in that water since 4:30) · **4–5** ginger slices · **1½ tbsp** soy",
+          "**1½ tbsp** white miso, whisked in at the end"
         ]
       },
       {
@@ -401,7 +401,7 @@
             "mild broth | miso"
           ],
           [
-            "Whisk **1 tbsp miso** into a ladle of broth, stir it in.",
+            "Whisk **1½ tbsp miso** into a ladle of broth, stir it in.",
             "",
             "mild broth | dunking"
           ]
@@ -476,24 +476,24 @@
         "part": "spicy",
         "name": "Spicy broth",
         "items": [
-          "4 cups chicken stock",
-          "2 tbsp doubanjiang",
-          "6–8 Sichuan lantern chilies",
-          "4 garlic cloves",
-          "4 ginger slices",
-          "1 tbsp Shaoxing"
+          "6 cups chicken stock",
+          "3 tbsp doubanjiang",
+          "9–12 Sichuan lantern chilies",
+          "6 garlic cloves",
+          "6 ginger slices",
+          "1½ tbsp Shaoxing"
         ]
       },
       {
         "part": "mild",
         "name": "Mild broth",
         "items": [
-          "4 cups water",
-          "2 dashi packets",
-          "4 dried shiitake",
-          "3 ginger slices",
-          "1 tbsp soy",
-          "1 tbsp white miso"
+          "6 cups water",
+          "3 dashi packets",
+          "6 dried shiitake",
+          "4–5 ginger slices",
+          "1½ tbsp soy",
+          "1½ tbsp white miso"
         ]
       },
       {
