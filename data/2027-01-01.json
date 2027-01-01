@@ -1,0 +1,133 @@
+{
+  "date": "2027-01-01",
+  "sample": false,
+  "dinner": {
+    "title": "New Year's Day noodle soup",
+    "meta": "Leftover hot pot broth + 麦心面 noodle cakes + any leftover veg · about 10 min"
+  },
+  "useFirst": [
+    {
+      "item": "Leftover hot pot broth (fridge)",
+      "when": "Tonight"
+    }
+  ],
+  "today": [
+    [
+      "All day",
+      "Friday · New Year's Day"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "shanah",
+      "he": "שָׁנָה",
+      "en": "year"
+    },
+    "lunch": "Leftovers first.",
+    "admin": [
+      "Leftover broth: bring it to a full boil before the noodles go in.",
+      "Shabbat starts at sunset tonight: set the candles out this afternoon.",
+      "Hand-wash the hot pot if it's still waiting (nonstick)."
+    ],
+    "wisdom": "“Resolutions are just OKRs without a dashboard. This year I am aligning stakeholders on fewer meetings, starting with a standing meeting about having fewer meetings.”",
+    "deploy": "Sign-off of the day: “New year, same bandwidth, sent from a calendar I have not yet had the chance to ruin,”",
+    "activity": "<b>Activity:</b> hold up a new calendar, say “shanah!”, then flip through the months together and let him put a sticker on today",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "renewed",
+        "fun": "Abba enters 2027 with a clean inbox, a full heart and absolutely no plans to open the laptop.",
+        "lucky": "Lucky: ivory · 6 · late morning",
+        "reading": "Libra starts the year with a welcome sense of balance after a busy season. A quiet day at home restores more than any big plan would. Set one gentle intention and let the rest of the day unfold.",
+        "overview": "Libra starts the year with a welcome sense of balance after a busy season. A quiet day at home restores more than any big plan would. Set one gentle intention and let the rest of the day unfold.",
+        "sections": [
+          [
+            "Love",
+            "A relaxed, unhurried conversation with your partner sets a warm tone for the weeks ahead; listen more than you plan."
+          ],
+          [
+            "Career",
+            "Ideas about the year will come on their own; write them down and save the decisions for when work resumes."
+          ],
+          [
+            "Money",
+            "Review, don't spend: a calm look at subscriptions or recurring costs brings easy clarity early in the year."
+          ],
+          [
+            "Health",
+            "Light movement, fresh air and an early night help you reset after late celebrations."
+          ]
+        ],
+        "do": "Do write down one intention for the year.",
+        "dont": "Drafting a full 2027 plan before lunch."
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "grounded",
+        "fun": "Will quietly reorganize one drawer and call it a New Year's resolution fully delivered.",
+        "lucky": "Lucky: olive green · 4 · early afternoon",
+        "reading": "Virgo enters the year clear-headed and practical, with a strong urge to put things in order. Small, steady tasks feel satisfying today, but the real gift is rest. Family time brings more reward than productivity.",
+        "overview": "Virgo enters the year clear-headed and practical, with a strong urge to put things in order. Small, steady tasks feel satisfying today, but the real gift is rest. Family time brings more reward than productivity.",
+        "sections": [
+          [
+            "Love",
+            "Affection shows up in small acts; a shared quiet moment at home means more than words."
+          ],
+          [
+            "Career",
+            "You may feel ready to map out goals; keep it to a short list and trust yourself to fill in the details later."
+          ],
+          [
+            "Money",
+            "Finances look stable; a simple budget check for January gives peace of mind without stress."
+          ],
+          [
+            "Health",
+            "Keep meals light and warm, drink plenty of water, and ease tight shoulders with a walk."
+          ]
+        ],
+        "do": "Do tidy one small space, then stop.",
+        "dont": "Treating a holiday like a workday."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "bright",
+        "fun": "Has officially declared 2027 the Year of Noodles and will be slurping to prove it.",
+        "lucky": "Lucky: turquoise · 1 · after nap",
+        "reading": "Aquarius starts the year curious and full of fresh ideas, with good company lifting the mood. For a toddler, that means big discoveries at home, a parade of new words and a busy, happy first day of the year.",
+        "overview": "Aquarius starts the year curious and full of fresh ideas, with good company lifting the mood. For a toddler, that means big discoveries at home, a parade of new words and a busy, happy first day of the year.",
+        "sections": [
+          [
+            "Love",
+            "Friendly stars favor closeness: snuggles with Abba and Daddy and a big laugh at his own jokes."
+          ],
+          [
+            "Career",
+            "Fresh beginnings are favored, so learning today's new word, “shanah,” counts as a major promotion."
+          ],
+          [
+            "Money",
+            "Saving pays off: tuck the best toy under the couch cushion for later, a solid long-term investment."
+          ],
+          [
+            "Health",
+            "Outside time, a long nap and warm noodle soup for dinner keep the whole day sunny."
+          ]
+        ],
+        "do": "Do say “shanah” at dinner.",
+        "dont": "Slurping noodles straight from the hot pot. Bowl first."
+      }
+    ]
+  },
+  "recipe": null
+}

@@ -1,581 +1,133 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sample": false,
   "dinner": {
-    "title": "New Year's Eve Hot Pot",
-    "meta": "First hot pot night · spicy side + mild dashi side · his: hot dog coins + meatballs · leftover broth for New Year's Day"
+    "title": "New Year's Day noodle soup",
+    "meta": "Leftover hot pot broth + 麦心面 noodle cakes + any leftover veg · about 10 min"
   },
   "useFirst": [
     {
-      "item": "Hot dogs (freezer)",
-      "when": "Tonight"
-    },
-    {
-      "item": "Dried shiitake + lantern chilies",
+      "item": "Leftover hot pot broth (fridge)",
       "when": "Tonight"
     }
   ],
   "today": [
     [
-      "Afternoon",
-      "Asian market run"
-    ],
-    [
-      "4:30 PM",
-      "Prep platters"
-    ],
-    [
-      "5:30 PM",
-      "Broths on"
+      "All day",
+      "Friday · New Year's Day"
     ],
     [
       "Sunset",
       "{sunset}"
-    ],
-    [
-      "6:00 PM",
-      "Hot pot"
     ]
   ],
-  "tomorrow": "New Year's Day noodle soup (leftover broth)",
-  "groceries": "Tue–Thu list: chicken thighs, lo mein, cucumbers, cilantro, limes, cheese, hot pot meat, shrimp, meatballs, napa, bok choy, enoki, shiitake, daikon, udon, stock, sesame paste, miso, garlic, ginger, scallions",
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
   "scenes": [],
   "daily": {
     "word": {
-      "translit": "kaf",
-      "he": "כַּף",
-      "en": "spoon"
+      "translit": "shanah",
+      "he": "שָׁנָה",
+      "en": "year"
     },
-    "lunch": "<b>Little guy:</b> quesadilla wedges + cucumber. <b>Daycare: OK.</b>",
+    "lunch": "Leftovers first.",
     "admin": [
-      "Asian market: thin-sliced hot pot meat (freezer), udon, sesame paste.",
-      "After dinner: strain the broth, fridge it for New Year's Day noodle soup."
+      "Leftover broth: bring it to a full boil before the noodles go in.",
+      "Shabbat starts at sunset tonight: set the candles out this afternoon.",
+      "Hand-wash the hot pot if it's still waiting (nonstick)."
     ],
-    "wisdom": "“I don't set New Year's goals. I pre-socialize a stretch OKR, schedule a kickoff for the kickoff, and declare January a listening tour.”",
-    "deploy": "Sign-off of the day: “Happy New Year, and please route all 2027 urgencies through my 2026 out-of-office,”",
-    "activity": "<b>Activity:</b> two bowls and a big “kaf”: scoop pom-poms or blocks from one bowl to the other, counting each trip, then switch who holds the spoon",
+    "wisdom": "“Resolutions are just OKRs without a dashboard. This year I am aligning stakeholders on fewer meetings, starting with a standing meeting about having fewer meetings.”",
+    "deploy": "Sign-off of the day: “New year, same bandwidth, sent from a calendar I have not yet had the chance to ruin,”",
+    "activity": "<b>Activity:</b> hold up a new calendar, say “shanah!”, then flip through the months together and let him put a sticker on today",
     "stars": [
       {
         "who": "Abba",
         "sign": "Libra",
-        "energy": "reflective",
-        "fun": "Abba will moderate the hot pot like a cross-functional summit: spicy side, mild side, everyone feels heard.",
-        "lucky": "Lucky: rose pink · 7 · early evening",
-        "reading": "Libra closes the year in a thoughtful mood, weighing what worked and what simply took up space. A calm, honest exchange clears the air on something left unsaid. Let the evening be about people, not plans.",
-        "overview": "Libra closes the year in a thoughtful mood, weighing what worked and what simply took up space. A calm, honest exchange clears the air on something left unsaid. Let the evening be about people, not plans.",
+        "energy": "renewed",
+        "fun": "Abba enters 2027 with a clean inbox, a full heart and absolutely no plans to open the laptop.",
+        "lucky": "Lucky: ivory · 6 · late morning",
+        "reading": "Libra starts the year with a welcome sense of balance after a busy season. A quiet day at home restores more than any big plan would. Set one gentle intention and let the rest of the day unfold.",
+        "overview": "Libra starts the year with a welcome sense of balance after a busy season. A quiet day at home restores more than any big plan would. Set one gentle intention and let the rest of the day unfold.",
         "sections": [
           [
             "Love",
-            "Warmth flows easily tonight; a sincere word of thanks to your partner lands deeper than any grand gesture."
+            "A relaxed, unhurried conversation with your partner sets a warm tone for the weeks ahead; listen more than you plan."
           ],
           [
             "Career",
-            "Resist the urge to draft next year's roadmap now; jot two lessons from this year and leave the rest for January."
+            "Ideas about the year will come on their own; write them down and save the decisions for when work resumes."
           ],
           [
             "Money",
-            "Hold off on impulse buys for the celebration; what you already have is enough to make the night feel special."
+            "Review, don't spend: a calm look at subscriptions or recurring costs brings easy clarity early in the year."
           ],
           [
             "Health",
-            "Pace yourself through a busy afternoon and evening; warm food and a short rest before dinner keep your energy even."
+            "Light movement, fresh air and an early night help you reset after late celebrations."
           ]
         ],
-        "do": "Do share one thing you're grateful for out loud.",
-        "dont": "Turning a relaxed evening into a year-end review."
+        "do": "Do write down one intention for the year.",
+        "dont": "Drafting a full 2027 plan before lunch."
       },
       {
         "who": "Daddy",
         "sign": "Virgo",
-        "energy": "steady",
-        "fun": "The market run will be executed with a list, a route and zero detours. Mostly zero.",
-        "lucky": "Lucky: forest green · 5 · mid-afternoon",
-        "reading": "Virgo's practical streak makes the day run smoothly, and careful preparation pays off by evening. Someone at home leans on your calm. Once the work is done, give yourself permission to stop fixing and simply enjoy.",
-        "overview": "Virgo's practical streak makes the day run smoothly, and careful preparation pays off by evening. Someone at home leans on your calm. Once the work is done, give yourself permission to stop fixing and simply enjoy.",
+        "energy": "grounded",
+        "fun": "Will quietly reorganize one drawer and call it a New Year's resolution fully delivered.",
+        "lucky": "Lucky: olive green · 4 · early afternoon",
+        "reading": "Virgo enters the year clear-headed and practical, with a strong urge to put things in order. Small, steady tasks feel satisfying today, but the real gift is rest. Family time brings more reward than productivity.",
+        "overview": "Virgo enters the year clear-headed and practical, with a strong urge to put things in order. Small, steady tasks feel satisfying today, but the real gift is rest. Family time brings more reward than productivity.",
         "sections": [
           [
             "Love",
-            "Your quiet help speaks for you; let a loved one return the care instead of handling everything alone."
+            "Affection shows up in small acts; a shared quiet moment at home means more than words."
           ],
           [
             "Career",
-            "A good day to tidy loose ends, but leave bigger decisions until you're back at work with fresh eyes."
+            "You may feel ready to map out goals; keep it to a short list and trust yourself to fill in the details later."
           ],
           [
             "Money",
-            "Spending is in check if you stick to the list; double-check one bill or receipt before the year closes."
+            "Finances look stable; a simple budget check for January gives peace of mind without stress."
           ],
           [
             "Health",
-            "Keep meals simple and on time and stretch your back after the afternoon errands; sleep matters more than staying up."
+            "Keep meals light and warm, drink plenty of water, and ease tight shoulders with a walk."
           ]
         ],
-        "do": "Do finish the prep early and then sit down.",
-        "dont": "Rechecking a task that's already done."
+        "do": "Do tidy one small space, then stop.",
+        "dont": "Treating a holiday like a workday."
       },
       {
         "who": "Little guy",
         "sign": "Aquarius",
-        "energy": "curious",
-        "fun": "Will taste the mild side, declare himself head chef and request hot dog coins as a salary.",
-        "lucky": "Lucky: sky blue · 3 · after nap",
-        "reading": "Aquarius rounds off the year feeling bright and inquisitive, with a pull toward new experiences and good company. For a toddler that means wide eyes at a bubbling pot, lots of questions and a firm opinion on which spoon is his.",
-        "overview": "Aquarius rounds off the year feeling bright and inquisitive, with a pull toward new experiences and good company. For a toddler that means wide eyes at a bubbling pot, lots of questions and a firm opinion on which spoon is his.",
+        "energy": "bright",
+        "fun": "Has officially declared 2027 the Year of Noodles and will be slurping to prove it.",
+        "lucky": "Lucky: turquoise · 1 · after nap",
+        "reading": "Aquarius starts the year curious and full of fresh ideas, with good company lifting the mood. For a toddler, that means big discoveries at home, a parade of new words and a busy, happy first day of the year.",
+        "overview": "Aquarius starts the year curious and full of fresh ideas, with good company lifting the mood. For a toddler, that means big discoveries at home, a parade of new words and a busy, happy first day of the year.",
         "sections": [
           [
             "Love",
-            "Social stars shine: extra hugs for Abba and Daddy and a proud grin every time someone notices him."
+            "Friendly stars favor closeness: snuggles with Abba and Daddy and a big laugh at his own jokes."
           ],
           [
             "Career",
-            "New experiences are favored, so trying a brand-new kind of dinner at the big table is today's big promotion."
+            "Fresh beginnings are favored, so learning today's new word, “shanah,” counts as a major promotion."
           ],
           [
             "Money",
-            "Save, don't spend: tuck one favorite toy away for the morning so New Year's Day starts with a treasure."
+            "Saving pays off: tuck the best toy under the couch cushion for later, a solid long-term investment."
           ],
           [
             "Health",
-            "Outside time after the market run, a solid nap, and cool bites in his bowl keep the evening happy."
+            "Outside time, a long nap and warm noodle soup for dinner keep the whole day sunny."
           ]
         ],
-        "do": "Do help set out the spoons for dinner.",
-        "dont": "Reaching toward the hot pot. Big folks only."
+        "do": "Do say “shanah” at dinner.",
+        "dont": "Slurping noodles straight from the hot pot. Bowl first."
       }
     ]
   },
-  "recipe": {
-    "title": "New Year's Eve Hot Pot",
-    "facts": [
-      [
-        "Prep",
-        "4:30"
-      ],
-      [
-        "Hands-on",
-        "60 min"
-      ],
-      [
-        "Dinner",
-        "6:00"
-      ],
-      [
-        "Serves",
-        "3 + broth for Jan 1"
-      ],
-      [
-        "Spice",
-        "Spicy + mild sides"
-      ]
-    ],
-    "tags": [
-      "Hot pot",
-      "NYE",
-      "Interactive"
-    ],
-    "kidTag": "mild side only: hot dog coins, mini meatballs, corn, noodles. Cooled in his bowl first. Seat him away from the cord.",
-    "parts": [
-      {
-        "id": "spicy",
-        "name": "Spicy broth",
-        "prep": [
-          "Measure everything into a bowl by 5:15."
-        ],
-        "together": [
-          "Adults' side. Fish out the chilies as you go if it gets too hot."
-        ]
-      },
-      {
-        "id": "mild",
-        "name": "Mild broth",
-        "prep": [
-          "**4:30:** shiitake into the cold water so they soak while you prep."
-        ],
-        "together": [
-          "Elias's side. Miso goes in at the end, heat on low."
-        ]
-      },
-      {
-        "id": "platters",
-        "name": "Platters",
-        "prep": [
-          "Keep raw meat and seafood on their own plates with their own tongs."
-        ],
-        "together": [
-          "Thin meat 10–30 sec · veg 1–3 min · meatballs and hot dogs about 5 min."
-        ]
-      },
-      {
-        "id": "sauces",
-        "name": "Dipping sauces",
-        "prep": [
-          "Set out bowls and let everyone mix their own."
-        ],
-        "together": [
-          "Elias: plain soy + a little honey."
-        ]
-      },
-      {
-        "id": "finish",
-        "name": "Noodles + Jan 1",
-        "prep": [],
-        "together": [
-          "Noodles last, when the broth is richest.",
-          "Strain the leftover broth and fridge it for New Year's Day noodle soup."
-        ]
-      }
-    ],
-    "shop": [
-      "**1–1½ lb** thin-sliced hot pot beef or pork (Asian market freezer) · **½ lb** shrimp, peeled · fish balls (optional) · **1 bag** frozen mini meatballs (or ¼ lb ground pork) · **1** small napa cabbage · **4** baby bok choy · **1 pack** enoki · **6 oz** fresh shiitake · **1** small daikon · **48 oz** chicken stock · **sesame paste** (or tahini) · **white miso** · **2 heads** garlic · ginger · scallions",
-      "Already home: doubanjiang · Sichuan lantern chilies · Shaoxing · dashi packets (need 2) · dried shiitake · soy · black vinegar · chili oil or chili crisp · sugar · honey · hot dogs (freezer)"
-    ],
-    "prepAhead": [
-      "**4:30:** mild broth shiitake soaking. Wash and cut all the veg. Plate the platters, back in the fridge.",
-      "**5:15:** set the table: hot pot in the middle, cord taped down, strainers, ladles, separate tongs for raw meat."
-    ],
-    "prepNote": "4:30",
-    "bowlsNote": "Grouped by part. Tap a tab to see one part.",
-    "bowls": [
-      {
-        "part": "spicy",
-        "tag": "S",
-        "name": "Spicy broth",
-        "when": "5:30, spicy side of the pot",
-        "items": [
-          "**6 cups** chicken stock",
-          "**3 tbsp** doubanjiang · **9–12** Sichuan lantern chilies, snipped in half",
-          "**6** garlic cloves, smashed · **6** ginger slices · **1½ tbsp** Shaoxing"
-        ]
-      },
-      {
-        "part": "mild",
-        "tag": "M",
-        "name": "Mild broth",
-        "when": "5:30, mild side of the pot",
-        "items": [
-          "**6 cups** water + **3** dashi packets",
-          "**6** dried shiitake (soaked in that water since 4:30) · **4–5** ginger slices · **1½ tbsp** soy",
-          "**1½ tbsp** white miso, whisked in at the end"
-        ]
-      },
-      {
-        "part": "platters",
-        "tag": "P",
-        "name": "Meat + seafood",
-        "when": "platter, fridge until 6:00",
-        "items": [
-          "**1–1½ lb** thin-sliced beef or pork, still partly frozen is fine",
-          "**½ lb** shrimp · fish balls (optional)"
-        ]
-      },
-      {
-        "part": "platters",
-        "tag": "E",
-        "name": "Elias's plate",
-        "when": "small plate",
-        "items": [
-          "**3** hot dogs (from frozen is fine), sliced into coins",
-          "**10–12** mini meatballs"
-        ]
-      },
-      {
-        "part": "platters",
-        "tag": "V",
-        "name": "Veg",
-        "when": "platter",
-        "items": [
-          "**½** napa cabbage, in 2-inch pieces · **4** baby bok choy, halved",
-          "**1 pack** enoki, base cut off, pulled apart · **6 oz** fresh shiitake, stems off",
-          "**1** small daikon, peeled, sliced thin · scallions, cut in 2-inch lengths"
-        ]
-      },
-      {
-        "part": "finish",
-        "tag": "N",
-        "name": "Noodles",
-        "when": "the end",
-        "items": [
-          "**1 bag** bánh canh (Vietnamese rice udon), loosened by hand · **2–3** cakes 麦心面 wheat noodles"
-        ]
-      },
-      {
-        "part": "sauces",
-        "tag": "D",
-        "name": "Soy-garlic sauce",
-        "when": "small bowls",
-        "items": [
-          "per person: **2 tbsp** soy · **1 tsp** black vinegar · **1** garlic clove, minced · scallions · chili oil to taste"
-        ]
-      },
-      {
-        "part": "sauces",
-        "tag": "Z",
-        "name": "Sesame sauce",
-        "when": "small bowls",
-        "items": [
-          "**3 tbsp** sesame paste · **1 tbsp** soy · **1 tsp** sugar · **2–3 tbsp** hot water, stirred smooth"
-        ]
-      },
-      {
-        "part": "sauces",
-        "tag": "K",
-        "name": "Elias's dip",
-        "when": "small bowl",
-        "items": [
-          "**1 tbsp** soy + **½ tsp** honey"
-        ]
-      }
-    ],
-    "gamePlan": [
-      {
-        "part": "mild",
-        "time": "4:30",
-        "text": "Shiitake soaking in the mild-side water (M). Wash + cut veg.",
-        "big": true
-      },
-      {
-        "part": "platters",
-        "time": "4:45",
-        "text": "Plate meat (P), Elias's plate (E), veg (V). Back in the fridge."
-      },
-      {
-        "part": "sauces",
-        "time": "5:15",
-        "text": "Set the table. Sauce bowls (D, Z, K)."
-      },
-      {
-        "part": "spicy",
-        "time": "5:30",
-        "lane": "pot",
-        "text": "Spicy side (S) + mild side (M) into the hot pot. Bring to a simmer, **15 min**."
-      },
-      {
-        "part": "mild",
-        "time": "5:50",
-        "lane": "pot",
-        "text": "Dashi packets **OUT** of the mild side. Miso in. Heat to a steady simmer."
-      },
-      {
-        "time": "6:00",
-        "text": "Hot pot. Dunk and cook.",
-        "big": true
-      },
-      {
-        "part": "finish",
-        "time": "7:00",
-        "lane": "pot",
-        "text": "Bánh canh + noodle cakes in, **3–4 min**."
-      }
-    ],
-    "cook": [
-      {
-        "part": "spicy",
-        "title": "Spicy broth · 5:30",
-        "note": "Pour carefully: the divider keeps the sides apart.",
-        "steps": [
-          [
-            "IN (spicy side): **stock, doubanjiang, chilies, garlic, ginger, Shaoxing (S)**. Stir to dissolve the doubanjiang.",
-            "",
-            "spicy broth | —"
-          ],
-          [
-            "Simmer **15 min** before anything goes in.",
-            "",
-            "spicy broth | dunking"
-          ]
-        ]
-      },
-      {
-        "part": "mild",
-        "title": "Mild broth · 5:30",
-        "note": "",
-        "steps": [
-          [
-            "IN (mild side): **soaked shiitake + their water, dashi packets, ginger, soy (M)**.",
-            "",
-            "mild broth | —"
-          ],
-          [
-            "Simmer **15 min**. OUT → trash: **dashi packets**.",
-            "",
-            "mild broth | miso"
-          ],
-          [
-            "Whisk **1½ tbsp miso** into a ladle of broth, stir it in.",
-            "",
-            "mild broth | dunking"
-          ]
-        ]
-      },
-      {
-        "part": "platters",
-        "title": "Dunk and cook · 6:00",
-        "note": "Raw-meat tongs for raw meat only. Eat with chopsticks or forks.",
-        "steps": [
-          [
-            "**Thin meat:** swish **10–30 sec**, until no longer pink.",
-            "",
-            "— | —"
-          ],
-          [
-            "**Shrimp:** **2–3 min**, until pink and curled. **Fish balls:** until they float, about 3 min.",
-            "",
-            "— | —"
-          ],
-          [
-            "**Elias's hot dogs + meatballs (mild side):** **5 min**, until hot through. Scoop with a strainer, cool in his bowl.",
-            "",
-            "— | —"
-          ],
-          [
-            "**Veg:** napa, bok choy, daikon **2–3 min** · mushrooms **1–2 min** · enoki **1 min**.",
-            "",
-            "— | —"
-          ],
-          [
-            "Top up with hot water or stock as the broth cooks down.",
-            "",
-            "— | —"
-          ]
-        ]
-      },
-      {
-        "part": "finish",
-        "title": "Noodles + New Year's Day · 7:00",
-        "note": "",
-        "steps": [
-          [
-            "IN (either side): **bánh canh**, **3–4 min** until chewy · **noodle cakes**, **3 min**, break them up as they soften. Ladle into bowls with broth.",
-            "",
-            "noodles | —"
-          ],
-          [
-            "After dinner: strain each broth into a container. Cool, then fridge.",
-            "",
-            "— | —"
-          ],
-          [
-            "**Jan 1:** heat the broth, add the rest of the 麦心面 noodle cakes (3 min) + any leftover veg. Instant soup.",
-            "",
-            "— | —"
-          ]
-        ]
-      }
-    ],
-    "together": [
-      "Hot pot in the middle, platters around it, sauces at each seat.",
-      "Elias: mild side only. Cool everything in his bowl before he eats. Seat him away from the cord."
-    ],
-    "forTomorrow": [
-      "**New Year's Day:** leftover broth + noodle cakes + any veg = noodle soup in 10 min.",
-      "Wash the hot pot by hand (nonstick)."
-    ],
-    "lunchbox": "",
-    "ingredientGroups": [
-      {
-        "part": "spicy",
-        "name": "Spicy broth",
-        "items": [
-          "6 cups chicken stock",
-          "3 tbsp doubanjiang",
-          "9–12 Sichuan lantern chilies",
-          "6 garlic cloves",
-          "6 ginger slices",
-          "1½ tbsp Shaoxing"
-        ]
-      },
-      {
-        "part": "mild",
-        "name": "Mild broth",
-        "items": [
-          "6 cups water",
-          "3 dashi packets",
-          "6 dried shiitake",
-          "4–5 ginger slices",
-          "1½ tbsp soy",
-          "1½ tbsp white miso"
-        ]
-      },
-      {
-        "part": "platters",
-        "name": "Platters",
-        "items": [
-          "1–1½ lb thin-sliced beef or pork",
-          "½ lb shrimp",
-          "fish balls (optional)",
-          "3 hot dogs",
-          "10–12 mini meatballs",
-          "½ napa cabbage",
-          "4 baby bok choy",
-          "1 pack enoki",
-          "6 oz fresh shiitake",
-          "1 small daikon",
-          "scallions"
-        ]
-      },
-      {
-        "part": "sauces",
-        "name": "Dipping sauces",
-        "items": [
-          "soy",
-          "black vinegar",
-          "garlic",
-          "scallions",
-          "chili oil",
-          "3 tbsp sesame paste",
-          "sugar",
-          "honey"
-        ]
-      },
-      {
-        "part": "finish",
-        "name": "Noodles",
-        "items": [
-          "1 bag bánh canh (rice udon)",
-          "2–3 cakes 麦心面 wheat noodles"
-        ]
-      }
-    ],
-    "steps": [
-      {
-        "part": "mild",
-        "text": "4:30: shiitake into the mild-side water. Wash and cut the veg.",
-        "secs": 0
-      },
-      {
-        "part": "platters",
-        "text": "Plate meat, Elias's plate, veg. Fridge.",
-        "secs": 0
-      },
-      {
-        "part": "sauces",
-        "text": "5:15: set the table, sauce bowls out.",
-        "secs": 0
-      },
-      {
-        "part": "spicy",
-        "text": "5:30: both broths into the pot. Simmer.",
-        "secs": 900
-      },
-      {
-        "part": "mild",
-        "text": "Dashi packets OUT. Miso into the mild side.",
-        "secs": 0
-      },
-      {
-        "text": "6:00: hot pot. Dunk and cook.",
-        "secs": 0
-      },
-      {
-        "part": "finish",
-        "text": "Bánh canh + noodle cakes in at the end.",
-        "secs": 150
-      },
-      {
-        "part": "finish",
-        "text": "Strain the broth for New Year's Day.",
-        "secs": 0
-      }
-    ]
-  }
+  "recipe": null
 }
