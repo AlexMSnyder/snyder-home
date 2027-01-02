@@ -1,0 +1,128 @@
+{
+  "date": "2027-01-02",
+  "sample": false,
+  "dinner": {
+    "title": "Not planned yet",
+    "meta": "Plan it in Snyder Hub and it shows up here."
+  },
+  "useFirst": [],
+  "today": [
+    [
+      "All day",
+      "Saturday · Shabbat"
+    ],
+    [
+      "Sunset",
+      "{sunset}"
+    ]
+  ],
+  "tomorrow": "Not planned yet",
+  "groceries": "Plan the next meals before the next shop",
+  "scenes": [],
+  "daily": {
+    "word": {
+      "translit": "besamim",
+      "he": "בְּשָׂמִים",
+      "en": "spices"
+    },
+    "lunch": "Leftovers first.",
+    "admin": [
+      "Shabbat ends at sunset: set out the Havdalah candle and spice box this afternoon.",
+      "Plan the first dinners of the week in Snyder Hub before the next shop.",
+      "Fridge check: use or toss anything left from the holiday week."
+    ],
+    "wisdom": "“I don't have a backlog. I have a curated archive of unread Slack threads, each one a limited-edition collectible appreciating in urgency until someone finally escalates.”",
+    "deploy": "Sign-off of the day: “Regards, auto-scheduled to send Monday at 8:01 so it looks like I was thinking about you all weekend,”",
+    "activity": "<b>Activity:</b> after sunset, open a jar of cinnamon or cloves, take a big sniff together and say “besamim!”, then let him find which jar smells strongest",
+    "stars": [
+      {
+        "who": "Abba",
+        "sign": "Libra",
+        "energy": "restful",
+        "fun": "Abba's official weekend status: out of office, out of reach, deeply in alignment with the couch.",
+        "lucky": "Lucky: soft blue · 7 · mid-afternoon",
+        "reading": "Libra's day favors slowing down and restoring harmony after a busy stretch. Calm, unhurried time with the people closest to you brings clarity you couldn't force during the week. Let decisions wait; today is for recharging.",
+        "overview": "Libra's day favors slowing down and restoring harmony after a busy stretch. Calm, unhurried time with the people closest to you brings clarity you couldn't force during the week. Let decisions wait; today is for recharging.",
+        "sections": [
+          [
+            "Love",
+            "Warmth flows easily when you drop the agenda; a long, easy conversation at home deepens your bond."
+          ],
+          [
+            "Career",
+            "A fresh idea about the weeks ahead may surface during quiet moments; note it, but leave the planning for a workday."
+          ],
+          [
+            "Money",
+            "A steady day for finances; hold off on impulse purchases and enjoy what you already have."
+          ],
+          [
+            "Health",
+            "Rest is the priority: a slow walk, fresh air and an early night ease any tension in your neck and shoulders."
+          ]
+        ],
+        "do": "Do protect a few hours with no screens.",
+        "dont": "Peeking at the work inbox “just to check.”"
+      },
+      {
+        "who": "Daddy",
+        "sign": "Virgo",
+        "energy": "steady",
+        "fun": "Will pretend to relax while mentally alphabetizing the spice cabinet. Progress.",
+        "lucky": "Lucky: forest green · 3 · late morning",
+        "reading": "Virgo feels settled and clear-minded, with a natural pull toward order and care. Small acts of thoughtfulness for family carry real weight today. Give yourself permission to pause instead of perfecting.",
+        "overview": "Virgo feels settled and clear-minded, with a natural pull toward order and care. Small acts of thoughtfulness for family carry real weight today. Give yourself permission to pause instead of perfecting.",
+        "sections": [
+          [
+            "Love",
+            "A patient, gentle tone at home is noticed and appreciated; share a quiet moment without multitasking."
+          ],
+          [
+            "Career",
+            "Reflection is favored over action; a short mental list of priorities for next week is plenty."
+          ],
+          [
+            "Money",
+            "Finances look stable; a quick review of upcoming bills brings peace of mind without stress."
+          ],
+          [
+            "Health",
+            "Stay hydrated, stretch your back and get outside in daylight to keep energy even."
+          ]
+        ],
+        "do": "Do one kind thing for someone without being asked.",
+        "dont": "Turning a day of rest into a to-do list."
+      },
+      {
+        "who": "Little guy",
+        "sign": "Aquarius",
+        "energy": "curious",
+        "fun": "Plans to sniff every jar in the house and issue a full report, mostly in giggles.",
+        "lucky": "Lucky: sky blue · 2 · after nap",
+        "reading": "Aquarius is curious and sociable today, with a flash of original thinking and good company nearby. For a toddler, that means exploring new smells and sounds, lots of family time and one very proud discovery before bedtime.",
+        "overview": "Aquarius is curious and sociable today, with a flash of original thinking and good company nearby. For a toddler, that means exploring new smells and sounds, lots of family time and one very proud discovery before bedtime.",
+        "sections": [
+          [
+            "Love",
+            "Family closeness shines: extra cuddles, silly faces and a parade of hugs for Abba and Daddy."
+          ],
+          [
+            "Career",
+            "Originality is favored, so inventing a brand-new way to climb the couch counts as a career milestone."
+          ],
+          [
+            "Money",
+            "Patience pays off: save the best toy for after nap, a very savvy investment strategy."
+          ],
+          [
+            "Health",
+            "Fresh air, a good long nap and a calm evening keep the stars (and the little guy) happy."
+          ]
+        ],
+        "do": "Do say “besamim” when the spice jar opens.",
+        "dont": "Trying to smell the candle flame. Sniff from a distance."
+      }
+    ]
+  },
+  "recipe": null
+}
